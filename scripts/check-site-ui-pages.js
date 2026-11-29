@@ -92,6 +92,17 @@ async function run() {
     assert.deepEqual(info.overflow, [], route + ': element overflow');
     assert.equal(info.broken, 0, route + ': images');
     assert.ok(info.headerHeight <= 90, route + ': compact header');
+    if (route === '/') {
+      const visible = await evaluate(`(() => {
+        const link = document.querySelector('.study-hero a[href="/oge-chemistry"]');
+        if (!link || !link.textContent.includes('ОГЭ по химии')) return false;
+        const rect = link.getBoundingClientRect();
+        const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+        return rect.top >= document.querySelector('.site-header').getBoundingClientRect().bottom &&
+          rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth && rect.height >= 44 && link.contains(hit);
+      })()`);
+      assert.ok(visible, 'ОГЭ по химии видно на первом экране главной');
+    }
   };
   const routes = process.env.UI_PATHS ? process.env.UI_PATHS.split(',') : [
     '/', '/ege', '/physics', '/ege/math', '/ege/physics', '/math', '/about',
@@ -173,6 +184,10 @@ async function run() {
   await call('Emulation.setScriptExecutionDisabled', {value: false});
   // Native mobile menus, catalog accordions and the sample remain usable without JS.
   await viewport(390); await navigate('/about'); await call('Emulation.setScriptExecutionDisabled', {value: true});
+  await navigate('/');
+  await click('.study-hero a[href="/oge-chemistry"]');
+  await waitFor('location.pathname === "/oge-chemistry" && !!document.querySelector("#oge-types-title")');
+  report.interactions.push({noJavaScript: true, homepageChemistry: true});
   await navigate('/'); await click('.study-demo-answer>summary');
   assert.ok(await evaluate('document.querySelector(".study-demo-answer").open'));
   await click('.site-mobile-menu>summary'); await click('.site-mobile-panel>details:nth-of-type(2)>summary');
