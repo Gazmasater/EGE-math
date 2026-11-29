@@ -2307,7 +2307,7 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
     subject: seoOverride?.taskDetails?.subject || baseTitle,
     topic: seoOverride?.taskDetails?.topic || baseTitle,
     topicPath: taskNavigation?.sectionPath || sectionPath, hasSolution: hasTaskSolution, sourceIds: seoOverride?.taskDetails?.sourceIds || []})
-    : isLandingCatalogue ? renderStudyHero({subject: uiSubject, homepage: seoPathname === '/',
+    : isLandingCatalogue ? renderStudyHero({subject: uiSubject,
     solved: seoOverride?.catalogueSolved || 0, types: isPhysics ? PHYSICS_TASK_TYPES.length : MATH_TASK_TYPES.length,
     sampleAnswer: getPublishedSolution.get(isPhysics ? '8A3445' : '6D1598')?.answer || ''}) + (uiSubject === 'math' ? renderVisitorUpdates() : '') + renderSiteAd() + renderStudyBenefits()
     : `<section class="page-heading"><h1>${escapeHtml(headerTitle)}</h1><p>${escapeHtml(subtitle)}</p>

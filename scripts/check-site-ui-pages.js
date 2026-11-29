@@ -94,8 +94,13 @@ async function run() {
     assert.ok(info.headerHeight <= 90, route + ': compact header');
     if (route === '/') {
       const visible = await evaluate(`(() => {
-        const link = document.querySelector('.study-hero a[href="/oge-chemistry"]');
-        if (!link || !link.textContent.includes('ОГЭ по химии')) return false;
+        const menu = document.querySelector('.study-exam-links');
+        const subjects = menu.querySelector('[aria-label="ОГЭ"] span');
+        const link = subjects?.querySelector('a[href="/oge-chemistry"]');
+        if (!link || menu.querySelectorAll('a[href="/oge-chemistry"]').length !== 1 ||
+            link.textContent !== 'Химия' || link.previousElementSibling?.textContent !== 'Информатика') return false;
+        const style = getComputedStyle(link), peer = getComputedStyle(link.previousElementSibling);
+        if (['font', 'color', 'backgroundColor', 'border', 'padding'].some(key => style[key] !== peer[key])) return false;
         const rect = link.getBoundingClientRect();
         const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
         return rect.top >= document.querySelector('.site-header').getBoundingClientRect().bottom &&
