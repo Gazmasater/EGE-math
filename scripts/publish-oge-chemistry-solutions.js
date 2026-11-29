@@ -20,6 +20,13 @@ for (const row of records) {
   const task = byId.get(row.id);
   assert.ok(task && !seen.has(row.id), 'Unknown or repeated task ' + row.id);
   seen.add(row.id);
+  assert.ok(row.answer.trim() && row.solution.trim(), 'Incomplete solution for ' + row.id);
+  assert.ok(row.solutionScope === undefined || row.solutionScope === 'theory', 'Unknown solution scope for ' + row.id);
+  const theoryOnly = row.solutionScope === 'theory';
+  assert.equal(row.solution.startsWith('Теоретическая часть.'), theoryOnly, 'Theory label and scope differ for ' + row.id);
+  if (theoryOnly) {
+    assert.ok(!row.reference, 'A theory-only review cannot confirm the complete answer for ' + row.id);
+  }
   const hash = createHash('sha256').update(conditionText(task.fragment)).digest('hex');
   assert.equal(hash, row.conditionSha256, 'Condition changed for ' + row.id);
   if (['type.2', 'type.21'].some(topic => ogeTaskMatchesTopic(task, topic, 'oge-chemistry'))) {
@@ -30,7 +37,6 @@ for (const row of records) {
     });
     assert.deepEqual(digests, row.diagramSha256 ? [row.diagramSha256] : [], 'Diagram changed for ' + row.id);
   }
-  assert.ok(row.answer.trim() && row.solution.trim(), 'Incomplete solution for ' + row.id);
 }
 
 const args = process.argv.slice(2);
@@ -73,4 +79,13 @@ try {
 } finally {
   db.close();
 }
-console.log(JSON.stringify({total: tasks.length, verified: records.length, inserted, corrected}));
+const theoryOnly = records.filter(row => row.solutionScope === 'theory').length;
+console.log(JSON.stringify({
+  total: tasks.length,
+  verified: records.length,
+  fullSolutions: records.length - theoryOnly,
+  theoryOnly,
+  withoutReview: tasks.length - records.length,
+  inserted,
+  corrected
+}));
