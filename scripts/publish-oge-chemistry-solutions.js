@@ -6,6 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {DatabaseSync} = require('node:sqlite');
 const {conditionText} = require('../lib/seo-text');
+const {ogeAssetPaths, ogeTaskMatchesTopic} = require('../lib/oge-catalog');
 const {readOgeCatalog} = require('./lib/oge-catalog');
 
 const root = path.resolve(__dirname, '..');
@@ -21,6 +22,14 @@ for (const row of records) {
   seen.add(row.id);
   const hash = createHash('sha256').update(conditionText(task.fragment)).digest('hex');
   assert.equal(hash, row.conditionSha256, 'Condition changed for ' + row.id);
+  if (ogeTaskMatchesTopic(task, 'type.2', 'oge-chemistry')) {
+    const images = [...ogeAssetPaths(task.fragment, 'oge-chemistry')];
+    const digests = images.map(relative => {
+      const bytes = fs.readFileSync(path.join(root, 'fipi-assets', 'oge-chemistry', relative));
+      return createHash('sha256').update(bytes).digest('hex');
+    });
+    assert.deepEqual(digests, row.diagramSha256 ? [row.diagramSha256] : [], 'Diagram changed for ' + row.id);
+  }
   assert.ok(row.answer.trim() && row.solution.trim(), 'Incomplete solution for ' + row.id);
 }
 
