@@ -31,3 +31,26 @@ test('Полный снимок химии сохраняет все задан�
   assert.equal(bank.topics.length, 7);
   assert.equal(bank.topics.flatMap(group => group.children).length, 36);
 });
+
+test('Все 2009 заданий химии имеют ровно один из 23 типов основного каталога', () => {
+  const section = 'oge-chemistry';
+  const {tasks} = readOgeCatalog(undefined, section);
+  const {types} = ogeBank(section);
+  const counts = Array(types.length).fill(0);
+  assert.deepEqual(types.map(type => type.code), Array.from({length: 23}, (_, i) => `type.${i + 1}`));
+  for (const task of tasks) {
+    const matches = types.filter(type => ogeTaskMatchesTopic(task, type.code, section));
+    assert.equal(matches.length, 1, task.id);
+    counts[types.indexOf(matches[0])]++;
+  }
+  assert.deepEqual(counts, [74, 75, 75, 75, 75, 172, 76, 75, 79, 86, 77, 99, 92, 78, 75, 74, 87, 77, 77, 105, 77, 155, 74]);
+
+  const examples = {
+    OGECHEM21B54C: 2, OGECHEM7675B9: 9, OGECHEMCBF37E: 14,
+    OGECHEM3AE64D: 13, OGECHEM65897C: 19, OGECHEM47D148: 16,
+    OGECHEMB7044F: 15, OGECHEM5211BD: 20, OGECHEM6FF2DA: 18, OGECHEME82C5E: 19,
+  };
+  for (const [id, number] of Object.entries(examples)) {
+    assert.ok(ogeTaskMatchesTopic(tasks.find(t => t.id === id), `type.${number}`, section), id);
+  }
+});

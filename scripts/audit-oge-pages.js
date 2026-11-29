@@ -83,14 +83,16 @@ async function main() {
       const breadcrumb = data.find(item => item['@type'] === 'BreadcrumbList');
       const firstTopic = ogeTopicCodes(task, section)[0];
       assert.ok(breadcrumb.itemListElement.some(item => item.item === canonicalOrigin + bank.path), `${url}: переход в банк`);
-      const topicOrTaskPath = firstTopic ? ogeCataloguePath({topic: firstTopic}) : url;
-      assert.ok(breadcrumb.itemListElement.some(item => item.item === canonicalOrigin + topicOrTaskPath), `${url}: тема или задание без КЭС`);
+      const type = bank.types?.find(type => ogeTaskMatchesTopic(task, type.code));
+      const breadcrumbTopic = section === 'oge-chemistry' ? type?.code : firstTopic;
+      const topicOrTaskPath = breadcrumbTopic ? ogeCataloguePath({topic: breadcrumbTopic}) : url;
+      assert.ok(breadcrumb.itemListElement.some(item => item.item === canonicalOrigin + topicOrTaskPath), `${url}: раздел или задание`);
+      if (firstTopic) assert.ok(result.html.includes(`href="${ogeCataloguePath({topic: firstTopic})}"`), `${url}: исходная тема ФИПИ`);
       if (section === 'ege-informatics') assert.ok(breadcrumb.itemListElement.some(item => item.item === canonicalOrigin + '/ege/informatics'), `${url}: обзор предмета`);
       assert.ok(result.html.includes(assetUrl(`catalogue-${section}.css`)), `${url}: стили банка ОГЭ`);
       const attachmentUrls = [...task.fragment.matchAll(/class="fipi-attachment" href="([^"]+)"/g)].map(match => match[1]);
       for (const href of attachmentUrls) assert.ok(result.html.includes(`href="${href}"`), `${url}: файл задания доступен без JavaScript`);
       if (bank.types) {
-        const type = bank.types.find(type => ogeTaskMatchesTopic(task, type.code));
         assert.ok(type, `${url}: проверенный тип задачи`);
         assert.ok(result.html.includes(`href="${ogeCataloguePath({topic: type.code})}"`), `${url}: возврат в тип задачи`);
         const family = tasks.filter(item => ogeTaskMatchesTopic(item, type.code));

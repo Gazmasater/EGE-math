@@ -2447,10 +2447,18 @@ function renderOgeTopicMenu(activeCode, stats, section = 'oge') {
       ? `<a class="${className} ${activeCode === code ? 'active' : ''}" href="${ogeCataloguePath({ topic: code, section })}">${escapeHtml(name)} <span class="math-topic-count">${count}</span></a>`
       : `<span class="${className} disabled" aria-disabled="true">${escapeHtml(name)} <span class="math-topic-count">0</span></span>`;
   };
+  let typeMenu = '';
+  if (bank.types) {
+    const chemistry = section === 'oge-chemistry';
+    const links = bank.types.map(type => link(type.code,
+      chemistry ? type.name : `${type.name} · ${type.sourceTypes.join(', ')}`, 'math-topic-major'));
+    const description = chemistry ? '' : `<p>Учебные подборки по навыкам из каталога «Решу ${bank.exam}», включая дополнительные задания.</p>`;
+    typeMenu = `<section class="oge-study-types" aria-labelledby="oge-types-title"><h3 id="oge-types-title">${chemistry ? 'Задания по типам' : 'Типы задач'}</h3>${description}<div class="math-topic-grid">${links.join('')}</div></section><h3>${chemistry ? 'Темы ФИПИ по химии' : 'Темы информатики'}</h3>`;
+  }
   return `<section class="math-topics" aria-labelledby="oge-topics-title">
     <div class="math-topics-heading"><div><h2 id="oge-topics-title">Каталог заданий ${bank.exam}</h2><p>Выберите раздел или тему для подготовки.</p></div>
     <a class="math-all-link ${activeCode === 'all' ? 'active' : ''}" href="${bank.path}?topic=all">Все задания <span>${stats.total}</span></a></div>
-    ${bank.types ? `<section class="oge-study-types" aria-labelledby="oge-types-title"><h3 id="oge-types-title">Типы задач</h3><p>Учебные подборки по навыкам из каталога «Решу ${bank.exam}», включая дополнительные задания.</p><div class="math-topic-grid">${bank.types.map(type => link(type.code, `${type.name} · ${type.sourceTypes.join(', ')}`, 'math-topic-major')).join('')}</div></section><h3>Темы информатики</h3>` : ''}
+    ${typeMenu}
     ${stats.counts.practical ? `<p>${link('practical', ogeTopicInfo('practical', section).name)}</p>` : ''}
     <div class="math-topic-grid">${bank.topics.map(group => `<details class="math-topic-group" ${activeCode === group.code || activeCode.startsWith(`${group.code}.`) ? 'open' : ''}>
       <summary><span>${/^\d+$/.test(group.code) ? group.code + ". " : ""}${escapeHtml(group.name)}</span><span class="math-topic-count">${stats.counts[group.code] || 0}</span></summary>
@@ -2941,7 +2949,8 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
     breadcrumbs = entry.section === 'ege-informatics'
       ? [{name: 'ЕГЭ', path: '/ege'}, {name: 'Информатика', path: '/ege/informatics'}, {name: 'Каталог заданий', path: bank.path}]
       : [{name: bank.name, path: bank.path}];
-    if (topic) breadcrumbs.push({name: topic.name, path: ogeCataloguePath({topic: topic.code, section: entry.section})});
+    const breadcrumbTopic = entry.section === 'oge-chemistry' && ogeType ? ogeType : topic;
+    if (breadcrumbTopic) breadcrumbs.push({name: breadcrumbTopic.name, path: ogeCataloguePath({topic: breadcrumbTopic.code, section: entry.section})});
     breadcrumbs.push({name: `Задание ${displayTaskId}`, path: pathname});
   } else {
     breadcrumbs = [{name: 'ЕГЭ', path: '/ege'}];
@@ -3005,8 +3014,11 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
     physicsTopic: sourceTask ? physicsCode : undefined,
     physicsPart,
     physicsStats: catalog ? { counts: physicsPart === 2 ? catalog.secondCounts : catalog.counts, total: physicsPart === 2 ? catalog.secondTotal : catalog.total, unclassified: physicsPart === 2 ? catalog.secondCounts.unclassified : catalog.unclassified } : undefined,
-    intro: oge && taskTopics.length
-      ? `<section class="catalog-summary">${ogeType ? `<p>Тип задачи: <a href="${ogeCataloguePath({topic: ogeType.code, section: entry.section})}">${escapeHtml(ogeType.name)}</a>.</p>` : ''}<p>Учебные темы: ${taskTopics.map(item => `<a href="${ogeCataloguePath({ topic: item.code, section: entry.section })}">${escapeHtml(item.name)}</a>`).join('; ')}.</p></section>`
+    intro: oge && (ogeType || taskTopics.length)
+      ? `<section class="catalog-summary">
+        ${ogeType ? `<p>Тип задачи: <a href="${ogeCataloguePath({topic: ogeType.code, section: entry.section})}">${escapeHtml(ogeType.name)}</a>.</p>` : ''}
+        ${taskTopics.length ? `<p>Учебные темы: ${taskTopics.map(item => `<a href="${ogeCataloguePath({topic: item.code, section: entry.section})}">${escapeHtml(item.name)}</a>`).join('; ')}.</p>` : ''}
+      </section>`
       : classification?.reviewStatus === 'reviewed'
       ? `<section class="catalog-summary physics-task-topics"><p>Темы сайта: ${taskTopics.map((item, index) => `<a href="${physicsPart === 2 ? '/physics/part-2' : '/physics'}?topic=${item.code}#tasks">${escapeHtml(item.name)}</a>${index === 0 ? ' (основная)' : ''}`).join('; ')}.</p><p>Исходные метки ФИПИ сохранены в свойствах задания.</p></section>`
       : ''
