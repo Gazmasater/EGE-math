@@ -1,0 +1,913 @@
+{
+  "source": "https://oge.fipi.ru/bank/index.php?proj=33B3A93C5A6599124B04FB95616C835B",
+  "capturedAt": "2026-11-29T00:08:17.902Z",
+  "section": "oge-chemistry",
+  "tasks": 2009,
+  "pages": 21,
+  "assets": 156,
+  "groups": 7,
+  "topics": 36,
+  "sharedConditionTasks": 154,
+  "unclassified": [
+    "OGECHEM7675B9"
+  ],
+  "tlsVerified": true,
+  "legacyHttpParser": true,
+  "files": [
+    {
+      "path": "data-sources/oge-chemistry/index.raw.html",
+      "bytes": 27837,
+      "sha256": "1d27ee247afb3073f31476a5ea02f1342b35b2c4edd0a02baf96816c3faeeab4"
+    },
+    {
+      "path": "lib/oge-chemistry-topics.json",
+      "bytes": 11937,
+      "sha256": "b7f5699b4c3389ffcefa75d4437dd705bf6e3b92f6243b0e99a87abc1fdca75e"
+    },
+    {
+      "path": "oge-chemistry-1.raw.html",
+      "bytes": 659725,
+      "sha256": "c3db6a09b7c469844f6a7d403e7f84e6d9a21e407900ebb4bd03b205d61eea6f"
+    },
+    {
+      "path": "oge-chemistry-2.raw.html",
+      "bytes": 719910,
+      "sha256": "df29ad7ab56a76f34227a02408118eea93af606d339d255f78df09514cb9800a"
+    },
+    {
+      "path": "oge-chemistry-3.raw.html",
+      "bytes": 655033,
+      "sha256": "31b66810ded280c84378309af4a77e17b670dd0daf5b37b6ea1aecd3efcbc52e"
+    },
+    {
+      "path": "oge-chemistry-4.raw.html",
+      "bytes": 676562,
+      "sha256": "1280c4b267aea087c776ce940cd2145b2263957ccdec69597037e3b9daaff51c"
+    },
+    {
+      "path": "oge-chemistry-5.raw.html",
+      "bytes": 662656,
+      "sha256": "4237a5c3f1f611902cbfa85f422a3d063533abd348ec63e14a49016cb1e2d289"
+    },
+    {
+      "path": "oge-chemistry-6.raw.html",
+      "bytes": 692722,
+      "sha256": "883b7557e3ae2a62103996f11e6f51bb179d2b7b43982524519f100669aa2c84"
+    },
+    {
+      "path": "oge-chemistry-7.raw.html",
+      "bytes": 659352,
+      "sha256": "87ec520b20409ecf8b47076d073b2738220d9776b6127fd0975b983c9f92eb86"
+    },
+    {
+      "path": "oge-chemistry-8.raw.html",
+      "bytes": 651591,
+      "sha256": "b56052364d7dd608ec49a35b668fe91e032934f35ab2e8f3e40affb430537bc9"
+    },
+    {
+      "path": "oge-chemistry-9.raw.html",
+      "bytes": 657620,
+      "sha256": "5dbab91b3a7894f8bcd269e35aa72a6bea9611e86b4e33d5683710b7fb79d9fb"
+    },
+    {
+      "path": "oge-chemistry-10.raw.html",
+      "bytes": 661315,
+      "sha256": "133e1f2fa8e1d04520f21628bef834e281e2392d9f6d93ae62040f114e82c58f"
+    },
+    {
+      "path": "oge-chemistry-11.raw.html",
+      "bytes": 657402,
+      "sha256": "3bff579bade53552e66bf05b51dc6b3e51367dd34308f9f7682135d35c455996"
+    },
+    {
+      "path": "oge-chemistry-12.raw.html",
+      "bytes": 641388,
+      "sha256": "019f53fac026124da30934bcc90323103c622ff67a6e0d671f25415c4f58673c"
+    },
+    {
+      "path": "oge-chemistry-13.raw.html",
+      "bytes": 644025,
+      "sha256": "693faa34b5f0d9d642e48f2a518d3c9ac4647c20cb32541bad2be1644d689ecd"
+    },
+    {
+      "path": "oge-chemistry-14.raw.html",
+      "bytes": 640852,
+      "sha256": "7266896077124f03f5d1cca09d3743a0e113539fd32e4e9d894357c317cbbc11"
+    },
+    {
+      "path": "oge-chemistry-15.raw.html",
+      "bytes": 643930,
+      "sha256": "e5efc1a8fec1668798273b2da3caa3238a2f16b737918917ad4182f5d02cb1f6"
+    },
+    {
+      "path": "oge-chemistry-16.raw.html",
+      "bytes": 440236,
+      "sha256": "e6a862bf4c8ee36ef0ea2d48f9feab09c74e9a9891795e2789b1e600d2828a84"
+    },
+    {
+      "path": "oge-chemistry-17.raw.html",
+      "bytes": 345519,
+      "sha256": "97733ac5c059fbbb4a0689ca608e048fd9bfec5dea9315530e705e0b8c278a6b"
+    },
+    {
+      "path": "oge-chemistry-18.raw.html",
+      "bytes": 344974,
+      "sha256": "28bda58f2bbc14d20ece1abdc9b21b46ae6d9d4389a1352bff34e4afc9b6ddd0"
+    },
+    {
+      "path": "oge-chemistry-19.raw.html",
+      "bytes": 392473,
+      "sha256": "6be1a91346c088499b8d88466454ca07ea5ba5110d7de1dd21de7283f399c31c"
+    },
+    {
+      "path": "oge-chemistry-20.raw.html",
+      "bytes": 445338,
+      "sha256": "e6bf34255f4d2136e6394f24958fd1fe082ca564450a7d8ef1c63adaa442d74f"
+    },
+    {
+      "path": "oge-chemistry-21.raw.html",
+      "bytes": 54874,
+      "sha256": "7ac2ff82edde0a4286b08af2cfdcf6fd9ebfe672ac5251359453ad17bab31fa3"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/05DFEB1BD6C88AA04EC310A7377631A8/index.html",
+      "bytes": 422,
+      "sha256": "77a5d58370bf1cc991bb47b2dd06a69279f0e61e0b461d6bb804ad63fbe99a44"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/11DA8BB03A1486EC4F650F23B2A25D38/index.html",
+      "bytes": 390,
+      "sha256": "940ee9bdfa8f5349f45dc17348d1895bc77e40f8771580f14fd4b78d9d004e95"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/123A1A364A9797444BEB361784AA244F/index.html",
+      "bytes": 540,
+      "sha256": "8b9188c98bbfac83095368595970ad33faa02583a758b41f62b13c97eb06b4c5"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/16BBD59F8686AD47482635C109DF83FD/index.html",
+      "bytes": 389,
+      "sha256": "4216ce9520ac9dbe46a8714ee20276e93877a2b9704823d8d52081cbe0e9a213"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/1935E42652EEB0474E00EA6490C19778/index.html",
+      "bytes": 342,
+      "sha256": "3abec45c0b2da8891d8132e771d6c964ed589879e1db1c478c573a1166101682"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/194DB11CA878B18E45EF3CE2C3FAA3EA/index.html",
+      "bytes": 250,
+      "sha256": "6ca8469a27661d6cff1a902b949b98172d55f3568c3f698b51aadb205818a537"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/197274691495B50A43EB9E461148EEE2/index.html",
+      "bytes": 445,
+      "sha256": "5450ae05b9b476307d8ad4b6010520461fa2128fd56438bd0b5539f04b5a34ae"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/1C162F1BF9D7929442204CF2DCBD558A/index.html",
+      "bytes": 542,
+      "sha256": "b6ba903d30cf1515861cbb5ff953fd7bffd5f7dd357ecd7c8a86739872c2a22c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/21A0F2011EA9B5244EC56ECFFA1BC944/index.html",
+      "bytes": 337,
+      "sha256": "1f520b67d10cdca2112dfa142c9bd00e63498a536121c42edfe50fa7486eb869"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/2208975CD11D8B054520ABF70D17F5E6/index.html",
+      "bytes": 372,
+      "sha256": "a11ac4220340d4295fd28120cb95c46b890ee670a1227416567b353bc2d7c0e4"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/2E0A95FB2E6EB7C5454A72CCA16A1D3A/index.html",
+      "bytes": 584,
+      "sha256": "8ba104347760c2430ae77c9b6226f75a49406f5043a9d1fabb8fc03be96bb33d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/2FD95472DF328EA644901F3C183F9A7D/index.html",
+      "bytes": 729,
+      "sha256": "ae38e9dd85ec898072ac4df90871aee7d444fb5cc5d4c92114c2af9a00b1349a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/304463F5EBA0A9F44025A50C26CB6512/index.html",
+      "bytes": 500,
+      "sha256": "93f28798268c0cea65e1324ee6e9af7e433cf5fbe0a8be2f1540f0a855c437d8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/398D4FC82719AC36496E25D6654EC4A1/index.html",
+      "bytes": 728,
+      "sha256": "a29071a5462ffb07085638236eb2b20614842db2126b2dd03b8a88516d659a61"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/3A8110978A5CB26E4202944882F9876D/index.html",
+      "bytes": 261,
+      "sha256": "8852708bfc1c0429da44e0779d60096b13220e38a66796c7d535e3cd46ac8b45"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/44DD44382ABABF5643B13BF5E359862C/index.html",
+      "bytes": 371,
+      "sha256": "c7dc5d829c5234b97348a2256d21f960b613bfcfcc841aaf88405f1e4961d8d3"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/4B37DCC94B15A75C46334A81FF769A39/index.html",
+      "bytes": 728,
+      "sha256": "a29071a5462ffb07085638236eb2b20614842db2126b2dd03b8a88516d659a61"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/4DBE6769B073A087475B8B09D0FA1FBC/index.html",
+      "bytes": 482,
+      "sha256": "f1494b809566e3af61de902eae255c7731d54d694a7b9c07305c348c4bc5c487"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/50D5816FB301B7564BCF2E21D972F000/index.html",
+      "bytes": 474,
+      "sha256": "e8ae683aa0b6bc68b51b75147c9e59f3f54e8809a6e99b8bcf9f0ab72b8b7fee"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/5285432F2C96923540017AF968382849/index.html",
+      "bytes": 405,
+      "sha256": "cfa082dba1c1707b577563078e5be13e4eceeebad390e04bd64b047f3ebda5b4"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/556AD287FA8EB2814BA7F7D708929FC4/index.html",
+      "bytes": 372,
+      "sha256": "a11ac4220340d4295fd28120cb95c46b890ee670a1227416567b353bc2d7c0e4"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/57BBE644DA7197924DFF42DF402B45BD/index.html",
+      "bytes": 344,
+      "sha256": "63036f703c60c8cca84d8ed05e70153b7304380516876421657da67b94918578"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/5836A1B04604B015469806E25C0EB9B5/index.html",
+      "bytes": 421,
+      "sha256": "1d536286fcbb3ae4ec66e7509cf90d407b43408f13525a92cf7d0e00ed54859a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/5B5DF955A1338BB447C864ACEF23C49B/index.html",
+      "bytes": 638,
+      "sha256": "92d1309bbf2f8344feda9a5fa1d493a30d6843d149b8e9c3d01d20dc9c6e091a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/5C0DE8201166BE7144468BC646BCA21B/index.html",
+      "bytes": 470,
+      "sha256": "4f1b17330262e5eede8d19452d7a55cef7a4c88f97efbd3a33c245d9473c811f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/5EB38161AD3C9ECC4A4D279B3415E88C/index.html",
+      "bytes": 362,
+      "sha256": "c89e272d056e1f9e8d8d28f12457f28ee59ed13a2e6e7573d511e7f011f49b86"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/6E0D633C3469ACAD4C2F8721DA2739F7/index.html",
+      "bytes": 391,
+      "sha256": "c3dff38213a7ac8dc90b81f8b9d2178d437f8ff30a6a3d3a1a47aa89439b7b1c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/6F04C27A3478A4E641925F3B75D1EA4F/index.html",
+      "bytes": 447,
+      "sha256": "d2a7cb5491965df4739f829fc782f3377aa1912ce5f6ee7ed7c382dfa0ec6e26"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/7494CED73AA29DC649AA31E89FD4A154/index.html",
+      "bytes": 341,
+      "sha256": "d8dcddeb87226a588a8afbe4003d2f9e2ab1f2341a19ff66f52e9fe5ee35cfd0"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/74BFA3F96ADB84E4461871BFBB488E9D/index.html",
+      "bytes": 266,
+      "sha256": "7d2e70d1ca83ed3165f43bba300c86311c6610bf9565ae41f513655ef8b3076c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/780987FB4CFEB2F34DB8019EB43D0A7A/index.html",
+      "bytes": 288,
+      "sha256": "66afb3f09a78a8b6eab65e710bfff1a509d5bb9b90d466b78d56a4da00e746e8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/7F0C2BCFD69795D14FD493FD117B5949/index.html",
+      "bytes": 292,
+      "sha256": "16c95ef02af255dcefafdc84ba880c7d95ff3230e1492ed0d6108f12b9577dbf"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/7F431B102FBAA27843BE2A07F0EDCBD9/index.html",
+      "bytes": 338,
+      "sha256": "f0bf9953e5259911378b35f033aafc68f4e522611625f96ca6674e19a3bcd2b1"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/896E4FB1156CAD7645F6C3B9BA9708E9/index.html",
+      "bytes": 216,
+      "sha256": "a01e25acf36057f0ac89aab8d864d6f612076ff7f11514956e13b1f201430c20"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/8A0BF37E80358E7D4014599FFC20C161/index.html",
+      "bytes": 333,
+      "sha256": "93396c5712697ef9fe2f3cdbb5628dfba8b0c8486c0287225605aa81fcc5be22"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/8B967128E685A17948C67D33B39F7FE6/index.html",
+      "bytes": 302,
+      "sha256": "6c46dca1c2571e0ff78a5729502877e23a95ff632655762db30fcc8eedeebd3c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/8D1C0DB29761B7EB4481CD34E8E6B9FB/index.html",
+      "bytes": 230,
+      "sha256": "b2d814960960ddbd9705fb4ad60cba3b60f851d8222d7e24f3751a583d8d07fc"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/945EF11CFFF9B2CD40B2DB384A9681F9/index.html",
+      "bytes": 749,
+      "sha256": "d426b1836b9782d5ba031d5fdd0f50bc73d2b63dbc3a090e8e2c3a9ee7bff7d6"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/9619BAA97298B8954D48D89E251B47DC/index.html",
+      "bytes": 265,
+      "sha256": "0656cce7f20cbbac874eabcb0ec69aab244f9cdc9daaae599c1485dacd913aed"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/96F283F2BC6FA06442013F551853057A/index.html",
+      "bytes": 364,
+      "sha256": "c5b50cb5603dbcfe48de3adf2391faca4b5409f365b30264073988d3eac860f9"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/99527BF778BCB2C0470B18C5E2D250CE/index.html",
+      "bytes": 278,
+      "sha256": "55cfd8330aa2c0accdd2c288d58bcb152297cb31ee732952d5739cf0721c4d5f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/99ADC6673668B19F4B2DE4F3E546FE4B/index.html",
+      "bytes": 562,
+      "sha256": "38a79b46cca5ff23ee20d29b6088c9afd375be1b8c49c8ccbe40f7f87400db7d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/9BEBAC537B618396434C5C8A9BE18932/index.html",
+      "bytes": 607,
+      "sha256": "a9495bbd4c696b7e6b96a8f47846260f04409d6d52c18e8a5766e6279f098f13"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/A432793C9BFE90D04801E0F19EE31CE7/index.html",
+      "bytes": 562,
+      "sha256": "38a79b46cca5ff23ee20d29b6088c9afd375be1b8c49c8ccbe40f7f87400db7d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/A54621216BDD9D1B4DBA53D87B5DF233/index.html",
+      "bytes": 230,
+      "sha256": "ac78c62d8d96ee06ed2deb7d6265050499a998da1576463ea0302f8d35fed1e0"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/AD7585C6C1549E664E093DF78C607E24/index.html",
+      "bytes": 484,
+      "sha256": "b37400fcba93f82c59c2cf8c958678fb551cec4aac1dc98483849de8e879912b"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/B015DCA64378AFFF420578CBEE15E486/index.html",
+      "bytes": 367,
+      "sha256": "f5a91887a2dddb4763dfc73fe58d0cdf380e5c851217e876d3c30563af5853dd"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/B37E2F996D33878740DD2B559ACC4E88/index.html",
+      "bytes": 429,
+      "sha256": "028bbf2dff8428a9d3e42fec7a845b6edb92bc3498abd8843905a7da62221997"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/B7AB19C09B459F4C4193F456D61C12F8/index.html",
+      "bytes": 235,
+      "sha256": "e081792676458045cba6f3b500168e7985bcc200b033f4dd86c5d307ba0eaea7"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/B8E8C7819EC098F84498D83E3107BFA9/index.html",
+      "bytes": 473,
+      "sha256": "74292482cef81ff8c1b20f66416adeb65a83e824ec8fda64d3520f744560c6a4"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/BCB3B54F847F8D114E33B05AA90268B9/index.html",
+      "bytes": 382,
+      "sha256": "e4a013574c3a68232389ff4da0fca287785d2c698732f906f1125ecba59096e7"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/BE637F05EBB692E946F7B2BA313ABE6D/index.html",
+      "bytes": 469,
+      "sha256": "71c59517cf5655da0f56f443db896864f8aadfe676fd6cfaa5a511a3b6de29f2"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/C21D73395961A2564DBDF5A180EE3DAE/index.html",
+      "bytes": 350,
+      "sha256": "8d8633ff491dc678ae1786b0eee01b46af382c5b661019618d599300cb6840e4"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/C3B63172C54BB33943AE969FB8F60B03/index.html",
+      "bytes": 280,
+      "sha256": "32d6eb7ed4542316bca2e4d39e0100556a9d133a0015160ecda0eb7b23495d11"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/C501B6019465BF434556A3B245D09925/index.html",
+      "bytes": 367,
+      "sha256": "9f34488eca5be946be91b934a3527f602cff0113bd986ca24013bc949295f0f8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/C561805BB634BC0246D44D94FF68D308/index.html",
+      "bytes": 640,
+      "sha256": "3d4f0ecffd39f8bf422052a2c27fce39e113b9265038ca9c191eb8163d61035d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/C93B0ECDA63B967243B303CBEFFC0374/index.html",
+      "bytes": 377,
+      "sha256": "83c1e5ed138fa1e91edb30b9274f59fb1b918fdf8bacf08a93aa13cd4f5c95dc"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/CCDABA7A2E2BBC3D48A4F1FD8E688BB0/index.html",
+      "bytes": 444,
+      "sha256": "87918405c60c6b27d13fc8a2b32079b46a9685c16a5c63e05614e2b99376ae1d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/CD74641D7F4FAF434E3B974487DCD115/index.html",
+      "bytes": 638,
+      "sha256": "92d1309bbf2f8344feda9a5fa1d493a30d6843d149b8e9c3d01d20dc9c6e091a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/D277AB380D9CA5D945A97B12E256AC48/index.html",
+      "bytes": 349,
+      "sha256": "ed52e46826f6d2d5fbf891b089f9bedd00b82c13693057e505ca639e49cd9b55"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/D5ECDD9BAFFABA4044B8038EC7FE0E07/index.html",
+      "bytes": 638,
+      "sha256": "92d1309bbf2f8344feda9a5fa1d493a30d6843d149b8e9c3d01d20dc9c6e091a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/D6FB69C03EA2A78B412E2A9EE0418C6B/index.html",
+      "bytes": 479,
+      "sha256": "69bbc326e3a4f7851a1cad627c32d73b016e7cfb1d69b4a03a3479fcb7e0fc0e"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/D92E9CDE02298EB64443595C4FE35356/index.html",
+      "bytes": 291,
+      "sha256": "42d1ddb9aec4f4265e2a61351b69f6e79a70c00740bf9d6d1dec05d7203b62df"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/DB2DE8FC461F878A4950C972D641FFA3/index.html",
+      "bytes": 255,
+      "sha256": "aba382ea1c7a5df69396e45fb5b0b75bf9f085e8a149beedb1d7a0c8aa07ff64"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/DDF7133E462293864F88F5BAD4EB64B3/index.html",
+      "bytes": 330,
+      "sha256": "c5880766955193da1424b771e8acb453325a9b5d233305ac6ee1ef65b17fa5bb"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/E08F6AFC4EBDADC6421DDD47E73D8F5F/index.html",
+      "bytes": 249,
+      "sha256": "be4731a2a7caf2d802673c1a43b1d3b6f1185bc9a6497013fa193e8fd386ed35"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/E2B90453ABD3AA3B49D1FB84C74DBBFA/index.html",
+      "bytes": 468,
+      "sha256": "8c8ad8523895f805686b73820be9877e6412859fba546a0a396a081ff999a97c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/E429D092A2A48BA540713CF56CDFA708/index.html",
+      "bytes": 400,
+      "sha256": "78c8109e72a00dd6bd1450d1fef717b9b8e849eb5b9a503ae4304db996e4407b"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/E4567FFE687EAAC74B4037830CE4AD55/index.html",
+      "bytes": 699,
+      "sha256": "aea10489b9b11e745ab4b68f2bf371fcbf012cd7cbab6d98e8fe23873e6b3848"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/E663368F00BF82FA41950604F6E3BDC7/index.html",
+      "bytes": 543,
+      "sha256": "678e9ec0c50d5efbdf556f1aa64c202cd828f1cab9799d186f13d9c71bad067f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/F0DC5D726B8DA41B420B1AC00E4CAE3F/index.html",
+      "bytes": 473,
+      "sha256": "fc6f9f685b605e5da0f2192ee077db47c3e6a3df8b148bc14e508d67396df57f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/F1246DF4720092B54497870B9F187422/index.html",
+      "bytes": 280,
+      "sha256": "4ab8c50c6a926da6c2fbd02841ab7fe3299281a2fb71e0e09dfe29c4b079227e"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/F16C721F25AAAAA242AF88B667544A87/index.html",
+      "bytes": 749,
+      "sha256": "fbeb15c1e0838dc5d5f5a8683f5fdaf1fed6c8dd5340e9feb8ca95c24b60977d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/F29A6835FC4F9C38478170876C889316/index.html",
+      "bytes": 247,
+      "sha256": "da1bc2cddb6e596db77d4214c88948d1450f490c097c95201491a0dfe2435a07"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/FC3A2CB4BBC599F54DF4911BDA97E524/index.html",
+      "bytes": 664,
+      "sha256": "847423f856e2bb5056bda4b682f4e3281734380c59f7ec80a55bf608acb88f3c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/FCA8F5BFED8D8EB248E366CE68A60856/index.html",
+      "bytes": 378,
+      "sha256": "043bd6c63b6a1a9c6c44f9d24da890e36947bff0ef0d9f312f18d9bfcaa61cbc"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/docs/FFF4883B6CB4A6B3446C0ACE90CA9A7A/index.html",
+      "bytes": 622,
+      "sha256": "e7ad39ae6242b57393a6c0cd910bef6a7499aba3de89570b445a2ca938681313"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/06A458939173A1654D356F0DD4E28C4E/xs3qstsrc57BD4173251FA34F4F78645FF1B27C23_1_1613732288.jpg",
+      "bytes": 6920,
+      "sha256": "623f650f6ec3a108fc5af79c4270b8703467bddde6fbddaabcc2247811a33791"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/081E690BAB52B612409A6D68EC663E1C/xs3qstsrc59AFC719DB85AD8740D2C96D04DEC92E_1_1613732323.jpg",
+      "bytes": 8709,
+      "sha256": "db5be68759a8f56dcb89042776207d89df080fadc2357fe609852202b5f39fd6"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/0904E5BB7D8C999444469CA7B3A21679/xs3qstsrc372718344B3E8B06419CCDCC96048527_1_1613731811.jpg",
+      "bytes": 2967,
+      "sha256": "97f61b06cc5f7e045c8acdefe41a047be736487ec288870b4c4e854b4ba51d47"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/11082E7E686BBC7146E1710983A078DB/xs3qstsrcF14F698BFDBABA28428E3D75E12CAAD4_1_1613732296.jpg",
+      "bytes": 8055,
+      "sha256": "c85529e1149bee94d757eaadec4f22023c2d1b7977fadba73b2434a67cfe204f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/11CCC8937247B70E472C680DE30AE954/xs3qstsrcFEE7349A4B36AD9B4962D164B7E1AD6B_1_1613732239.png",
+      "bytes": 6936,
+      "sha256": "815cd9e245adb0197da2c1f17ac5c1f7cfc3977a70c7da68d1e81a14595d9d0b"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/13E5D065E7D89F9241899ED34480720C/xs3qstsrc13E5D065E7D89F9241899ED34480720C_1_1769606733.jpg",
+      "bytes": 7323,
+      "sha256": "f0abef830ebf116af608634de277718ad745b6bc574c7929a9f431070d6eac55"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/144C6C70089C90EA4C7CD362835F4307/xs3qstsrcE55FE2C64FFA9A5E4A078E8D618BA2DF_1_1613732255.png",
+      "bytes": 5351,
+      "sha256": "fbe0bd7a3ed36e1613646c8a1d9c099886fc8b14348ebc66d9ecd9efe74f02aa"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/172EA8FC81568BAD485108DE35BD45FC/xs3qstsrcD861732238F68FC145AF54E74D55ABB4_1_1613731801.jpg",
+      "bytes": 3148,
+      "sha256": "bc743cdb0ae5f2658744fbb2f156dbe100519ac463bb317165b74a471ff6ba8e"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/1AB60A413B5B901E4C35AB66540DBCB2/xs3qstsrc1AB60A413B5B901E4C35AB66540DBCB2_2_1769604976.png",
+      "bytes": 7433,
+      "sha256": "acb61c7ac17b577d786c09c712f295e38fdc73070483c8ae4e3e44fb041e16ff"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/1B22CB0EC32F85AE43B6650C65A188F5/xs3qstsrc458CC5EB8F7C860E430CEAE12A1209A9_1_1613731800.jpg",
+      "bytes": 3411,
+      "sha256": "d48b43a239a49c5169825e2bbd8736e897095ea7adff41dbc9f5994065008099"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/1B49F8A955EAB1A14DF1B035616EA36F/xs3qstsrc5FC7057D68CF802249D66FC19D59B7A7_1_1613732273.jpg",
+      "bytes": 2875,
+      "sha256": "6bd864be8cf6a7d089c100935d22e658b30540c6f8fd86feef18df54134f5a90"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/1B861A743EFB87BD4F628836603D2D83/xs3qstsrcE9C19253264A9DD54B099BAF4CB07E4B_1_1613732310.jpg",
+      "bytes": 8601,
+      "sha256": "51aad3debe9a98b3c081ca79bcc3d34dbd2ee22e340d86c24942f670e1d5e1b0"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/1ED0D601217499374A23D5FEAB8901B7/xs3qstsrc75EB0F1B9EF2A1E8487DC0FBFAE819D7_1_1613732280.jpg",
+      "bytes": 2938,
+      "sha256": "b07807976b667a816a8d6ebca075eff0265d83db1c36237821022badd9665bc2"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/23D3999435719AC44FD9CA9461969850/xs3qstsrc23D3999435719AC44FD9CA9461969850_3_1711955310.jpg",
+      "bytes": 5406,
+      "sha256": "454593bcd61121391c58f156254db6088e57cabd8d0758c544830c4f7d12fb8c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/293089B96A44AC174182F7FD42D5B356/xs3qstsrc430D1C1C7E46BFF745D55E288059DD17_1_1613732265.jpg",
+      "bytes": 2324,
+      "sha256": "5da3dcf6603796e4970829dabbd8f2dba61a32dae2d42862e4de8f259eb457b8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/297F28F433FF949048835CCA25D391D3/xs3qstsrc297F28F433FF949048835CCA25D391D3_1_1769606254.jpg",
+      "bytes": 6165,
+      "sha256": "25d06f7f01e7f473dbebb3654790ff68d5fe25819bace433a803009d06a5e873"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/2FAB0D566BC199C64BCDA3CBC7B0299E/xs3qstsrc80976A9930C182F946A1B0838399D87D_2_1613731837.jpg",
+      "bytes": 4525,
+      "sha256": "de09458c32c31c37209e7e0b5db3ed5e3b59bedf89a97b7b23afacd3f7ed36e3"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/3087706E7B0DA7134FAA93FED95120CB/xs3qstsrc15530BD29E2988DF49CBC5836685FEAD_1_1613732302.jpg",
+      "bytes": 8094,
+      "sha256": "cd33a6a60c2407ed9e5dd917b1e0d754daa728fda3b2fd08a27bb43edfa1d729"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/31FAA929C933926B4D19D730AC46078C/xs3qstsrc31FAA929C933926B4D19D730AC46078C_2_1676968179.jpg",
+      "bytes": 6123,
+      "sha256": "a97faf0e0385a8a780658f91d58dc1f63e569eff390fc15d68a60596d54a4bcd"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/364462B2523FA7034AB177E9ADF355A8/xs3qstsrcE58367C4E5F9BD6C4BF14DF6A09E9838_1_1613732325.jpg",
+      "bytes": 8872,
+      "sha256": "31fcc17980f47e50ff0706076738527f7505d0b98db82e8d34d7428531ba1069"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/3D90F88F7E119B6F4CB9D3D7D495F91A/xs3qstsrcB10E2020FF3AA0DB478C70B2899D8EFE_1_1613732315.jpg",
+      "bytes": 8601,
+      "sha256": "51aad3debe9a98b3c081ca79bcc3d34dbd2ee22e340d86c24942f670e1d5e1b0"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/400730EFF7F090DE448F454096E5F094/xs3qstsrcAC26EABEA2F5B9504FCBDF5E6E563CA3_1_1613732306.jpg",
+      "bytes": 6361,
+      "sha256": "47069a7a95cac36aa905718824264e564abfbea7c280e77676bb9077c38e2330"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/437F674EFE40AAAD42F727ADFC3B5BC8/xs3qstsrc6DA3B131E26282824C337F90B4517DD6_1_1613732282.jpg",
+      "bytes": 2938,
+      "sha256": "b07807976b667a816a8d6ebca075eff0265d83db1c36237821022badd9665bc2"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/4A773FDB44D69AE340E61EECE47FD46A/xs3qstsrc73CD3A40D320899D4A489FBB000215D6_1_1613732317.jpg",
+      "bytes": 7115,
+      "sha256": "366c445a0a753e6f3031991c23688333d5831267304989e19acd13cd213b1dae"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/53405985BA85996649F5C5670322C046/xs3qstsrc985104509587A85342AE90BF592A70BC_1_1613732262.jpg",
+      "bytes": 2357,
+      "sha256": "22c0d59120e294df1a0d6fd16e0efef69718333e588fb866f22dae48d1cfaf9d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/5363EC9559B2AB5647C78B4CF6C0B8FE/xs3qstsrcDCC37C6DF48997B6468F18225F5E4397_1_1613732267.jpg",
+      "bytes": 2324,
+      "sha256": "5da3dcf6603796e4970829dabbd8f2dba61a32dae2d42862e4de8f259eb457b8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/5434FB737130931E4FBD2B4E9BC90065/xs3qstsrcF32458287E7285F44EA8B0683B6A1C1B_2_1613732232.jpg",
+      "bytes": 4679,
+      "sha256": "e1621cff47d2e4b58c215d2db95841f657adb6c9ed3fa2e5adc6b40131075f69"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/54B4FC3158F7B47B4A885D1B03D9C241/xs3qstsrc227C3F32C8DD97DB4F876CDCD9076B8C_1_1613731798.jpg",
+      "bytes": 3554,
+      "sha256": "dd3dee66aca78aca70cf51973b70b5471e6a4b0b21f16eba090f14c0789afc6a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/630CFE7466B2A40C491F2CAA130D0DAF/xs3qstsrcAB99619D14F397E74102EBC557B30A0D_1_1613732292.jpg",
+      "bytes": 8055,
+      "sha256": "c85529e1149bee94d757eaadec4f22023c2d1b7977fadba73b2434a67cfe204f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/63A45C16D5B39E8D40173AF6F5B25504/xs3qstsrc63A45C16D5B39E8D40173AF6F5B25504_3_1711954956.jpg",
+      "bytes": 6365,
+      "sha256": "60888295036b4336501b77e882210ea2c905e945ea5e69f01c195ce648b4971d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/6ED95C5322A0884C4656240161D2C111/xs3qstsrcE991047C2292B63C4BED45014A69BFD5_1_1613732256.png",
+      "bytes": 5351,
+      "sha256": "c3b696d2154832ea3f1f404c040f7e8bebfcd2e1a4afa036e583962f48bb1b71"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/77E4C15AD81FB9154AD348C2012E3BE4/xs3qstsrcA67B91995677AA4349E9E211FE8DC114_1_1613732298.jpg",
+      "bytes": 7049,
+      "sha256": "179402e50ed0203005d69bb6a4fc18b48d7b6bda2ef76f50179fd5706df2fde8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/785FB0EA127B96B2469675595860D072/xs3qstsrcE195D7D2BAB595114C0755F2D4DD2907_1_1613731807.jpg",
+      "bytes": 3116,
+      "sha256": "fa6a555c8ba9f33ff859771bd2a7d1bdf7a95e08407678e03bec8ba9c7e85f43"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/7A59FD898F7680894244D65575D8CF49/xs3qstsrcD74B774AABAF8AC64DA0002B67181D02_2_1613731809.jpg",
+      "bytes": 2820,
+      "sha256": "c98cfb6e82d7fbd28d691333f48b1449a94f76e070ed8f6df3da7d54239015bb"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/81BF287DB9EFA104493196D927371E99/xs3qstsrc81BF287DB9EFA104493196D927371E99_1_1765278232.gif",
+      "bytes": 347,
+      "sha256": "18f2784a9272ee4b7f317b40a4446baf94f1f1b792c5cb212348acf1108da2c1"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/82435A5CC28E9416480F3095D593BA9E/xs3qstsrcC8BB508EC349888645287EF0E38041FB_1_1613731833.jpg",
+      "bytes": 3796,
+      "sha256": "423a2ddd1c5ccf21bc16711c98e0fd0d3ee839cb0cb69c21fb5e568a49ac3c91"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/838C31CA3F0497B3468CAEFCDD2DA22B/xs3qstsrcCFEE4DE0BCC8A3C741C634B4569D6237_2_1613731794.jpg",
+      "bytes": 3467,
+      "sha256": "615a4649dc2617767787dffc270eca27ea637779b296d0ca22f049c2844fab72"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/871CDE89708EB65641BF1B85F859E405/xs3qstsrc871CDE89708EB65641BF1B85F859E405_1_1739794210.gif",
+      "bytes": 258,
+      "sha256": "72ad14deb03997f32127d72648248fa89390651db0728b6dfed19afbb6ee56e7"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/8C12D4FF5C9FB0284FE102F23D3F8E96/xs3qstsrc0EAC5C1E81E8A4184E7AE606A9E58C5A_1_1613731819.jpg",
+      "bytes": 5431,
+      "sha256": "ffbac2e1e0bb7be7888a727b35eaccf52a7a6cd3439936d00a13afba243f0947"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/91FA93CD3547AE1B407F7D247805D41C/xs3qstsrc8518A0674A2B91E343DF058E60A650EB_1_1613732277.jpg",
+      "bytes": 3506,
+      "sha256": "bb8786b3f0b33b296dc59b09d637c15f114b76862660143b99149b488e9c704a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/96844D426DE4AD344A921214E23EC816/xs3qstsrcF36926B94776ADCE472085E7EBBD02FF_1_1613732263.jpg",
+      "bytes": 2324,
+      "sha256": "5da3dcf6603796e4970829dabbd8f2dba61a32dae2d42862e4de8f259eb457b8"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/96BFE8C6EFE98B4B4D40172024A457C6/xs3qstsrc37BFD2A28C8DB91E4A535ABD26F2999D_1_1613732321.jpg",
+      "bytes": 7115,
+      "sha256": "366c445a0a753e6f3031991c23688333d5831267304989e19acd13cd213b1dae"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/9D60AE30505DAEED458DEFE9150CF720/xs3qstsrc672CB4B507EB84114F88796E2E00CF42_1_1613732248.png",
+      "bytes": 7341,
+      "sha256": "2be49d03f3eb510d6e7f3a301edeff2527c380ac554198c4e60eb098fe5e3d9b"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/9FCAEC080E38B83241606AB85E9DCCD3/xs3qstsrc69F00504E920A9F24B374A6189B6D6C4_1_1613731815.jpg",
+      "bytes": 5126,
+      "sha256": "faf94a43cc38c50124377798297dc7a5307c82b8abb5e5dcc7ece875e19463f1"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/A893AE0688788DF74E1274F1B536137A/xs3qstsrcED3FB2C7345C84894702D4E325582D75_1_1613732294.jpg",
+      "bytes": 8055,
+      "sha256": "c85529e1149bee94d757eaadec4f22023c2d1b7977fadba73b2434a67cfe204f"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/A9E588227201A941468590DD2A54C571/xs3qstsrc792DD3CCAA1EBEAB4A5A625E156732C7_1_1613731813.jpg",
+      "bytes": 3690,
+      "sha256": "37145c4020323cdbb5c8c308af045699584b1b9342ae2d24e719c3cf67b7d2e0"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/AA65ED9E102DB0A94969A6489EE29950/xs3qstsrcB0579C8286EB80004FF65AD443EDB111_1_1613732271.jpg",
+      "bytes": 2875,
+      "sha256": "6bd864be8cf6a7d089c100935d22e658b30540c6f8fd86feef18df54134f5a90"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/AB8570B17A17889A4D52D893A880A4CF/xs3qstsrc33B98D4175CEAB734A38181FE1B8C8C5_1_1613732290.jpg",
+      "bytes": 6920,
+      "sha256": "623f650f6ec3a108fc5af79c4270b8703467bddde6fbddaabcc2247811a33791"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/AC1C4878E66BA2E2416495D9046F609B/xs3qstsrc318D6906733389FC4444B28D43D5EC81_1_1613731821.jpg",
+      "bytes": 5053,
+      "sha256": "dad6268348e9a7c268ca200bb250226724b158498304924baeb2fab7766a8927"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/AFD34AEBD59082C94886CFEBC3D52BF8/xs3qstsrc41C1CE3E269599A44666321ED851DF3B_1_1613732253.png",
+      "bytes": 5270,
+      "sha256": "97a7ccdac66a449fc6290eafb0452b6976a55ce0a1d6e11a9a26154e318d2c16"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/B2155D7C86BEBB9946AC1447C3D63333/xs3qstsrcF2A6BD6242148C444B554862C98FB1F9_1_1613731834.jpg",
+      "bytes": 4745,
+      "sha256": "fe011812932cbfd1d31d15dc9ec0316934a4f1b74933d62432ba6d8b122cfa2c"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/B29A1A7D28BEB93549CA8C2866E9F491/xs3qstsrc3C46FD61810F8A9447A42BCF6F76A105_2_1613732236.jpg",
+      "bytes": 4679,
+      "sha256": "e1621cff47d2e4b58c215d2db95841f657adb6c9ed3fa2e5adc6b40131075f69"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/B88983246D05B0AE40E5F9A87AEB1906/xs3qstsrc5E6FA0E2ABF3AF21472502494ED45F93_1_1613731803.jpg",
+      "bytes": 4430,
+      "sha256": "b7abb3b782ec9aa20fc099b34e6f295ebc42cdb21b51611e98ddc1cda50a1739"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/BB467569615BB2DE4DF16686AE865B79/xs3qstsrc713E728C67FC98AF4DF8B64244B31F20_1_1613732279.jpg",
+      "bytes": 3506,
+      "sha256": "bb8786b3f0b33b296dc59b09d637c15f114b76862660143b99149b488e9c704a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/C0164743F670A16145B4221C6EA49AE6/xs3qstsrcC0164743F670A16145B4221C6EA49AE6_3_1711955870.jpg",
+      "bytes": 5839,
+      "sha256": "8c57f6b086f7be275993139e381055005ce7c4495efab50d9fed9fc9438de166"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/C5C26D9EE40FA1754FEB7F03D9085ADC/xs3qstsrc00127BC55965B25644951831B5CB0A09_1_1613732260.jpg",
+      "bytes": 2357,
+      "sha256": "22c0d59120e294df1a0d6fd16e0efef69718333e588fb866f22dae48d1cfaf9d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/C6AE6EDE4479B3484CDE271632AB3666/xs3qstsrcEC5CF4BFB549B2F846947813EB8AF644_1_1613732284.jpg",
+      "bytes": 2938,
+      "sha256": "b07807976b667a816a8d6ebca075eff0265d83db1c36237821022badd9665bc2"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/C8DDB2072CF6AAD5462F498B1A6F923D/xs3qstsrc8276E6FC80CA8E804BAC4D0B87F73FAC_1_1613732300.jpg",
+      "bytes": 8094,
+      "sha256": "cd33a6a60c2407ed9e5dd917b1e0d754daa728fda3b2fd08a27bb43edfa1d729"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/CBA998A65DBA86D24ED88FFB7EAEB7AA/xs3qstsrc49AD6FBC8E3B90174F77BD48599C61EE_1_1613732244.png",
+      "bytes": 7544,
+      "sha256": "e0d65906feff0b5a0b85aad37e8bbb2df3b0539168d502f65f78aff7336b29b0"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/CBD427032140BAFB40D1467248CCA4AF/xs3qstsrcD66475BAA302B86448F4F70B3DECDB6E_1_1613732258.jpg",
+      "bytes": 2357,
+      "sha256": "22c0d59120e294df1a0d6fd16e0efef69718333e588fb866f22dae48d1cfaf9d"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/CC9DCA5524F892F343464D4692D38814/xs3qstsrc92618F1F8440A2AF42B568623CD71327_1_1613731805.jpg",
+      "bytes": 3608,
+      "sha256": "a475d3253ef0fc85f5059c92201dc216012103e69bfb24cafcb3896b7fd99b0a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/CE87CCD17E34AD51453B92EB617B4A8F/xs3qstsrcCE87CCD17E34AD51453B92EB617B4A8F_1_1739794225.gif",
+      "bytes": 258,
+      "sha256": "72ad14deb03997f32127d72648248fa89390651db0728b6dfed19afbb6ee56e7"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/D243A0E5009D8BA54C7FE2964F9673F5/xs3qstsrcD243A0E5009D8BA54C7FE2964F9673F5_2_1676969897.jpg",
+      "bytes": 7173,
+      "sha256": "1590b3a75f583f175c637f5f2e3e0981e7abefb20a8c55aabb5ec6ef3a2d99ae"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/D83AD029B57A9E614E28573B4F54DC32/xs3qstsrc4E1F84A76ADA8D2B49D6F73BAE074CA8_1_1613731817.jpg",
+      "bytes": 4623,
+      "sha256": "859db3f2f8d1d409f0e00ea1baf2aad6f1fbf9c7a7988aaa4d5b93dae26f8ddc"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/DC79C888AE28B5F14942C19970BA698D/xs3qstsrcDC79C888AE28B5F14942C19970BA698D_1_1769603616.jpg",
+      "bytes": 5178,
+      "sha256": "373692a8cdd1f6b0c8a9aff2d20968e3b3337edde2ef3168a749266e0ccdc7ad"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/E01E52DB9A658B5C47F3CE2E5735C9AF/xs3qstsrc4881CA8023C1B42A4A3D66DFFA191A63_2_1613732234.jpg",
+      "bytes": 4679,
+      "sha256": "e1621cff47d2e4b58c215d2db95841f657adb6c9ed3fa2e5adc6b40131075f69"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/E48813B3986C84884CAA41DDCD8EFD1E/xs3qstsrcE48813B3986C84884CAA41DDCD8EFD1E_1_1739794243.gif",
+      "bytes": 227,
+      "sha256": "954066a7cee817244104c82742be82c9a769ec98243b1add0d2e1d70f1e55ad2"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/E8798BA1FA0DA5C1468A5F176562B050/xs3qstsrcE8798BA1FA0DA5C1468A5F176562B050_1_1769607172.jpg",
+      "bytes": 5840,
+      "sha256": "de0d4f00c6aa87485c63c3fe42111000fb9aa1774c33039cf77f9cd45a71303a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/EB282072348ABC7247289CFCB6268948/xs3qstsrc58471D5AE80F8F3A44C83AEA34C8BF56_1_1613732305.jpg",
+      "bytes": 8094,
+      "sha256": "cd33a6a60c2407ed9e5dd917b1e0d754daa728fda3b2fd08a27bb43edfa1d729"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/F12DD8ACBC4A80CB41E041091248ACAB/xs3qstsrcF12DD8ACBC4A80CB41E041091248ACAB_1_1769607618.jpg",
+      "bytes": 2955,
+      "sha256": "b25f9af4a9f0103072e57e8de8f75b08b44f8ab6593f35a7abaf6fd54b302700"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/F14636060708907B445EBABB5334DC0C/xs3qstsrcDD5AF8244B8BA1E54F2D667ABACEAF73_1_1613731838.jpg",
+      "bytes": 3484,
+      "sha256": "a11558b73014e4f985b5315e6f28ea28991d4d1b54776706f8bc51df8aa57c5e"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/F556C6349395B2C245B11B8DD2C61F1C/xs3qstsrcF556C6349395B2C245B11B8DD2C61F1C_6_1765282965.jpg",
+      "bytes": 8880,
+      "sha256": "ac09937cf3b0a53c62a1630aeda2bdaba767b06e27e7cf55f95d0666deeb7b89"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/docs/33B3A93C5A6599124B04FB95616C835B/questions/FA256C84040EACB54BEC73BD5DCCB6DD/xs3qstsrcDF00888250F591094FC813A4F1F0FF05_1_1613732275.jpg",
+      "bytes": 3506,
+      "sha256": "bb8786b3f0b33b296dc59b09d637c15f114b76862660143b99149b488e9c704a"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/lib/bdetect.js",
+      "bytes": 4586,
+      "sha256": "662d20d5c667da520dcd794b70592c8846d9920caa50f96cfe21705bc8d06ead"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/lib/mml/mathjax-4-config.js",
+      "bytes": 2058,
+      "sha256": "25c0423473e1bc2aeaca0434e0ff9595f04f8785ba4458249ab0223ed3a6a109"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/lib/mml/mathjax-4/mml-chtml.js",
+      "bytes": 850782,
+      "sha256": "53a7abc57d4584754c636b550e9f55bed162ff4387a76c20bd4a83a280921617"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/lib/t3utils.js",
+      "bytes": 4202,
+      "sha256": "1356e9f547af222e58f83267286eea2bb6573e9e2f7bbb1a0149c08fd9173a2b"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/styles.css",
+      "bytes": 9787,
+      "sha256": "43b3488f0aaa4510372779470f79ad23d87433e3f22fa5f15f699d9e8d7a97ec"
+    },
+    {
+      "path": "fipi-assets/oge-chemistry/xmodules/os/img/_styles.css",
+      "bytes": 20397,
+      "sha256": "3b8f2ce309353bb2b83a239050ad4a9ac2a10e4af71ce539cbbf2a5c1c08fd0c"
+    }
+  ]
+}

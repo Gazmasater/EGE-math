@@ -153,7 +153,7 @@ test('isolated HTTP server: authentication, forms, redirects and catalogue route
   });
 
   await t.test('catalogues and not-found pages preserve their public HTTP contract', async () => {
-    for (const route of ['/', '/ege', '/physics', '/oge', '/oge-physics', '/oge-informatics', '/ege-informatics']) {
+    for (const route of ['/', '/ege', '/physics', '/oge', '/oge-physics', '/oge-informatics', '/oge-chemistry', '/ege-informatics']) {
       const page = await send(route);
       assert.equal(page.status, 200, route);
       assert.match(page.body, /lang="ru"/);
