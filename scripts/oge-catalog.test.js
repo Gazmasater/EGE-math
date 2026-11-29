@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { ogeBank, ogePublicTaskId, ogeSourceTaskId, ogeTopicInfo, ogeTaskCodes, ogeTaskMatchesTopic, ogeTopicStats, ogeCataloguePath, ogePageNumber, ogeTaskNavigation, normalizeOgeSourceHtml, ogeAssetPaths } = require('../lib/oge-catalog');
 
 test('Продолжение ОГЭ сохраняет выборку и банк на границе серверных страниц', () => {
-  for (const section of ['oge', 'oge-physics', 'oge-informatics']) {
+  for (const section of ['oge', 'oge-physics', 'oge-informatics', 'oge-chemistry']) {
     // Deliberately non-contiguous IDs model a filtered search, not the whole bank.
     const selected = Array.from({length: 25}, (_, i) => ({id: ogePublicTaskId((i * 17).toString(16).padStart(6, '0'), section)}));
     const options = {section, topic: '1.1', query: 'сила & <ток>', added: true};

@@ -18,7 +18,7 @@ function request(url, method = 'GET', headers = {}) {
 }
 
 test('Immutable URLs identify their bytes; GET, HEAD and validators agree', () => {
-  for (const name of ['site.css', 'site.js', 'catalogue.js', 'catalogue-math.css', 'catalogue-physics.css', 'catalogue-oge.css', 'catalogue-oge-physics.css', 'catalogue-oge-informatics.css', 'preparation-tutor-640.webp', 'preparation-tutor-960.webp']) {
+  for (const name of ['site.css', 'site.js', 'catalogue.js', 'catalogue-math.css', 'catalogue-physics.css', 'catalogue-oge.css', 'catalogue-oge-physics.css', 'catalogue-oge-informatics.css', 'catalogue-oge-chemistry.css', 'preparation-tutor-640.webp', 'preparation-tutor-960.webp']) {
     const url = assetUrl(name), get = request(url), head = request(url, 'HEAD');
     assert.equal(get.status, 200);
     if (name.endsWith('.webp')) {

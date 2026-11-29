@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html XMLNS:m="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0"><LINK href="../../styles.css" rel="STYLESHEET" type="text/css">
+<LINK href="../../xmodules/os/img/_styles.css?v=1.04" rel="STYLESHEET" type="text/css">
+<script type="text/javascript" src="../../lib/mml/mathjax-4-config.js"></script><script type="text/javascript" src="../../lib/mml/mathjax-4/mml-chtml.js"></script><script type="text/javascript" src="../../lib/t3utils.js?v=2.04"></script><script type="text/javascript">var home_directory="../../";</script><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<META NAME="Document-state" CONTENT="Dynamic"><META HTTP-EQUIV="pragma" CONTENT="no-cache"><META HTTP-EQUIV="expires" CONTENT="0"><meta http-equiv="X-UA-Compatible" content="IE=10"/><link rel='shortcut icon' href='img/icon.png'><style>@media print {.noprint {display:none !important;}}</style><title>Открытый банк тестовых заданий</title>
+</head>
+<body style='font-size:11pt'>
+
+<div class='container-fluid'>
+
+<header>
+    <div class="header-container-resizable">
+     <div class="header-panel">
+         <div class="header-block">
+             <a class="header-icon" href="index.php">
+                 <img src="img/icon.png" tabindex="0">
+             </a>
+         </div>
+         <div class="header-block header-title">
+             <div class="header-text-top">Федеральный институт педагогических измерений</div>
+             <div class="header-text-botton">ОТКРЫТЫЙ БАНК ТЕСТОВЫХ ЗАДАНИЙ</div>
+         </div>
+     </div>
+    </div>
+</header>
+
+<main>
+<div class="top-block">
+<div class="proj-nav-panel">
+    <a class="header-icon" href="index.php?crproj=33B3A93C5A6599124B04FB95616C835B">Открытый банк заданий ОГЭ&nbsp;|&nbsp;Химия</a>
+</div>
+
+<div class="filter-title-panel" id="qfilters_block">
+    <div class="filter-title-inner">
+        <span class="filter-button img-link" onclick="toggleFilters()">
+            <i class="filter-button-arrow"></i>
+            <span class="filter-title-text">ПОДБОР ЗАДАНИЙ</span>
+        </span>
+        <span class="filter-title-text-right" id="qcount_block"></span>
+    </div>
+    <div class='filter-panel'>
+    <form id="filters_request" target="questions_container" action="questions.php" method="post">
+    <input type=hidden name=search value=1>
+    <input type=hidden name=pagesize value=10>
+    <input type=hidden name=proj value="33B3A93C5A6599124B04FB95616C835B">
+    <input type=hidden name=theme><input type=hidden name=qlevel><input type=hidden name=qkind>
+    <input type=hidden name=qsstruct><input type=hidden name=qpos>
+    <input type=hidden name=qid><input type=hidden name=zid>
+    <input type=hidden name=solved><input type=hidden name=favorite><input type=hidden name=blind>
+        <input type="hidden" name="csrftoken" value="18ec5b18afc12a006dafd8899c656694fece1406328153c0326899ced4f5c22b47ca6b737e066e19" /></form>
+    <form id='filters'>
+        <div class='filter-title'>Разделы КЭС</div>
+        <div><div><label><input type='checkbox' name='theme' value='1'> Первоначальные химические понятия</label></div><div><label><input type='checkbox' name='theme' value='2'> Периодический закон и Периодическая система химических элементов Д.И. Менделеева. Строение атомов</label></div><div><label><input type='checkbox' name='theme' value='3'> Строение вещества</label></div><div><label><input type='checkbox' name='theme' value='4'> Важнейшие представители неорганических веществ. Неметаллы и их соединения. Металлы и их соединения</label></div><div><label><input type='checkbox' name='theme' value='5'> Химические реакции</label></div><div><label><input type='checkbox' name='theme' value='6'> Химия и окружающая среда</label></div><div><label><input type='checkbox' name='theme' value='7'> Расчёты</label></div></div>
+        <div class='filter-title'>Темы КЭС</div>
+        <div class="dropdown">
+        <button class="dropdown-toggle btn btn-default btn-block" type="button" onclick="this.parentNode.classList.toggle('open')">Выбор<span class="caret"></span></button>
+        <ul class="dropdown-menu"><li class='dropdown-item dropdown-header'>1 Первоначальные химические понятия</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.1'> 1.1 Чистые вещества и смеси. Способы разделения смесей</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.2'> 1.2 Атомы и молекулы. Химические элементы. Символы химических элементов. Простые и сложные вещества.</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.3'> 1.3 Химическая формула. Валентность атомов химических элементов. Степень окисления</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.4'> 1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.5'> 1.5 Количество вещества. Моль. Молярная масса. Молярный объём газов. Взаимосвязь количества, массы и числа структурных единиц вещества</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='1.6'> 1.6 Физические и химические явления. Химическая реакция и её признаки. Закон сохранения массы веществ. Химические уравнения</label></li><li class='dropdown-item dropdown-header'>2 Периодический закон и Периодическая система химических элементов Д.И. Менделеева. Строение атомов</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.1'> 2.1 Периодический закон. Периодическая система химических элементов Д.И. Менделеева. Периоды и группы. Физический смысл порядкового номера, номеров периода и группы элемента</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.2'> 2.2 Строение атомов. Состав атомных ядер. Изотопы. Электроны. Строение электронных оболочек атомов первых 20 химических элементов Периодической системы Д.И. Менделеева</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='2.3'> 2.3 Закономерности в изменении свойств химических элементов первых трёх периодов, калия, кальция (радиуса атомов, электроотрицательности, металлических и неметаллических свойств) и их соединений в соответствии с положением элементов в Периодической системе и строением их атомов</label></li><li class='dropdown-item dropdown-header'>3 Строение вещества</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.1'> 3.1 Химическая связь. Ковалентная (полярная и неполярная) связь. Электроотрицательность химических элементов. Ионная связь. Металлическая связь</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='3.2'> 3.2 Типы кристаллических решёток (атомная, ионная, металлическая), зависимость свойств вещества от типа кристаллической решётки и вида химической связи</label></li><li class='dropdown-item dropdown-header'>4 Важнейшие представители неорганических веществ. Неметаллы и их соединения. Металлы и их соединения</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.1'> 4.1 Классификация и номенклатура неорганических соединений: оксидов (солеобразующие: основные, кислотные, амфотерные) и несолеобразующие; оснований (щёлочи и нерастворимые основания); кислот (кислородсодержащие и бескислородные, одноосновные и многоосновные); солей (средних и кислых)</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.2'> 4.2 Физические и химические свойства простых веществ-неметаллов: водорода, хлора, кислорода, серы, азота, фосфора, углерода, кремния</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.3'> 4.3 Физические и химические свойства простых веществ-металлов: лития, натрия, калия, магния и кальция, алюминия, железа. Электрохимический ряд напряжений металлов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.4'> 4.4 Физические и химические свойства водородных соединений неметаллов: хлороводорода, сероводорода, аммиака</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.5'> 4.5 Физические и химические свойства оксидов неметаллов: серы (IV, VI), азота(II, IV, V), фосфора(III, V), углерода(II, IV), кремния(IV). Получение оксидов неметаллов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.6'> 4.6 Химические свойства оксидов: металлов IA–IIIA групп, цинка, меди(II) и железа(II, III). Получение оксидов металлов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.7'> 4.7 Химические свойства оснований и амфотерных гидроксидов (на примере гидроксидов алюминия, железа, цинка). Получение оснований и амфотерных гидроксидов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.8'> 4.8 Общие химические свойства кислот: хлороводородной, сероводородной, сернистой, серной, азотной, фосфорной, кремниевой, угольной. Особые химические свойства концентрированной серной и азотной кислот. Получение кислот</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.9'> 4.9 Общие химические свойства средних солей. Получение солей</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.10'> 4.10 Получение, собирание, распознавание водорода, кислорода, аммиака, углекислого газа в лаборатории</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.11'> 4.11 Получение аммиака, серной и азотной кислот в промышленности. Общие способы получения металлов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='4.12'> 4.12 Генетическая связь между классами неорганических соединений</label></li><li class='dropdown-item dropdown-header'>5 Химические реакции</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='5.1'> 5.1 Классификация химических реакций по различным признакам: по числу и составу участвующих в реакции веществ, по тепловому эффекту, по изменению степеней окисления химических элементов</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='5.2'> 5.2 Тепловой эффект химической реакции, термохимические уравнения. Экзо- и эндотермические реакции. Термохимические уравнения</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='5.3'> 5.3 Окислительно­восстановительные реакции. Окислители и восстановители. Процессы окисления и восстановления. Электронный баланс окислительно­восстановительной реакции</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='5.4'> 5.4 Теория электролитической диссоциации. Катионы, анионы. Электролиты и неэлектролиты. Сильные и слабые электролиты. Степень диссоциации</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='5.5'> 5.5 Реакции ионного обмена. Условия протекания реакций ионного обмена, полные и сокращённые ионные уравнения реакций</label></li><li class='dropdown-item dropdown-header'>6 Химия и окружающая среда</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='6.1'> 6.1 Вещества и материалы в повседневной жизни человека. Безопасное использование веществ и химических реакций в лаборатории и быту. Первая помощь при химических ожогах и отравлениях</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='6.2'> 6.2 Химическое загрязнение окружающей среды (кислотные дожди, загрязнение почвы, воздуха и водоёмов), способы его предотвращения Предельная допустимая концентрация веществ (ПДК). Роль химии в решении экологических проблем. Усиление парникового эффекта, разрушение озонового слоя</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='6.3'> 6.3 Применение серы, азота, фосфора, углерода, кремния и их соединений в быту, медицине, промышленности и сельском хозяйстве. Применение металлов и сплавов (сталь, чугун, дюралюминий, бронза) в быту и промышленности их соединений. Понятие о коррозии металлов, основные способы защиты их от коррозии</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='6.4'> 6.4 Природные источники углеводородов (уголь, природный газ, нефть), продукты их переработки (бензин), их роль в быту и промышленности</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='6.5'> 6.5 Первоначальные понятия об органических веществах как о соединениях углерода (метан, этан, этилен, ацетилен, этанол, глицерин, уксусная кислота). Понятие о биологически важных веществах: жирах, белках, углеводах – и их роли в жизни человека</label></li><li class='dropdown-item dropdown-header'>7 Расчёты</li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='7.1'> 7.1 Расчёты по формулам химических соединений</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='7.2'> 7.2 Расчёты массы/массовой доли растворённого вещества в растворе</label></li><li class='dropdown-item'><label><input type='checkbox' name='theme' value='7.3'> 7.3 Расчёты по химическим уравнениям</label></li></ul>
+        <div class='shadow' onclick="this.parentNode.classList.toggle('open')"></div>
+        </div>
+        <div class='filter-title'>Тип ответа</div>
+        <div><label><input type=checkbox name=qkind value='ILI_STD_SELECTN'> Выбор ответов из предложенных вариантов</label> <label><input type=checkbox name=qkind value='ILI_STD_SHORT'> Краткий ответ</label> <label><input type=checkbox name=qkind value='ILI_STD_FULL'> Развернутый ответ</label> <label><input type=checkbox name=qkind value='ILI_EXT_ACCORD'> Установление соответствия</label> </div>
+        <div class="additional-params-panel">
+        <div class="task-number-panel">
+            <div class="filter-title">Номер задания</div>
+            <div ><input type="text" name="qid"></div>
+        </div>
+        <div class="task-number-panel">
+            <div class="filter-title">Номер группы</div>
+            <div ><input type="text" name="zid"></div>
+        </div>
+        </div>
+
+        <div class="additional-params-panel">
+        <!---->
+        <div class="filter-title">Искать задания</div>
+        <div class="radio-row">
+            <label><input name="solved" type="radio" value="" checked> Все</label>
+            <label><input name="solved" type="radio" value="0"> Нерешенные</label>
+            <label><input name="solved" type="radio" value="1"> Решенные</label>
+        </div>
+        <div class="radio-row">
+            <label><input name="favorite" type="radio" value="" checked> Все</label>
+            <label><input name="favorite" type="radio" value="1"> Только в "Избранном"</label>
+            <label><input name="favorite" type="radio" value="0"> Все, кроме включенных в "Избранное"</label>
+        </div>
+        
+        <!---->
+        </div>
+
+        <div class="button-panel">
+            <div class="filter-button button-find" onclick="filterQuestions()">Найти</div>
+            <div class="filter-button button-clear" onclick="resetFilters()">Сбросить фильтр</div>
+        </div>
+
+    <input type="hidden" name="csrftoken" value="18ec5b18afc12a006dafd8899c656694fece1406328153c0326899ced4f5c22b47ca6b737e066e19" /></form>
+    </div>
+</div>
+
+<div class="pager-panel-block">
+<div class="pager-panel" id="top_pager"></div>
+<div class="pager-n-panel" id="n_pager" style='display:none'>
+    <div class="filter-button" onclick='toggleNPager()'><span class='filter-button-text'>Выбрать страницу</span><i class='filter-button-arrow'></i></div>
+    <div class="filter-panel">
+        <div class="task-number-panel">
+            <div class="filter-title">Номер страницы</div>
+            <div><input type="text" id="n_pager_pno" onchange='checkNPageCorrectness()' onkeypress='checkNPageCorrectness()' onkeyup='checkNPageCorrectness()'></div>
+        </div>
+        <div class="button-panel">
+            <div class="filter-button button-find" onclick="gotoNPage()" id="n_pager_goto">Перейти</div>
+        </div>
+    </div>
+</div>
+</div>
+
+</div>
+
+<div id="loader_container"></div>
+
+<iframe id="questions_container" name="questions_container" src="questions.php?proj=33B3A93C5A6599124B04FB95616C835B&init_filter_themes=1"></iframe> <!--  -->
+
+<script type="text/javascript">
+var page = 1;
+var pagesize = 10;
+var count = 0;
+
+function toggleFilters() {	document.getElementById('qfilters_block').classList.toggle('open')}
+
+function resetFilters(){	var form = document.getElementById('filters');
+	for(var i=0; i<form.elements.length; i++) {		var e = form.elements[i];		if (e.nodeName == 'INPUT') {			if (e.type == 'checkbox')
+			    e.checked = false;
+	        else if (e.type == 'radio')
+	            e.checked = (e.value == '')
+	        else
+	            e.value = '';        }    }}
+
+
+function updatePager()
+{
+    var last = Math.ceil(count/pagesize);
+    var pages = [];
+    if (last>1) {        if (last<=10) {
+	       for (let i=1; i<=last; i++) {
+	         pages.push(i);
+	       }
+	    }
+	    else if (page<=6)
+	    {
+	        for (let i=1; i<=8; i++) {
+	            pages.push(i);
+	        }
+	        pages.push('...');
+	        pages.push(last);
+	    }
+	    else if (page>last-6)
+	    {
+	        pages.push(1);
+	        pages.push('...');
+	        for (let i=1; i<=8; i++) {
+	            pages.push(last - 8 + i);
+	        }
+	    }
+	    else
+	    {
+	        pages.push(1);
+	        pages.push('...');
+	        for (let i=-3; i<=3; i++) {
+	            pages.push(page + i);
+	        }
+	        pages.push('...');
+	        pages.push(last);
+	    }
+    }
+    pagerHTML = '';
+    for(var i=0; i<pages.length; i++) {    	var p = pages[i];        pagerHTML += "<li" + (p=='...'?" class='separator'":" class='" + (p==page?"active ":"") + "button' p='"+p+"'") + "> " + p + "</li>";    }
+    var topPager = document.getElementById('top_pager');
+    var bottomPager = document.getElementById('bottom_pager');
+    var nPager = document.getElementById('n_pager');
+
+    if (pagerHTML) {
+        pagerHTML = "<ul class=pager>" + pagerHTML + "</ul>";
+        topPager.innerHTML = pagerHTML;
+        topPager.style.display = 'block';
+        if (bottomPager) {
+            bottomPager.innerHTML = pagerHTML;
+            bottomPager.style.display = 'block';
+        }
+        var pagers = [topPager, bottomPager];
+        for (var i=0; i<pagers.length; i++) {
+            var pgr = pagers[i];        	if (!pgr) continue;
+        	var btns = pgr.getElementsByClassName('button');
+        	for (var j=0; j<btns.length; j++) {        		var b = btns[j];        		if (!b.classList.contains('active'))            		b.onclick = onPageClick;            }        }
+        if (last > 15) {
+            nPager.style.display = '';
+            nPager.classList.remove('open');        } else {
+            nPager.style.display = 'none';
+        }
+    } else {        topPager.style.display = 'none';
+        nPager.style.display = 'none';
+        if (bottomPager)
+            bottomPager.style.display = 'none';
+    }}
+
+function onPageClick(e) {	var p = e.target.getAttribute('p');
+	e.preventDefault();
+	if (p)
+	    setPage(Number(p));}
+
+function setQCount(n, p, sz) {
+    var qcntblock = document.getElementById('qcount_block');
+    qcntblock.style.display = '';
+    qcntblock.innerHTML = n? "Кол-во заданий: " + n : "";
+    count = n;
+    if (p) page = p;
+    if (sz) pagesize = sz;
+    updatePager();}
+
+function setPage(n) {	page = n;
+	updatePager();
+	showLoader();
+	window.scrollTo(0, 0);
+    var now = new Date;
+    document.getElementById('questions_container').src = 'questions.php?proj=33B3A93C5A6599124B04FB95616C835B&page=' + (page-1) + '&pagesize=' + pagesize  + '&rfsh='+encodeURIComponent(now);
+}
+
+function filterQuestions() {
+    setQCount(0);
+    var qcntblock = document.getElementById('qcount_block');
+    qcntblock.style.display = '';
+	updatePager();
+	showLoader();
+	toggleFilters();
+
+	var formIn = document.getElementById('filters');
+	var formOut = document.getElementById('filters_request');
+
+    var elnames = ['theme','qkind','qlevel','qsstruct','qpos','blind']
+    for(var i=0; i<elnames.length; i++) {
+    	formOut.elements[elnames[i]].value = '';
+	}
+
+	var storageVals = {'favorite': 'FAV', 'solved': 'SOLVED'}
+
+	for(var i=0; i<formIn.elements.length; i++) {		var e = formIn.elements[i];
+		if (e.nodeName == 'INPUT' && e.name) {
+			if (e.type == 'checkbox') {
+			    if (e.checked)
+			        formOut.elements[e.name].value += (formOut.elements[e.name].value?",":"") + e.value;
+	        } else if (e.type == 'radio') {
+	            if (e.checked) {
+			        formOut.elements[e.name].value = e.value;
+			        			        if (e.value != "" && storageVals[e.name]) {			        	st_val = localStorage.getItem("OS:33B3A93C5A6599124B04FB95616C835B:"+storageVals[e.name]) || '';
+			        	formOut.elements[e.name].value += ':'+st_val;		            }
+			        		        }
+	        } else {
+	            formOut.elements[e.name].value = e.value;
+	        }
+        }
+    }
+
+	formOut.submit();
+}
+
+function showLoader() {	var qcontainer = document.getElementById('questions_container');
+	qcontainer.style.height = 0;
+	var lcontainer = document.getElementById('loader_container');
+	lcontainer.style.display = '';
+	lcontainer.innerHTML = "<div class='loader'><img src='img/loading_spinner.gif'> Загрузка заданий</div>";}
+
+function setContainerSize(height){
+    document.getElementById('loader_container').style.display = 'none';
+    document.getElementById('questions_container').style.height = height + 'px';}
+
+function toggleNPager() {	document.getElementById('n_pager').classList.toggle('open');
+	var input = document.getElementById('n_pager_pno');
+	input.value = '';
+	input.focus();
+	checkNPageCorrectness();
+}
+
+function checkNPageCorrectness() {
+    var pno = document.getElementById('n_pager_pno').value;
+    var correct = false;
+    if (pno.match(/\s*^\d+\s*$/)) {    	pno = Number(pno.replace(/\s*/g, ""));
+    	var last = Math.ceil(count/pagesize);
+	    if (pno > 0 && pno <= last)
+	        correct = true;    }
+    var btn = document.getElementById('n_pager_goto');
+    if (correct) {
+        btn.classList.remove('disabled');
+        if (window.event.charCode == 13)
+            gotoNPage();
+    } else if (!btn.classList.contains('disabled'))
+        btn.classList.add('disabled');
+}
+
+function gotoNPage() {
+    if (document.getElementById('n_pager_goto').classList.contains('disabled'))
+        return;
+    var pno = Number(document.getElementById('n_pager_pno').value.replace(/\s*/g, ""));
+    toggleNPager();
+    setPage(pno);}
+
+function onThemeClick(){
+    if (this.disabled) return;
+    var form = document.getElementById('filters');
+    var this_theme = this.value + (this.value[this.value.length-1] == '.'?'':'.');	for (var i=0; i<form.elements.length; i++) {
+		var el = form.elements[i];
+		if (el.type == 'checkbox' && el.name == 'theme' && el != this && !el.disabled) {
+    		var el_theme = el.value + (el.value[el.value.length-1] == '.'?'':'.');
+			if (el_theme.substr(0, this_theme.length) == this_theme) {				el.checked = this.checked;            } else if (!this.checked && this_theme.substr(0, el_theme.length) == el_theme) {
+				el.checked = false;
+            }
+        }
+    }}
+
+function initFilters() {	var form = document.getElementById('filters');
+	for (var i=0; i<form.elements.length; i++) {		var el = form.elements[i];
+		if (el.type == 'checkbox' && el.name == 'theme') {			el.onclick = onThemeClick;        }    }
+        }
+
+function setAllThemes(all_themes) {	var form = document.getElementById('filters');
+	for (var i=0; i<form.elements.length; i++) {
+		var el = form.elements[i];
+		if (el.type == 'checkbox' && el.name == 'theme') {
+			var el_theme = ',' + el.value + (el.value[el.value.length-1] == '.'?'':'.');
+	        if (all_themes.indexOf(el_theme)==-1) {	        	el.disabled = true;
+	        	el.title = 'Нет заданий по данной теме';	        }
+        }
+    }}
+
+initFilters();
+showLoader();
+
+</script>
+
+<div class="pager-panel qblock" id="bottom_pager"></div>
+
+</main>
+
+<footer>
+
+<div class="links-block row">
+    <div class="links-container col-md-10 col-xs-12">
+        <div class="row">
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://obrnadzor.gov.ru/ru/">
+                    <img class="img" src="img/RON_LOGO_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://fipi.ru/">
+                    <img src="img/FIPI_logo_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://ege.edu.ru/">
+                    <img src="img/EGE_logo_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-3 img-container">
+                <a class="img-link" href="http://gia.edu.ru/">
+                    <img src="img/GIA_logo_footer.png">
+                    <div class="cover-bg"></div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-block col-xs-12 col-md-2">
+        <div _ngcontent-c1="">
+            © <span class="text-bold">2004-2026 </span>
+        </div>
+        <div _ngcontent-c1="">
+            Федеральный институт
+        </div>
+        <div _ngcontent-c1="">
+            педагогических измерений.
+        </div>
+        <div _ngcontent-c1="">
+            Все права защищены
+        </div>
+    </div>
+</div>
+
+
+</footer>
+
+</div>
+
+
+<SCRIPT language=JavaScript src="../../lib/bdetect.js" type=text/javascript></SCRIPT>
+
+<script language='JavaScript'>
+var crtm="1795910513";
+function SubmitForm(aform,pgname)
+{
+var aEl = document.createElement('input');
+if (!browser.isMac || !browser.isIE)
+  aEl.type = 'hidden';
+aEl.style.display = 'none';
+aEl.name = 'crtm';
+aEl.value = crtm;
+aform.appendChild(aEl);
+aform.action=pgname;
+aform.submit();
+
+}
+function GetPageName(pgname,extparams){
+if (pgname=='') pgname='/bank/index.php';
+if (extparams=='')
+	pgname=pgname+"?crtm="+crtm;
+else	pgname=pgname+"?crtm="+crtm+"&"+extparams;
+return pgname;}
+function ShowPage(pgname,extparams,wndname,wndparam){
+if (wndname=='') {
+
+  location.href=GetPageName(pgname,extparams);
+
+  }
+  else
+ {if (wndparam=='')
+wnd=window.open(GetPageName(pgname,extparams),wndname);
+else wnd=window.open(GetPageName(pgname,extparams),wndname,wndparam);
+wnd.focus();}
+}
+</script>
+<script language='javascript'>
+                function onXS3DocumectUnload(e) {
+			    	document.cookie = "md_auto=qprint; path=/; SameSite=Lax";
+			   		//return false;
+		    }
+		if (window.addEventListener)
+            window.addEventListener('beforeunload', onXS3DocumectUnload);
+        else if (window.attachEvent)
+            window.attachEvent('onbeforeunload', onXS3DocumectUnload);
+        else
+            window.onbeforeunload = onXS3DocumectUnload;
+        </script></body>
+</html>
