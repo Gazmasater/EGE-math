@@ -18,7 +18,7 @@ function request(url, method = 'GET', headers = {}) {
 }
 
 test('Immutable URLs identify their bytes; GET, HEAD and validators agree', () => {
-  for (const name of ['site.css', 'site.js', 'catalogue.js', 'catalogue-math.css', 'catalogue-physics.css', 'catalogue-oge.css', 'catalogue-oge-physics.css', 'catalogue-oge-informatics.css']) {
+  for (const name of ['site.css', 'site.js', 'catalogue.js', 'catalogue-math.css', 'catalogue-physics.css', 'catalogue-oge.css', 'catalogue-oge-physics.css', 'catalogue-oge-informatics.css', 'catalogue-oge-chemistry.css']) {
     const url = assetUrl(name), get = request(url), head = request(url, 'HEAD');
     assert.equal(get.status, 200);
     assert.ok(url.includes(createHash('sha256').update(get.body).digest('hex').slice(0, 16)));

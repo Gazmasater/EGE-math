@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html XMLNS:m="http://www.w3.org/1998/Math/MathML">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" /><LINK href="../../styles.css" rel="STYLESHEET" type="text/css">
+<LINK href="../../xmodules/os/img/_styles.css?v=1.04" rel="STYLESHEET" type="text/css">
+<script type="text/javascript" src="../../lib/mml/mathjax-4-config.js"></script><script type="text/javascript" src="../../lib/mml/mathjax-4/mml-chtml.js"></script><script type="text/javascript" src="../../lib/t3utils.js?v=2.04"></script><script type="text/javascript">var home_directory="../../";</script><meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<META NAME="Document-state" CONTENT="Dynamic"><META HTTP-EQUIV="pragma" CONTENT="no-cache"><META HTTP-EQUIV="expires" CONTENT="0"><meta http-equiv="X-UA-Compatible" content="IE=10"/><link rel='shortcut icon' href='img/icon.png'><style>@media print {.noprint {display:none !important;}}</style><title>Открытый банк тестовых заданий</title>
+</head>
+<body class='questions-container' style='font-size:11pt'>
+		<script language="javascript">
+        var abort_answer_senging;
+		function onButtonClick(formid='')
+		{
+			var aform=document.getElementById('checkform'+formid);
+            abort_answer_senging = false;
+            if (formid)
+                eval('setAnswer'+formid+'(aform);');
+            else
+			    setAnswer(aform);
+            if (abort_answer_senging) return;
+			;
+			//aform.submit();
+            if (aform.setBtn)
+                aform.setBtn.disabled=true;
+		}
+		function onResetClick(formid = '')
+		{
+			var aform=document.getElementById('checkform'+formid);
+			var aEl = document.createElement('input');
+			aEl.type = 'hidden';
+			aEl.name = 'reset';
+			aEl.value = 1;
+			aform.appendChild(aEl);
+			
+;
+			aform.submit();
+		}
+
+		function noAction()
+		{
+		}
+
+		</script>
+        <style type="text/css">
+			.img_scroll_container { height: 400px; overflow-y: scroll; text-align: center; width:100%;}
+			.img_scroll_container img { width: 700px }
+            .printbody .img_scroll_container { height: auto; overflow-y: hidden; }
+            .printbody .img_scroll_container img { width: 650px }
+            .active-distractor:hover{cursor:pointer; background-color: #f2f2f2;}
+            .active-distractor.checked-distractor{background-color: #e8e8e8;}
+		</style>
+		<script language="javascript">
+		var qguid='';
+		var qfiles_location='../../';
+
+		function ShowPictureQ(s,hint)
+		{
+			while ((p=s.indexOf(". "))>0)
+			s=s.substring(0,p+1)+s.substring(p+2);
+			document.write('<IMG SRC="'+qfiles_location+s+'" ALIGN=ABSMIDDLE alt="'+hint+'" border="0"> ');
+		}
+
+		function ShowPictureQBL(s,hint,h,bl)
+		{
+			while ((p=s.indexOf(". "))>0)
+			s=s.substring(0,p+1)+s.substring(p+2);
+			var vspace=h/2-bl;
+			if (vspace<0) vspace=-vspace;
+			document.write('<IMG SRC="'+qfiles_location+s+'" ALIGN=MIDDLE border="0" alt="'+hint+'" VSPACE='+(vspace)+' STYLE="position:relative; top:'+(h/2-bl)+'px;">');
+		}
+
+
+		
+		function ShowPictureQ2WH(s,s2,hint,w,h)
+		{
+            if (s.indexOf('.flv')>0 ||s.indexOf('.mp4')>0 ||s.indexOf('.swf')>0)
+                s='../../show_media.php?m='+encodeURIComponent(s)+'&w='+w+'&h='+h;
+
+			w=w+40;
+			h=h+30;
+
+						document.write('<a href="javascript:var wnd=window.open(\''+qfiles_location+s+'\',\'\',\',status=1,resizable=1,menubar=0,scrollbars=1,width='+w+', height='+h+',left='+((screen.width-w)/2)+',top='+((screen.height-h)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+qfiles_location+s2+'" ALIGN=ABSMIDDLE style="cursor:pointer" alt="'+hint+'"></a> ');
+			//alert('вставил картинку!');
+		}
+
+		function ShowPictureQ3WH(s,s2,s3,hint,w,h)
+		{
+			ShowPictureQ2WH(s,s2,hint,w,h);
+		}
+
+		function ShowPictureQ2(s,s2,hint)
+		{
+			ShowPictureQ2WH(s,s2,hint,600,400);
+		};
+
+		function invertImage(img, s, s2)
+		{
+			if (img.src.indexOf(s)>0) img.src=qfiles_location+s2; else img.src=qfiles_location+s;
+		}
+
+		function ShowPictureQ3(s,s2,hint)
+		{
+			while ((p=s.indexOf(". "))>0)
+			s=s.substring(0,p+1)+s.substring(p+2);
+            var onclick=(s.indexOf('.jpg')>0||s.indexOf('.png')>0||s.indexOf('.gif')>0 ?'onclick="invertImage(this, \''+s+'\', \''+s2+'\')"':'');
+			document.write('<IMG SRC="'+qfiles_location+s2+'" '+onclick+' ALIGN=ABSMIDDLE style="cursor:pointer" alt="'+hint+'" border="0"> ');
+		};
+
+		function showXGraphic(xml)
+		{
+			document.write("<object classid=\"CLSID:A40BD42C-2DF9-4DB6-AE58-6411A05C7827\" ID=GraphX, width=258, height=410 ><param name=DEsignMode value=1><param name=\"Buffer\" value='<?xml version=\"1.0\"?>"+xml+"'></object>");
+		}
+		/*
+function ShowPictureQGX2(img,xml)
+{
+w=500;
+h=400;
+document.write('<IMG BORDER=0 SRC="'+qfiles_location+img+'" ALIGN=ABSMIDDLE>');
+}
+*/
+		function ShowPictureQGX2(img,xml)
+		{
+			w=500;
+			h=400;
+			document.write('<a href="javascript:var wnd=window.open(\'../../showxgprahic.php?qguid='+qguid+'&xml='+xml+'\',\'\',\',status=1,resizable=1,menubar=0,scrollbars=1,width='+w+', height='+h+',left='+((screen.width-w)/2)+',top='+((screen.height-h)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+qfiles_location+img+'" ALIGN=ABSMIDDLE style="cursor:pointer"></a> ');
+		}
+
+		</script>
+		<script language='JavaScript'>
+var files_location='';
+var files_abs_location='';
+var space_after_img=true;
+function ShowPicture(s)
+{document.write('<IMG SRC="'+files_location+s+'" ALIGN=absmiddle border=0>'+(space_after_img?' ':''));}
+function ShowPicture2(s,s2,w,h)
+{if (w>800) w=800;
+ if (h>600) h=600;
+ align='ABSMIDDLE'; 
+document.write('<a href="javascript:var wnd=window.open(\''+files_location+s+'\',\'_blank\',\'resizable=1,menubar=0,scrollbars=1,width='+(w+40)+',height='+(h+20)+',left='+((screen.width-w-40)/2)+',top='+((screen.height-h-20)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+files_location+s2+'" ALIGN='+align+'></a>'+(space_after_img?' ':''));}
+function ShowPicture2S(objsrc,imgsrc,datasrc,w,h)
+{ShowPicture2(objsrc,imgsrc,w,h);}
+function ShowPictureBL(s,bl)
+{document.write('<IMG SRC="'+files_location+s+'" ALIGN=MIDDLE VSPACE='+bl+' STYLE="position:relative; top:-'+(bl)+'px;" border=0>');}
+function ShowPictureBL2(s,bl,h)
+{ var vspace=h/2-bl;
+  		if (vspace<0) vspace=-vspace;
+document.write('<IMG SRC="'+files_location+s+'" ALIGN=MIDDLE VSPACE='+((vspace))+' STYLE="position:relative; top:'+(h/2-bl-1)+'px;" border=0>');}
+function ShowPictureGX(img,xml)
+		{
+		w=500;
+		h=400;
+		document.write('<a href="javascript:var wnd=window.open(\'../../showxgprahic.php?xml='+files_abs_location+xml+'\',\'\',\',status=1,resizable=1,menubar=1,scrollbars=1,width='+w+', height='+h+',left='+((screen.width-w)/2)+',top='+((screen.height-h)/2)+'\');wnd.focus();"><IMG BORDER=0 SRC="'+files_location+img+'" ALIGN=ABSMIDDLE style="cursor:pointer"></a> ');
+		}function TraceLink(indx,n)
+{ if (n.charAt(0)=='{')
+  		{
+			var guid=n.substring(1,9)+n.substring(10,14)+n.substring(15,19)+n.substring(20,24)+n.substring(25,37);
+			showdocbyguid(guid);
+  		}
+  		else
+  		{var wnd=window.open('../../tracelink.php?project_guid=33B3A93C5A6599124B04FB95616C835B&cdf='+n,'link_wnd','toolbar=1,resizable=1,menubar=0, location=0,scrollbars=1,width=416,height=350,left=0,top=0');
+wnd.focus();
+ }
+}
+function showdocbyguid(guid)
+{var wnd=window.open('../../tracelink.php?project_guid=33B3A93C5A6599124B04FB95616C835B&doc_guid='+guid.toUpperCase(),'link_wnd','toolbar=1,resizable=1,menubar=0, location=0,scrollbars=1,width=416,height=350,left=0,top=0');
+wnd.focus();
+}
+function delFile(fguid)
+{
+if (confirm('Удалить файл?'))
+  location.href='delete.php?proj=33B3A93C5A6599124B04FB95616C835B&md=qprint&fguid='+fguid}
+function ShowFlash(url)
+{
+			w='100%'; h='100%';
+			url='../../'+files_location+url;
+			document.write('<object tabindex=0 ID=ilFlash classid=CLSID:D27CDB6E-AE6D-11cf-96B8-444553540000 width='+w+' height='+h+' codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0">'+
+		'<param name=movie value="'+url+'"><PARAM play=true><PARAM SWLIVECONNECT=true><PARAM MENU=true><PARAM LOOP=false>'+
+		'<PARAM NAME=scale VALUE=noScale><embed src="'+url+'" quality=high bgcolor=#FFFFFF  width='+w+' height='+h+' scale=noScale type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockWaveFlash"></embed></object>');}
+	function showXGraphic(xml)
+		{
+		//alert("<object classid=\"CLSID:A40BD42C-2DF9-4DB6-AE58-6411A05C7827\" ID=GraphX, width=258, height=410 ><param name=DEsignMode value=0><param name=\"Buffer\" value='<?xml version=\"1.0\"?>"+xml+"'></object>");
+		document.write("<object classid=\"CLSID:A40BD42C-2DF9-4DB6-AE58-6411A05C7827\" ID=GraphX, width=258, height=410 ><param name=DEsignMode value=0><param name=\"Buffer\" value='<?xml version=\"1.0\"?>"+xml+"'></object>");
+		}
+	</script><script type='text/javascript'>
+	var solvedQst = localStorage.getItem("OS:33B3A93C5A6599124B04FB95616C835B:SOLVED");
+	solvedQst = solvedQst ? new Set(solvedQst.split(",")): new Set();
+	var favQst = localStorage.getItem("OS:33B3A93C5A6599124B04FB95616C835B:FAV");
+	favQst = favQst ? new Set(favQst.split(",")): new Set();
+
+
+
+var request = createAJAXRequest();
+
+function toggleQFavour(qblock) {    var fvbtn = document.getElementById(qblock).getElementsByClassName('favorite-button');
+    toggleFavour(fvbtn[0]);
+}
+
+function toggleFavour(btn) {	btn.classList.toggle('is-favorite');
+    btn.title = btn.classList.contains('is-favorite')?'В Избранном':'Добавить в Избранное';}
+
+function setToStr(set) {	if (browser.isIE) {		let str = '';
+		set.forEach(function(elem){
+		    str += elem + (str?",":"")
+ 	 	});
+ 	 	return str;	} else {		return Array.from(set).join(",")	}}
+
+
+function changeFavour(btn, qst) {	if (btn.classList.contains('is-favorite'))
+	    favQst.delete(qst);
+    else
+        favQst.add(qst);
+    localStorage.setItem("OS:33B3A93C5A6599124B04FB95616C835B:FAV", setToStr(favQst));
+	toggleFavour(btn);}
+
+function changeStatus(qst, panel){
+    let answer = solvedQst.has(qst)? '0': '1';
+	if (answer == '0')		solvedQst.delete(qst);
+    else
+        solvedQst.add(qst);
+    localStorage.setItem("OS:33B3A93C5A6599124B04FB95616C835B:SOLVED", setToStr(solvedQst));
+    setQSolved(panel, answer)
+}
+
+
+
+function checkButtonClick(form, setanswer, panel) {
+	form = document.getElementById(form);
+	setanswer(form);
+    if (!request.inProcess) {
+        request.open('POST', 'solve.php', true);
+        request.onreadystatechange = checkSolutionDone;
+        request.inProcess = true;
+        request.panel = panel;
+
+        var formData = new FormData(form);
+        formData.append("ajax", "1");
+        formData.append("proj", "33B3A93C5A6599124B04FB95616C835B")
+
+		if (browser.isIE)
+			request.qst = form.guid.value;
+		else
+	        request.qst = formData.get("guid");
+
+        request.send(formData);
+
+        panel.getElementsByClassName('task-status')[0].innerHTML = "<img class='loader' src='img/loading_spinner.gif'>";    }
+}
+
+function checkSolutionDone() {    if (request.readyState==4)  {
+        request.inProcess = false;
+        answer = "0";
+        if (request.status==200) {
+            answer = request.responseText;
+        }
+        if (answer!='1' && answer!='2' && answer!='3') {
+        	answer = "0";
+        }
+        qst = request.qst;
+
+        if (answer == '0' || answer == '2')
+    		solvedQst.delete(qst);
+        else
+            solvedQst.add(qst);
+        localStorage.setItem("OS:33B3A93C5A6599124B04FB95616C835B:SOLVED", setToStr(solvedQst));
+        setQSolved(request.panel, answer);
+    }
+}
+
+function setQSolved(block, answer) {	if (typeof(block) === 'string')
+	    block = document.getElementById(block);
+	var statusNode = block.getElementsByClassName('task-status')[0];
+    statusNode.className= "task-status task-status-" + answer ;
+    if (answer=='1')
+        statusNode.innerHTML = "РЕШЕНО";
+    else if (answer=='2')
+        statusNode.innerHTML = "НЕВЕРНО";
+    else if (answer=='3')
+        statusNode.innerHTML = "ВЕРНО";
+    else
+        statusNode.innerHTML = "НЕ РЕШЕНО";}
+
+</script>
+
+ <div class="qblock">
+    <div id="hint" class="hint" name="hint">Прочитайте текст и выполните задания.</div> <script language='JavaScript'>
+files_location='../../docs/33B3A93C5A6599124B04FB95616C835B/docs/F16C721F25AAAAA242AF88B667544A87/';
+files_abs_location='docs/33B3A93C5A6599124B04FB95616C835B/docs/F16C721F25AAAAA242AF88B667544A87/';
+</script><p class="MsoNormal"> </p>
+  <p class="MsoNormal"><span style="font-size:1.0pt;color:white">&amp;%</span></p>
+  <p class="MsoNormal" style="line-height:8%"><span style="font-size:1.0pt;
+  line-height:8%"> </span></p>
+  <div style="border:solid windowtext 1.0pt;padding:1.0pt 4.0pt 1.0pt 4.0pt">
+  <p class="MsoNormal" style="text-align:justify;border:none;padding:0cm">Препараты
+  фтора являются эффективными средствами профилактики кариеса зубов. Фторид
+  кальция СаF<sub>2</sub> входит в состав лечебно-профилактических зубных паст.
+  В 150 г фторированной зубной пасты содержится 15 г фторида кальция.</p>
+  </div>
+  <p class="MsoNormal"><span style="font-size:1.0pt"> </span></p>
+  <p class="MsoNormal"><span lang="EN-US"> </span></p> </div>  <div class="qblock" id='q81ABE6'> 	    <div id="hint" class="hint" name="hint">Задание №2. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform81ABE6' id='checkform81ABE6' method="get"		>
+		<input type="Hidden" name="guid" value="CFD954AEE5BE97AD4235AED3C5C3E880">
+		<script language='JavaScript'> 
+ function setAnswer81ABE6(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'><p class="Basis"><span style="font-size:1.0pt"> </span></p>
+  <p class="Basis"><span style="font-size:4.0pt"> </span></p>
+  <p class="Basis" style="line-height:8%;page-break-after:avoid"><span style="font-size:1.0pt;line-height:8%"> </span></p>
+  <p class="Basis">Определите массу (в граммах) кальция, который содержится в
+  тюбике зубной пасты массой 150 г.  Запишите число с точностью до десятых.</p></TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>г&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='CFD954AEE5BE97AD4235AED3C5C3E880'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i81ABE6'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">81ABE6</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'CFD954AEE5BE97AD4235AED3C5C3E880')"></div>
+                         <div class="number-in-group" title="Задание 2 в FDE082 ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">2 (FDE082)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform81ABE6', setAnswer81ABE6, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("CFD954AEE5BE97AD4235AED3C5C3E880"))
+	            toggleQFavour('i81ABE6');
+	        if (solvedQst.has("CFD954AEE5BE97AD4235AED3C5C3E880"))
+	            setQSolved('i81ABE6', '1');
+	    </script>
+	     <div class="qblock">
+    <div id="hint" class="hint" name="hint">Прочитайте текст и выполните задания.</div> <script language='JavaScript'>
+files_location='../../docs/33B3A93C5A6599124B04FB95616C835B/docs/F29A6835FC4F9C38478170876C889316/';
+files_abs_location='docs/33B3A93C5A6599124B04FB95616C835B/docs/F29A6835FC4F9C38478170876C889316/';
+</script>   <p class=MsoNormal><a name="_GoBack"></a>Сульфат калия (<span lang=EN-US>K</span><sub>2</sub><span lang=EN-US>SO</span><sub>4</sub>) – это калиевая соль серной кислоты; используется в&nbsp;качестве удобрения с высоким содержанием калия. </p>    </div>  <div class="qblock" id='q5E0681'> 	    <div id="hint" class="hint" name="hint">Задание №1. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform5E0681' id='checkform5E0681' method="get"		>
+		<input type="Hidden" name="guid" value="F852CD73A89EB6F645310529621335BF">
+		<script language='JavaScript'> 
+ function setAnswer5E0681(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'><p class="Basis">Вычислите массовую долю (в процентах) калия в сульфате
+  калия. Запишите число с точностью до сотых.</p></TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>%&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='F852CD73A89EB6F645310529621335BF'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i5E0681'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">5E0681</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'F852CD73A89EB6F645310529621335BF')"></div>
+                         <div class="number-in-group" title="Задание 1 в 02C58A ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">1 (02C58A)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform5E0681', setAnswer5E0681, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("F852CD73A89EB6F645310529621335BF"))
+	            toggleQFavour('i5E0681');
+	        if (solvedQst.has("F852CD73A89EB6F645310529621335BF"))
+	            setQSolved('i5E0681', '1');
+	    </script>
+	     <div class="qblock" id='q21513D'> 	    <div id="hint" class="hint" name="hint">Задание №2. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform21513D' id='checkform21513D' method="get"		>
+		<input type="Hidden" name="guid" value="E67855628176ACBD4EFE44ACF41D99BA">
+		<script language='JavaScript'> 
+ function setAnswer21513D(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal><a name="_GoBack"></a>При подкормке картофеля в почву вносят по 20 г сульфата калия на 1 м<sup>2</sup>. Вычислите, сколько граммов калия поступает при этом в почву, если площадь земельного участка составляет 80 м<sup>2</sup>. Запишите число с точностью до целых.</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>г&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='E67855628176ACBD4EFE44ACF41D99BA'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i21513D'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">21513D</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'E67855628176ACBD4EFE44ACF41D99BA')"></div>
+                         <div class="number-in-group" title="Задание 2 в 02C58A ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">2 (02C58A)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform21513D', setAnswer21513D, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("E67855628176ACBD4EFE44ACF41D99BA"))
+	            toggleQFavour('i21513D');
+	        if (solvedQst.has("E67855628176ACBD4EFE44ACF41D99BA"))
+	            setQSolved('i21513D', '1');
+	    </script>
+	     <div class="qblock">
+    <div id="hint" class="hint" name="hint">Прочитайте текст и выполните задания.</div> <script language='JavaScript'>
+files_location='../../docs/33B3A93C5A6599124B04FB95616C835B/docs/FC3A2CB4BBC599F54DF4911BDA97E524/';
+files_abs_location='docs/33B3A93C5A6599124B04FB95616C835B/docs/FC3A2CB4BBC599F54DF4911BDA97E524/';
+</script>   <p class=MsoNormal>Стекло – один из самых древних материалов. Способами изготовления различных видов стёкол занимался ещё М.В. Ломоносов: он предложил метод получения стекла, который заключался в плавлении смеси кварцевого песка, соды и известняка. Позднее был разработан метод получения тугоплавкого стекла, в котором вместо соды использовался поташ.<br> В результате получалось соединение оксидов <span lang=EN-US>K</span><sub>2</sub>O·CaO·6SiO<sub>2</sub>, молекулярную формулу которого можно представить брутто-формулой <span lang=EN-US>K</span><sub>2</sub><span lang=EN-US>CaSi</span><sub>6</sub>O<sub>14</sub>.</p>  <p class=MsoNormal><span> </span></p>   </div>  <div class="qblock" id='q51E7E7'> 	    <div id="hint" class="hint" name="hint">Задание №1. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform51E7E7' id='checkform51E7E7' method="get"		>
+		<input type="Hidden" name="guid" value="C83C53F15630863B4A823E3D961552AE">
+		<script language='JavaScript'> 
+ function setAnswer51E7E7(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>Вычислите в процентах массовую долю кальция в стекле указанного состава. Запишите число с точностью до сотых.</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>%&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='C83C53F15630863B4A823E3D961552AE'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i51E7E7'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">51E7E7</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'C83C53F15630863B4A823E3D961552AE')"></div>
+                         <div class="number-in-group" title="Задание 1 в E0CE87 ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">1 (E0CE87)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform51E7E7', setAnswer51E7E7, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("C83C53F15630863B4A823E3D961552AE"))
+	            toggleQFavour('i51E7E7');
+	        if (solvedQst.has("C83C53F15630863B4A823E3D961552AE"))
+	            setQSolved('i51E7E7', '1');
+	    </script>
+	     <div class="qblock" id='q84F3EC'> 	    <div id="hint" class="hint" name="hint">Задание №2. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform84F3EC' id='checkform84F3EC' method="get"		>
+		<input type="Hidden" name="guid" value="CFA10E2EDB558A664CCB3EAEFE1DEEED">
+		<script language='JavaScript'> 
+ function setAnswer84F3EC(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class=MsoNormal>Вычислите массу указанного стекла (в килограммах), если в нём содержится 23,4 кг кальция. Запишите число с точностью до целых.</p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>кг&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='CFA10E2EDB558A664CCB3EAEFE1DEEED'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i84F3EC'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">84F3EC</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'CFA10E2EDB558A664CCB3EAEFE1DEEED')"></div>
+                         <div class="number-in-group" title="Задание 2 в E0CE87 ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">2 (E0CE87)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform84F3EC', setAnswer84F3EC, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("CFA10E2EDB558A664CCB3EAEFE1DEEED"))
+	            toggleQFavour('i84F3EC');
+	        if (solvedQst.has("CFA10E2EDB558A664CCB3EAEFE1DEEED"))
+	            setQSolved('i84F3EC', '1');
+	    </script>
+	     <div class="qblock">
+    <div id="hint" class="hint" name="hint">Прочитайте текст и выполните задания.</div> <script language='JavaScript'>
+files_location='../../docs/33B3A93C5A6599124B04FB95616C835B/docs/FCA8F5BFED8D8EB248E366CE68A60856/';
+files_abs_location='docs/33B3A93C5A6599124B04FB95616C835B/docs/FCA8F5BFED8D8EB248E366CE68A60856/';
+</script>   <p class="MsoNormal">Двойной суперфосфат (дигидрофосфат кальция, Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub>) <m:math> <m:semantics> <m:mo>&#x2013;</m:mo> </m:semantics> </m:math>&nbsp;широко используемое фосфорное удобрение. При подкормках картофеля в почву вносят 10 г фосфора на 1 м<m:math> <m:semantics> <m:mi>&#x00B2;</m:mi> </m:semantics> </m:math>.<span></span></p>    </div>  <div class="qblock" id='q94984A'> 	    <div id="hint" class="hint" name="hint">Задание №1. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform94984A' id='checkform94984A' method="get"		>
+		<input type="Hidden" name="guid" value="0B9B0FF46249A98A4D3A2DEE846A20DE">
+		<script language='JavaScript'> 
+ function setAnswer94984A(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class="MsoNormal">Вычислите массовую долю (в процентах) фосфора в дигидрофосфате кальция. Запишите число с точностью до десятых. <span></span></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>%&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='0B9B0FF46249A98A4D3A2DEE846A20DE'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i94984A'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">94984A</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'0B9B0FF46249A98A4D3A2DEE846A20DE')"></div>
+                         <div class="number-in-group" title="Задание 1 в E8518C ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">1 (E8518C)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform94984A', setAnswer94984A, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("0B9B0FF46249A98A4D3A2DEE846A20DE"))
+	            toggleQFavour('i94984A');
+	        if (solvedQst.has("0B9B0FF46249A98A4D3A2DEE846A20DE"))
+	            setQSolved('i94984A', '1');
+	    </script>
+	     <div class="qblock" id='q352B0F'> 	    <div id="hint" class="hint" name="hint">Задание №2. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform352B0F' id='checkform352B0F' method="get"		>
+		<input type="Hidden" name="guid" value="2E1684B1CC02BEA34CEB4FAA3594F4C1">
+		<script language='JavaScript'> 
+ function setAnswer352B0F(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class="MsoNormal">Вычислите массу (в килограммах) двойного суперфосфата, которую надо внести в почву на участке площадью 50 м<m:math> <m:semantics> <m:mi>&#x00B2;</m:mi> </m:semantics> </m:math>. Запишите число с точностью до десятых. <span></span></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>кг&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='2E1684B1CC02BEA34CEB4FAA3594F4C1'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i352B0F'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>6.2 Химическое загрязнение окружающей среды (кислотные дожди, загрязнение почвы, воздуха и водоёмов), способы его предотвращения Предельная допустимая концентрация веществ (ПДК). Роль химии в решении экологических проблем. Усиление парникового эффекта, разрушение озонового слоя</div><div>6.3 Применение серы, азота, фосфора, углерода, кремния и их соединений в быту, медицине, промышленности и сельском хозяйстве. Применение металлов и сплавов (сталь, чугун, дюралюминий, бронза) в быту и промышленности их соединений. Понятие о коррозии металлов, основные способы защиты их от коррозии</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">352B0F</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'2E1684B1CC02BEA34CEB4FAA3594F4C1')"></div>
+                         <div class="number-in-group" title="Задание 2 в E8518C ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">2 (E8518C)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform352B0F', setAnswer352B0F, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("2E1684B1CC02BEA34CEB4FAA3594F4C1"))
+	            toggleQFavour('i352B0F');
+	        if (solvedQst.has("2E1684B1CC02BEA34CEB4FAA3594F4C1"))
+	            setQSolved('i352B0F', '1');
+	    </script>
+	     <div class="qblock">
+    <div id="hint" class="hint" name="hint">Прочитайте текст и выполните задания.</div> <script language='JavaScript'>
+files_location='../../docs/33B3A93C5A6599124B04FB95616C835B/docs/FFF4883B6CB4A6B3446C0ACE90CA9A7A/';
+files_abs_location='docs/33B3A93C5A6599124B04FB95616C835B/docs/FFF4883B6CB4A6B3446C0ACE90CA9A7A/';
+</script>   <p class="MsoNormal">Ортофосфат алюминия (фосфат алюминия, <span >AlPO</span><sub>4</sub>) <m:math> <m:semantics> <m:mo>&#x2013;</m:mo> </m:semantics> </m:math>&nbsp;это алюминиевая соль ортофосфорной кислоты. Эта соль нашла широкое применение в медицине <m:math> <m:semantics> <m:mo>&#x2013;</m:mo> </m:semantics> </m:math>&nbsp;при создании препаратов для лечения заболеваний желудка. Лекарственные средства на основе фосфата алюминия нейтрализуют соляную кислоту в&nbsp;составе желудочного сока и ослабляют болевые ощущения. Один пакетик препарата Фосфалюгель содержит 3,2 г ортофосфата алюминия.<span></span></p>    </div>  <div class="qblock" id='q71FCF5'> 	    <div id="hint" class="hint" name="hint">Задание №1. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform71FCF5' id='checkform71FCF5' method="get"		>
+		<input type="Hidden" name="guid" value="13815A1FCA5B89B548222ED016253415">
+		<script language='JavaScript'> 
+ function setAnswer71FCF5(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class="MsoNormal">За время лечения человек принял девять пакетиков препарата Фосфалюгель. Вычислите массу (в граммах) алюминия, который поступил при этом <br /> в организм человека. Запишите число с точностью до целых. <span></span></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>г&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='13815A1FCA5B89B548222ED016253415'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i71FCF5'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>6.2 Химическое загрязнение окружающей среды (кислотные дожди, загрязнение почвы, воздуха и водоёмов), способы его предотвращения Предельная допустимая концентрация веществ (ПДК). Роль химии в решении экологических проблем. Усиление парникового эффекта, разрушение озонового слоя</div><div>6.3 Применение серы, азота, фосфора, углерода, кремния и их соединений в быту, медицине, промышленности и сельском хозяйстве. Применение металлов и сплавов (сталь, чугун, дюралюминий, бронза) в быту и промышленности их соединений. Понятие о коррозии металлов, основные способы защиты их от коррозии</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">71FCF5</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'13815A1FCA5B89B548222ED016253415')"></div>
+                         <div class="number-in-group" title="Задание 1 в 85B588 ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">1 (85B588)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform71FCF5', setAnswer71FCF5, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("13815A1FCA5B89B548222ED016253415"))
+	            toggleQFavour('i71FCF5');
+	        if (solvedQst.has("13815A1FCA5B89B548222ED016253415"))
+	            setQSolved('i71FCF5', '1');
+	    </script>
+	     <div class="qblock" id='q6228DD'> 	    <div id="hint" class="hint" name="hint">Задание №2. Впишите правильный ответ.</div>
+	    		<form action='javascript:noAction()' name='checkform6228DD' id='checkform6228DD' method="get"		>
+		<input type="Hidden" name="guid" value="7D766FE5216B929240C248E43D229F0D">
+		<script language='JavaScript'> 
+ function setAnswer6228DD(aform)
+ {;}
+ </script><TABLE WIDTH="100%" border='0' bgcolor='gray' cellspacing='1' cellpadding=2>
+  <TR><TD valign=top width=100% bgcolor="#FAFBCA" class='cell_0'>  <p class="MsoNormal">Вычислите массовую долю (в процентах) алюминия в ортофосфате алюминия. Запишите число с точностью до целых. <span></span></p>  </TD></TR>
+  <TR bgcolor="#FFFFFF"><TD>
+	  <TABLE WIDTH="100%" class='submit-outblock'>
+	  	<TR><TD class='varinats-block'><a name="variants"></a><br><div><table width='100%' cellspacing=0 cellpadding=1><tr><td width=200><input type=text name="answer" size=40 value="" maxlength="250"></td><td width=100%>%&nbsp;</td></tr></table></div><br></TD></TR>
+	  	<TR><TD class='submit-block'></TD></TR>
+	  </TABLE>
+  </TD></TR></TABLE>	<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form>
+	<form name='chkcodeform'>
+			<input type='hidden' name='guid' value='7D766FE5216B929240C248E43D229F0D'>
+			<input type='hidden' name='answer' value="">
+			<input type='hidden' name='chkcode' value=''>
+		<input type="hidden" name="csrftoken" value="18ec5b2a9d4fec009228db129f1dfa559fdd7f1d4b4f9f0b13ceb7728b58ee27cda1f3e03fc5b9c5" /></form> </div> <div id='i6228DD'>
+    <div class="separator"></div>
+    <div class="task-header-panel">
+        <div class="info-button" onclick='this.parentNode.classList.toggle("show-info")'>i</div>
+        <div class="task-info-panel">
+            <div class="task-info-title">
+                <span>СВОЙСТВА ЗАДАНИЯ</span>
+                <span class="task-info-title-close-button" onclick='this.parentNode.parentNode.parentNode.classList.toggle("show-info")'></span>
+            </div>
+            <div class="task-info-content">
+                <table><tbody>
+                    <tr><td class="param-name">КЭС:</td><td class="param-row"><div>1.4 Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении</div><div>7.1 Расчёты по формулам химических соединений</div></td></tr>                                                                                <tr><td class="param-name">Тип ответа:</td><td>Краткий ответ</td></tr>                                      </tbody></table>
+            </div>
+        </div>
+        <div class="id-text">Номер: <span class="canselect">6228DD</span></div>
+        <div class="favorite-button" title="Добавить в Избранное" onclick="changeFavour(this,'7D766FE5216B929240C248E43D229F0D')"></div>
+                         <div class="number-in-group" title="Задание 2 в 85B588 ">
+            <span class="number-in-group-img"></span><span class="number-in-group-text">2 (85B588)</span>
+        </div>
+        <div class="answer-panel">
+             <span class="status-title-text hidden-xs">Статус задания:</span>
+             <span class="task-status task-status-0">НЕ РЕШЕНО</span>
+             <span class="answer-button" onclick="checkButtonClick('checkform6228DD', setAnswer6228DD, this.parentNode)">Ответить</span>
+        </div>
+
+    </div>
+</div>	    <script type='text/javascript'>
+	        if (favQst.has("7D766FE5216B929240C248E43D229F0D"))
+	            toggleQFavour('i6228DD');
+	        if (solvedQst.has("7D766FE5216B929240C248E43D229F0D"))
+	            setQSolved('i6228DD', '1');
+	    </script>
+	    
+<div id='bottom_marker'></div>
+
+<script type='text/javascript'>
+function setSize() {  if (window.parent) {
+    window.parent.setQCount(2009);
+    //var rect = document.body.getBoundingClientRect();
+    //window.parent.setContainerSize(rect.bottom - rect.top);
+    //window.parent.setContainerSize(Math.max(
+    //      document.body.offsetHeight, document.documentElement.offsetHeight,
+    //      document.body.clientHeight, document.documentElement.clientHeight)
+    //);
+    resizeContainer();
+  }
+}
+
+var cWidth = document.body.offsetWidth;
+
+function resizeContainer(){
+    var rect = document.getElementById('bottom_marker').getBoundingClientRect(); //document.body.lastChild.getBoundingClientRect();
+    window.parent.setContainerSize(rect.bottom);}
+
+function windowResize() {
+    if (cWidth != document.body.offsetWidth) {    	cWidth = document.body.offsetWidth;
+    	resizeContainer();
+    }}
+
+if (window.parent) {
+    window.parent.setQCount(2009, 21, 100);
+    
+    if (MathJax) {
+        MathJax.Hub.Register.StartupHook("End",function () { setSize(); setTimeout(resizeContainer, 1000) });
+    }
+
+	if (window.addEventListener)
+        window.addEventListener('resize', windowResize);
+    else if (window.attachEvent)
+        window.attachEvent('onresize', windowResize);
+}
+
+</script>
+<SCRIPT language=JavaScript src="../../lib/bdetect.js" type=text/javascript></SCRIPT>
+
+<script language='JavaScript'>
+var crtm="1795910590";
+function SubmitForm(aform,pgname)
+{
+var aEl = document.createElement('input');
+if (!browser.isMac || !browser.isIE)
+  aEl.type = 'hidden';
+aEl.style.display = 'none';
+aEl.name = 'crtm';
+aEl.value = crtm;
+aform.appendChild(aEl);
+aform.action=pgname;
+aform.submit();
+
+}
+function GetPageName(pgname,extparams){
+if (pgname=='') pgname='/bank/questions.php';
+if (extparams=='')
+	pgname=pgname+"?crtm="+crtm;
+else	pgname=pgname+"?crtm="+crtm+"&"+extparams;
+return pgname;}
+function ShowPage(pgname,extparams,wndname,wndparam){
+if (wndname=='') {
+
+  location.href=GetPageName(pgname,extparams);
+
+  }
+  else
+ {if (wndparam=='')
+wnd=window.open(GetPageName(pgname,extparams),wndname);
+else wnd=window.open(GetPageName(pgname,extparams),wndname,wndparam);
+wnd.focus();}
+}
+</script>
+<script language='javascript'>
+                function onXS3DocumectLoad() {setSize();
+ }
+
+		if (window.addEventListener)
+            window.addEventListener('load', onXS3DocumectLoad);
+        else if (window.attachEvent)
+            window.attachEvent('onload', onXS3DocumectLoad);
+        else
+            window.onload = onXS3DocumectLoad;
+ </script><script language='javascript'>
+                function onXS3DocumectUnload(e) {
+			    	document.cookie = "md_auto=qprint; path=/; SameSite=Lax";
+			   		//return false;
+		    }
+		if (window.addEventListener)
+            window.addEventListener('beforeunload', onXS3DocumectUnload);
+        else if (window.attachEvent)
+            window.attachEvent('onbeforeunload', onXS3DocumectUnload);
+        else
+            window.onbeforeunload = onXS3DocumectUnload;
+        </script></body>
+</html>

@@ -16,8 +16,9 @@ async function request(url, body, attempts = 3) {
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
       return await new Promise((resolve, reject) => {
-        // Same incomplete FIPI certificate chain as the existing EGE importer.
-        const req = https.request(target, { method: body ? 'POST' : 'GET', rejectUnauthorized: false, timeout: 30000,
+        // Some FIPI responses contain both Content-Length and Transfer-Encoding.
+        // Compatibility is opt-in, for this trusted-origin importer only; TLS stays verified.
+        const req = https.request(target, { method: body ? 'POST' : 'GET', insecureHTTPParser: process.env.FIPI_LEGACY_HTTP === '1', timeout: 30000,
           headers: body ? { 'content-type': 'application/x-www-form-urlencoded' } : {} }, res => {
           const chunks = [];
           res.on('data', chunk => chunks.push(chunk));

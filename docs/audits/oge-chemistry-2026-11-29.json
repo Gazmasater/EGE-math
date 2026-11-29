@@ -1,0 +1,533 @@
+{
+  "section": "oge-chemistry",
+  "source": "https://oge.fipi.ru/bank/index.php?proj=33B3A93C5A6599124B04FB95616C835B",
+  "capturedAt": "2026-11-29T00:08:17.902Z",
+  "tasks": 2009,
+  "pages": 21,
+  "assets": 156,
+  "groups": 7,
+  "topics": 36,
+  "sharedConditionTasks": 154,
+  "unclassified": [
+    "OGECHEM7675B9"
+  ],
+  "originalSolutionsChanged": false,
+  "productionDeployed": false,
+  "unitTests": {
+    "command": "npm test",
+    "passed": 123,
+    "failed": 0
+  },
+  "catalogueAudit": {
+    "section": "oge-chemistry",
+    "pages": 21,
+    "tasks": 2009,
+    "answerTypes": {
+      "Выбор ответов из предложенных вариантов": 717,
+      "Краткий ответ": 380,
+      "Установление соответствия": 501,
+      "Развернутый ответ": 411
+    },
+    "assets": 156,
+    "localAssets": 156,
+    "externalAssets": 0,
+    "total": 2009,
+    "counts": {
+      "1": 486,
+      "2": 322,
+      "3": 161,
+      "4": 552,
+      "5": 441,
+      "6": 139,
+      "7": 260,
+      "1.1": 15,
+      "1.2": 74,
+      "1.3": 75,
+      "1.4": 104,
+      "1.5": 0,
+      "1.6": 233,
+      "2.1": 322,
+      "2.2": 121,
+      "2.3": 243,
+      "3.1": 75,
+      "3.2": 86,
+      "4.1": 76,
+      "4.2": 169,
+      "4.3": 169,
+      "4.4": 315,
+      "4.5": 315,
+      "4.6": 315,
+      "4.7": 315,
+      "4.8": 315,
+      "4.9": 315,
+      "4.10": 161,
+      "4.11": 0,
+      "4.12": 76,
+      "5.1": 17,
+      "5.2": 0,
+      "5.3": 180,
+      "5.4": 92,
+      "5.5": 152,
+      "6.1": 74,
+      "6.2": 50,
+      "6.3": 65,
+      "6.4": 15,
+      "6.5": 15,
+      "7.1": 260,
+      "7.2": 155,
+      "7.3": 156,
+      "unclassified": 1,
+      "practical": 154
+    }
+  },
+  "httpAudit": {
+    "section": "oge-chemistry",
+    "catalogues": 46,
+    "catalogPages": 831,
+    "ogeTasks": 2009,
+    "existingTasks": 12942,
+    "sitemapUrls": 19172,
+    "errors": 0
+  },
+  "browserAudit": {
+    "pages": [
+      {
+        "url": "/oge-chemistry",
+        "width": 1280,
+        "title": "ОГЭ по химии — банк заданий ФИПИ",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 0,
+        "controls": 0,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=all",
+        "width": 1280,
+        "title": "Все задания — ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 12,
+        "controls": 12,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=1.1&page=2",
+        "width": 1280,
+        "title": "Чистые вещества и смеси. Способы разделения смесей — ОГЭ по химии — страница 2",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 3,
+        "controls": 3,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=all&page=168",
+        "width": 1280,
+        "title": "Все задания — ОГЭ по химии — страница 168",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 5,
+        "controls": 5,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=practical",
+        "width": 1280,
+        "title": "Задания с общим условием — ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 12,
+        "controls": 12,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM6FF2DA",
+        "width": 1280,
+        "title": "6FF2DA — Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении: условие | ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=all&q=401147",
+        "width": 1280,
+        "title": "Все задания — ОГЭ по химии — поиск: 401147",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM21B54C",
+        "width": 1280,
+        "title": "21B54C — Периодический закон. Периодическая система химических элементов Д.И. Менделеева. Периоды и группы. Физический смысл порядкового номера, номеров периода и группы элемента: условие | ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 1,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM401147",
+        "width": 1280,
+        "title": "401147 — Физические и химические свойства простых веществ-неметаллов: водорода, хлора, кислорода, серы, азота, фосфора, углерода, кремния: условие | ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM441642",
+        "width": 1280,
+        "title": "441642 — Классификация и номенклатура неорганических соединений: оксидов (солеобразующие: основные, кислотные, амфотерные) и несолеобразующие; оснований (щёлочи и нерастворимые основания); кислот (кислородсодержащие и бескислородные, одноосновные и многоосновные); солей (средних и кислых): условие | ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEMB7044F",
+        "width": 1280,
+        "title": "B7044F — Окислительно­восстановительные реакции. Окислители и восстановители. Процессы окисления и восстановления. Электронный баланс окислительно­восстановительной реакции: условие | ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM552B4D",
+        "width": 1280,
+        "title": "552B4D — Физические и химические явления. Химическая реакция и её признаки. Закон сохранения массы веществ. Химические уравнения: условие | ОГЭ по химии",
+        "scrollWidth": 1265,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry",
+        "width": 390,
+        "title": "ОГЭ по химии — банк заданий ФИПИ",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 0,
+        "controls": 0,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=all",
+        "width": 390,
+        "title": "Все задания — ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 12,
+        "controls": 12,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=1.1&page=2",
+        "width": 390,
+        "title": "Чистые вещества и смеси. Способы разделения смесей — ОГЭ по химии — страница 2",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 3,
+        "controls": 3,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=all&page=168",
+        "width": 390,
+        "title": "Все задания — ОГЭ по химии — страница 168",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 5,
+        "controls": 5,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=practical",
+        "width": 390,
+        "title": "Задания с общим условием — ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 12,
+        "controls": 12,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM6FF2DA",
+        "width": 390,
+        "title": "6FF2DA — Закон постоянства состава веществ. Относительная атомная масса. Относительная молекулярная масса. Массовая доля химического элемента в соединении: условие | ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/oge-chemistry?topic=all&q=401147",
+        "width": 390,
+        "title": "Все задания — ОГЭ по химии — поиск: 401147",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM21B54C",
+        "width": 390,
+        "title": "21B54C — Периодический закон. Периодическая система химических элементов Д.И. Менделеева. Периоды и группы. Физический смысл порядкового номера, номеров периода и группы элемента: условие | ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 1,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM401147",
+        "width": 390,
+        "title": "401147 — Физические и химические свойства простых веществ-неметаллов: водорода, хлора, кислорода, серы, азота, фосфора, углерода, кремния: условие | ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM441642",
+        "width": 390,
+        "title": "441642 — Классификация и номенклатура неорганических соединений: оксидов (солеобразующие: основные, кислотные, амфотерные) и несолеобразующие; оснований (щёлочи и нерастворимые основания); кислот (кислородсодержащие и бескислородные, одноосновные и многоосновные); солей (средних и кислых): условие | ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEMB7044F",
+        "width": 390,
+        "title": "B7044F — Окислительно­восстановительные реакции. Окислители и восстановители. Процессы окисления и восстановления. Электронный баланс окислительно­восстановительной реакции: условие | ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      },
+      {
+        "url": "/tasks/OGECHEM552B4D",
+        "width": 390,
+        "title": "552B4D — Физические и химические явления. Химическая реакция и её признаки. Закон сохранения массы веществ. Химические уравнения: условие | ОГЭ по химии",
+        "scrollWidth": 375,
+        "h1": 1,
+        "tasks": 1,
+        "controls": 1,
+        "images": 0,
+        "broken": [],
+        "clipped": [],
+        "hiddenCondition": [],
+        "hidden": false
+      }
+    ],
+    "interactions": [
+      {
+        "width": 1280,
+        "action": "next-page",
+        "passed": true
+      },
+      {
+        "width": 1280,
+        "action": "search",
+        "passed": true
+      },
+      {
+        "width": 1280,
+        "action": "unpublished-solution",
+        "passed": true
+      },
+      {
+        "width": 390,
+        "action": "next-page",
+        "passed": true
+      },
+      {
+        "width": 390,
+        "action": "search",
+        "passed": true
+      },
+      {
+        "width": 390,
+        "action": "unpublished-solution",
+        "passed": true
+      }
+    ],
+    "noJavaScript": [
+      {
+        "width": 1280,
+        "url": "/oge-chemistry?topic=practical",
+        "tasks": 12,
+        "shared": 12,
+        "visible": true,
+        "broken": 0
+      },
+      {
+        "width": 1280,
+        "url": "/tasks/OGECHEM6FF2DA",
+        "tasks": 1,
+        "shared": 1,
+        "visible": true,
+        "broken": 0
+      },
+      {
+        "width": 390,
+        "url": "/oge-chemistry?topic=practical",
+        "tasks": 12,
+        "shared": 12,
+        "visible": true,
+        "broken": 0
+      },
+      {
+        "width": 390,
+        "url": "/tasks/OGECHEM6FF2DA",
+        "tasks": 1,
+        "shared": 1,
+        "visible": true,
+        "broken": 0
+      }
+    ],
+    "errors": []
+  },
+  "visualReview": {
+    "reviewed": [
+      {
+        "file": "hub-1280.png",
+        "sha256": "6bc18321b467d4dedaa0a7f3bf3381bd3813ab0c8a98417023920df302e2d75a"
+      },
+      {
+        "file": "hub-390.png",
+        "sha256": "0bc5573007198cffb3d7e1e3d9d02473df926dd9959d9fdd008a34c157952a95"
+      },
+      {
+        "file": "OGECHEM21B54C-1280.png",
+        "sha256": "0db39ca546df07127587b3976335aae5d673ae233ce4a2b540007398f79e9015"
+      },
+      {
+        "file": "OGECHEM21B54C-390.png",
+        "sha256": "2c8c8eadf50080f3c4160910b594d3c59ec9be31753131136e3d96f4c01fadd7"
+      },
+      {
+        "file": "OGECHEM6FF2DA-1280.png",
+        "sha256": "34d288004b594a11811a146d8a194aca8b9e545416df942272621476d3d9c2d0"
+      },
+      {
+        "file": "OGECHEM6FF2DA-390.png",
+        "sha256": "834450d9ab284c13d9a4855a75668cf21f948e007ede404dac2294d817f78833"
+      }
+    ],
+    "note": "Desktop and mobile hub, atomic structure image and shared chemical formula condition reviewed. Browser plugin failed on sandboxPolicy; repository Chrome/CDP checker used."
+  },
+  "sourceManifest": "data-sources/oge-chemistry/manifest.json",
+  "limitations": [
+    "Imported conditions and resources only; chemistry answers and solutions have not been authored.",
+    "Production service and databases were not modified."
+  ]
+}
