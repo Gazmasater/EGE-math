@@ -5,7 +5,7 @@ const {createHash} = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const {DatabaseSync} = require('node:sqlite');
-const {conditionText} = require('../lib/seo-text');
+const {conditionHtml, conditionText} = require('../lib/seo-text');
 const {ogeAssetPaths, ogeTaskMatchesTopic} = require('../lib/oge-catalog');
 const {readOgeCatalog} = require('./lib/oge-catalog');
 
@@ -22,8 +22,8 @@ for (const row of records) {
   seen.add(row.id);
   const hash = createHash('sha256').update(conditionText(task.fragment)).digest('hex');
   assert.equal(hash, row.conditionSha256, 'Condition changed for ' + row.id);
-  if (ogeTaskMatchesTopic(task, 'type.2', 'oge-chemistry')) {
-    const images = [...ogeAssetPaths(task.fragment, 'oge-chemistry')];
+  if (['type.2', 'type.21'].some(topic => ogeTaskMatchesTopic(task, topic, 'oge-chemistry'))) {
+    const images = [...ogeAssetPaths(conditionHtml(task.fragment), 'oge-chemistry')];
     const digests = images.map(relative => {
       const bytes = fs.readFileSync(path.join(root, 'fipi-assets', 'oge-chemistry', relative));
       return createHash('sha256').update(bytes).digest('hex');
@@ -40,18 +40,25 @@ if (dbArg >= 0) assert.ok(args[dbArg + 1], 'Missing database path');
 const file = dbArg >= 0 ? path.resolve(args[dbArg + 1]) : path.join(root, 'storage', 'solutions.sqlite');
 const db = new DatabaseSync(file, {readOnly: !apply});
 let inserted = 0;
+let corrected = 0;
 try {
   db.exec('PRAGMA busy_timeout = 10000');
   if (apply) db.exec('BEGIN IMMEDIATE');
   const read = db.prepare('SELECT answer, solution, published FROM solutions WHERE task_id = ?');
   const insert = apply && db.prepare(`INSERT INTO solutions
     (task_id, answer, solution, published, created_at, updated_at) VALUES (?, ?, ?, 1, ?, ?)`);
+  const updateUnit = apply && db.prepare('UPDATE solutions SET solution = ?, updated_at = ? WHERE task_id = ?');
   const now = new Date().toISOString();
   for (const row of records) {
     let current = read.get(row.id);
     if (!current && apply) {
       insert.run(row.id, row.answer, row.solution, now, now);
       inserted++;
+      current = read.get(row.id);
+    } else if (current && apply && current.solution !== row.solution &&
+        current.solution.replaceAll('г/моль', 'г на моль') === row.solution) {
+      updateUnit.run(row.solution, now, row.id);
+      corrected++;
       current = read.get(row.id);
     }
     assert.ok(current, 'Missing solution for ' + row.id);
@@ -66,4 +73,4 @@ try {
 } finally {
   db.close();
 }
-console.log(JSON.stringify({total: tasks.length, verified: records.length, inserted}));
+console.log(JSON.stringify({total: tasks.length, verified: records.length, inserted, corrected}));
