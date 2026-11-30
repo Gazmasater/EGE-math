@@ -3,7 +3,7 @@ const { DatabaseSync } = require('node:sqlite');
 const { collectEquationDefinitions } = require('./audit-equation-roots');
 
 const root = path.join(__dirname, '..');
-const databaseFile = path.join(root, 'storage', 'solutions.sqlite');
+const databaseFile = process.env.EGE_SOLUTIONS_DB || path.join(root, 'storage', 'solutions.sqlite');
 const graphMarker = 'Графическая проверка на заданном отрезке:';
 
 function safeValue(fn, x) {
@@ -615,7 +615,7 @@ const sineDenominatorGraphs = {
 function solutionWithGraphSection(record, taskId) {
   if (taskId === 'FDA042') {
     const withoutOldGraphSection = record.solution.replace(/\n\nГрафическая проверка(?:(?: на заданном отрезке| ОДЗ))?:[\s\S]*$/, '');
-    return `${withoutOldGraphSection}\n\nГрафическая проверка:\nНа верхнем графике построены y=cos x и уровень y=⟦√2¦2⟧. Они пересекаются при x=⟦15π¦4⟧ и x=⟦17π¦4⟧; пунктиры от точек пересечения проведены до оси абсцисс и нижнего графика. Нижний график y=sin x показывает ОДЗ: условие sin x>0 исключает x=⟦15π¦4⟧ и оставляет x=⟦17π¦4⟧.`;
+    return `${withoutOldGraphSection}\n\nГрафическая проверка:\nНа верхнем графике построены y=cos x и уровень y=⟦√2¦2⟧. Они пересекаются при x=⟦15π¦4⟧ и x=⟦17π¦4⟧; пунктиры от точек пересечения проведены до оси абсцисс и нижнего графика. Нижний график y=sin x показывает ОДЗ: условие sin x>0 исключает x=⟦15π¦4⟧ и оставляет x=⟦17π¦4⟧.\n\nПочему не подходит x=−⟦π¦4⟧+2πk? Косинус этого угла равен ⟦√2¦2⟧, но синус равен −⟦√2¦2⟧ при любом целом k. Тогда 11sin x<0 и корень в знаменателе не определён в действительных числах. Для оставшейся серии x=⟦π¦4⟧+2πk синус положителен. На данном отрезке этой серии соответствует только k=2, откуда x=⟦17π¦4⟧.`;
   }
   if (taskId === 'A6BC58') {
     const withoutOldGraphSection = record.solution.replace(/\n\nГрафическая проверка(?:(?: на заданном отрезке| ОДЗ))?:[\s\S]*$/, '');

@@ -245,6 +245,9 @@ solutionsDb.exec(`
   );
   CREATE INDEX IF NOT EXISTS site_feedback_created_idx ON site_feedback (created_at DESC, id DESC);
 `);
+if (!solutionsDb.prepare('PRAGMA table_info(site_feedback)').all().some(column => column.name === 'resolved_at')) {
+  solutionsDb.exec('ALTER TABLE site_feedback ADD COLUMN resolved_at TEXT');
+}
 const solutionColumns = new Set(solutionsDb.prepare('PRAGMA table_info(solutions)').all().map(column => column.name));
 if (!solutionColumns.has('diagram_svg')) {
   solutionsDb.exec("ALTER TABLE solutions ADD COLUMN diagram_svg TEXT NOT NULL DEFAULT ''");
@@ -358,7 +361,7 @@ const createFeedback = solutionsDb.prepare(`
   VALUES (?, ?, ?, ?)
 `);
 const listFeedbackForAdmin = solutionsDb.prepare(`
-  SELECT id, task_id, kind, body, created_at
+  SELECT id, task_id, kind, body, created_at, resolved_at
   FROM site_feedback
   ORDER BY created_at DESC, id DESC
   LIMIT 100
@@ -1422,7 +1425,8 @@ function renderAdminDashboard() {
     <td><a href="/tasks/${encodeURIComponent(record.task_id)}#feedback">${escapeHtml(record.task_id)}</a></td>
     <td class="feedback-body">${escapeHtml(record.body)}</td>
     <td>${escapeHtml(formatDateTime(record.created_at))}</td>
-  </tr>`).join('') || '<tr><td colspan="4" class="muted">Сообщений пока нет.</td></tr>';
+    <td>${record.resolved_at ? 'Выполнено · ' + escapeHtml(formatDateTime(record.resolved_at)) : 'Новое'}</td>
+  </tr>`).join('') || '<tr><td colspan="5" class="muted">Сообщений пока нет.</td></tr>';
   return renderAdminShell('Решения', `<section class="card">
       <h1>Решения</h1>
       <p>Введите номер задания из карточки, чтобы создать решение или изменить существующее. После публикации ответ и решение будут доступны всем посетителям по кнопке «Решение».</p>
@@ -1443,7 +1447,7 @@ function renderAdminDashboard() {
     <section class="card">
       <h2>Пожелания и найденные неточности</h2>
       <table class="feedback-list">
-        <thead><tr><th>Тип</th><th>Задание</th><th>Сообщение</th><th>Получено</th></tr></thead>
+        <thead><tr><th>Тип</th><th>Задание</th><th>Сообщение</th><th>Получено</th><th>Статус</th></tr></thead>
         <tbody>${feedbackRows}</tbody>
       </table>
     </section>`);
@@ -2327,6 +2331,8 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
   const pagerScript = useCataloguePager ? `<script id="catalogue-config" type="application/json">${JSON.stringify({
     isSingleTaskPage: Boolean(taskIdFromPath),
     publishedSolutionIds: publishedSolutionIds,
+    integerAnswers: section === 'oge' && visibleIds.has('D4F24A') && publishedSolutionIds.includes('D4F24A')
+      ? {D4F24A: getPublishedSolution.get('D4F24A').answer.trim()} : {},
     emptyCatalogueMessage: catalogue?.query ? 'По вашему запросу заданий не найдено. Измените слова или вернитесь ко всей подборке.' : onlyAdded
       ? 'Новых задач после последнего обновления нет.'
       : 'По выбранной теме заданий в банке ФИПИ пока нет.',
