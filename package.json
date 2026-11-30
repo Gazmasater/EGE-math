@@ -64,7 +64,7 @@
     "check:analytics:pages": "node scripts/check-analytics-pages.js",
     "check:oge:navigation": "node scripts/check-oge-navigation.js",
     "report:metrika": "python3 scripts/metrika-report.py",
-    "test:catalogue": "node --test scripts/catalogue.test.js",
+    "test:catalogue": "node --test scripts/catalogue.test.js scripts/answer-check.test.js",
     "check:catalogue:pages": "node scripts/check-catalogue-pages.js",
     "fetch:oge-chemistry": "node --use-system-ca scripts/fetch-oge.js oge-chemistry",
     "audit:oge-chemistry": "node scripts/audit-oge-catalog.js oge-chemistry",

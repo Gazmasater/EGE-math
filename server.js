@@ -261,6 +261,10 @@ const getPublishedSolution = solutionsDb.prepare(`
   FROM solutions
   WHERE task_id = ? AND published = 1
 `);
+const listVisibleAnswers = solutionsDb.prepare(`
+  SELECT task_id, answer FROM solutions
+  WHERE task_id IN (SELECT value FROM json_each(?)) AND published = 1
+`);
 const getSolutionForAdmin = solutionsDb.prepare(`
   SELECT task_id, answer, solution, diagram_svg, diagram_caption, published, created_at, updated_at
   FROM solutions
@@ -2201,7 +2205,9 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
   const isSelectedPhysicsCatalogue = isPhysics && isPhysicsCatalogue && (physicsTopic || physicsPart === 2) && !onlyAdded;
   const { name: baseTitle, path: sectionPath, description: sectionDescription } = sectionInfo(section);
   const visibleIds = new Set(Array.from(taskIds(html), normalizeTaskId));
-  const publishedSolutionIds = listPublishedSolutionIds.all().map(record => record.task_id).filter(id => visibleIds.has(id));
+  const answers = Object.fromEntries(listVisibleAnswers.all(JSON.stringify([...visibleIds]))
+    .map(row => [row.task_id, row.answer]));
+  const publishedSolutionIds = Object.keys(answers);
   const taskIdFromPath = seoOverride?.pathname?.match(/^\/tasks\/([A-Z0-9]+)$/i)?.[1] || '';
   const hasTaskSolution = taskIdFromPath && publishedSolutionIds.includes(taskIdFromPath);
   const taskNavigation = seoOverride?.taskNavigation || null;
@@ -2331,8 +2337,7 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
   const pagerScript = useCataloguePager ? `<script id="catalogue-config" type="application/json">${JSON.stringify({
     isSingleTaskPage: Boolean(taskIdFromPath),
     publishedSolutionIds: publishedSolutionIds,
-    integerAnswers: section === 'oge' && visibleIds.has('D4F24A') && publishedSolutionIds.includes('D4F24A')
-      ? {D4F24A: getPublishedSolution.get('D4F24A').answer.trim()} : {},
+    answers,
     emptyCatalogueMessage: catalogue?.query ? 'По вашему запросу заданий не найдено. Измените слова или вернитесь ко всей подборке.' : onlyAdded
       ? 'Новых задач после последнего обновления нет.'
       : 'По выбранной теме заданий в банке ФИПИ пока нет.',

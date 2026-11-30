@@ -25,50 +25,7 @@
     const tasks = allTasks;
 
     for (const task of tasks) {
-      const expected = pageConfig.integerAnswers?.[task.id];
-      if (!expected || !/^\d+$/.test(expected)) continue;
-      const input = task.content.querySelector('input[type="text"][name="answer"]');
-      const legacyButton = task.header.querySelector('.answer-button');
-      const status = task.header.querySelector('.task-status');
-      if (!input?.form || !legacyButton || !status) continue;
-
-      const form = input.form;
-      const button = document.createElement('button');
-      button.type = 'submit';
-      button.className = 'answer-button';
-      button.textContent = 'Ответить';
-      button.setAttribute('form', form.id);
-      legacyButton.replaceWith(button);
-      input.setAttribute('aria-label', 'Ответ на задание ' + task.id);
-      status.setAttribute('role', 'status');
-      const storageKey = 'ege:answer:' + task.id;
-      const renderStatus = (code, text) => {
-        status.className = 'task-status task-status-' + code;
-        status.textContent = text;
-      };
-      try {
-        if (localStorage.getItem(storageKey) === expected) {
-          input.value = expected;
-          renderStatus(1, 'РЕШЕНО');
-        }
-      } catch { /* Answer checking also works without browser storage. */ }
-      form.addEventListener('submit', event => {
-        event.preventDefault();
-        const value = input.value.trim().replace(/^\+/, '').replace(/^0+(?=\d)/, '').replace(/[.,]0+$/, '');
-        const correct = value === expected;
-        if (!input.value.trim()) {
-          renderStatus(0, 'Введите ответ');
-          input.focus();
-        } else if (correct) {
-          renderStatus(1, 'РЕШЕНО');
-        } else {
-          renderStatus(2, 'НЕВЕРНО');
-        }
-        try {
-          if (correct) localStorage.setItem(storageKey, expected);
-          else localStorage.removeItem(storageKey);
-        } catch { /* The visible result has already been updated. */ }
-      });
+      taskAnswerCheck.install(task, pageConfig.answers[task.id.toUpperCase()]);
     }
 
     let modalOpener = null;

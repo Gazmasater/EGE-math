@@ -612,6 +612,29 @@ const sineDenominatorGraphs = {
   }
 };
 
+const rootSelectionSteps = {
+  'A6BC58': [
+    'С учётом области допустимых значений x=⟦π¦6⟧+2πk, k∈ℤ.',
+    'У равенства cos x=⟦√3¦2⟧ две серии. При x=−⟦π¦6⟧+2πk синус равен −⟦1¦2⟧, поэтому корень в знаменателе не определён. При x=⟦π¦6⟧+2πk синус равен ⟦1¦2⟧ и знаменатель положителен. Остаётся x=⟦π¦6⟧+2πk, k∈ℤ.'
+  ],
+  '617B18': [
+    'Положительный корень равен y=8.',
+    'Разложим на множители: (y−8)(8y+1)=0. Получаем y=8 или y=−⟦1¦8⟧. Так как 0≤sin²x≤1, при замене y=16^(sin²x) возможны только значения от 1 до 16. Подходит y=8.'
+  ],
+  'AD8FD9': [
+    'Положительный корень: y=8.',
+    'Разложим на множители: (y−8)(4y+3)=0. Отсюда y=8 или y=−⟦3¦4⟧. По определению y=16^(sin²x), а 0≤sin²x≤1, поэтому 1≤y≤16. Остаётся y=8.'
+  ],
+  '913EF3': [
+    'Значение u=−2 невозможно, поэтому u=0.',
+    'Из u(u+2)=0 получаем u=0 или u=−2. По формуле сложения u=sin x+cos x=√2·sin(x+⟦π¦4⟧), поэтому −√2≤u≤√2. Значение −2 меньше −√2, и остаётся u=0.'
+  ],
+  'F98BE9': [
+    'Следовательно, tg x=−⟦√3¦3⟧,',
+    'Проверим, можно ли делить на cos x. Если cos x=0, то sin x=1 или sin x=−1, и левая часть равна −√3 или √3. В обоих случаях равенство нулю невозможно. Значит, для любого решения cos x≠0. Делим на cos x и получаем tg x=−⟦√3¦3⟧,'
+  ]
+};
+
 function solutionWithGraphSection(record, taskId) {
   if (taskId === 'FDA042') {
     const withoutOldGraphSection = record.solution.replace(/\n\nГрафическая проверка(?:(?: на заданном отрезке| ОДЗ))?:[\s\S]*$/, '');
@@ -661,6 +684,11 @@ try {
     }
     const record = getSolution.get(definition.taskId);
     if (!record) throw new Error(`${definition.taskId}: опубликованное решение не найдено.`);
+    const step = rootSelectionSteps[definition.taskId];
+    if (step && !record.solution.includes(step[1])) {
+      if (!record.solution.includes(step[0])) throw new Error(definition.taskId + ': изменился исходный шаг отбора корней.');
+      record.solution = record.solution.replace(step[0], step[1]);
+    }
     const solution = solutionWithGraphSection(record, definition.taskId);
     const cosineDomainGraph = cosineSineDomainGraphs[definition.taskId];
     const sineDenominatorGraph = sineDenominatorGraphs[definition.taskId];
