@@ -1,5 +1,6 @@
 const { DatabaseSync } = require('node:sqlite');
 const path = require('node:path');
+const {update04294C} = require('./fix-04294c-height');
 
 const db = new DatabaseSync(path.join(__dirname, '..', 'storage', 'solutions.sqlite'));
 const replacements = [
@@ -9,16 +10,6 @@ const replacements = [
 n·CM=4·(−6)−3·(−8)=0,
 n·CK=4·(−24/7)−3·(−32/7)=0.
 Значит, n — нормаль к плоскости CKM. Она лежит в плоскости основания, поэтому плоскость CKM перпендикулярна плоскости ABC.`],
-  ['04294C',
-    `Выведем уравнение плоскости OMK. Её два направляющих вектора: OM = (1/2,1/2,7) и OK = (1,1/2,0). Поэтому нормаль равна
-OM×OK = (−7/2, 7, −1/4) ∼ (14,−28,1).
-Плоскость проходит через O(0,0,0), значит
-14x−28y+z=0.`,
-    `Выведем уравнение плоскости OMK через систему. Так как она проходит через O(0,0,0), запишем её в виде ax+by+cz=0. Направляющие векторы OM=(1/2,1/2,7) и OK=(1,1/2,0) перпендикулярны нормали (a,b,c), поэтому
-a/2+b/2+7c=0,
-a+b/2=0.
-Положим c=1. Тогда из второго уравнения a=−b/2, а из первого получаем b=−28 и a=14. Следовательно,
-14x−28y+z=0.`],
   ['17B23F',
     `Нормальный вектор α:
 (−4,4,6)×(4,4,0)=(−3,3,−4)·8.`,
@@ -227,6 +218,7 @@ const update = db.prepare('UPDATE solutions SET solution = ?, updated_at = ? WHE
 const now = new Date().toISOString();
 db.exec('BEGIN');
 try {
+  update04294C(db, now);
   for (const [taskId, previous, next] of replacements) {
     const row = select.get(taskId);
     if (!row || !row.solution.includes(previous)) throw new Error(`Не найден заменяемый фрагмент в решении ${taskId}`);

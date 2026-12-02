@@ -38,6 +38,11 @@ for (const row of rows) {
   }
 }
 
+const pyramid04294C = rows.find(row => row.task_id === '04294C');
+if (pyramid04294C && (pyramid04294C.answer !== '3' || !pyramid04294C.solution.includes('S(0,0,√14)') || !pyramid04294C.solution.includes('PQ=3'))) {
+  errors.push('04294C: проверьте высоту SO=√14, координаты вершины S и длину сечения PQ=3.');
+}
+
 const task92 = rows.find(row => row.task_id === '92FD74');
 if (task92) {
   const requiredParts = [

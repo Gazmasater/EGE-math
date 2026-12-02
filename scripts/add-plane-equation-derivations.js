@@ -1,24 +1,9 @@
 const { DatabaseSync } = require('node:sqlite');
 const path = require('node:path');
+const {update04294C} = require('./fix-04294c-height');
 
 const db = new DatabaseSync(path.join(__dirname, '..', 'storage', 'solutions.sqlite'));
 const updates = {
-  '04294C': `Расположим квадрат основания в плоскости z = 0: O(0,0,0), A(−1,−1,0), B(1,−1,0), C(1,1,0), D(−1,1,0), S(0,0,14). Тогда M — середина SC, поэтому M(1/2,1/2,7), а K(1,1/2,0).
-
-Вектор OM = (1/2,1/2,7), а вектор AS = (1,1,14) = 2·OM. Поэтому OM ∥ AS; поскольку OM лежит в плоскости OMK, плоскость OMK параллельна прямой SA.
-
-Выведем уравнение плоскости OMK. Её два направляющих вектора: OM = (1/2,1/2,7) и OK = (1,1/2,0). Поэтому нормаль равна
-OM×OK = (−7/2, 7, −1/4) ∼ (14,−28,1).
-Плоскость проходит через O(0,0,0), значит
-14x−28y+z=0.
-
-На ребре AD имеем x=−1, z=0. Подстановка даёт −14−28y=0, откуда y=−1/2; поэтому P(−1,−1/2,0). Точку Q на SD запишем как Q=S+t(D−S)=(−t,t,14(1−t)). Подстановка в уравнение плоскости даёт
-−14t−28t+14(1−t)=0,
-14−56t=0,
-t=1/4.
-Следовательно, Q(−1/4,1/4,21/2). Отрезок PQ — искомое пересечение с гранью SAD.
-
-PQ² = (3/4)² + (3/4)² + (21/2)² = 891/8, поэтому PQ = 9√22/4.`,
   '0B28A5': `а) Введём координаты: A(0,0,0), B(5,0,0), C(5,3,0), D(0,3,0), A₁(0,0,4). Тогда C₁(5,3,4), а середина диагонали AC₁:
 M(5/2,3/2,2).
 
@@ -298,12 +283,13 @@ const update = db.prepare('UPDATE solutions SET solution = ?, updated_at = ? WHE
 const now = new Date().toISOString();
 db.exec('BEGIN');
 try {
+  update04294C(db, now);
   for (const [taskId, solution] of Object.entries(updates)) {
     const result = update.run(solution, now, taskId);
     if (result.changes !== 1) throw new Error(`Не удалось обновить опубликованное решение ${taskId}`);
   }
   db.exec('COMMIT');
-  console.log(`Обновлено решений: ${Object.keys(updates).length}`);
+  console.log(`Обновлено решений: ${Object.keys(updates).length + 1}`);
 } catch (error) {
   db.exec('ROLLBACK');
   throw error;
