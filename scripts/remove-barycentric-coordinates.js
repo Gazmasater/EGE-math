@@ -1,4 +1,5 @@
 const { DatabaseSync } = require('node:sqlite');
+const stereometry = require('./data/stereometry-corrections');
 const path = require('node:path');
 
 const db = new DatabaseSync(path.join(__dirname, '..', 'storage', 'solutions.sqlite'));
@@ -73,6 +74,7 @@ db.exec('BEGIN');
 try {
   for (const [taskId, before, after] of replacements) {
     const row = select.get(taskId);
+    if (row && stereometry[taskId]?.solution === row.solution) continue;
     if (!row || !row.solution.includes(before)) throw new Error(`Не найден исходный фрагмент решения ${taskId}`);
     update.run(row.solution.replace(before, after), new Date().toISOString(), taskId);
   }

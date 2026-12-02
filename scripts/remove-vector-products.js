@@ -1,4 +1,5 @@
 const { DatabaseSync } = require('node:sqlite');
+const stereometry = require('./data/stereometry-corrections');
 const path = require('node:path');
 const {update04294C} = require('./fix-04294c-height');
 
@@ -221,6 +222,7 @@ try {
   update04294C(db, now);
   for (const [taskId, previous, next] of replacements) {
     const row = select.get(taskId);
+    if (row && stereometry[taskId]?.solution === row.solution) continue;
     if (!row || !row.solution.includes(previous)) throw new Error(`Не найден заменяемый фрагмент в решении ${taskId}`);
     update.run(row.solution.replace(previous, next), now, taskId);
   }

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 const path = require('node:path');
+const stereometry = require('./data/stereometry-corrections');
 const { DatabaseSync } = require('node:sqlite');
 
 const checkOnly = process.argv.includes('--check');
@@ -54,6 +55,7 @@ try {
   const byTask = new Map();
   for (const update of updates) {
     const solution = byTask.get(update.taskId) ?? get.get(update.taskId)?.solution;
+    if (stereometry[update.taskId]?.solution === solution && solution) continue;
     if (!solution) throw new Error(`Не найдено опубликованное решение ${update.taskId}`);
     if (solution.includes(update.next)) {
       byTask.set(update.taskId, solution);

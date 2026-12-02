@@ -43,6 +43,21 @@ if (pyramid04294C && (pyramid04294C.answer !== '3' || !pyramid04294C.solution.in
   errors.push('04294C: проверьте высоту SO=√14, координаты вершины S и длину сечения PQ=3.');
 }
 
+const stereoCorrections = require('./data/stereometry-corrections');
+for (const row of rows.filter(row => Object.hasOwn(stereoCorrections, row.task_id))) {
+  if (/[\p{L}\p{N})⟧]⟦−|√⟦|[VS]_⟦/u.test(row.solution)) {
+    errors.push(row.task_id + ': проверьте знак операции, область корня или индекс около дроби.');
+  }
+}
+const stereoAnswers = { '8EEB4F': '146:239', '1D76E2': '⟦15√19¦4⟧', '135C80': '6√30' };
+for (const row of rows.filter(row => Object.hasOwn(stereoAnswers, row.task_id))) {
+  if (row.answer !== stereoAnswers[row.task_id]) errors.push(row.task_id + ': неверный ответ в стереометрии.');
+}
+const cylinderAngle = rows.find(row => row.task_id === 'E8FAA5');
+if (cylinderAngle?.solution.includes('⟦3¦2⟧,⟦3¦2⟧')) {
+  errors.push('E8FAA5: пропущен корень во второй координате B.');
+}
+
 const task92 = rows.find(row => row.task_id === '92FD74');
 if (task92) {
   const requiredParts = [

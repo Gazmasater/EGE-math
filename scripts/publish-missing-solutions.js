@@ -1,4 +1,5 @@
 const path = require('node:path');
+const stereometry = require('./data/stereometry-corrections');
 const { DatabaseSync } = require('node:sqlite');
 
 const text = (...parts) => parts.join('\n\n');
@@ -68,7 +69,7 @@ const updates = {
   'B9281F': ['20%', text('Первые три платежа равны 6,6·⟦r¦100⟧. Пусть q=1+⟦r¦100⟧. Равенство последних двух платежей даёт каждый из них ⟦q²·6,6¦q+1⟧.', 'Из 3(q−1)+⟦2q²¦q+1⟧=12,6:6,6=⟦21¦11⟧ получаем 55q²−21q−54=0, q=1,2. Ответ: 20%.')],
   'D15112': ['11%', text('Основной долг каждый месяц уменьшается на 20% кредита. Переплата равна ⟦r¦100⟧(1+0,8+0,6+0,4) кредита=2,8⟦r¦100⟧ кредита.', 'Нужно 2,8⟦r¦100⟧>0,3, то есть r>⟦75¦7⟧. Наименьшее целое r равно 11. Ответ: 11%.')],
   'D334F2': ['300 000', text('При четырёх равных платежах с коэффициентом 1,25 первоначальный долг равен A(0,8+0,64+0,512+0,4096)=2,3616A.', '177120=2,3616A, A=75000. Общая сумма 4A=300000. Ответ: 300 000.')],
-  '135C80': ['18√30', text('а) В координатах основания A(−6;−6;0), B(6;−6;0), C(6;6;0), D(−6;6;0), S(0;0;h) имеем M(0;−6;0), K(−3;3;⟦h¦2⟧). Вектор MK равен ⟦1¦2⟧BS+⟦1¦2⟧BC, поэтому он параллелен плоскости SBC. Точка M ей не принадлежит, следовательно, прямая MK параллельна этой плоскости.', 'б) Проекция MK на основание имеет длину 3√10, а вертикальная составляющая равна ⟦h¦2⟧. Поэтому tan60°=⟦h¦2·3√10⟧, откуда h=18√30. Ответ: 18√30.'), geometryDiagram('Пирамида SABCD, M — середина AB, K — середина SD')],
+  '135C80': [stereometry['135C80'].answer, stereometry['135C80'].solution, stereometry['135C80'].diagram_svg, stereometry['135C80'].diagram_caption],
   '33A81C': ['⟦√21¦7⟧', text('а) Так как AB∥CD, плоскость α параллельна CD, следовательно MN∥CD. Треугольники SNM и SDC подобны. Из MN=⟦AB¦5⟧=⟦CD¦5⟧ получаем SM:SC=SN:SD=1:5, то есть SM:MC=SN:ND=1:4.', 'б) Пусть MN=x. Тогда AB=AN=BM=5x. Высота равнобедренной трапеции ABMN равна √21x, её площадь 3√21x². Ортогональная проекция трапеции на основание имеет площадь 9x². Поэтому косинус угла между плоскостями равен 9x²:(3√21x²)=√21:7. Ответ: ⟦√21¦7⟧.'), geometryDiagram('Сечение ABMN правильной четырёхугольной пирамиды')],
   '5C14CA': ['8:1', text('а) Проекция ребра SC на основание — OC. Диагональ BD проходит через O и перпендикулярна OC, значит, по теореме о трёх перпендикулярах BD⊥SC. Поэтому единственная плоскость через O, перпендикулярная SC, содержит B и D.', 'б) Пусть h — высота пирамиды, а P=α∩SC. В треугольнике BPD основание BD=√2, а высота PO. Из перпендикулярности получаем S(BPD)²=⟦h²¦2(2h²+1)⟧. По условию это 2:9, откуда h²=4. Тогда SP:PC=2h²:1=8:1. Ответ: 8:1.'), geometryDiagram('Сечение BPD через диагональ BD')],
   '69A4ED': ['⟦√6¦3⟧', text('а) AM:MB=AK:KD=2:1, поэтому MK∥BD, а треугольники AMK и ABD подобны с коэффициентом 2:3. Их площади относятся как 4:9. Две части тетраэдра имеют общую высоту из C, поэтому объёмы относятся как площади трапеции BMKD и треугольника AMK, то есть 5:4.', 'б) Пусть T — середина BD, L=AT∩MK. Плоскость ACT перпендикулярна MK, поэтому искомый угол равен углу ACL. AT=CT=3√3, AL=2√3. По теореме косинусов CL=2√6, затем cos∠ACL=(36+24−12):(2·6·2√6)=√6:3. Ответ: ⟦√6¦3⟧.'), geometryDiagram('Тетраэдр ABCD, сечение CMK')],
@@ -121,11 +122,11 @@ ON CONFLICT(task_id) DO UPDATE SET answer=excluded.answer, solution=excluded.sol
 const now = new Date().toISOString();
 db.exec('BEGIN');
 try {
-  for (const [taskId, [answer, rawSolution, diagram = '']] of Object.entries(updates)) {
+  for (const [taskId, [answer, rawSolution, diagram = '', caption]] of Object.entries(updates)) {
     const expandedSolution = detailedAdditions[taskId] ? text(rawSolution, detailedAdditions[taskId]) : rawSolution;
     const solution = expandedSolution.includes('Ответ:') ? expandedSolution : `${expandedSolution}\n\nОтвет: ${answer}.`;
     if (!answer || answer.includes('/') || solution.includes('/')) throw new Error(`Некорректное решение ${taskId}`);
-    save.run(taskId, answer, solution, diagram, diagram ? 'Схема к стереометрическому решению.' : '', now, now);
+    save.run(taskId, answer, solution, diagram, caption ?? (diagram ? 'Схема к стереометрическому решению.' : ''), now, now);
   }
   db.exec('COMMIT');
 } catch (error) {
