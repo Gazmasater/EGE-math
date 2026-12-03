@@ -5,6 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const types = require('../lib/physics-task-types');
 const subjects = require('../lib/physics-topics');
+const {LEGACY_PHYSICS_NAMES} = require('../lib/catalogue');
 const {readPhysicsCatalog} = require('./lib/physics-catalog');
 const catalog = readPhysicsCatalog(undefined, {allAnswerTypes: true});
 const root = path.resolve(__dirname, '..'), source = fs.readFileSync(path.join(root, 'server.js'), 'utf8');
@@ -17,6 +18,21 @@ const fragments = [...new Set([...catalog.values()].map(t => t.file))].flatMap(f
   Array.from(context.sourceTaskEntries(new TextDecoder('windows-1251').decode(fs.readFileSync(path.join(root, file)))), t => t.fragment));
 const html = `<body>${fragments.join('')}</body>`, parsed = context.sourceTaskEntries(html);
 const ids = content => Array.from(context.sourceTaskEntries(content), t => t.id).sort();
+
+test('Заголовки подборок различают учебные типы и темы КЭС первой части', () => {
+  const studyTopics = types.PHYSICS_TASK_TYPES.flatMap(group =>
+    [group.code, ...group.children.map(([code]) => code)].map(types.physicsTaskTypeInfo));
+  const kesTopics = subjects.topics.map(topic => ({...topic, name: LEGACY_PHYSICS_NAMES[topic.code] || topic.name}));
+  const names = new Map();
+  for (const topic of [...studyTopics, ...kesTopics]) {
+    const name = types.firstPartPhysicsCatalogueName(topic);
+    assert.ok(!names.has(name), `${topic.code} и ${names.get(name)}: ${name}`);
+    names.set(name, topic.code);
+  }
+  assert.equal(names.get('Графики и таблицы (механика)'), 'mechanics-analysis.graphs');
+  assert.equal(names.get('Динамика (КЭС 1.2)'), '1.2');
+  assert.equal(names.get('Динамика'), 'dynamics');
+});
 
 test('1806 заданий первой части распределены по типам; 538 развёрнутых отделены', () => {
   const stats = context.physicsCatalog(html), seen = new Set();

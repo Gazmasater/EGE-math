@@ -25,7 +25,7 @@ const {egeSubjectContent} = require('./lib/ege-subject-content');
 const {renderOgeMathStart, OGE_MATH_START_STYLE} = require('./lib/oge-math-start');
 const {PHYSICS_TOPICS, physicsTopicInfo, physicsClassification, taskMatchesTopic, taskPhysicsTopic} = require('./lib/physics-topics');
 const {MATH_TASK_TYPES, mathTaskTypeInfo, isFirstPartMathTask, mathTaskAssignment, mathTaskType} = require('./lib/math-task-types');
-const {PHYSICS_TASK_TYPES, physicsTaskPart, physicsTaskTypeInfo, physicsTaskType, firstPartPhysicsMatches} = require('./lib/physics-task-types');
+const {PHYSICS_TASK_TYPES, physicsTaskPart, physicsTaskTypeInfo, physicsTaskType, firstPartPhysicsMatches, firstPartPhysicsCatalogueName} = require('./lib/physics-task-types');
 
 const {MATH_CATALOGUE_ALIASES, LEGACY_MATH_NAMES, LEGACY_PHYSICS_NAMES, catalogueUrl, normalizeCatalogueQuery, catalogueMatches, catalogueWindow, cataloguePageNumbers} = require('./lib/catalogue');
 const {guides: catalogueGuides} = require('./lib/catalogue-guides');
@@ -2657,8 +2657,9 @@ async function loadQuestions(section, onlyAdded = false, options = {}) {
     : section === 'physics' && landing
       ? `ЕГЭ по физике: ${describedCount} заданий первой части из банка ФИПИ; ${describedSolved} ответов и подробных решений. Бесплатная подготовка по темам, графики и схемы.`
       : `${name}: задания ${section === 'mathematics' ? 'первой части ' : section === 'physics' ? physicsPartName + ' части ' : ''}ЕГЭ по ${section === 'physics' ? 'физике' : 'математике профильного уровня'} из банка ФИПИ. Заданий: ${describedCount}; с подробными решениями: ${describedSolved}.${requestedPage > 1 ? ` Страница ${requestedPage}: задания ${window.offset + 1}–${window.offset + window.tasks.length}.` : ''}`;
+  const physicsTitleName = section === 'physics' && physicsPart === 1 && topic ? firstPartPhysicsCatalogueName(topic) : name;
   const baseTitle = onlyAdded ? `Добавленные задачи — ${name}` : section === 'physics'
-    ? topic ? `${name} — ${physicsPart === 1 ? 'первая' : 'вторая'} часть ЕГЭ по физике`
+    ? topic ? `${physicsTitleName} — ${physicsPart === 1 ? 'первая' : 'вторая'} часть ЕГЭ по физике`
       : physicsPart === 1 ? 'ЕГЭ по физике: задания ФИПИ с решениями — первая часть' : `${name} — задания ЕГЭ из банка ФИПИ`
     : section === 'mathematics' ? topic ? `${name} — первая часть ЕГЭ по математике` : 'Первая часть ЕГЭ по математике — каталог по типам'
       : `${name} — ЕГЭ по математике, профильный уровень`;
