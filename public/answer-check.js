@@ -22,7 +22,7 @@ const taskAnswerCheck = (() => {
     return left?.length === right.length && right.every((value, i) => value === left[i]);
   }
 
-  function matcher(answer, kind, choices, columns = 0, prompt = '') {
+  function matcher(answer, kind, choices, columns = 0, prompt = '', compactMeasurement = false) {
     if (!answer) return null;
     const key = answer.trim();
     if (kind === 'radio' || kind === 'checkbox' || kind === 'select') {
@@ -65,7 +65,8 @@ const taskAnswerCheck = (() => {
     const uncertainty = value => value.replace(/^\((.*)\)$/u, '$1').split(/\s*(?:±|\+\/-)\s*/u);
     const parts = uncertainty(text);
     if (parts.length === 2 && parts.every(part => number.test(part))) {
-      return ([value]) => sameValues(uncertainty(stripUnit(value)).map(decimal), parts.map(decimal));
+      return ([value]) => (compactMeasurement && value === parts.join(''))
+        || sameValues(uncertainty(stripUnit(value)).map(decimal), parts.map(decimal));
     }
     if (text.includes(';')) {
       const list = numericList(text);
@@ -94,7 +95,9 @@ const taskAnswerCheck = (() => {
     const choices = fields.map(el => kind === 'select' ? Array.from(el.options, o => o.value) : el.value);
     const columns = grid ? fields.filter(el => el.name.startsWith('ans_0_')).length : 0;
     const condition = form.querySelector('.cell_0');
-    const check = matcher(answer, kind, choices, columns, condition?.textContent || '');
+    // The 2026 physics demo gives a single compact answer for this measurement.
+    const compactMeasurement = task.id.toUpperCase() === 'A55E37';
+    const check = matcher(answer, kind, choices, columns, condition?.textContent || '', compactMeasurement);
     const button = document.createElement('button');
     button.type = 'submit';
     button.className = 'answer-button';

@@ -61,6 +61,6 @@ for(const c of cases){
  p.push(`Результат оформляем как значение с абсолютной погрешностью: ${symbol}=(${symbol}₀ ± Δ${symbol}). Значение и погрешность записываем с одинаковым последним десятичным разрядом. Получаем ${symbol}=${answer}. Это соответствует интервалу от ${num(v-d)} до ${num(v+d)} ${unit}.`);
  p.push(`Проверка. Восстановим число интервалов по найденному отсчёту: k=${f(`${readSymbol}₀−${readSymbol}нач`,'c')}.\nЧисленно k=${f(`(${num(reading)}−${num(anchor)}) ${u}`,num(step)+' '+u)}=${steps}, что совпадает с рисунком. Центр интервала ${f(`(${num(v-d)}+${num(v+d)}) ${unit}`,'2')}=${value} ${unit}, его полуширина ${f(`(${num(v+d)}−${num(v-d)}) ${unit}`,'2')}=${error} ${unit}. Ответ: ${answer}.`);
  const stages=[['Цена малого деления',`c = (${num(b)} − ${num(a)}) ÷ ${n} = ${num(step)} ${u}`],['Показание и погрешность',`${readSymbol}₀ = ${readText} ${u}; Δ${readSymbol} = ${error} ${u}`],['Ответ',`${symbol} = ${answer}`]];
- records[id]={id,title,answer,solution:p.join('\n\n'),stages,diagramCaption:`Исходный рисунок ФИПИ. ${title}: цена деления ${num(step)} ${u}, результат ${answer}.`,...(['weight','gravity','friction'].includes(kind)?{mechanics:kind}:{})};
+ records[id]={id,title,answer,solution:(c.solution || p).join('\n\n'),stages,diagramCaption:c.diagramCaption || `Исходный рисунок ФИПИ. ${title}: цена деления ${num(step)} ${u}, результат ${answer}.`,...(['weight','gravity','friction'].includes(kind)?{mechanics:kind}:{})};
 }
 module.exports={records,num};

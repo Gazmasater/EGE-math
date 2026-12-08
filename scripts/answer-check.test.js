@@ -19,6 +19,13 @@ test('decimal input is exact, with signs, units, significant zeros and measureme
   for (const [key, input, result] of cases) assert.equal(matcher(key, 'text', [])([input]), result);
 });
 
+test('A55E37 accepts the scale reading with uncertainty and the official exam entry', () => {
+  const {answer} = require('./data/physics-measurement-direct').records.A55E37;
+  const check = matcher(answer, 'text', [], 0, '', true);
+  for (const value of ['136 ± 3', '(136 ± 3) мм рт. ст.', '1363']) assert.equal(check([value]), true);
+  for (const value of ['138 ± 3', '1383', '136 ± 2', '136']) assert.equal(check([value]), false);
+});
+
 test('native choices use their option values and preserve order for matching', () => {
   assert.equal(matcher('34', 'checkbox', ['1','2','3','4'])(['4','3']), true);
   assert.equal(matcher('34', 'checkbox', ['1','2','3','4'])(['3']), false);
