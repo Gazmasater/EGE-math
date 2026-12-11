@@ -1,5 +1,6 @@
 const {assetUrl, serveAsset, sharedFipiAssetUrl} = require('./lib/web-assets');
 const mockExams = require('./lib/mock-exams');
+const {createMockFeedbackDelivery} = require('./lib/mock-feedback-delivery');
 const http = require('node:http');
 const https = require('node:https');
 const fs = require('node:fs/promises');
@@ -52,8 +53,6 @@ const COMMENTS_WIDGET_LIMIT = 100;
 const SITE_ORIGIN = 'https://ege-fipi.ru';
 const studyLeads = openStudyLeads(process.env.EGE_LEADS_DB || path.join(STORAGE_ROOT, 'study-leads.sqlite'));
 const studyLeadDelivery = createStudyLeadDelivery(studyLeads);
-void studyLeadDelivery.flush();
-setInterval(() => { void studyLeadDelivery.flush(); }, 60_000).unref();
 // Temporary maintenance switch; only an explicit 0 disables bot verification.
 const TURNSTILE_ENABLED = process.env.TURNSTILE_ENABLED !== '0';
 const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY || '';
@@ -361,9 +360,14 @@ const deleteCommentForUser = solutionsDb.prepare(`
   DELETE FROM solution_comments
   WHERE id = ? AND user_id = ?
 `);
+const mockFeedbackDelivery = createMockFeedbackDelivery(solutionsDb);
+for (const delivery of [studyLeadDelivery, mockFeedbackDelivery]) {
+  void delivery.flush();
+  setInterval(() => { void delivery.flush(); }, 60_000).unref();
+}
 const createFeedback = solutionsDb.prepare(`
-  INSERT INTO site_feedback (task_id, kind, body, created_at)
-  VALUES (?, ?, ?, ?)
+  INSERT INTO site_feedback (task_id, kind, body, created_at, telegram_next_attempt_at)
+  VALUES (?, ?, ?, ?, ?)
 `);
 const listFeedbackForAdmin = solutionsDb.prepare(`
   SELECT id, task_id, kind, body, created_at, resolved_at
@@ -1250,7 +1254,10 @@ function addSiteFeedback(taskId, rawKind, rawBody) {
   if (!kind) return { error: 'Выберите тип сообщения.' };
   if (body.length < 2) return { error: 'Опишите пожелание или неточность хотя бы двумя символами.' };
   if (body.length > MAX_FEEDBACK_LENGTH) return { error: `Сообщение не должно превышать ${MAX_FEEDBACK_LENGTH} символов.` };
-  createFeedback.run(taskId, kind, body, new Date().toISOString());
+  const now = new Date().toISOString();
+  const notifyTelegram = Boolean(mockExams.route(taskId));
+  createFeedback.run(taskId, kind, body, now, notifyTelegram ? now : null);
+  if (notifyTelegram) void mockFeedbackDelivery.flush();
   return {};
 }
 
