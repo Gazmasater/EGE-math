@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { subjects, urlList, variant, route, grade, checkAnswer } = require('../lib/mock-exams');
+const { subjects, urlList, variant, route, grade, checkAnswer, page } = require('../lib/mock-exams');
 
 test('шесть комплектов по десять постоянных адресов, состав и формат заданий', () => {
   assert.equal(new Set(urlList).size, 67);
@@ -53,6 +53,28 @@ test('шесть комплектов по десять постоянных а�
     }
     assert.equal(papers.size, 10);
   }
+});
+
+test('у каждой индексируемой страницы пробников свои заголовок и описание', () => {
+  const titles = new Set();
+  const descriptions = new Set();
+  for (const pathname of urlList) {
+    const match = route(pathname);
+    page(match, {
+      tasks: [], breadcrumbs: () => '', breadcrumbData: () => ({}),
+      meta({ title, description, robots }) {
+        assert.equal(robots, 'index,follow');
+        assert.ok(!titles.has(title), pathname);
+        assert.ok(!descriptions.has(description), pathname);
+        if (match.subject) assert.ok(description.includes(match.subject.subject), pathname);
+        if (match.number) assert.ok(description.includes(`№ ${match.number} `), pathname);
+        titles.add(title);
+        descriptions.add(description);
+        return '';
+      }
+    });
+  }
+  assert.equal(descriptions.size, urlList.length);
 });
 
 test('оценивание чисел, последовательностей, множеств, пропусков и самопроверки', () => {

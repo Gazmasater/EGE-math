@@ -3374,7 +3374,7 @@ http.createServer(async (req, res) => {
       }
       res.writeHead(200, {'content-type': 'text/html; charset=utf-8', 'cache-control': posted ? 'private, no-store' : 'public, max-age=60'});
       return res.end(req.method === 'HEAD' ? undefined : mockExams.page(match, {
-        tasks, results, mathText: renderMathText, meta: renderSeoMetadata, breadcrumbs: renderBreadcrumbs,
+        tasks, results, mathText: renderMathText, meta: renderSeoMetadata, breadcrumbs: renderBreadcrumbs, breadcrumbData,
         analyticsHead: posted ? '' : YANDEX_METRIKA_HEAD, analyticsBody: posted ? '' : YANDEX_METRIKA_NOSCRIPT
       }));
     }
