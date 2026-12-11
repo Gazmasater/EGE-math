@@ -1254,6 +1254,16 @@ function addSiteFeedback(taskId, rawKind, rawBody) {
   return {};
 }
 
+async function receiveFeedback(req, target, redirect, fixedKind = '') {
+  if (isRateLimited(req, 'feedback', 5, 60 * 60 * 1000)) return redirect('rate');
+  const form = await readForm(req, 32 * 1024);
+  const turnstile = await verifyTurnstile(form);
+  if (!turnstile.ok) return redirect('captcha');
+  const result = addSiteFeedback(target, fixedKind || form.get('kind'), form.get('body'));
+  if (result.error) return redirect('error');
+  return redirect('created');
+}
+
 function readForm(req, maxBytes = 512 * 1024) {
   return new Promise((resolve, reject) => {
     const chunks = [];
@@ -1427,7 +1437,7 @@ function renderAdminDashboard() {
   </tr>`).join('') || '<tr><td colspan="4" class="muted">Решений пока нет.</td></tr>';
   const feedbackRows = listFeedbackForAdmin.all().map(record => `<tr>
     <td>${record.kind === 'issue' ? 'Неточность' : 'Пожелание'}</td>
-    <td><a href="/tasks/${encodeURIComponent(record.task_id)}#feedback">${escapeHtml(record.task_id)}</a></td>
+    <td><a href="${mockExams.route(record.task_id) ? escapeHtml(record.task_id) : `/tasks/${encodeURIComponent(record.task_id)}#feedback`}">${escapeHtml(record.task_id)}</a></td>
     <td class="feedback-body">${escapeHtml(record.body)}</td>
     <td>${escapeHtml(formatDateTime(record.created_at))}</td>
     <td>${record.resolved_at ? 'Выполнено · ' + escapeHtml(formatDateTime(record.resolved_at)) : 'Новое'}</td>
@@ -3311,10 +3321,36 @@ http.createServer(async (req, res) => {
     if (serveAsset(req, res, pathname)) return;
     if (await serveSolutionFile(req, res, pathname, taskId => Boolean(getPublishedSolution.get(taskId)))) return;
     if (pathname === mockExams.root || pathname.startsWith(mockExams.root + '/')) {
-      const match = mockExams.route(pathname);
+      const feedbackPage = pathname.endsWith('/otzyv');
+      const sourcePath = feedbackPage ? pathname.slice(0, -'/otzyv'.length) : pathname;
+      const match = mockExams.route(sourcePath);
       if (!match) {
         res.writeHead(404, {'content-type': 'text/html; charset=utf-8'});
         return res.end(renderNotFoundPage());
+      }
+      if (feedbackPage) {
+        res.setHeader('cache-control', 'private, no-store');
+        res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+        if (req.method === 'POST') {
+          if (!isTrustedOrigin(req)) {
+            res.writeHead(403);
+            return res.end('Недопустимый источник запроса.');
+          }
+          return await receiveFeedback(req, sourcePath, status => {
+            res.writeHead(303, {location: pathname + '?feedback=' + status});
+            return res.end();
+          }, 'issue');
+        }
+        if (req.method !== 'GET' && req.method !== 'HEAD') {
+          res.writeHead(405, {allow: 'GET, HEAD, POST'});
+          return res.end();
+        }
+        res.writeHead(200, {'content-type':'text/html; charset=utf-8'});
+        return res.end(req.method === 'HEAD' ? undefined : mockExams.page(match, {
+          meta: renderSeoMetadata, breadcrumbs: renderBreadcrumbs,
+          feedback: {status: requestUrl.searchParams.get('feedback'), maxLength: MAX_FEEDBACK_LENGTH,
+            widget: renderTurnstileWidget(), script: renderTurnstileScript()}
+        }));
       }
       const posted = req.method === 'POST' && Boolean(match.number);
       if (!posted && req.method !== 'GET' && req.method !== 'HEAD') {
@@ -3598,13 +3634,7 @@ http.createServer(async (req, res) => {
         res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' });
         return res.end('Задание не найдено.');
       }
-      if (isRateLimited(req, 'feedback', 5, 60 * 60 * 1000)) return redirect('rate');
-      const form = await readForm(req, 32 * 1024);
-      const turnstile = await verifyTurnstile(form);
-      if (!turnstile.ok) return redirect('captcha');
-      const result = addSiteFeedback(taskId, form.get('kind'), form.get('body'));
-      if (result.error) return redirect('error');
-      return redirect('created');
+      return await receiveFeedback(req, taskId, redirect);
     }
     const taskCommentMatch = pathname.match(/^\/tasks\/([A-Za-z0-9]+)\/comments$/);
     if (taskCommentMatch) {
