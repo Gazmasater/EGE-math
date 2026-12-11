@@ -3,6 +3,7 @@
   "private": true,
   "type": "commonjs",
   "scripts": {
+    "test:probniki": "node --test scripts/mock-exams.test.js",
     "audit:solutions": "node scripts/audit-published-solutions.js",
     "audit:physics": "npm run audit:physics:topics && node scripts/audit-statics.js && node scripts/audit-kinematics.js && node scripts/audit-dynamics.js && node scripts/audit-conservation.js && node scripts/audit-waves.js && node scripts/audit-thermal.js && node scripts/audit-electrodynamics.js && node scripts/audit-quantum.js && node scripts/audit-physics-completion.js",
     "audit:physics:topics": "node --test scripts/physics-topics.test.js && node scripts/audit-physics-topics.js",

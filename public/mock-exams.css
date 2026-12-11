@@ -1,0 +1,263 @@
+.mock-page {
+  margin: 0;
+  background: #f6f7f4;
+  color: #163735;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+}
+.mock-main {
+  box-sizing: border-box;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px clamp(16px, 4vw, 48px) 56px;
+}
+.mock-main * {
+  box-sizing: border-box;
+}
+.mock-main a {
+  color: #006763;
+}
+.mock-main :focus-visible {
+  outline: 3px solid #bc651d;
+  outline-offset: 3px;
+}
+.mock-main .seo-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  gap: 6px;
+  color: #51645e;
+  font-size: 0.88rem;
+}
+.mock-main .seo-breadcrumbs li + li:before {
+  content: '›';
+  margin-right: 6px;
+}
+.mock-main h1 {
+  font-size: clamp(2rem, 4.6vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  margin: 28px 0 16px;
+}
+.mock-main h2 {
+  margin: 32px 0 14px;
+  line-height: 1.2;
+}
+.mock-main h3 {
+  margin: 0 0 12px;
+}
+.mock-lead {
+  max-width: 70ch;
+}
+.mock-subjects,
+.mock-numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr));
+  gap: 12px;
+}
+.mock-numbers {
+  margin: 24px 0;
+}
+.mock-card,
+.mock-task,
+.mock-shared,
+.mock-report {
+  background: white;
+  border: 1px solid #cbd9d0;
+  border-radius: 12px;
+  padding: clamp(16px, 3vw, 26px);
+}
+.mock-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  gap: 8px;
+}
+.mock-card:hover {
+  border-color: #087269;
+  background: #f0f8f2;
+}
+.mock-card span,
+.mock-meta,
+.mock-local {
+  font-size: 0.9rem;
+  color: #48645c;
+}
+.mock-card strong {
+  font-size: 1.15rem;
+}
+.mock-task,
+.mock-shared {
+  margin: 14px 0;
+  min-width: 0;
+}
+.mock-shared,
+.mock-report {
+  background: #e8f4ec;
+}
+.mock-condition {
+  overflow-x: auto;
+  overflow-wrap: break-word;
+  padding: 2px;
+  max-width: 100%;
+}
+.mock-condition img {
+  max-width: 100%;
+  height: auto;
+}
+.mock-condition table {
+  border-collapse: collapse;
+  max-width: 100%;
+}
+.mock-condition td,
+.mock-condition th {
+  padding: 3px 6px;
+  vertical-align: top;
+}
+.mock-condition tr:has(+ tr) > td,
+.mock-condition td + td,
+.mock-condition th {
+  border: 1px solid #cbd9d0;
+}
+.mock-condition p {
+  margin: 7px 0;
+}
+.mock-condition ol {
+  padding-left: 2em;
+}
+.mock-condition li {
+  margin: 3px 0;
+}
+.mock-condition math {
+  font-size: 1.1em;
+}
+.mock-task label {
+  display: block;
+  font-weight: 650;
+  font-size: 0.9rem;
+  margin: 16px 0 5px;
+}
+.mock-task input,
+.mock-task textarea {
+  padding: 9px 12px;
+  width: 100%;
+  max-width: 28rem;
+  border: 1px solid #849d93;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+.mock-task textarea {
+  max-width: 100%;
+  resize: vertical;
+}
+.mock-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  color: #2d5d50;
+  font-weight: 600;
+}
+.mock-main [hidden] {
+  display: none;
+}
+.mock-verdict {
+  border-top: 1px solid #d5dfd9;
+  padding-top: 12px;
+  margin-top: 16px;
+}
+.mock-verdict[data-status='correct'] strong {
+  color: #187043;
+}
+.mock-verdict[data-status='wrong'] strong {
+  color: #9e3d25;
+}
+.mock-verdict p {
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+.mock-entered {
+  white-space: pre-line;
+}
+.mock-report h2 {
+  margin: 0;
+}
+.mock-score {
+  font-size: 1.35rem;
+  font-weight: bold;
+}
+.mock-score span {
+  font-size: 1rem;
+}
+.mock-submit {
+  background: #066860;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 22px;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+.mock-local button {
+  padding: 0;
+  border: 0;
+  text-decoration: underline;
+  color: #006763;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.math-fraction {
+  display: inline-flex;
+  flex-direction: column;
+  min-width: 1.1em;
+  margin: 0 0.08em;
+  vertical-align: middle;
+  text-align: center;
+  font:
+    0.93em/1.05 'Cambria Math',
+    'STIX Two Math',
+    serif;
+}
+.math-fraction > span {
+  display: block;
+  padding: 0 0.12em;
+}
+.math-fraction > span:first-child {
+  border-bottom: 1px solid currentColor;
+}
+.math-root {
+  display: inline-flex;
+  align-items: flex-start;
+  margin-right: 0.03em;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'STIX Two Math', serif;
+}
+.math-radicand {
+  margin-top: 0.11em;
+  padding: 0 0.08em 0 0.1em;
+  border-top: 1px solid currentColor;
+  line-height: 0.95;
+}
+.math-vector {
+  position: relative;
+  display: inline-block;
+  padding-top: 0.13em;
+  vertical-align: middle;
+  font-family: 'Cambria Math', 'STIX Two Math', serif;
+}
+.math-vector::before {
+  position: absolute;
+  top: -0.5em;
+  left: 50%;
+  content: '→';
+  transform: translateX(-50%);
+  font-size: 0.85em;
+  line-height: 1;
+}

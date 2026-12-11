@@ -1,4 +1,5 @@
 const {assetUrl, serveAsset, sharedFipiAssetUrl} = require('./lib/web-assets');
+const mockExams = require('./lib/mock-exams');
 const http = require('node:http');
 const https = require('node:https');
 const fs = require('node:fs/promises');
@@ -714,7 +715,7 @@ async function renderEgeSubjectPage(subject) {
       <p>${subjectContent.lead}</p>
       <p>Задания и опубликованные решения — бесплатно и без регистрации.</p>
       <p class="subject-stats">${stats(tasks)}</p>
-      <nav class="subject-jumps" aria-label="Навигация по подготовке"><a href="#part-1">Первая часть →</a><a href="#part-2">Вторая часть</a><a href="#preparation">С чего начать</a><a href="#study-guide">Как пользоваться решениями</a></nav>
+      <nav class="subject-jumps" aria-label="Навигация по подготовке"><a href="/probniki/ege-${isPhysics ? 'fizika' : 'matematika'}">Пробники</a><a href="#part-1">Первая часть →</a><a href="#part-2">Вторая часть</a><a href="#preparation">С чего начать</a><a href="#study-guide">Как пользоваться решениями</a></nav>
     </section>
     ${subjectContent.preparation}
     <section class="subject-section" id="part-1" aria-labelledby="part-1-title">
@@ -2451,6 +2452,7 @@ function ogeCatalog(html, section = 'oge') {
 }
 
 function renderOgeTopicMenu(activeCode, stats, section = 'oge') {
+  const mockSubject = {oge:'oge-matematika','oge-physics':'oge-fizika','oge-chemistry':'oge-himiya'}[section];
   const bank = ogeBank(section);
   const link = (code, name, className = '') => {
     const count = stats.counts[code] || 0;
@@ -2469,6 +2471,7 @@ function renderOgeTopicMenu(activeCode, stats, section = 'oge') {
   return `<section class="math-topics" aria-labelledby="oge-topics-title">
     <div class="math-topics-heading"><div><h2 id="oge-topics-title">Каталог заданий ${bank.exam}</h2><p>Выберите раздел или тему для подготовки.</p></div>
     <a class="math-all-link ${activeCode === 'all' ? 'active' : ''}" href="${bank.path}?topic=all">Все задания <span>${stats.total}</span></a></div>
+    ${mockSubject ? `<p><a href="/probniki/${mockSubject}">10 пробных вариантов</a></p>` : ''}
     ${typeMenu}
     ${stats.counts.practical ? `<p>${link('practical', ogeTopicInfo('practical', section).name)}</p>` : ''}
     <div class="math-topic-grid">${bank.topics.map(group => `<details class="math-topic-group" ${activeCode === group.code || activeCode.startsWith(`${group.code}.`) ? 'open' : ''}>
@@ -3059,6 +3062,7 @@ async function renderSitemap() {
       })));
   }))).flat();
   const staticPages = [
+    ...mockExams.urlList.map(pathname => ({pathname, priority: '0.8'})),
     { pathname: '/ege', priority: '1.0' },
     { pathname: '/ege/math', priority: '0.95' },
     { pathname: '/ege/physics', priority: '0.95' },
@@ -3306,6 +3310,31 @@ http.createServer(async (req, res) => {
     const pathname = requestUrl.pathname;
     if (serveAsset(req, res, pathname)) return;
     if (await serveSolutionFile(req, res, pathname, taskId => Boolean(getPublishedSolution.get(taskId)))) return;
+    if (pathname === mockExams.root || pathname.startsWith(mockExams.root + '/')) {
+      const match = mockExams.route(pathname);
+      if (!match) {
+        res.writeHead(404, {'content-type': 'text/html; charset=utf-8'});
+        return res.end(renderNotFoundPage());
+      }
+      const posted = req.method === 'POST' && Boolean(match.number);
+      if (!posted && req.method !== 'GET' && req.method !== 'HEAD') {
+        res.writeHead(405, {allow: match.number ? 'GET, HEAD, POST' : 'GET, HEAD'});
+        return res.end();
+      }
+      const tasks = match.number ? mockExams.variant(match.subject, match.number) : null;
+      let results;
+      if (posted) {
+        const form = await readForm(req);
+        const ids = tasks.filter(task => task.id).map(task => task.id);
+        const keys = new Map(listVisibleAnswers.all(JSON.stringify(ids)).map(row => [row.task_id,row.answer]));
+        results = mockExams.grade(tasks,form,keys);
+      }
+      res.writeHead(200, {'content-type': 'text/html; charset=utf-8', 'cache-control': posted ? 'private, no-store' : 'public, max-age=60'});
+      return res.end(req.method === 'HEAD' ? undefined : mockExams.page(match, {
+        tasks, results, mathText: renderMathText, meta: renderSeoMetadata, breadcrumbs: renderBreadcrumbs,
+        analyticsHead: posted ? '' : YANDEX_METRIKA_HEAD, analyticsBody: posted ? '' : YANDEX_METRIKA_NOSCRIPT
+      }));
+    }
     if (pathname === '/favicon.svg' || pathname === '/favicon.ico') {
       res.writeHead(200, {
         'content-type': 'image/svg+xml; charset=utf-8',
