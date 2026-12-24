@@ -75,12 +75,11 @@ document.addEventListener('DOMContentLoaded', () => {
   window.matchMedia('(min-width: 901px)').addEventListener('change', () => closeMenus());
 });
 
-// One inline banner at the location chosen by the server. Never start automatic placements.
+// The inline banner shares the Yandex loader in the head with In-Image.
 document.addEventListener('DOMContentLoaded', () => {
   const ad = document.querySelector('[data-site-ad]');
   if (!ad) return;
   const slot = ad.querySelector('.site-ad-slot');
-  let requested = false;
   const collapse = reason => {
     ad.dataset.adState = 'empty';
     ad.dataset.adEmptyReason = reason;
@@ -90,10 +89,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (ad.getBoundingClientRect().top >= window.innerHeight) ad.hidden = true;
   };
   const load = () => {
-    if (requested) return;
-    requested = true;
+    if (document.getElementById('site-ad-loader')?.dataset.failed) {
+      collapse('loader-error');
+      return;
+    }
     ad.dataset.adState = 'loading';
-    window.yaContextCb = window.yaContextCb || [];
     window.yaContextCb.push(() => {
       if (!ad.isConnected || ad.hidden) return;
       try {
@@ -112,17 +112,8 @@ document.addEventListener('DOMContentLoaded', () => {
         collapse('render-error');
       }
     });
-    const src = 'https://yandex.ru/ads/system/context.js';
-    if (!document.querySelector(`script[src="${src}"]`)) {
-      const script = document.createElement('script');
-      script.src = src;
-      script.async = true;
-      script.addEventListener('error', () => collapse('loader-error'), {once: true});
-      document.head.append(script);
-    }
   };
-  // Let the page finish loading before the advertising SDK starts fetching its
-  // own scripts. The banner still requests automatically, without scrolling.
+  // Request the banner after the page loads, without waiting for scrolling.
   const startAfterLoad = () => window.setTimeout(load, 0);
   if (document.readyState === 'complete') startAfterLoad();
   else window.addEventListener('load', startAfterLoad, {once: true});

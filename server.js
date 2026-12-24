@@ -21,7 +21,7 @@ const { expandMathmlFences } = require('./lib/mathml-fences');
 const {restorePhysicsFigures} = require('./lib/physics-condition-figures');
 const {restoreOgePhysicsFigures} = require('./lib/oge-physics-condition-figures');
 const { ANALYTICS_SCRIPT, registrationAnalyticsCookie } = require('./lib/analytics');
-const {UI_HEAD, renderSiteHeader, renderSiteFooter, renderSiteAd, insertSiteAd, renderTaskHeading, renderStudyHero, renderSubjectSwitch, renderStudyBenefits, renderStudyGuide, renderStudyFaq} = require('./lib/site-ui');
+const {UI_HEAD, renderSiteHeader, renderSiteFooter, renderSiteAd, withSiteAds, insertSiteAd, renderTaskHeading, renderStudyHero, renderSubjectSwitch, renderStudyBenefits, renderStudyGuide, renderStudyFaq} = require('./lib/site-ui');
 const {renderVisitorUpdates} = require('./lib/visitor-updates');
 const {egeSubjectContent} = require('./lib/ege-subject-content');
 const {renderOgeMathStart, OGE_MATH_START_STYLE} = require('./lib/oge-math-start');
@@ -3714,7 +3714,7 @@ http.createServer(async (req, res) => {
         return res.end(renderNotFoundPage());
       }
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
-      return res.end(taskPage);
+      return res.end(withSiteAds(taskPage));
     }
     if (pathname === '/api/comments') {
       if (req.method !== 'GET') {
@@ -3880,7 +3880,7 @@ http.createServer(async (req, res) => {
       }
       const page = pathname === '/ege' ? await renderEgeHubPage() : await renderEgeSubjectPage(pathname.split('/').at(-1));
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
-      return res.end(page);
+      return res.end(withSiteAds(page));
     }
     if (pathname === '/math') {
       if (req.method !== 'GET') {
@@ -3888,7 +3888,7 @@ http.createServer(async (req, res) => {
         return res.end();
       }
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
-      return res.end(await renderMathHubPage());
+      return res.end(withSiteAds(await renderMathHubPage()));
     }
     if (pathname === '/search') {
       if (req.method !== 'GET') {
@@ -3965,7 +3965,7 @@ http.createServer(async (req, res) => {
       return res.end(renderNotFoundPage());
     }
     res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
-    res.end(page);
+    res.end(withSiteAds(page));
   } catch (error) {
     console.error('Request failed:', req.url?.split('?')[0], error);
     if (res.headersSent) return res.destroy();
