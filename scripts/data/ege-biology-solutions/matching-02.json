@@ -18,7 +18,11 @@
     "conditionSha256": "6f3e2a97533b2e9bd366da9213386e1f78152d9d99d145bcd2b14da61ca7cf91",
     "answer": "112121",
     "solution": "Дятел и короед связаны со стволами деревьев, глухарь — с лесными кормами и укрытиями, ландыш может расти под пологом леса (1). Клевер и серый кузнечик характерны для травостоя открытого луга (2).\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 1. Ответ: 112121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/17d976/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/17d976/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=31736",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO234809",
@@ -291,7 +295,11 @@
     "conditionSha256": "f9264948653c5798f2910edcb7afe6dd862f0a21535e5bf3ed53769ed39228e0",
     "answer": "111222",
     "solution": "Гетеротрофные бактерии способны жить без света в глубине океана, разлагать готовую органику, а отдельные виды переживают неблагоприятные условия в виде спор (1). Зелёные растения создают первичное органическое вещество и определяют ярусность наземных сообществ. С них начинается пастбищная цепь питания (2).\n\nА — 1, Б — 1, В — 1, Г — 2, Д — 2, Е — 2. Ответ: 111222.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3e907/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3e907/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=51039",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOF4FCBE",

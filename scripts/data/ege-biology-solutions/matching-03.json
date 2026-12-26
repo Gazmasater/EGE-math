@@ -53,7 +53,11 @@
     "conditionSha256": "6534f32e0ccc56b0e7815a3101fc82b5273ea4543ff120827ab95a45fe2f5517",
     "answer": "212112",
     "solution": "Углерод переходит из углекислого газа в органические вещества при фотосинтезе и возвращается при дыхании или сжигании метана. Аммиак при распаде белка содержит азот. Азотфиксация связывает атмосферный азот, а денитрификация возвращает его в атмосферу.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 1, Е — 2. Ответ: 212112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1fd01f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1fd01f/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=71815",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO268D1B",
@@ -109,7 +113,11 @@
     "conditionSha256": "2879adf524aebb608363e0143174d7ebb5a3e77f0edb7e1407144baa95ebd18f",
     "answer": "221221",
     "solution": "В лесу много видов, а разложение опада возвращает элементы в круговорот. Гречишное поле поддерживает человек: выращивает преимущественно один вид, вкладывает энергию и ведёт искусственный отбор наряду с естественным. На таком поле меньше пищевых связей.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 221221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/45ba1c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/45ba1c/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=31638",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO519710",
@@ -186,7 +194,11 @@
     "conditionSha256": "17dd958b29f359e823bc98aa640abf6cb4a1648d8f0590f609f697053f5f5db2",
     "answer": "312323",
     "solution": "Толща воды создаёт давление, возрастающее с глубиной. В наземно-воздушной среде сильнее меняются температура и влажность. Внутри хозяина обитают паразиты и симбионты: им доступны питательные вещества, но пространство для роста ограничено.\n\nА — 3, Б — 1, В — 2, Г — 3, Д — 2, Е — 3. Ответ: 312323.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74e427/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74e427/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=77470",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO818810",
@@ -326,7 +338,11 @@
     "conditionSha256": "f5a8ce14cc5f9cf5e13a80a7dd3e0e2bf6e8bf21d90c631e48050439e9927007",
     "answer": "121212",
     "solution": "Передние конечности лошади и кита, ротовые части насекомых и стебель с его видоизменением сохраняют общее происхождение. Жабры головастика и креветки, листовые колючки барбариса и выросты кожицы розы, раковины моллюска и амёбы возникли по-разному и сходны по функции.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 121212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d3d426/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d3d426/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57089",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIODB0BB5",

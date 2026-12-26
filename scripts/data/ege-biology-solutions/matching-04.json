@@ -74,7 +74,11 @@
     "conditionSha256": "6f83cccf9210d82ed9ce08b1d623ed7007c2ffbb74074d684a504509f965ba8d",
     "answer": "212212",
     "solution": "Венозная кровь в сердце рыбы и влажная слизистая кожа земноводного относятся к примерам холоднокровных. Альвеолы млекопитающих, шерсть или перья, разделённые потоки крови в сердце и высокий обмен характерны для перечисленных в задании теплокровных групп.\n\nА — 2, Б — 1, В — 2, Г — 2, Д — 1, Е — 2. Ответ: 212212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/789cdf/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/789cdf/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=70736",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO795357",
@@ -193,7 +197,11 @@
     "conditionSha256": "2f753d31356330cdb3698910d6f7c4c2a2c784192f357ac4e927795b2abfafb4",
     "answer": "122122",
     "solution": "Клювы вьюрков и передние конечности млекопитающих произошли от соответствующих органов общих предков и специализировались по-разному. Эхолокация, копательные органы, обтекаемая форма и камерные глаза в остальных парах сходны по функции и независимо совершенствовались в разных группах.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 122122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e5af53/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e5af53/reshenie/",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65790",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOEA8A22",
