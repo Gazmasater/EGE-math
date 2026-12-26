@@ -18,8 +18,8 @@ const ids = new Set(tasks.map(task => task.id));
 assert.equal(ids.size, tasks.length, 'Повторяются идентификаторы ОГЭ');
 const types = new Map();
 const allowedTypes = new Set(['Краткий ответ', 'Развернутый ответ', 'Выбор ответа из предложенных вариантов', 'Выбор ответов из предложенных вариантов', 'Установление соответствия']);
-if (section === 'oge-physics') allowedTypes.add('Расстановка терминов');
-if (section.endsWith('-informatics')) allowedTypes.add('Последовательность');
+if (section === 'oge-physics' || section === 'ege-biology') allowedTypes.add('Расстановка терминов');
+if (section.endsWith('-informatics') || section === 'ege-biology') allowedTypes.add('Последовательность');
 if (section === 'ege-informatics') allowedTypes.add('Выбор ответа');
 const knownCodes = new Set(bank.topics.flatMap(group => [group.code, ...group.children.map(([code]) => code)]));
 for (const task of tasks) {

@@ -83,13 +83,15 @@ async function run() {
       const header=document.querySelector('.site-header'), h=header.getBoundingClientRect();
       const broken=Array.from(document.images).filter(i=>i.getBoundingClientRect().height>0&&(!i.complete||!i.naturalWidth));
       const overflow=Array.from(document.querySelectorAll('.site-header a,.study-hero,.study-preview-card,.study-button,.math-topic-group,.page-heading,.topic-card,.subject-card,.site-footer')).filter(e=>{if(!e.checkVisibility())return false;const r=e.getBoundingClientRect();return r.width&&r.height&&(r.left<-1||r.right>innerWidth+1)}).map(e=>e.className);
-      return {title:document.title,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,headings:document.querySelectorAll('h1').length,headerHeight:h.height,overflow,broken:broken.length,footer:!!document.querySelector('.site-footer'),styled:getComputedStyle(header).display==='flex'};
+      const clippedSubjectLinks=Array.from(document.querySelectorAll('.study-exam-links a')).filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent);
+      return {title:document.title,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,headings:document.querySelectorAll('h1').length,headerHeight:h.height,overflow,clippedSubjectLinks,broken:broken.length,footer:!!document.querySelector('.site-footer'),styled:getComputedStyle(header).display==='flex'};
     })()`);
     report.pages.push({route, viewport: width, ...info});
     assert.equal(info.headings, 1, route + ': one H1');
     assert.ok(info.styled && info.footer, route + ': shared UI loaded');
     assert.ok(info.scrollWidth <= width + 1, route + ': page overflow');
     assert.deepEqual(info.overflow, [], route + ': element overflow');
+    assert.deepEqual(info.clippedSubjectLinks, [], route + ': subject links fit without overlapping');
     assert.equal(info.broken, 0, route + ': images');
     assert.ok(info.headerHeight <= 90, route + ': compact header');
   };

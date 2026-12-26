@@ -1,6 +1,8 @@
 # Original FIPI snapshots/assets must retain their bytes on every platform.
 *.raw.html binary
 fipi-assets/** binary
+lib/ege-biology-topics.json text eol=lf
+data-sources/ege-biology/topics.json text eol=lf
 solution-files/oge-informatics/*.odt binary
 solution-files/oge-informatics/*.ods binary
 solution-files/oge-informatics/*.odp binary
