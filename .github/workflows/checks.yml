@@ -24,3 +24,4 @@ jobs:
       - run: node scripts/audit-oge-catalog.js oge-informatics
       - run: node scripts/audit-oge-catalog.js oge-chemistry
       - run: node scripts/audit-oge-catalog.js ege-informatics
+      - run: node scripts/audit-oge-catalog.js ege-biology
