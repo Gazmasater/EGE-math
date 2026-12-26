@@ -966,6 +966,28 @@
     ]
   },
   {
+    "id": "EGEBIO76CAB9",
+    "answerFormat": "sequence",
+    "conditionSha256": "ccb58d055044a77c537af6563371bbd1b914e874aa1f8ec00f4eb859629e1686",
+    "answer": "15234",
+    "solution": "Первым в предложенном перечне стоит появление вирусной РНК в клетке (1). Обратная транскрипция означает, что по РНК образуется ДНК (5). Значит, включение этой ДНК в хромосому (2) возможно только после её образования.\n\nЗатем с ДНК считывается информация для синтеза иРНК и белков (3). Белки входят в состав вирусной частицы, поэтому их синтез предшествует самосборке (4).",
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76cab9/reshenie/",
+    "sources": [
+      {
+        "title": "NIH HIVinfo. The HIV Life Cycle — справка для пациентов",
+        "url": "https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-life-cycle"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 21.2 — вирусы и их клетки-хозяева",
+        "url": "https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=42077",
+      "comparison": "analogous"
+    }
+  },
+  {
     "id": "EGEBIO7AC779",
     "answerFormat": "sequence",
     "conditionSha256": "0e57d21cfe6c307019ecaa91b56edd2e4e35405add3e068a856ea9a0b450df45",
@@ -1614,6 +1636,28 @@
     ]
   },
   {
+    "id": "EGEBIOC4BC90",
+    "answerFormat": "sequence",
+    "conditionSha256": "95e3c46cfc96ff6838f9daab211babf99bee55d27b97f65f459ce6008af59348",
+    "answer": "24315",
+    "solution": "Уточнение к условию. Выражение «РНК-содержащий вирус» шире, чем описанная здесь схема. Присутствие в списке обратной транскрипции и ДНК-копии указывает на ретровирус.\n\nИз названных событий первым будет попадание частицы в клетку (2). Пункты 4 и 3 частично перекрываются: при обратной транскрипции по исходной РНК начинает образовываться ДНК (4), а итогом становится двухцепочечная ДНК (3). С неё считывается иРНК (1), по которой синтезируется белок (5).",
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c4bc90/reshenie/",
+    "sources": [
+      {
+        "title": "NIH HIVinfo. The HIV Life Cycle — справка для пациентов",
+        "url": "https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-life-cycle"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 21.2 — вирусы и их клетки-хозяева",
+        "url": "https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=72931",
+      "comparison": "analogous"
+    }
+  },
+  {
     "id": "EGEBIOC56451",
     "answerFormat": "sequence",
     "conditionSha256": "92b99bf4ad7f664714cbe8d2bffcdd8fe6171e7dc73ec3ee46709fab5e48dd11",
@@ -1690,6 +1734,28 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
       }
     ]
+  },
+  {
+    "id": "EGEBIOD0D35B",
+    "answerFormat": "sequence",
+    "conditionSha256": "4c1cd512a91812c3bc126b6591afe5d02893d6105073e3345d5575a990f8e296",
+    "answer": "513246",
+    "solution": "В условии есть неточность. ВИЧ относится к ретровирусам. Вирус гепатита C принадлежит к семейству Flaviviridae, поэтому упоминание его в качестве второго примера ошибочно. Порядок пунктов определяем для ретровируса.\n\nСвязывание с клеткой (5) предшествует появлению в ней генетического материала (1). При обратной транскрипции возникает ДНК-копия (3), которая затем может войти в состав хромосомы (2). Из двух оставшихся событий первым будет образование белков (4), поскольку они нужны для сборки частицы (6).",
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d0d35b/reshenie/",
+    "sources": [
+      {
+        "title": "NIH HIVinfo. The HIV Life Cycle — справка для пациентов",
+        "url": "https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-life-cycle"
+      },
+      {
+        "title": "Международный комитет по таксономии вирусов (ICTV). Список видов семейства Flaviviridae",
+        "url": "https://ictv.global/report/chapter/flaviviridae/flaviviridae/speciesnames"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=42077",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOD4E84D",
