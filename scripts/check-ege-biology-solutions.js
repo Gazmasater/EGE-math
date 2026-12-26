@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const {readBiologySolutions, renderBiologyReference} = require('../lib/ege-biology-solutions');
+const {selectedBiologySolutions, renderBiologyReference} = require('../lib/ege-biology-solutions');
 
 const origin = process.env.OGE_SITE_ORIGIN || 'http://127.0.0.1:8877';
 
@@ -12,7 +12,7 @@ async function get(pathname) {
 }
 
 async function main() {
-  const rows = readBiologySolutions();
+  const rows = selectedBiologySolutions(process.argv.slice(2));
   for (const {id, answer, solution} of rows) {
     const data = await (await get('/api/solutions/' + id)).json();
     assert.equal(data.taskId, id);
