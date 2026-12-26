@@ -1,5 +1,7 @@
 const {assetUrl, serveAsset, sharedFipiAssetUrl} = require('./lib/web-assets');
 const parameterCourse = require('./lib/parameter-course');
+const parameterExercises = require('./lib/prokofiev');
+const parameterBooks = [parameterCourse, parameterExercises];
 const mockExams = require('./lib/mock-exams');
 const {createMockFeedbackDelivery} = require('./lib/mock-feedback-delivery');
 const http = require('node:http');
@@ -3087,7 +3089,7 @@ async function renderSitemap() {
     ...mockExams.urlList.map(pathname => ({pathname, priority: '0.8'})),
     { pathname: '/ege', priority: '1.0' },
     { pathname: '/ege/math', priority: '0.95' },
-    { pathname: parameterCourse.coursePath, priority: '0.8' },
+    ...parameterBooks.map(book => ({pathname: book.coursePath, priority: '0.8'})),
     { pathname: '/ege/physics', priority: '0.95' },
     { pathname: '/ege/informatics', priority: '0.95' },
     { pathname: '/math', priority: '0.95' },
@@ -3871,30 +3873,31 @@ http.createServer(async (req, res) => {
       res.writeHead(405, { allow: 'GET, POST' });
       return res.end();
     }
-    if ([parameterCourse.coursePath, parameterCourse.coursePath + '/', parameterCourse.pdfPath].includes(pathname)) {
+    const book = parameterBooks.find(b => pathname === b.coursePath || pathname === b.coursePath + '/' || pathname === b.pdfPath);
+    if (book) {
       if (!['GET', 'HEAD'].includes(req.method)) {
         res.writeHead(405, {allow: 'GET, HEAD'});
         return res.end();
       }
       if (pathname.endsWith('/')) {
-        res.writeHead(301, {location: parameterCourse.coursePath + requestUrl.search});
+        res.writeHead(301, {location: book.coursePath + requestUrl.search});
         return res.end();
       }
-      if (pathname === parameterCourse.pdfPath) {
-        const file = await fs.readFile(path.join(__dirname, 'public', 'materials', 'zadachi-s-parametrom.pdf'));
+      if (pathname === book.pdfPath) {
+        const file = await fs.readFile(path.join(__dirname, 'public', 'materials', book.filename));
         res.writeHead(200, {'content-type': 'application/pdf', 'content-length': file.length,
-          'content-disposition': 'attachment; filename="zadachi-s-parametrom.pdf"', 'cache-control': 'public, max-age=0, must-revalidate'});
+          'content-disposition': `attachment; filename="${book.filename}"`, 'cache-control': 'public, max-age=0, must-revalidate'});
         return res.end(req.method === 'HEAD' ? undefined : file);
       }
       const print = requestUrl.searchParams.get('print') === '1';
       const stylesheet = assetUrl('parameter-course.css');
-      const content = parameterCourse.renderCourse(renderMathText, print);
-      const html = print ? `<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Задачи с параметром · ЕГЭ</title><meta name="robots" content="noindex,follow"><link rel="stylesheet" href="${stylesheet}"></head><body>${content}</body></html>`
+      const content = book.renderCourse(renderMathText, print);
+      const html = print ? `<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>${escapeHtml(book.title)} · ЕГЭ</title><meta name="robots" content="noindex,follow"><link rel="stylesheet" href="${stylesheet}"></head><body>${content}</body></html>`
         : withSiteAds(renderExamPage({
-          title: 'Задачи с параметром — учебное пособие по профильной математике ЕГЭ', description: parameterCourse.description,
-          pathname, content, stylesheet, items: parameterCourse.items, breadcrumbs: [
+          title: book.title + ' — учебное пособие по профильной математике ЕГЭ', description: book.description,
+          pathname, content, stylesheet, items: book.items, breadcrumbs: [
             {name: 'ЕГЭ', path: '/ege'}, {name: 'Профильная математика', path: '/ege/math'},
-            {name: 'Задачи с параметром', path: '/parameters'}, {name: 'Учебное пособие', path: pathname}
+            {name: 'Задачи с параметром', path: '/parameters'}, ...(book === parameterExercises ? [{name: 'Учебное пособие', path: parameterCourse.coursePath}, {name: 'Упражнения по книге', path: pathname}] : [{name: 'Учебное пособие', path: pathname}])
           ]
         }));
       res.writeHead(200, {'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache'});
