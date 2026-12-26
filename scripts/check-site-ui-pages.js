@@ -93,20 +93,28 @@ async function run() {
     assert.equal(info.broken, 0, route + ': images');
     assert.ok(info.headerHeight <= 90, route + ': compact header');
     if (route === '/') {
-      const visible = await evaluate(`(() => {
+      const links = await evaluate(`(() => {
+        const inFirstScreen = link => {
+          if (!link) return false;
+          const rect = link.getBoundingClientRect();
+          const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+          return rect.top >= document.querySelector('.site-header').getBoundingClientRect().bottom &&
+            rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth && rect.height >= 44 && link.contains(hit);
+        };
+        const exercises = document.querySelector('.study-hero a[href="/parameters/kurs/prokofiev"]');
         const menu = document.querySelector('.study-exam-links');
         const subjects = menu.querySelector('[aria-label="ОГЭ"] span');
         const link = subjects?.querySelector('a[href="/oge-chemistry"]');
         if (!link || menu.querySelectorAll('a[href="/oge-chemistry"]').length !== 1 ||
-            link.textContent !== 'Химия' || link.previousElementSibling?.textContent !== 'Информатика') return false;
+            link.textContent !== 'Химия' || link.previousElementSibling?.textContent !== 'Информатика') return {};
         const style = getComputedStyle(link), peer = getComputedStyle(link.previousElementSibling);
-        if (['font', 'color', 'backgroundColor', 'border', 'padding'].some(key => style[key] !== peer[key])) return false;
-        const rect = link.getBoundingClientRect();
-        const hit = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
-        return rect.top >= document.querySelector('.site-header').getBoundingClientRect().bottom &&
-          rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth && rect.height >= 44 && link.contains(hit);
+        return {
+          chemistry: inFirstScreen(link) && ['font', 'color', 'backgroundColor', 'border', 'padding'].every(key => style[key] === peer[key]),
+          parameters: inFirstScreen(exercises) && exercises.textContent.includes('299 задач с параметром')
+        };
       })()`);
-      assert.ok(visible, 'ОГЭ по химии видно на первом экране главной');
+      assert.ok(links.chemistry, 'ОГЭ по химии видно на первом экране главной');
+      assert.ok(links.parameters, 'Ссылка на 299 задач с параметром видна на первом экране главной');
     }
   };
   const routes = process.env.UI_PATHS ? process.env.UI_PATHS.split(',') : [
