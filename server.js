@@ -19,6 +19,7 @@ const taskHeadingsBySection = {
   physics: require('./lib/ege-physics-task-headings.json')
 };
 const { renderSolutionBlocks } = require('./lib/solution-blocks');
+const {renderBiologyReference} = require('./lib/ege-biology-solutions');
 const { renderSolutionFileLink, serveSolutionFile } = require('./lib/solution-files');
 const { expandMathmlFences } = require('./lib/mathml-fences');
 const {restorePhysicsFigures} = require('./lib/physics-condition-figures');
@@ -2541,7 +2542,7 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
   if (page > pages || (!onlyAdded && !topicCode && page !== 1)) return null;
   const visible = selected.slice((page - 1) * OGE_PAGE_SIZE, page * OGE_PAGE_SIZE);
   const isInformatics = section.endsWith('-informatics');
-  const hasSolutionSummary = isInformatics || section === 'oge';
+  const hasSolutionSummary = isInformatics || section === 'oge' || section === 'ege-biology';
   // Count the entire selection, not just the current page, against published IDs.
   const countedTasks = topic || onlyAdded ? selected : catalog.tasks;
   const published = hasSolutionSummary ? new Set(listPublishedSolutionIds.all().map(row => row.task_id)) : null;
@@ -2910,7 +2911,7 @@ function renderPublishedSolution(taskId, topicName = '', sourceIds = []) {
   return `<section class="seo-task-solution" aria-labelledby="solution-${escapeHtml(taskId)}">
     <h2 id="solution-${escapeHtml(taskId)}">${sourceIds.filter(id => id !== taskId).map(id => `<span id="solution-${escapeHtml(id)}" aria-hidden="true"></span>`).join('')}Решение задания ${escapeHtml(taskId)}</h2>
     ${answer}
-    <div class="formatted-solution">${renderMathSolution(solution.solution)}${renderSolutionFileLink(taskId)}</div>
+    <div class="formatted-solution">${renderMathSolution(solution.solution)}${renderSolutionFileLink(taskId)}${renderBiologyReference(taskId)}</div>
     ${diagram}
   </section>`;
 }
@@ -3764,7 +3765,7 @@ http.createServer(async (req, res) => {
         answer: solution.answer,
         answerHtml: renderMathText(solution.answer),
         solution: solution.solution,
-        solutionHtml: renderMathSolution(solution.solution) + renderSolutionFileLink(taskId),
+        solutionHtml: renderMathSolution(solution.solution) + renderSolutionFileLink(taskId) + renderBiologyReference(taskId),
         diagramSvg: solution.diagram_svg,
         diagramCaption: solution.diagram_caption,
         diagramCaptionHtml: renderMathText(solution.diagram_caption),
