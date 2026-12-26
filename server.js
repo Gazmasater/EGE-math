@@ -78,6 +78,7 @@ const FIPI_SOURCES = {
   ...Object.fromEntries(Object.values(OGE_BANKS).map(bank => [bank.section, { firstFile: `${bank.filePrefix}-1.raw.html`, extraPrefix: bank.filePrefix, theme: '', project: bank.project }]))
 };
 const SECTION_INFO = {
+  'ege-biology': { name: 'ЕГЭ — биология', path: '/ege-biology', topic: 'биологии ЕГЭ', description: 'Задания ЕГЭ по биологии из открытого банка ФИПИ: клетка, организм, многообразие живого мира, человек, эволюция и экосистемы.' },
   'oge-chemistry': { name: 'ОГЭ — химия', path: '/oge-chemistry', topic: 'химии ОГЭ', description: 'Задания ОГЭ по химии из открытого банка ФИПИ: строение атома и вещества, неорганические вещества, химические реакции, химия и окружающая среда, расчёты.' },
   mathematics: { name: 'Первая часть ЕГЭ по математике', path: '/', topic: 'профильной математике', description: 'Задания первой части профильного ЕГЭ из банка ФИПИ: каталог по типам, краткие ответы и подробные решения.' },
   stereometry: { name: 'Стереометрия', path: '/stereometry', topic: 'стереометрии', description: 'Задачи по стереометрии из открытого банка ФИПИ: условия, ответы и подробные решения.' },
@@ -628,19 +629,19 @@ function renderExamPage({title, description, pathname, breadcrumbs, items, conte
 }
 
 async function renderEgeHubPage() {
-  const title = 'ЕГЭ — задания ФИПИ по математике, физике и информатике';
-  const description = 'Подготовка к ЕГЭ: задания открытого банка ФИПИ по профильной математике, физике и информатике. Выберите предмет, часть экзамена и тип задания.';
+  const title = 'ЕГЭ — задания ФИПИ по математике, физике, информатике и биологии';
+  const description = 'Подготовка к ЕГЭ: задания открытого банка ФИПИ по профильной математике, физике, информатике и биологии. Выберите предмет и тему задания.';
   const published = new Set(listPublishedSolutionIds.all().map(row => row.task_id));
-  const [mathHtml, physicsHtml, informaticsHtml] = await Promise.all([loadSourceHtml('mathematics'), loadSourceHtml('physics'), loadSourceHtml('ege-informatics')]);
+  const [mathHtml, physicsHtml, informaticsHtml, biologyHtml] = await Promise.all([loadSourceHtml('mathematics'), loadSourceHtml('physics'), loadSourceHtml('ege-informatics'), loadSourceHtml('ege-biology')]);
   const stats = html => {
     const ids = [...new Set(sourceTaskEntries(html).map(task => task.id))];
     return `${ids.length} заданий · ${ids.filter(id => published.has(id)).length} решений`;
   };
-  const allIds = new Set([...sourceTaskEntries(mathHtml), ...sourceTaskEntries(physicsHtml), ...sourceTaskEntries(informaticsHtml)].map(task => task.id));
+  const allIds = new Set([...sourceTaskEntries(mathHtml), ...sourceTaskEntries(physicsHtml), ...sourceTaskEntries(informaticsHtml), ...sourceTaskEntries(biologyHtml)].map(task => task.id));
   const solved = [...allIds].filter(id => published.has(id)).length;
   const breadcrumbs = [{name: 'ЕГЭ', path: '/ege'}];
   return renderExamPage({title, description, pathname: '/ege', breadcrumbs,
-    items: [{name: 'ЕГЭ по математике: профильный уровень', path: '/ege/math'}, {name: 'ЕГЭ по физике', path: '/ege/physics'}, {name: 'ЕГЭ по информатике', path: '/ege/informatics'}],
+    items: [{name: 'ЕГЭ по математике: профильный уровень', path: '/ege/math'}, {name: 'ЕГЭ по физике', path: '/ege/physics'}, {name: 'ЕГЭ по информатике', path: '/ege/informatics'}, {name: 'ЕГЭ по биологии', path: '/ege-biology'}],
     content: `${renderStudyHero({hub: true, solved, sampleAnswer: getPublishedSolution.get('6D1598')?.answer || ''})}
     ${renderStudyBenefits()}
     <div class="subject-choice-heading" id="subjects"><h2>С какого предмета начнём?</h2><p>Выберите предмет, затем часть экзамена и нужную тему.</p></div>
@@ -669,6 +670,12 @@ async function renderEgeHubPage() {
       <p>Задания ФИПИ с ответами и подробными решениями. Логика, алгоритмы, программирование и обработка данных; исходные рисунки и файлы для практики.</p>
       <a class="subject-overview-link" href="/ege/informatics">ЕГЭ по информатике: подготовка по темам →</a>
       <a class="part-link" href="/ege-informatics">Выбрать тип задания →</a>
+    </section>
+    <section class="subject-card" id="biology" aria-labelledby="biology-title">
+      <h2 id="biology-title"><a href="/ege-biology">Биология</a></h2>
+      <p class="subject-stats">${ogeCatalog(biologyHtml, 'ege-biology').total} заданий ФИПИ</p>
+      <p>Клетка, организм, человек, эволюция и экосистемы. Исходные условия, схемы и рисунки.</p>
+      <a class="part-link" href="/ege-biology">Выбрать тему задания →</a>
     </section>
     </div>
     ${renderStudyGuide({hub: true})}
@@ -1075,7 +1082,7 @@ function normalizeFipiHtml(html, assetPrefix = '/fipi/', expandFences = false) {
   return (expandFences ? expandMathmlFences(normalized) : normalized)
     .replace(/<math\b[^>]*>[\s\S]*?<\/math>/gi, formula => `<span class="fipi-math-scroll">${formula}</span>`)
     .replace(/((?:src|href)=["'])\.\.\/\.\.\//gi, `$1${assetPrefix}`)
-    .replace(/((?:src|href)=["'])(\/fipi\/(?:(?:oge(?:-physics|-informatics)?|ege-informatics)\/)?(?:styles\.css|xmodules\/os\/img\/_styles\.css|lib\/t3utils\.js))(?:\?[^"']*)?(["'])/gi,
+    .replace(/((?:src|href)=["'])(\/fipi\/(?:(?:oge(?:-[a-z]+)?|ege-[a-z]+)\/)?(?:styles\.css|xmodules\/os\/img\/_styles\.css|lib\/t3utils\.js))(?:\?[^"']*)?(["'])/gi,
       (_, prefix, url, suffix) => `${prefix}${sharedFipiAssetUrl(url)}${suffix}`)
     .replaceAll('var home_directory="../../";', `var home_directory="${assetPrefix}";`)
     .replaceAll("var qfiles_location='../../';", `var qfiles_location='${assetPrefix}';`)
@@ -1456,7 +1463,7 @@ function renderAdminDashboard() {
   return renderAdminShell('Решения', `<section class="card">
       <h1>Решения</h1>
       <p>Введите номер задания из карточки, чтобы создать решение или изменить существующее. После публикации ответ и решение будут доступны всем посетителям по кнопке «Решение».</p>
-      <p class="muted">Для физики и химии ОГЭ и информатики ЕГЭ/ОГЭ используйте идентификатор из адреса страницы с префиксом <code>OGEPHYS</code>, <code>OGECHEM</code>, <code>OGEINF</code> или <code>EGEINF</code>. Короткий номер ФИПИ может совпадать с номером другой задачи.</p>
+      <p class="muted">Для биологии ЕГЭ, физики и химии ОГЭ и информатики ЕГЭ/ОГЭ используйте идентификатор из адреса страницы с префиксом <code>EGEBIO</code>, <code>OGEPHYS</code>, <code>OGECHEM</code>, <code>OGEINF</code> или <code>EGEINF</code>. Короткий номер ФИПИ может совпадать с номером другой задачи.</p>
       <form method="get" action="/admin">
         <label for="task">Номер задания</label>
         <input id="task" name="task" type="text" pattern="[A-Za-z0-9]{4,32}" placeholder="Например, 30ED04" required>
@@ -3315,7 +3322,7 @@ function renderAboutPage() {
       <p>ЕГЭ и ОГЭ ФИПИ помогает самостоятельно готовиться к обоим экзаменам по математике, физике и информатике: выбирать нужную тему, пробовать свои силы и закреплять знания. Все опубликованные материалы доступны бесплатно и без регистрации.</p>
       <p>Каталог математики ЕГЭ содержит задания первой части с кратким ответом, распределённые по типам и темам. Задания второй части с развёрнутым ответом собраны в отдельных разделах верхнего меню.</p>
       <p>Каталог физики ЕГЭ содержит задания первой части: числовые ответы, выбор вариантов и соответствия, сгруппированные по типам. Задачи второй части с развёрнутым ответом доступны через отдельные пункты меню физики.</p>
-      <p>Для ОГЭ открыты отдельные банки по <a href="/oge">математике</a>, <a href="/oge-physics">физике</a>, <a href="/oge-informatics">информатике</a> и <a href="/oge-chemistry">химии</a> с выбором тем и поиском. В информатике ЕГЭ и ОГЭ опубликованы ответы и подробные решения, сохранены исходные условия, рисунки и ссылки на файлы практических заданий ФИПИ. Готовые разборы отмечены в каталогах; их актуальное количество указано в каждой подборке. В ОГЭ по математике опубликованы подробные решения ко всем 3884 заданиям банка ФИПИ. Для ЕГЭ доступны задания и подробные решения по математике, физике и <a href="/ege/informatics">информатике</a>.</p>
+      <p>Для ЕГЭ по <a href="/ege-biology">биологии</a> доступны задания с исходными схемами и рисунками ФИПИ. Для ОГЭ открыты отдельные банки по <a href="/oge">математике</a>, <a href="/oge-physics">физике</a>, <a href="/oge-informatics">информатике</a> и <a href="/oge-chemistry">химии</a> с выбором тем и поиском. В информатике ЕГЭ и ОГЭ опубликованы ответы и подробные решения, сохранены исходные условия, рисунки и ссылки на файлы практических заданий ФИПИ. Готовые разборы отмечены в каталогах; их актуальное количество указано в каждой подборке. В ОГЭ по математике опубликованы подробные решения ко всем 3884 заданиям банка ФИПИ. Для ЕГЭ доступны задания и подробные решения по математике, физике и <a href="/ege/informatics">информатике</a>.</p>
       <p>Это независимый учебный проект. Условия взяты из открытого банка ФИПИ, а решения и пояснения подготовлены для сайта.</p>
       <a class="study-button" href="/ege#subjects">Выбрать предмет ЕГЭ →</a>
     </section>

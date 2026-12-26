@@ -83,13 +83,15 @@ async function run() {
       const header=document.querySelector('.site-header'), h=header.getBoundingClientRect();
       const broken=Array.from(document.images).filter(i=>i.getBoundingClientRect().height>0&&(!i.complete||!i.naturalWidth));
       const overflow=Array.from(document.querySelectorAll('.site-header a,.study-hero,.study-preview-card,.study-button,.math-topic-group,.page-heading,.topic-card,.subject-card,.site-footer')).filter(e=>{if(!e.checkVisibility())return false;const r=e.getBoundingClientRect();return r.width&&r.height&&(r.left<-1||r.right>innerWidth+1)}).map(e=>e.className);
-      return {title:document.title,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,headings:document.querySelectorAll('h1').length,headerHeight:h.height,overflow,broken:broken.length,footer:!!document.querySelector('.site-footer'),styled:getComputedStyle(header).display==='flex'};
+      const clippedSubjectLinks=Array.from(document.querySelectorAll('.study-exam-links a')).filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent);
+      return {title:document.title,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,headings:document.querySelectorAll('h1').length,headerHeight:h.height,overflow,clippedSubjectLinks,broken:broken.length,footer:!!document.querySelector('.site-footer'),styled:getComputedStyle(header).display==='flex'};
     })()`);
     report.pages.push({route, viewport: width, ...info});
     assert.equal(info.headings, 1, route + ': one H1');
     assert.ok(info.styled && info.footer, route + ': shared UI loaded');
     assert.ok(info.scrollWidth <= width + 1, route + ': page overflow');
     assert.deepEqual(info.overflow, [], route + ': element overflow');
+    assert.deepEqual(info.clippedSubjectLinks, [], route + ': subject links fit without overlapping');
     assert.equal(info.broken, 0, route + ': images');
     assert.ok(info.headerHeight <= 90, route + ': compact header');
     if (route === '/') {
@@ -103,16 +105,19 @@ async function run() {
         };
         const exercises = document.querySelector('.study-hero a[href="/parameters/kurs/prokofiev"]');
         const menu = document.querySelector('.study-exam-links');
+        const biology = menu.querySelector('[aria-label="ЕГЭ"] a[href="/ege-biology"]');
         const subjects = menu.querySelector('[aria-label="ОГЭ"] span');
         const link = subjects?.querySelector('a[href="/oge-chemistry"]');
         if (!link || menu.querySelectorAll('a[href="/oge-chemistry"]').length !== 1 ||
             link.textContent !== 'Химия' || link.previousElementSibling?.textContent !== 'Информатика') return {};
         const style = getComputedStyle(link), peer = getComputedStyle(link.previousElementSibling);
         return {
+          biology: inFirstScreen(biology),
           chemistry: inFirstScreen(link) && ['font', 'color', 'backgroundColor', 'border', 'padding'].every(key => style[key] === peer[key]),
           parameters: inFirstScreen(exercises) && exercises.textContent.includes('299 задач с параметром')
         };
       })()`);
+      assert.ok(links.biology, 'ЕГЭ по биологии видно на первом экране главной');
       assert.ok(links.chemistry, 'ОГЭ по химии видно на первом экране главной');
       assert.ok(links.parameters, 'Ссылка на 299 задач с параметром видна на первом экране главной');
     }

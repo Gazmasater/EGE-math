@@ -47,7 +47,7 @@ async function run() {
   const informatics = new Map(readOgeCatalog(root, 'ege-informatics').tasks.map(task => [task.id, task]));
   const hub = await get('/ege');
   assert.deepEqual(graph(hub).find(item => item['@type'] === 'CollectionPage').mainEntity.itemListElement.map(item => item.url),
-    [canonical + '/ege/math', canonical + '/ege/physics', canonical + '/ege/informatics']);
+    [canonical + '/ege/math', canonical + '/ege/physics', canonical + '/ege/informatics', canonical + '/ege-biology']);
   const onlyInformatics = process.env.SUBJECT_AUDIT_ONLY === 'informatics';
   for (const [subject, name, source] of [['math', 'математике', math], ['physics', 'физике', physics], ['informatics', 'информатике', informatics]].filter(([subject]) => !onlyInformatics || subject === 'informatics')) {
     const route = '/ege/' + subject, html = await get(route), data = graph(html);

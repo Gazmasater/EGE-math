@@ -9,6 +9,8 @@ const root = path.resolve(__dirname, '..');
 const assetRoot = path.join(root, 'fipi-assets', bank.section);
 const decoder = new TextDecoder('windows-1251');
 const taskPattern = /<div\s+class=['"][^'"]*\bqblock\b[^'"]*['"]\s+id=['"]q([0-9A-Z]+)['"]/gi;
+const cookies = new Map();
+const indexUrl = `${bank.origin}/bank/index.php?proj=${bank.project}`;
 
 async function request(url, body, attempts = 3) {
   const target = new URL(url);
@@ -19,7 +21,15 @@ async function request(url, body, attempts = 3) {
         // Some FIPI responses contain both Content-Length and Transfer-Encoding.
         // Compatibility is opt-in, for this trusted-origin importer only; TLS stays verified.
         const req = https.request(target, { method: body ? 'POST' : 'GET', insecureHTTPParser: process.env.FIPI_LEGACY_HTTP === '1', timeout: 30000,
-          headers: body ? { 'content-type': 'application/x-www-form-urlencoded' } : {} }, res => {
+          headers: {
+            ...(cookies.size ? { cookie: [...cookies].map(([key, value]) => `${key}=${value}`).join('; ') } : {}),
+            ...(body ? { 'content-type': 'application/x-www-form-urlencoded', origin: bank.origin, referer: indexUrl } : {})
+          } }, res => {
+          for (const cookie of res.headers['set-cookie'] || []) {
+            const pair = cookie.split(';', 1)[0];
+            const separator = pair.indexOf('=');
+            if (separator > 0) cookies.set(pair.slice(0, separator), pair.slice(separator + 1));
+          }
           const chunks = [];
           res.on('data', chunk => chunks.push(chunk));
           res.on('error', reject);
@@ -37,12 +47,16 @@ async function request(url, body, attempts = 3) {
 }
 
 async function main() {
+  // Use the public filter's session and CSRF token, just as a normal form submission.
+  const index = decoder.decode(await request(indexUrl));
+  const csrfToken = index.match(/<input\b[^>]*name=["']csrftoken["'][^>]*value=["']([^"']+)["']/i)?.[1];
   const pages = [];
   const ids = new Set();
   let expectedTotal;
   const assets = new Set();
   for (let page = 0; page < 100; page++) {
     const form = new URLSearchParams({ search: '1', pagesize: '100', proj: bank.project });
+    if (csrfToken) form.set('csrftoken', csrfToken);
     if (page) form.set('page', String(page));
     const bytes = await request(`${bank.origin}/bank/questions.php`, form.toString());
     const html = decoder.decode(bytes);
@@ -56,7 +70,10 @@ async function main() {
       ids.add(id);
     }
     for (const relative of ogeAssetPaths(html, bank.section)) assets.add(relative);
-    pages.push(bytes);
+    // Keep the original Windows-1251 bytes, omitting session values from saved forms.
+    const snapshot = bytes.toString('latin1').replace(
+      /(<input\b(?=[^>]*\bname\s*=\s*["']csrftoken["'])[^>]*?\bvalue\s*=\s*(["']))[^"']*\2/gi, '$1$2');
+    pages.push(Buffer.from(snapshot, 'latin1'));
     console.log(`page=${page + 1} tasks=${pageIds.length} total=${ids.size}/${expectedTotal}`);
     if (ids.size === expectedTotal) break;
     if (pageIds.length !== 100 || ids.size > expectedTotal) throw new Error('Incomplete FIPI page sequence');

@@ -5,6 +5,11 @@ fipi-assets/oge-physics/** binary
 fipi-assets/oge-chemistry/** binary
 data-sources/oge-chemistry/index.raw.html binary
 fipi-assets/oge-informatics/** binary
+ege-biology-*.raw.html binary
+fipi-assets/ege-biology/** binary
+data-sources/ege-biology/index.raw.html binary
+lib/ege-biology-topics.json text eol=lf
+data-sources/ege-biology/topics.json text eol=lf
 ege-informatics-*.raw.html binary
 fipi-assets/ege-informatics/** binary
 solution-files/oge-informatics/*.odt binary

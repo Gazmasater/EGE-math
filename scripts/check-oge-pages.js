@@ -77,6 +77,15 @@ async function main() {
   const answerTypes = [...new Set(tasks.map(task => task.answerType))];
   const representatives = answerTypes.map(type => tasks.find(task => task.answerType === type));
   if (section === 'ege-informatics') for (const id of ['EGEINFF126F9','EGEINF0AB846','EGEINFF738F0']) representatives.push(tasks.find(task => task.id === id));
+  if (section === 'ege-biology') {
+    // Cover each official topic, matching tables, shared illustrations and missing KES.
+    for (const group of bank.topics) for (const [code] of group.children) {
+      const task = tasks.find(task => ogeTaskMatchesTopic(task, code, section));
+      if (task) representatives.push(task);
+    }
+    for (const id of ['EGEBIO400046', 'EGEBIO6D7F49', 'EGEBIO3F0668']) representatives.push(tasks.find(task => task.id === id));
+    representatives.push(tasks.find(task => ogeTaskMatchesTopic(task, 'unclassified', section)));
+  }
   if (section.endsWith('-informatics')) {
     // Cover every populated KES topic and both archive formats, including code tables.
     for (const group of bank.topics) for (const [code] of group.children) {
@@ -92,7 +101,7 @@ async function main() {
     const sample = tasks.find(task => ogeTaskMatchesTopic(task, type.code, section));
     return sample ? [`${bank.path}?topic=${type.code}`, `/tasks/${sample.id}`] : [];
   });
-  const paths = [...new Set([bank.path, `${bank.path}?topic=all`, `${bank.path}?topic=${sampleTopic}&page=2`, `${bank.path}?topic=all&page=${lastPage}`, ...(shared ? [`${bank.path}?topic=practical`, `/tasks/${shared.id}`] : []), `${bank.path}?topic=all&q=${tasks[0].sourceId}`, `/tasks/${picture.id}`, ...representatives.map(task => `/tasks/${task.id}`), ...typePaths])];
+  const paths = [...new Set([bank.path, `${bank.path}?topic=all`, `${bank.path}?topic=${sampleTopic}&page=2`, `${bank.path}?topic=all&page=${lastPage}`, ...(shared ? [`${bank.path}?topic=practical`, `/tasks/${shared.id}`] : []), `${bank.path}?topic=all&q=${tasks[0].sourceId}`, `/tasks/${picture.id}`, ...representatives.filter(Boolean).map(task => `/tasks/${task.id}`), ...typePaths])];
   for (const width of [1280, 390]) {
     await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: false });
     for (const url of paths) {
@@ -115,7 +124,7 @@ async function main() {
         hidden: document.documentElement.classList.contains('page-loading') })`);
       if (info.h1 !== 1 || info.hidden || info.tasks !== info.controls || info.scrollWidth > width + 1 || info.broken.length || info.clipped.length || info.hiddenCondition.length) report.errors.push({ url, width, info });
       report.pages.push({ url, width, ...info });
-      if (url === bank.path || url === `/tasks/${picture.id}` || (shared && url === `/tasks/${shared.id}`) || (section.endsWith('-informatics') && url.startsWith('/tasks/'))) {
+      if (url === bank.path || url === `/tasks/${picture.id}` || (shared && url === `/tasks/${shared.id}`) || ((section.endsWith('-informatics') || section === 'ege-biology') && url.startsWith('/tasks/'))) {
         if (url.startsWith('/tasks/')) await evaluate(`(() => {
           const header = document.querySelector('.local-header');
           const offset = getComputedStyle(header).position === 'sticky' ? header.getBoundingClientRect().height + 12 : 12;
