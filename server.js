@@ -1,4 +1,5 @@
 const {assetUrl, serveAsset, sharedFipiAssetUrl} = require('./lib/web-assets');
+const parameterCourse = require('./lib/parameter-course');
 const mockExams = require('./lib/mock-exams');
 const {createMockFeedbackDelivery} = require('./lib/mock-feedback-delivery');
 const http = require('node:http');
@@ -519,7 +520,7 @@ function renderPhysicsSecondPartMenu(activeCode = '', counts = {}, total = 0, un
   </section></details>`.replaceAll('/physics?topic=', '/physics/part-2?topic=').replace(/(href="\/physics\/part-2\?topic=[^"]+)"/g, '$1#tasks"');
 }
 
-function renderExamPage({title, description, pathname, breadcrumbs, items, content, faq}) {
+function renderExamPage({title, description, pathname, breadcrumbs, items, content, faq, stylesheet}) {
   return `<!doctype html>
 <html lang="ru">
 <head>
@@ -604,6 +605,7 @@ function renderExamPage({title, description, pathname, breadcrumbs, items, conte
     }
   </style>
   ${UI_HEAD}
+  ${stylesheet ? `<link rel="stylesheet" href="${escapeHtml(stylesheet)}">` : ''}
 </head>
 <body class="exam-page">
   ${YANDEX_METRIKA_NOSCRIPT}
@@ -738,7 +740,7 @@ async function renderEgeSubjectPage(subject) {
         : 'Выберите тему для тренировки развёрнутой записи решения. В подборках собраны алгебраические, геометрические и экономические задачи, задачи с параметром и на свойства чисел.'}</p>
       <p class="subject-stats">${stats(second)}</p>
       ${solvedCount(second) === second.length && second.length ? '<p>Для каждого задания второй части в этом каталоге опубликовано подробное решение.</p>' : '<p>Готовые разборы доступны у заданий с опубликованным решением.</p>'}
-      ${isPhysics ? '<p><a href="/physics/part-2#tasks">Открыть всю вторую часть →</a></p>' : ''}
+      ${isPhysics ? '<p><a href="/physics/part-2#tasks">Открыть всю вторую часть →</a></p>' : '<p><a href="/parameters/kurs">Учебное пособие по задачам с параметром</a></p>'}
       <div class="topic-grid">${cards(secondGroups)}</div>
     </section>
     <section class="subject-section" id="study-guide" aria-labelledby="study-guide-title">
@@ -2594,7 +2596,10 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
 
 function renderCatalogueGuide(section, topicCode, fallback) {
   const guide = catalogueGuides[`${section === 'mathematics' ? 'math' : section}:${topicCode}`];
-  if (!guide) return `<section class="catalog-summary"><p>${escapeHtml(fallback)}</p></section>`;
+  if (!guide) {
+    const courseLink = section === 'parameters' ? '<p><a href="/parameters/kurs">Изучить методы решения задач с параметром · учебное пособие и PDF</a></p>' : '';
+    return `<section class="catalog-summary"><p>${escapeHtml(fallback)}</p>${courseLink}</section>`;
+  }
   return `<section class="catalog-summary catalogue-guide"><p>${escapeHtml(guide.intro)}</p>
     <details><summary>Как решать задания этой темы</summary><ol>${guide.steps.map(step => `<li>${escapeHtml(step)}</li>`).join('')}</ol></details>
     <nav aria-label="Связанные темы">${guide.links.map(([name, href]) => `<a href="${escapeHtml(href)}">${escapeHtml(name)}</a>`).join('')}</nav></section>`;
@@ -3082,6 +3087,7 @@ async function renderSitemap() {
     ...mockExams.urlList.map(pathname => ({pathname, priority: '0.8'})),
     { pathname: '/ege', priority: '1.0' },
     { pathname: '/ege/math', priority: '0.95' },
+    { pathname: parameterCourse.coursePath, priority: '0.8' },
     { pathname: '/ege/physics', priority: '0.95' },
     { pathname: '/ege/informatics', priority: '0.95' },
     { pathname: '/math', priority: '0.95' },
@@ -3864,6 +3870,35 @@ http.createServer(async (req, res) => {
       }
       res.writeHead(405, { allow: 'GET, POST' });
       return res.end();
+    }
+    if ([parameterCourse.coursePath, parameterCourse.coursePath + '/', parameterCourse.pdfPath].includes(pathname)) {
+      if (!['GET', 'HEAD'].includes(req.method)) {
+        res.writeHead(405, {allow: 'GET, HEAD'});
+        return res.end();
+      }
+      if (pathname.endsWith('/')) {
+        res.writeHead(301, {location: parameterCourse.coursePath + requestUrl.search});
+        return res.end();
+      }
+      if (pathname === parameterCourse.pdfPath) {
+        const file = await fs.readFile(path.join(__dirname, 'public', 'materials', 'zadachi-s-parametrom.pdf'));
+        res.writeHead(200, {'content-type': 'application/pdf', 'content-length': file.length,
+          'content-disposition': 'attachment; filename="zadachi-s-parametrom.pdf"', 'cache-control': 'public, max-age=0, must-revalidate'});
+        return res.end(req.method === 'HEAD' ? undefined : file);
+      }
+      const print = requestUrl.searchParams.get('print') === '1';
+      const stylesheet = assetUrl('parameter-course.css');
+      const content = parameterCourse.renderCourse(renderMathText, print);
+      const html = print ? `<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Задачи с параметром · ЕГЭ</title><meta name="robots" content="noindex,follow"><link rel="stylesheet" href="${stylesheet}"></head><body>${content}</body></html>`
+        : withSiteAds(renderExamPage({
+          title: 'Задачи с параметром — учебное пособие по профильной математике ЕГЭ', description: parameterCourse.description,
+          pathname, content, stylesheet, items: parameterCourse.items, breadcrumbs: [
+            {name: 'ЕГЭ', path: '/ege'}, {name: 'Профильная математика', path: '/ege/math'},
+            {name: 'Задачи с параметром', path: '/parameters'}, {name: 'Учебное пособие', path: pathname}
+          ]
+        }));
+      res.writeHead(200, {'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache'});
+      return res.end(req.method === 'HEAD' ? undefined : html);
     }
     if (pathname === '/about') {
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });

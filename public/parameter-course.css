@@ -1,0 +1,59 @@
+.pc-book { color: #233447; max-width: 880px; margin: auto; font: 17px/1.6 Arial, sans-serif; }
+.pc-book * { box-sizing: border-box; }
+.pc-panel { padding: clamp(18px, 3.5vw, 42px); margin: 0 0 22px; background: white; border: 1px solid #d5dfe6; border-radius: 12px; }
+.pc-book h1, .pc-book h2, .pc-book h3, .pc-book h4 { color: #183153; line-height: 1.18; letter-spacing: normal; }
+.pc-book h1 { margin: 0; font-size: clamp(32px, 5vw, 52px); }
+.pc-book h2 { margin: 0 0 14px; font-size: clamp(24px, 3.5vw, 32px); }
+.pc-book h3 { margin: 0 0 8px; font-size: 21px; }
+.pc-book h4 { margin: 8px 0 4px; font-size: 1em; }
+.pc-book p { margin: 8px 0 12px; }
+.pc-book .pc-subtitle { margin: 5px 0 24px; color: #426073; font-size: 1.15em; }
+.pc-book a { color: #105e75; }
+.pc-book .pc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin: 22px 0; }
+.pc-book .pc-download { background: #165c54; color: white; padding: 10px 16px; border-radius: 6px; font-weight: 700; text-decoration: none; }
+.pc-book nav { border-top: 1px solid #d5dfe6; padding-top: 20px; }
+.pc-book nav ol { columns: 2; column-gap: 38px; padding-left: 1.7em; margin-bottom: 0; }
+.pc-book nav li { margin: 3px 0; break-inside: avoid; }
+.pc-book article { padding-top: 18px; margin: 20px 0 0; border-top: 1px solid #d5dfe6; }
+.pc-method { border-left: 3px solid #2e8175; padding: 6px 12px; background: #f0f7f5; }
+.pc-book summary { color: #105e75; font-weight: 700; padding: 7px 0; cursor: pointer; }
+.pc-book details[open] summary { margin-bottom: 8px; }
+.pc-book .pc-answer { border-left: 3px solid #2e8175; padding-left: 12px; }
+.pc-ref, .pc-return, .pc-book figcaption { font-size: .9em; }
+.pc-return { display: inline-block; margin-top: 22px; }
+.pc-figure { margin: 18px 0 2px; }
+.pc-figure svg { display: block; width: min(100%, 430px); height: auto; }
+.pc-figure figcaption { color: #40586a; }
+.pc-book .math-fraction { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font: .95em/1.08 "DejaVu Serif",serif; margin: 0 .1em; }
+.pc-book .math-fraction > span { padding: 0 .12em; }
+.pc-book .math-fraction > span:first-child { border-bottom: 1px solid currentColor; }
+.pc-book .math-root { display: inline-flex; align-items: flex-start; vertical-align: middle; font-family: "DejaVu Serif",serif; }
+.pc-book .math-radicand { border-top: 1px solid currentColor; padding: 0 .08em; line-height: 1.07; margin-top: .13em; }
+.pc-book sup { line-height: 0; }
+@media screen {
+  .pc-book [id] { scroll-margin-top: 106px; }
+}
+@media (max-width: 560px) {
+  .pc-book { font-size: 16px; }
+  .pc-book nav ol { columns: 1; }
+}
+@page { size: A4; margin: 17mm 19mm 20mm;
+  @bottom-left { content: "ЕГЭ · Профильная математика"; font: 9pt Arial,sans-serif; color: #506574; }
+  @bottom-right { content: counter(page); font: 9pt Arial,sans-serif; color: #506574; }
+}
+@media print {
+  html, body { margin: 0; background: white; }
+  .pc-book { max-width: none; font-size: 12pt; line-height: 1.43; print-color-adjust: exact; }
+  .pc-book h1 { font-size: 32pt; }
+  .pc-book h2 { font-size: 21pt; }
+  .pc-book h3 { font-size: 14pt; }
+  .pc-panel { border: 0; border-radius: 0; margin: 0; padding: 0; }
+  .pc-chapter { break-before: page; }
+  .pc-book nav ol { columns: 1; }
+  .pc-book nav { padding-top: 12px; }
+  .pc-book a { color: #195866; }
+  .pc-book article { margin: 12px 0 0; padding-top: 12px; }
+  .pc-book p { margin: 6px 0; orphans: 3; widows: 3; }
+  .pc-figure { break-inside: avoid; }
+  .pc-figure svg { width: 82mm; }
+}
