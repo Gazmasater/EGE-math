@@ -1,0 +1,341 @@
+[
+  {
+    "id": "EGEBIO0A23C7",
+    "answerFormat": "illustration",
+    "conditionSha256": "bde7ffa77a7b1af241b8676947dd539b36c4e7990f53b7a2001b18bf50c2b62e",
+    "answer": "Метафаза II мейоза.",
+    "solution": "По условию исходная клетка диплоидна. На схеме представлены хромосомы разной длины без гомологичных партнёров, следовательно, после первого деления остался гаплоидный набор. Хромосомы ещё состоят из двух хроматид, расположены поодиночке на экваторе, а к их центромерам подходят нити от противоположных полюсов. Это метафаза второго мейотического деления, набор n2c.",
+    "assetSha256": [
+      "98eca0f180da5f3b4dfa96bbeeefe49b36c74c01c9c05eb7f1c3008d4d54abc6"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO0D05C7",
+    "answerFormat": "illustration",
+    "conditionSha256": "33c46bd19178e614c2e1af3376fb7d1da40b4627cf6347e621040e3e436d3ff8",
+    "answer": "Палеозойская эра, каменноугольный и пермский периоды. Это растение сочетает признаки папоротников и семенных растений.",
+    "solution": "В таблице каменноугольный период предшествует пермскому и включает время около 350 млн лет назад. Возраст 285 млн лет относится уже к пермскому периоду. Крупные рассечённые перистые листья сходны с вайями современных папоротников. Наличие семени сближает растение с семенными растениями, прежде всего с голосеменными; на реконструкции нет цветка и плода. Такие вымершие формы относят к семенным папоротникам.",
+    "assetSha256": [
+      "f8abee0434e4f14a6a1da2a8609ae165d16e1fb278a45ceee42680f792714614",
+      "ba571e1f34ae43cecb51b439b75eb9f19c40f47a9ee69e7f36fd059a6e3e623a",
+      "82053dbe874a511d1693ef498ec992e0a9f87efaf22fd073f9ff55d4eff64cb0"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO2E67A9",
+    "answerFormat": "cross",
+    "conditionSha256": "57ae0fcb8bb6623c24ac363c38d3e9b14be94decd108217aaf64cacb61d0759a",
+    "answer": "Родительские группы 128 и 131, рекомбинантные 40 и 38. Частота рекомбинации около 23,1 %.",
+    "solution": "A — нормальный край, a — надрезанный; B — матовая поверхность, b — блестящая. Родители AAbb (нормальные блестящие) × aaBB (надрезанные матовые) дают гаметы Ab и aB. F₁ — все (Ab, aB), нормальные матовые.\n\nАнализирующее скрещивание (Ab, aB) × (ab, ab). Родительские гаметы Ab, aB дают Aabb (нормальные блестящие) и aaBb (надрезанные матовые), 128 и 131 особь. После кроссинговера гаметы AB и ab дают AaBb (нормальные матовые) и aabb (надрезанные блестящие), 40 и 38. Условие не связывает конкретное число внутри каждой пары с фенотипом, поэтому числа в паре допустимо переставить. Доля рекомбинантов ⟦(40 + 38)¦(128 + 131 + 40 + 38)⟧ = ⟦78¦337⟧ ≈ 23,1 %. Преобладание двух родительских сочетаний свидетельствует о сцеплении.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO3458A3",
+    "answerFormat": "variables",
+    "conditionSha256": "3c1cd1a5e0189304df6dd5264025149ad9e1e73f70a8eb99268639d9e8bddd78",
+    "answer": "Задан уровень тренированности, измерено содержание лактата в мышцах в ходе одинаковой нагрузки.",
+    "solution": "Сравнивают тренированную и нетренированную группы через одинаковые интервалы времени: время работы также отложено по горизонтальной оси. Зависимая величина — количество лактата на единицу массы мышц. При одной и той же длительности нагрузки у тренированных кривая ниже, то есть лактата накапливается меньше.\n\nПри интенсивной работе гликолиз быстро образует пируват. Часть его восстанавливается до лактата, регенерируя НАД⁺ и поддерживая гликолиз, особенно когда потребность в АТФ превышает возможности аэробного обмена. Тренировка повышает способность окислять субстраты и использовать лактат. Само присутствие лактата не означает полного отсутствия кислорода.",
+    "assetSha256": [
+      "996102382bbc4d954b42d5fd3297a5a451c72771e77926b782818e80dda36ba1"
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=51758",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 7.2 Glycolysis",
+        "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 7.4 Oxidative Phosphorylation",
+        "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 7.5 Metabolism without Oxygen",
+        "url": "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO4E06C7",
+    "answerFormat": "extended",
+    "conditionSha256": "cec4c65a9a995547f1477851ed9a98e703738e954806d9550f84a35e36517b2c",
+    "answer": "Инфузории переместятся в сторону менее солёной капли. Это отрицательный хемотаксис.",
+    "solution": "Растворяющаяся соль изменяет химическую и осмотическую среду около инфузорий. Клетки реагируют изменением работы ресничек и уплывают от раздражителя, проявляя раздражимость. Регуляцию здесь называют химической, в школьном ключе — гуморальной: на работу единственной клетки действует растворённое вещество. Нервной системы у инфузории нет.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=23224",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO50B5A5",
+    "answerFormat": "extended",
+    "conditionSha256": "9a28663b5ed556f62fb79c5efc1f545ac580b475326c74990af058f309e276dd",
+    "answer": "Во втором браке возможен больной обоими заболеваниями сын с рекомбинантной материнской X-хромосомой.",
+    "solution": "a — атрофия зрительного нерва, b — гемофилия, A и B — нормальные аллели. Мать первой женщины передала ей a, а нормальный отец — X(AB). По условию женщина гетерозиготна по зрению и гомозиготна по нормальной свёртываемости.\n\nI. ♀ X(AB)X(aB) × ♂ X(Ab)Y. Дочери X(AB)X(Ab) и X(aB)X(Ab) здоровы; сыновья X(AB)Y здоровы, X(aB)Y имеют атрофию. Чтобы во втором браке передать оба рецессивных варианта, дочь должна иметь X(aB)X(Ab).\n\nII. ♀ X(aB)X(Ab) × ♂ X(AB)Y. Яйцеклетки X(aB), X(Ab), рекомбинантные X(AB), X(ab). Получив отцовскую X(AB), все четыре варианта дочерей — X(AB)X(aB), X(AB)X(Ab), X(AB)X(AB), X(AB)X(ab) — здоровы. Сыновья X(aB)Y имеют атрофию, X(Ab)Y гемофилию, X(AB)Y здоровы, X(ab)Y имеют оба заболевания. У последнего оба аллеля оказались в одной X благодаря кроссинговеру при образовании яйцеклеток.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55775",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5606AB",
+    "answerFormat": "extended",
+    "conditionSha256": "70e2b407432edb55d94f970f121136c511c343fb7a3830f225ac585af07536bd",
+    "answer": "В первом браке возможен сын с обеими патологиями при кроссинговере у отца.",
+    "solution": "A — нормальный скелет, a — нарушение. Нормальные родители больной женщины указывают на рецессивность a. Этот локус есть и на X, и на Y. B — нормальный хрусталик, b — катаракта, локус есть только на X. Верхние индексы здесь заменены записью в скобках.\n\nI. ♀ X(ab)X(ab) × ♂ X(aB)Y(A). Отец получил X(aB) от матери с нарушением скелета. Он даёт X(aB), Y(A), а после обмена псевдоаутосомными участками также X(AB), Y(a). Все яйцеклетки X(ab). Дочери X(ab)X(aB) имеют нарушение скелета без катаракты, X(ab)X(AB) здоровы. Сыновья X(ab)Y(A) имеют только катаракту, X(ab)Y(a) — обе патологии вследствие передачи рекомбинантной Y(a).\n\nII. Здоровая дочь X(ab)X(AB) × мужчина X(aB)Y(a). Её яйцеклетки X(ab), X(AB), X(Ab), X(aB); сперматозоиды X(aB) и Y(a). Дочери X(ab)X(aB), X(aB)X(aB) имеют нарушение скелета, X(AB)X(aB), X(Ab)X(aB) здоровы; ни у одной нет катаракты. Сыновья X(ab)Y(a) имеют обе патологии, X(AB)Y(a) здоровы, X(Ab)Y(a) имеют только катаракту, X(aB)Y(a) — только нарушение скелета.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52705",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "Strachan, Goodship, Chinnery. Genetics and Genomics in Medicine, гл. 5: псевдоаутосомные области",
+        "url": "https://moodle2.units.it/pluginfile.php/271710/mod_resource/content/1/Genetics-Genomics-Medicine.pdf#page=147"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5BC8AE",
+    "answerFormat": "explain",
+    "conditionSha256": "94ded3746cee50f93f9e06fec7db51635a86819057d94de22154c33c884c9892",
+    "answer": "У типичных земноводных вода необходима для наружного оплодотворения, сохранения икры и жизни личинки.",
+    "solution": "1. Сперматозоиды передвигаются в воде и достигают яйцеклеток при наружном оплодотворении. 2. Слизистые оболочки икринок проницаемы и не защищают от высыхания на суше. В воде зародыш получает растворённый кислород через оболочки. 3. Из икринок выходят водные личинки, например головастики, которые плавают и первоначально дышат жабрами. Переход к наземной жизни связан с метаморфозом.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5F3FA1",
+    "answerFormat": "extended",
+    "conditionSha256": "07855ea2c733332e8cfc6e5e240061ca53dcab6532b641faf3f9905e304e48fa",
+    "answer": "Произвольное управление связано с корой больших полушарий, автоматическое — со стволом мозга.",
+    "solution": "Двигательная кора позволяет сознательно изменить частоту и глубину дыхания или ненадолго его задержать. Дыхательные нейронные сети продолговатого мозга создают основной ритм, а мост участвует в его настройке; через спинной мозг импульсы поступают к диафрагме и межрёберным мышцам. При реакции на нагрузку адреналин способствует расширению бронхов, что облегчает прохождение воздуха и увеличение вентиляции.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 17.6 The Adrenal Glands",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5F8BAD",
+    "answerFormat": "explain",
+    "conditionSha256": "73299edfb01478f500d6bbbcab4ee907e01d7a54dbfabd63a56718045ae0bd2c",
+    "answer": "Бобовые в симбиозе с клубеньковыми бактериями обогащают агроценоз доступным азотом.",
+    "solution": "Бактерии корневых клубеньков фиксируют атмосферный азот и переводят его в соединения, которые растение использует для синтеза аминокислот. После разложения корней и других оставленных растительных остатков часть связанного азота минерализуется. Следующая культура, картофель, может использовать накопленные соединения азота для роста и формирования урожая.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 31.1 Nutritional Requirements of Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 31.3 Nutritional Adaptations of Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 46.3 Biogeochemical Cycles",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO9A6DAF",
+    "answerFormat": "illustration",
+    "conditionSha256": "206fc36f3d2e1d560adbdf609094b0e217c6ed23d72a3a28c5e4d1e0ea14d490",
+    "answer": "Покрытосеменные, класс Однодольные. Изображён представитель злаков.",
+    "solution": "Наличие цветка и плода с заключённым внутри семенем отличает покрытосеменные. Видны узкие листья с параллельным жилкованием и мочковатая корневая система, характерные для однодольных. Разрез зерновки показывает одну семядолю зародыша — щиток. Соцветие колос и характерный мелкий цветок подтверждают принадлежность к злакам.",
+    "assetSha256": [
+      "be5622d934a44d585498d24b6fc5183f90a0d3ac3c02722e4649ec6ac4637195",
+      "06f44b2a19839f94d8ca2dfa737fe1ce81ac39b473ffaeb154dd3fadc3e684c6",
+      "3f829babb5fe0928597874119e2ac07d57e102dc342f3efa761bb953bf6ef519"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOA431A8",
+    "answerFormat": "explain",
+    "conditionSha256": "9e6e487347179263f5e4c5daea1b730e4394c90981667976a30eb0ea0ecdc5fd",
+    "answer": "Плацента обеспечивает обмен с организмом матери, вырабатывает гормоны и служит избирательным барьером.",
+    "solution": "Через плаценту к плоду поступают кислород и питательные вещества, обратно выводятся углекислый газ и продукты обмена. Плацентарные гормоны поддерживают беременность. При сужении сосудов кровоснабжение плаценты уменьшается, её собственное развитие может отставать, а зародыш получает меньше кислорода и питательных веществ, поэтому может хуже расти. Кровь матери и плода в норме не смешивается. Крупный белок из условия не проходит свободно через плацентарный барьер и не имеет механизма специального переноса; для некоторых других белков, например определённых антител, такой перенос существует.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.5 Human Pregnancy and Birth",
+        "url": "https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOA909A5",
+    "answerFormat": "extended",
+    "conditionSha256": "89b4e9461f6f02bb7a70afc5db461da40d99c699848446a9d25caa7b57e8c2f6",
+    "answer": "Четыре варианта сыновей в первом браке; во втором все дочери с нормальным зрением, все сыновья — дальтоники.",
+    "solution": "D — нормальное цветовое зрение, d — дальтонизм; H — нормальная свёртываемость, h — гемофилия. В первом браке женщина дигетерозиготна, мужчина X(dH)Y. При кроссинговере возможны все четыре материнские гаметы: X(DH), X(Dh), X(dH), X(dh). Можно записать женщину X(DH)X(dh); фаза X(Dh)X(dH) также совместима с рождением здорового сына, но изменит частоты классов.\n\nДочери X(dH)X(DH) и X(dH)X(Dh) здоровы; X(dH)X(dH) и X(dH)X(dh) — дальтоники без гемофилии. Сыновья X(DH)Y здоровы, X(Dh)Y имеют гемофилию, X(dH)Y — дальтонизм, X(dh)Y — оба заболевания.\n\nВторой брак: ♀ X(dH)X(dh) × ♂ X(DH)Y. Дочери X(DH)X(dH), X(DH)X(dh) здоровы; сыновья X(dH)Y имеют только дальтонизм, X(dh)Y — обе болезни. Два типа материнских яйцеклеток и два типа сперматозоидов дают четыре равновероятных сочетания.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=51049",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOA98BA9",
+    "answerFormat": "cross",
+    "conditionSha256": "ed5e80222feb37dbf8f2f41d8653cf9c5a7c06095066e1c5635925ab0e149bfc",
+    "answer": "Родительские классы 123 и 124, рекомбинантные 26 и 27. Рекомбинация около 17,7 %.",
+    "solution": "A — высокий рост, a — низкий; B — гладкий эндосперм, b — шероховатый. P: AAbb (высокое шероховатое) × aaBB (низкое гладкое). Гаметы Ab и aB дают всё F₁ (Ab, aB) — высокое гладкое.\n\nВ анализирующем скрещивании (Ab, aB) × (ab, ab) родительским гаметам Ab и aB соответствуют Aabb (высокие шероховатые) и aaBb (низкие гладкие), 123 и 124. Рекомбинантным AB и ab — AaBb (высокие гладкие) и aabb (низкие шероховатые), 26 и 27. Порядок чисел внутри каждой пары из условия однозначно не следует. Рекомбинанты возникают при кроссинговере между сцепленными локусами. Их доля ⟦(26 + 27)¦300⟧ ≈ 17,7 %.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOD794AF",
+    "answerFormat": "extended",
+    "conditionSha256": "b72ee0d0ec1b00a678d8a4fa9d7ca159275994d9c8f7f2466a6697dfb34fb243",
+    "answer": "В первом браке возможен сын с обоими заболеваниями. Во втором мать больного сына гетерозиготна по ихтиозу.",
+    "solution": "Обозначим a — куриная слепота, b — ихтиоз, A и B — нормальные аллели. В гаплотипе X(Ab) буквы относятся к одной X. В первом браке ♀ X(Ab)X(aB) × ♂ X(AB)Y. Мать даёт родительские гаметы X(Ab), X(aB) и рекомбинантные X(AB), X(ab); отец — X(AB) или Y. Дочери X(AB)X(Ab), X(AB)X(aB), X(AB)X(AB), X(AB)X(ab) все здоровы. Сыновья X(Ab)Y имеют ихтиоз, X(aB)Y — куриную слепоту, X(AB)Y здоровы, X(ab)Y имеют оба заболевания. Последний получает рекомбинантную X от матери.\n\nДля рождения сына с ихтиозом дочь должна иметь X(AB)X(Ab): она гомозиготна AA по зрению и гетерозиготна Bb по ихтиозу. Её муж X(AB)Y. Дочери X(AB)X(AB) или X(AB)X(Ab) здоровы, сыновья X(AB)Y здоровы либо X(Ab)Y с ихтиозом. Если слово «гомозиготная» понимать сразу по обоим генам, условие противоречиво: у X(AB)X(AB) нет аллеля b для передачи сыну.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57213",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOD7ACA7",
+    "answerFormat": "extended",
+    "conditionSha256": "314261c794ac57e9685b85afd7f607ea29bbd295cfeb5a5651483fc9e3f7e975",
+    "answer": "Амёбы избегают солёной среды и перемещаются к пище. Это раздражимость, проявляющаяся в хемотаксисе.",
+    "solution": "В первом случае высокая концентрация соли неблагоприятна: амёбы перемещаются от раствора соли, то есть проявляют отрицательный хемотаксис. Во втором они могут перемещаться по мостику к хламидомонадам, пригодным в пищу, ориентируясь по химическим сигналам — положительный хемотаксис. Такой направленный ответ помогает покидать опасные условия и находить пищу.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 41.1 Osmoregulation and Osmotic Balance",
+        "url": "https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF25DCF",
+    "answerFormat": "cross",
+    "conditionSha256": "f54bc4840b1fb50e92e894d65a448f32309d8d242170306d0363448395e8576d",
+    "answer": "Оперённые ноги — аутосомный доминантный признак, белое оперение — доминантный Z-сцепленный.",
+    "solution": "A — оперённые ноги, a — голые; Zᴮ — белое оперение, Zᵇ — коричневое. Самка птиц ZW, самец ZZ.\n\nI. ♀ AA ZᴮW × ♂ aa ZᵇZᵇ. Яйцеклетки A Zᴮ или A W, сперматозоиды a Zᵇ. Дочери Aa ZᵇW имеют оперённые ноги и коричневое оперение, сыновья Aa ZᴮZᵇ — оперённые ноги и белое оперение. Дочери получили единственную Z от коричневого отца, у сыновей проявилась белая окраска по материнской Z.\n\nII. ♀ aa ZᵇW × ♂ AA ZᴮZᴮ. Яйцеклетки a Zᵇ или a W, сперматозоиды A Zᴮ. Дочери Aa ZᴮW и сыновья Aa ZᴮZᵇ одинаково белые с оперёнными ногами; оба пола ожидаются поровну.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF3F5CE",
+    "answerFormat": "extended",
+    "conditionSha256": "269cce4e878e095b1b45ef7665b4371bcb8803b4baa0ad1386d11580f1da4259",
+    "answer": "Это гаметическая, то есть предзиготическая репродуктивная изоляция.",
+    "solution": "Сперматозоиды и яйцеклетки разных видов могут встретиться, но их молекулы узнавания несовместимы. В результате не происходит необходимого связывания и последующих этапов оплодотворения, зигота не образуется. По условиям опыта при отсутствии байндина нет нужного контакта и с рецепторами собственных, и с рецепторами другого вида. Поэтому оплодотворения яйцеклеток ни одного из двух названных видов не ожидается.",
+    "sources": [
+      {
+        "title": "Wessel et al. Bindin is essential for fertilization in the sea urchin. PNAS",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403831/"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF600C1",
+    "answerFormat": "illustration",
+    "conditionSha256": "fa283031fc32a9e47e26c4d8915de76e01ccf2cc39e112c0453772c2923836e9",
+    "answer": "Мезозойская эра, юрский период. Аммонит — головоногий моллюск.",
+    "solution": "По таблице 167 млн лет попадает между началом юры около 201 млн лет и началом мела около 145 млн лет. На изображении спирально свёрнутая известковая раковина с внутренними камерами — наружный скелет, образованный мантией головоногого моллюска. Заполнение камер газом уменьшало среднюю плотность и поддерживало плавучесть. Удаление или поступление жидкости через структуры сифона меняло соотношение жидкости и газа, позволяя корректировать плавучесть без постоянной мышечной работы.",
+    "assetSha256": [
+      "b29dfec50b41fd248025b489ee9749c2a57a36923d5eb9f5dc6a08b14174ec7b",
+      "33acec860f687bfcebf71582aaeb068bb1d16ae0db61e2fe897f855ae31f887b"
+    ],
+    "sources": [
+      {
+        "title": "Western University, Earth Sciences. Ammonoids: раковина и регулирование плавучести",
+        "url": "https://www.uwo.ca/earth/geocollections/resources/displays/ammonoids.html"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
+  }
+]

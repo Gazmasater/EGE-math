@@ -1,212 +1,502 @@
 [
   {
     "id": "EGEBIO097C90",
+    "answerFormat": "matching",
     "conditionSha256": "37bef38e2f3e14c9d7d18e3f40d692877212f0ef9a7a0bd571ddd9e985137b31",
     "answer": "312132",
     "solution": "Фотосинтез и определение длительности светового дня связаны с видимым светом. Ультрафиолет повреждает молекулы в клетках, чем объясняются его мутагенный и бактерицидный эффекты. Инфракрасное излучение связано с тепловым действием и воспринимается термочувствительными органами некоторых змей.\n\nА — 3, Б — 1, В — 2, Г — 1, Д — 3, Е — 2. Ответ: 312132.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/097c90/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/097c90/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 8.1 Overview of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 8.2 The Light-Dependent Reactions of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO0AC9EB",
+    "answerFormat": "matching",
     "conditionSha256": "86e6a5140541526301024fbdbdf6e2f306cc5a46d860faf7b84a41bbbfcc11a9",
     "answer": "12122",
     "solution": "У мхов нет настоящих корней, а у сфагнума есть водоносные клетки. У папоротников проводящая система хорошо развита. Доминирует спорофит, на нижней стороне листьев которого у многих видов находятся спорангии.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2. Ответ: 12122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0ac9eb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0ac9eb/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 25.3 Bryophytes",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO23DDEF",
+    "answerFormat": "matching",
     "conditionSha256": "a1d1be7173ee86f3018082ae04b9552221dd1d9df63bc106f9ca3d7bcbdd113f",
     "answer": "211211",
     "solution": "Серобактерии в этом примере создают органику за счёт химической энергии, цианобактерии — за счёт света. Шампиньоны, дрожжи, гнилостные бактерии и кишечная палочка получают углерод из готовых органических веществ.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 1, Е — 1. Ответ: 211211.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/23ddef/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/23ddef/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 22.3 Prokaryotic Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO267FE2",
+    "answerFormat": "matching",
     "conditionSha256": "a61062569179455138023d84ed8b925029f8e033414236c892d5114e82d71bcb",
     "answer": "221212",
     "solution": "Многоклеточность животных и цветок как новый орган размножения изменили возможности крупных групп. Нектарники липы, форма крыльев стрижа, сроки ветроопыления и разные ротовые аппараты — специализации для отдельных способов жизни.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 221212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/267fe2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/267fe2/reshenie/",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      }
+    ]
   },
   {
     "id": "EGEBIO2BA0EE",
+    "answerFormat": "matching",
     "conditionSha256": "baa28f638050f44238b2d5fca7216bf2d0586ed309c2af3655d673725bc2ab09",
     "answer": "12121",
     "solution": "Мятлик и пырей фотосинтезируют, указанные серобактерии создают органику хемосинтезом. Все три являются продуцентами. Полевая мышь и медоносная пчела получают уже созданные органические вещества как консументы.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 1. Ответ: 12121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2ba0ee/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2ba0ee/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 22.3 Prokaryotic Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO40BC9C",
+    "answerFormat": "matching",
     "conditionSha256": "cbecbfa930f30c2c4af384dafa607566ffdbb15611ac7818e0df815fc08811d4",
     "answer": "12221",
     "solution": "Видовая невосприимчивость и способность унаследовать защитные особенности относятся к естественному иммунитету. Прививка вызывает собственный иммунный ответ, а сыворотка и другие препараты готовых антител временно передают защиту. Оба медицинских способа дают искусственный иммунитет.\n\nА — 1, Б — 2, В — 2, Г — 2, Д — 1. Ответ: 12221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/40bc9c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/40bc9c/reshenie/",
+    "sources": [
+      {
+        "title": "CDC. Pink Book, глава 1: Principles of Vaccination",
+        "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-1-principles-of-vaccination.html"
+      }
+    ]
   },
   {
     "id": "EGEBIO4701E8",
+    "answerFormat": "matching",
     "conditionSha256": "70ecc2580fd6cd07b03d08326afd74a846a811e5f9ae4fcbd017a8b337058aeb",
     "answer": "22121",
     "solution": "Морщинистые семена при скрещивании и дальтонизм у ребёнка здоровых родителей объясняются сочетаниями унаследованных аллелей. Сезонная окраска шерсти, различия массы при разном кормлении и разная длина листьев одного растения относятся к модификациям.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 1. Ответ: 22121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4701e8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4701e8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO4F9293",
+    "answerFormat": "matching",
     "conditionSha256": "2ee8d15bc19d09beb218bd1a3bdc4150e1c63c576ca457fed9d6276c54c51151",
     "answer": "212121",
     "solution": "Рибосома образована двумя субъединицами и собирает полипептид. Часть рибосом прикреплена к эндоплазматической сети. Лизосому от цитоплазмы отделяет мембрана, а её гидролитические ферменты расщепляют биополимеры до небольших молекул.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 2, Е — 1. Ответ: 212121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4f9293/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4f9293/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO76BC98",
+    "answerFormat": "matching",
     "conditionSha256": "1b96f3da7e8317d5533c83f19714a38df96221b02d0d451700c324a67ffcf404",
     "answer": "211221",
     "solution": "У типичного земноводного кожа богата железами, шейный отдел состоит из одного позвонка, грудная клетка отсутствует. Для рептилий характерны сухие роговые чешуи, развитые трахея и бронхи, у большинства — неполная перегородка внутри желудочка.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 211221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76bc98/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76bc98/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
   },
   {
     "id": "EGEBIO7741E3",
+    "answerFormat": "matching",
     "conditionSha256": "3a334478a178796dbe28d8f97fccf16b4d3185bda04af6666c07850bb4c840e1",
     "answer": "121222",
     "solution": "Ситовидная трубка переносит растворы по флоэме. Механическое волокно в вариантах относят к комплексным проводящим тканям, например к лубу, в составе которого волокна выполняют опорную функцию. Корневой и железистый волоски, устьице и пробка относятся к покровным структурам.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2, Е — 2. Ответ: 121222.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7741e3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7741e3/reshenie/",
+    "sources": [
+      {
+        "title": "University of Wisconsin–Madison. Botany 130: Vascular Tissue System",
+        "url": "https://pringlelab.botany.wisc.edu/botany_130/anatomy/Vascular-Tissue-System.html"
+      },
+      {
+        "title": "Universidad de Vigo. Atlas of Plant and Animal Histology: Vascular Tissues",
+        "url": "https://mmegias.webs.uvigo.es/02-english/1-vegetal/guiada_v_conductores.php?tema=b"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.5 Transport of Water and Solutes in Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO7B2BED",
+    "answerFormat": "matching",
     "conditionSha256": "4b25aac2154692b568fd01b30c43d684b52c78596f109e0851e73967316b2a6b",
     "answer": "212221",
     "solution": "Зрелые эритроциты человека — двояковогнутые диски, заполненные гемоглобином. Лейкоциты обеспечивают защиту и могут менять форму. Часть из них фагоцитирует, а антитела выделяют плазматические клетки, развившиеся из В-лимфоцитов.\n\nА — 2, Б — 1, В — 2, Г — 2, Д — 2, Е — 1. Ответ: 212221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7b2bed/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7b2bed/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 18.3 Erythrocytes",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      }
+    ]
   },
   {
     "id": "EGEBIO87C2C8",
+    "answerFormat": "matching",
     "conditionSha256": "52ad97d23737dcbbc6480e75404cc52daa8cb2d51930a8b567651cd3dd007a65",
     "answer": "12122",
     "solution": "У плоских червей паренхима заполняет пространство между органами, а разветвлённый кишечник заканчивается слепо. У кольчатых кровь движется по замкнутым сосудам, вдоль тела тянется брюшная нервная цепочка, на сегментах многощетинковых бывают парные параподии.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2. Ответ: 12122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/87c2c8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/87c2c8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.3 Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+        "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO8E3DCB",
+    "answerFormat": "matching",
     "conditionSha256": "1cf7ec8a700fb70d06297564547376e4e35b86b253422d26d081d7e8dbd241aa",
     "answer": "331221",
     "solution": "Волоски, черешки и расположение листьев можно увидеть и описать — это морфология. Способы размножения и выбрасывание пыльцы относятся к процессам жизнедеятельности. Содержание муравьиной кислоты и витаминов указывает на химический состав тканей.\n\nА — 3, Б — 3, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 331221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8e3dcb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8e3dcb/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
+    ]
   },
   {
     "id": "EGEBIO996794",
+    "answerFormat": "matching",
     "conditionSha256": "0822ee9cfddce9ad2acb558510d8d61e5cfb41039b8944dff19678e6221d173d",
     "answer": "121122",
     "solution": "Мукор, подберёзовик и головня — грибы. Они получают готовые органические вещества из субстрата или от другого организма. Зелёная водоросль улотрикс, цианобактерия и кедр способны синтезировать органику при фотосинтезе.\n\nА — 1, Б — 2, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 121122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/996794/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/996794/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 22.3 Prokaryotic Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO99D890",
+    "answerFormat": "matching",
     "conditionSha256": "d77d1b07ce91f87bf14f768dd0926dc2ae31adc6941eb34020030f2a3775a72a",
     "answer": "213232",
     "solution": "Конечности рычажного типа стали крупным изменением опоры и движения у позвоночных. Крылатки клёна, усики гороха и усиленные жилки подорожника выполняют частные функции. Редукция головы двустворчатых и утрата фотосинтеза заразихой иллюстрируют общую дегенерацию.\n\nА — 2, Б — 1, В — 3, Г — 2, Д — 3, Е — 2. Ответ: 213232.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/99d890/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/99d890/reshenie/",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      }
+    ]
   },
   {
     "id": "EGEBIOA93295",
+    "answerFormat": "matching",
     "conditionSha256": "49be6897e8b21985bcd592c1e7bfc62c0ab23ce4bd6b3834018b98173015e194",
     "answer": "332113",
     "solution": "Во рту формируется пищевой комок, а амилаза слюны начинает переваривать крахмал. В желудке пепсин начинает расщеплять белки. В толстой кишке всасывается оставшаяся вода, а микробиота частично перерабатывает клетчатку и синтезирует витамины. В пункте А из данных вариантов выбирают 3, хотя в целом большую часть поступившей в кишечник воды всасывает тонкая кишка.\n\nА — 3, Б — 3, В — 2, Г — 1, Д — 1, Е — 3. Ответ: 332113.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a93295/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a93295/reshenie/",
+    "sources": [
+      {
+        "title": "StatPearls. Physiology, Small Bowel: всасывание воды",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 23.5 The Small and Large Intestines",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      }
+    ]
   },
   {
     "id": "EGEBIOB73B98",
+    "answerFormat": "matching",
     "conditionSha256": "3833f85d0014bd3d3a8f774acbe59c2533ab21cd8b33088dd035ba1b165b7a9e",
     "answer": "212112",
     "solution": "Бычий цепень меняет хозяев: личиночная стадия, финна, развивается у крупного рогатого скота, а заражение человека связано с недостаточно приготовленной говядиной. Аскариды раздельнополы, в развитии личинок есть стадия миграции через лёгкие; мытьё рук снижает риск заражения яйцами аскариды.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 1, Е — 2. Ответ: 212112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b73b98/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b73b98/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.3 Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+        "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.5 Superphylum Ecdysozoa: Nematodes and Tardigrades",
+        "url": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades"
+      }
+    ]
   },
   {
     "id": "EGEBIOB9A49B",
+    "answerFormat": "matching",
     "conditionSha256": "084e4d8f7dcf8218ac3afc969122f3835f3185255157c8a3d9e2109216dd9d1e",
     "answer": "112121",
     "solution": "Папоротники образуют споры и заростки с подвижными сперматозоидами; известны травянистые и древовидные виды. Семязачатки и главный корень, развивающийся из зародышевого корешка, в этом сравнении указывают на голосеменные.\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 1. Ответ: 112121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b9a49b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b9a49b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 25.3 Bryophytes",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIOBA1FEB",
+    "answerFormat": "matching",
     "conditionSha256": "12f5c485b6b12236e3b39126207673084f9e60831c7c8aaeed807890757091f1",
     "answer": "121122",
     "solution": "Возникновение фотосинтеза, многоклеточности и лёгочного дыхания расширило возможности крупных групп организмов. Нектар, уплощённое тело придонной рыбы и маскирующая окраска улучшают опыление, жизнь у дна или защиту в конкретной среде.\n\nА — 1, Б — 2, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 121122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba1feb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba1feb/reshenie/",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      }
+    ]
   },
   {
     "id": "EGEBIOBA5EE5",
+    "answerFormat": "matching",
     "conditionSha256": "9006423105fb8f7d736084ae7c8cfb84a564218b58347b8d8ca35ebfb7cb93e0",
     "answer": "112222",
     "solution": "Объединение сегментов в отделы и хитиновый наружный скелет определили общий план строения членистоногих. Окраска, специализация ротовых аппаратов и превращение конечностей в ходильные либо плавательные представляют собой частные приспособления.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 2, Е — 2. Ответ: 112222.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba5ee5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba5ee5/reshenie/",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIOBB5EE0",
+    "answerFormat": "matching",
     "conditionSha256": "1718496fd8dec2a14c9570f54b5f981fa74666f0e66d24be3d776613040cf153",
     "answer": "111122",
     "solution": "Грибной мицелий состоит из гиф со стенками, обычно содержащими хитин; грибы образуют споры, некоторые вступают в микоризу. У бактерий основная кольцевая ДНК расположена в нуклеоиде. Среди бактерий встречаются хемоавтотрофы.\n\nА — 1, Б — 1, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 111122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bb5ee0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bb5ee0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIOC3A696",
+    "answerFormat": "matching",
     "conditionSha256": "a50b881de815ba39381e5c86b850f662b97194f9d1566237eab89b7cc45c6609",
     "answer": "121222",
     "solution": "Течение равнинной реки помогает перемешивать воду и снабжать её кислородом, что поддерживает разнообразие рыб. Для верхового болота характерны кислая вода и неполное разложение остатков с накоплением торфа; там встречается росянка.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2, Е — 2. Ответ: 121222.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c3a696/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c3a696/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOC73196",
+    "answerFormat": "matching",
     "conditionSha256": "79acac208d8e93593efef11418075a14dff2aba1193f6e8eb384f148cd355116",
     "answer": "12122",
     "solution": "Кольчатым червям свойственны вторичная полость тела и замкнутая система сосудов. У членистоногих сегменты объединены в отделы, тело заключено в хитиновый наружный скелет, а наземные представители могут дышать трахеями или лёгочными мешками.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2. Ответ: 12122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c73196/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c73196/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIOC92991",
+    "answerFormat": "matching",
     "conditionSha256": "81ef0d20df1d62b116e6fdf177f3135a35eec9f05ec4360a1fea538bcc732d42",
     "answer": "21121",
     "solution": "На подготовительном этапе крупные молекулы гидролизуются до мономеров, в клетке это может идти в лизосомах. Энергия этого этапа не запасается в АТФ. При гликолизе глюкоза превращается в пируват и часть энергии сохраняется в АТФ.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 1. Ответ: 21121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c92991/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c92991/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 7.2 Glycolysis",
+        "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 7.5 Metabolism without Oxygen",
+        "url": "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen"
+      }
+    ]
   },
   {
     "id": "EGEBIOD25A96",
+    "answerFormat": "matching",
     "conditionSha256": "6164581f03d1af452a42ed18fbad15d806e6f1c38bffab5bb7fd3fff56397eba",
     "answer": "111222",
     "solution": "Остаток третьего века, зубы мудрости и остаточные тазовые кости у некоторых змей — редуцированные структуры, обычные для соответствующего вида. Развитый хвост у человека, необычно развитая шерсть у китообразных и зубы у птиц в примерах задачи трактуются как редкое проявление предкового признака.\n\nА — 1, Б — 1, В — 1, Г — 2, Д — 2, Е — 2. Ответ: 111222.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d25a96/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d25a96/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIODFD5E0",
+    "answerFormat": "matching",
     "conditionSha256": "8cd6e4797f83a67f0483d8048eb4111571bb1aac8a8032d52d06b6be15bb38e3",
     "answer": "212112",
     "solution": "Слияние гамет даёт зиготу с комбинацией родительских генов. Партеногенез также относят к половому размножению, поскольку исходная клетка — яйцеклетка. При почковании и размножении побегами новый организм возникает без участия гамет.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 1, Е — 2. Ответ: 212112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dfd5e0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dfd5e0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 32.3 Asexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.1 Reproduction Methods",
+        "url": "https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods"
+      }
+    ]
   },
   {
     "id": "EGEBIOF17A96",
+    "answerFormat": "matching",
     "conditionSha256": "5202ee35706ccb9aaccb86339aa758f3e700d3006844034ecd4ece508ae9b4a2",
     "answer": "31231",
     "solution": "Обмен кислородом и углекислым газом с атмосферой — газовая функция. Избирательное накопление кальция в скелете — концентрационная. Восстановление углерода при фотосинтезе и превращения глюкозы при брожении включают перенос электронов и относятся к окислительно-восстановительной функции.\n\nА — 3, Б — 1, В — 2, Г — 3, Д — 1. Ответ: 31231.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f17a96/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f17a96/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 46.3 Biogeochemical Cycles",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
   },
   {
     "id": "EGEBIOF5E99C",
+    "answerFormat": "matching",
     "conditionSha256": "bfe52e07e8d398e3c6595ca3c2c6b9e085a7ea33f907fc08b6d72b8987e5f192",
     "answer": "121221",
     "solution": "В тундре мерзлота и короткое лето ограничивают рост, что благоприятствует низкорослым формам. Для смешанного леса из двух вариантов характерны более развитая почва с гумусом, вертикальные ярусы, мозаичность и сложная пищевая сеть.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 121221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f5e99c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f5e99c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 44.3 Terrestrial Biomes",
+        "url": "https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes"
+      }
+    ]
   },
   {
     "id": "EGEBIOF8E096",
+    "answerFormat": "matching",
     "conditionSha256": "7c4890bb728935a1cebcd1b398050afe8ac936ed8a32834cf0c9faabb7ec0b7e",
     "answer": "212321",
     "solution": "Нижняя челюсть соединена с височной костью суставом, суставы имеются и между фалангами. Кости свода черепа соединены швами, а крестцовые позвонки у взрослого срастаются. Между телами грудных позвонков диски допускают ограниченные движения.\n\nА — 2, Б — 1, В — 2, Г — 3, Д — 2, Е — 1. Ответ: 212321.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8e096/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8e096/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 7.2 The Skull",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 9.1 Classification of Joints",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints"
+      }
+    ]
   },
   {
     "id": "EGEBIOF951EE",
+    "answerFormat": "matching",
     "conditionSha256": "d2e3ff95118d5dd6a55bf25724175fb52855051b24dee0d6511d3d32d267596e",
     "answer": "221212",
     "solution": "Серобактерии и железобактерии в примерах получают энергию, окисляя неорганические соединения. Цианобактерия, хлорелла, сфагнум и спирогира снабжают себя энергией за счёт света.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 221212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f951ee/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f951ee/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 22.3 Prokaryotic Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism"
+      }
+    ]
   }
 ]

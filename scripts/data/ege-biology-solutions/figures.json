@@ -1,6 +1,7 @@
 [
   {
     "id": "EGEBIO03D4DB",
+    "answerFormat": "figure",
     "conditionSha256": "23eabf133d5c4a269ce4a4884d5ab8be63959d204b185b8abe1f41c1f2997951",
     "answer": "5",
     "solution": "Амнион — зародышевая оболочка, характерная для амниот. Среди показанных групп он впервые в школьном эволюционном ряду появляется у пресмыкающихся. Их представляет морская черепаха под номером 5.\n\nОтвет: 5.",
@@ -13,10 +14,21 @@
       "e059a6696852fced4b0d854a507dd32b1f8fbe6a5b546749a7ababd448004adf",
       "598caaefd7785b2e16f9b1f10774e879a065ffa4c0ea46bbef93fd5ef401ea28"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/03d4db"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/03d4db",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=72865",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO060441",
+    "answerFormat": "figure",
     "conditionSha256": "79061fd5aa930623242a7876ed98ebd8b9361632fbb7799489eb57c43ee289e2",
     "answer": "6",
     "solution": "От каждой почки к мочевому пузырю тянется тонкая трубка. Это мочеточник, который на рисунке обозначен цифрой 6. Выходящая из пузыря единственная трубка — мочеиспускательный канал.\n\nОтвет: 6.",
@@ -24,10 +36,17 @@
       "163ecbd98300aa466f8691551cf5e694ca421e79bbe0a2dc40aaa52636db7267",
       "a83dc235a985a314583883a53eb607deb22391d272403cbce0c70bcee5229c76"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/060441"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/060441",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.2 Gross Anatomy of Urine Transport",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIO0871DF",
+    "answerFormat": "figure",
     "conditionSha256": "ff605ec9a4d8fab4521074f3dd93894467256a73006caf2674f2b305fd88325b",
     "answer": "6",
     "solution": "Четырёхкамерный желудок характерен для жвачных. У коровы он включает рубец, сетку, книжку и сычуг. Корова находится в нижнем правом углу и обозначена цифрой 6.\n\nОтвет: 6.",
@@ -40,10 +59,21 @@
       "481172359935fd6fa12d8f601b5da99538b4ef47d76865f0bb64f0f5dc25ccb1",
       "74c61dcc8a8ee45647d20c2d742da51723e97da10055e87717bb710235d2631d"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0871df"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0871df",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 34.1 Digestive Systems",
+        "url": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=76355",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO093A3F",
+    "answerFormat": "term",
     "conditionSha256": "b4a8d4f8e6e0dfef41c912aeeb0a371cf61eb5e91fc79bc7e5465643de11b004",
     "answer": "наследственность",
     "solution": "Потомки на рисунке получают по одному аллелю от каждого из родителей BB и bb. У всех получается генотип Bb и проявляется доминантный признак. Передача наследственной информации от родителей к потомкам иллюстрирует наследственность.\n\nОтвет: наследственность.",
@@ -51,10 +81,21 @@
       "c1c0ca78d6fb1c96dbe893ca6e1c3e70ca5d886bd424e718260151c6b94c6ce2",
       "8e7ee135260a2321a393e925b5882e0a37d752880974ec6967775eae3e7ef940"
     ],
-    "answerSource": "https://vpr-ege.ru/zagruzki/5_ot_Mayan_Amirovny_otvety_2024.pdf#page=1"
+    "answerSource": "https://vpr-ege.ru/zagruzki/5_ot_Mayan_Amirovny_otvety_2024.pdf#page=1",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56142",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO0BAD12",
+    "answerFormat": "figure",
     "conditionSha256": "f741e49b62828c209e3e7e69becd724f647904ea4a37d35882156bec94faa7f9",
     "answer": "7",
     "solution": "Моча образуется в нефронах почки. На схеме бобовидный орган под надпочечником обозначен цифрой 7. Мочеточник и мочевой пузырь получают уже образовавшуюся мочу.\n\nОтвет: 7.",
@@ -62,10 +103,21 @@
       "58e746ae1b1ec0aac232aa3d2df40636314fb89d1dfa08d7a024c2ba923e8d14",
       "35c412e8bbb32fbd2f3adfbd9039501e5cf78b51e6f42ec6f32babb5a92628ce"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0bad12/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0bad12/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.3 Gross Anatomy of the Kidney",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=70730",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO0C1657",
+    "answerFormat": "figure",
     "conditionSha256": "9741a872c82006d6024b2912d969cf6ffde909c77c870e5450d9dca80cb615ed",
     "answer": "2",
     "solution": "Вторичноводное млекопитающее происходит от наземных предков и дышит лёгкими. На рисунке этим признакам соответствует косатка из отряда китообразных. Она обозначена номером 2.\n\nОтвет: 2.",
@@ -78,10 +130,17 @@
       "5f897c77783bb2d74b4fd0db66d683c66438beea6f5fb77b4938f1d860cd4074",
       "08fde7fd0ff78238f83bef564f0d6fe0f68ec8a7ab3b28e10a1d4b3f904d65ed"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0c1657/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0c1657/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIO0CF8F8",
+    "answerFormat": "figure",
     "conditionSha256": "334369ef5890520543f4a3153e34eca85d8f656339a11fb97855020da5d925fd",
     "answer": "5",
     "solution": "Ищем стадию с наружной оболочкой и зародышем внутри. На схеме жизненного цикла цепня из этой округлой структуры затем выходит личинка. Яйцо обозначено цифрой 5.\n\nОтвет: 5.",
@@ -89,10 +148,21 @@
       "3af064ff82372ac12ef705adf6f105bfc5e2be101af344febaf3a73141e08a8e",
       "c6484d7786fd47319723193b8e0496df389c0de2ca23309ee72f347a5075a089"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0cf8f8"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0cf8f8",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.3 Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+        "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52073",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO0D06F7",
+    "answerFormat": "figure",
     "conditionSha256": "d400b789105f3c8ca9390bf5f7e2ae431c3a89a4b77f1883e6b3628086aad1d5",
     "answer": "5",
     "solution": "Хитиновый наружный скелет характерен для членистоногих. На рисунке к ним относится паук с четырьмя парами членистых ног (5). У моллюсков показаны раковины другого состава.\n\nОтвет: 5.",
@@ -100,10 +170,21 @@
       "8e05cbb5f19f7bfcb792f895bbc3b3b945e8088d5c9baa5b0d86c0eec10e8fe9",
       "ec793e6d2bf4654f9100bbcdba7bb005c3a8a7eeba9f923c592dea19f283f801"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0d06f7"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0d06f7",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=77777",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO0F34AD",
+    "answerFormat": "figure",
     "conditionSha256": "80693f88e1b801750af48388e41e8394b4a540f29278f47d3b492ddcd7cbf29d",
     "answer": "7",
     "solution": "В цикле Кальвина клетки фиксируют углекислый газ и включают его углерод в органические вещества. На правой половине схемы номер 7 стоит на входе вещества в этот цикл. Вода на левой половине схемы углерода не содержит.\n\nОтвет: 7.",
@@ -111,10 +192,21 @@
       "c223912f9b3749f3ef43e06ce11a64d1637469fc60538ad69c06e4269b21d9b2",
       "5d8199e361713cd7b16c4f2197826b558451ae9d0bb9be5aab1083bb17150c01"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0f34ad"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0f34ad",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63396",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO172696",
+    "answerFormat": "figure",
     "conditionSha256": "290283c9798cd70b2836ec1bd5d2a941ea53e6a9f39ec6bf59cde162737507c6",
     "answer": "8",
     "solution": "Основная часть АТФ при аэробном дыхании образуется при окислительном фосфорилировании на внутренней мембране митохондрии. На схеме к этапу 8 поступают восстановленные переносчики и кислород. Этот этап даёт больший выход АТФ, чем гликолиз или цикл Кребса по отдельности.\n\nОтвет: 8.",
@@ -122,10 +214,17 @@
       "33021943ea98b41cc1f19427cd91b21b4ca6dbe6ee63dfc4e33b917573ccc96b",
       "e45e441fec43b73bf096153c768815762f5f337580eb6c980fa768351f684569"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/172696"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/172696",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 7.4 Oxidative Phosphorylation",
+        "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      }
+    ]
   },
   {
     "id": "EGEBIO183E93",
+    "answerFormat": "figure",
     "conditionSha256": "d0af381f34cb6f4c044da7958eb6ed0e96adb6f0f32a49350c7d2ce56692fe66",
     "answer": "6",
     "solution": "Транскрипция на схеме идёт в ядре, а рибосома для трансляции расположена снаружи. Двойную границу между этими областями пересекают ядерные поры. К этой оболочке указывает линия 6.\n\nОтвет: 6.",
@@ -133,10 +232,17 @@
       "c4ba33ccf84457e756809bf48025dd99ed5566f4fb5be2163e2891a5ccd9cf0b",
       "4992a73bd746d1e6b4af8c45e8072f3260c3f3b99181272b804df499cf04b7ed"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/183e93"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/183e93",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.3 Eukaryotic Transcription",
+        "url": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription"
+      }
+    ]
   },
   {
     "id": "EGEBIO19E999",
+    "answerFormat": "figure",
     "conditionSha256": "0e68619afb5fce8a69b8227d508988b59084ad4bfee9e1d0463ba93c76e3b3dc",
     "answer": "6",
     "solution": "Все клетки тела животного развиваются из зиготы. На схеме обе гаплоидные клетки сливаются, и у начала пути к многоклеточному организму появляется одна клетка 2n. К этому кругу ведёт метка 6.\n\nОтвет: 6.",
@@ -144,10 +250,21 @@
       "1e3fa564915871b490c928c3ef9ef9b5820efc5184f65e514e6ef740511b95ca",
       "175977a3680e19786803fbe251fe6e2b551503dcf5bfa998e8e78e772a1d4e29"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/19e999"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/19e999",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.2 Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/43-2-fertilization"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63408",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO1C38C3",
+    "answerFormat": "figure",
     "conditionSha256": "0a236bb73092d10a3880f660cbb8284357a92bef4fc744c95e216e1fcd828b37",
     "answer": "6",
     "solution": "Паутинные железы находятся в брюшке паука, а паутинные бородавки выводят нити наружу. Среди показанных членистоногих паук с четырьмя парами ходильных ног и отдельным округлым брюшком изображён под номером 6.\n\nОтвет: 6.",
@@ -155,10 +272,21 @@
       "b8881b1c1af312bb144489b4707ea4125c5435c7483de9b10cf3dd3758dda5ab",
       "b75b1dac58b19d98a59ad34117d6f90ed37b81b206718edf5bb82ff4ed982334"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1c38c3"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1c38c3",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56150",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO1D1D51",
+    "answerFormat": "term",
     "conditionSha256": "a966785b216845776bc20f4d9f031578a0b21763304c1ebdbccfb13242ee4b69",
     "answer": "размножение",
     "solution": "У клеток дрожжей на второй иллюстрации появляются небольшие выросты. Почки растут и дают начало новым клеткам. Следовательно, показано бесполое размножение почкованием.\n\nОтвет: размножение.",
@@ -166,10 +294,17 @@
       "fa951e18b6c43eedda42db037be27993a9ec8bc325595bd7a88d0614186bc3c1",
       "573eb542f99ff2a8ee10b5cfae49a63260a670cb1ee10dd0c6f8ae30bdaaa01b"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1d1d51"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1d1d51",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO29262C",
+    "answerFormat": "figure",
     "conditionSha256": "107de0523ce7182cd19246e4c0088e0dd2e22c02e0af53ec262be27a44900bdb",
     "answer": "3",
     "solution": "Продолговатый мозг расположен в нижней части ствола, между мостом и спинным мозгом. На срединном разрезе к этому сужающемуся вниз участку ведёт линия 3.\n\nОтвет: 3.",
@@ -177,10 +312,21 @@
       "cb9896f9075068e63156c9380ecb5cfec1a987b678d6112f7a59d9bf5a596c1e",
       "b19b8d8ef87a36115777ac245b5af514a5e474743751452ce3dc6f5b24a7b3c2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/29262c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/29262c/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57065",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO2A6C73",
+    "answerFormat": "figure",
     "conditionSha256": "8f9d1e013adfafb2220737d3bed803c0355ed667e923cafbfb7c6421f98152e9",
     "answer": "6",
     "solution": "У кукурузы отдельный плод — зерновка. Початок несёт много таких плодов. На рисунке отделённые от початка зерновки обозначены цифрой 6.\n\nОтвет: 6.",
@@ -189,10 +335,21 @@
       "299c6e4c222d66ee62dee7388ca03ba5f2a7540028fbe65e99eee8d1e517a24c",
       "314ae5091edd431f7338e59c4ab94a104c12ce913bc55d1b7105ed11f253a22c"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/2a6c73"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/2a6c73",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55951",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO2BEA25",
+    "answerFormat": "term",
     "conditionSha256": "9409951e27f99167657686628ddbc8425f6e51060f9e6e95bfda44f674072819",
     "answer": "размножение",
     "solution": "Справа показан цикл с образованием дочерних клеток, слиянием гамет и формированием нового поколения. Общий признак живого, который иллюстрирует смена поколений, — размножение.\n\nОтвет: размножение.",
@@ -200,10 +357,17 @@
       "80ce41d186535881e90dfd544219978d23b4abc2d4c71cd389113cf032d9c191",
       "a92eca065fff7cb4c204a57f52af0d0fbaf65b035058dcf13c561b6f46363bb3"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2bea25/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2bea25/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO2BF343",
+    "answerFormat": "figure",
     "conditionSha256": "d755da397e401fa18b32cf359eaa9d047013f19da957ba08c7ccf8145cd95691",
     "answer": "6",
     "solution": "Сначала выбираем правый рисунок с дыхательной системой птицы. От области клюва вдоль шеи идёт воздухоносная трубка, ведущая к лёгким. Этот участок дыхательных путей обозначен цифрой 6.\n\nОтвет: 6.",
@@ -211,10 +375,21 @@
       "2501da79d7a7ffe7e270637fd42c5aeacb6d52f77e725397222454ea1df03ff0",
       "cc664af8ff7c5acdd384996de5891164965faffeef01a6ab92d8687068fbb985"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/2bf343"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/2bf343",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 39.1 Systems of Gas Exchange",
+        "url": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63425",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO2C21E5",
+    "answerFormat": "term",
     "conditionSha256": "21c8da9776701a3839a7823800506c43acee7721fbe2d5947da35ce353acd2f6",
     "answer": "кольцевание",
     "solution": "На лапку птицы надевают кольцо с индивидуальной меткой. Если птицу встречают повторно, по кольцу устанавливают, где и когда её уже регистрировали. Такой способ изучения перемещений называется кольцеванием.\n\nОтвет: кольцевание.",
@@ -223,10 +398,21 @@
       "6b44871da51609dcfc1d9c3a86637da8471992b1aadb0e4966891732f718b2cf",
       "307447c2641a538bfa6726283542bb6fafbf12385a108b82e01a99262317e31e"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2c21e5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2c21e5/reshenie/",
+    "sources": [
+      {
+        "title": "Геологическая служба США, лаборатория кольцевания птиц — Why We Band Birds",
+        "url": "https://www.usgs.gov/labs/bird-banding-laboratory/science/why-we-band-birds"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=76347",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO30317F",
+    "answerFormat": "term",
     "conditionSha256": "ad4e2f168469a47193a1a0db2499be7488f8eeb17f56c88979fb19c0cac930de",
     "answer": "эксперимент",
     "solution": "Во второй строке показана собака у кормушки и приспособление для регистрации секреции. Исследователь задаёт условия и измеряет ответ организма. Такое активное изучение реакции в контролируемых условиях называют экспериментом.\n\nОтвет: эксперимент.",
@@ -234,10 +420,21 @@
       "6fb6dda975dcea12c811c6339a5ee41b054cccadad98dc00139e18fd51754679",
       "9903a7bc3d357866fca77678a692f559e13cffbea59b508c6179b5f050f4844e"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/30317f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/30317f/reshenie/",
+    "sources": [
+      {
+        "title": "Concordia University. Introduction to Psychology — Classical Conditioning, опыты И. П. Павлова",
+        "url": "https://opentextbooks.concordia.ca/psyc205/chapter/classical-conditioning/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64910",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO30F146",
+    "answerFormat": "figure",
     "conditionSha256": "6ebef845054eaea6100daa251371ee0c8a0f38d413666a7cb9ca5da2355654d4",
     "answer": "6",
     "solution": "У каждой из двух гомологичных хромосом бивалента есть собственная центромера — область соединения сестринских хроматид. На схеме верхней хромосомы это сужение обозначено цифрой 6. Место перекреста несестринских хроматид имеет другую метку.\n\nОтвет: 6.",
@@ -245,10 +442,21 @@
       "17d97964938e69ecc586aaf8d9ddfbc518cdf4413fb0db4065fb6572666f8b66",
       "b2565f63f07f8354b393c84ae72744d344ad65f1119d7bf9eeebcfdf42d5c4bb"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/30f146"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/30f146",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=69432",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO32C7AF",
+    "answerFormat": "figure",
     "conditionSha256": "53a52efc76b8a6092cfa4da742e7a738064756fbd917fd8e1a90182c9909e581",
     "answer": "4",
     "solution": "У хвоща полевого весной появляются спороносные побеги со стробилами, летом — зелёные ветвистые побеги. На рисунке 4 изображены оба типа побегов.\n\nОтвет: 4.",
@@ -256,10 +464,17 @@
       "235fbba971e5a2b83bba228a6a0cea6d1035e1f8522a1674c973dc30e353a5cd",
       "a3bb61f8c5ef6a2b070e00ffdd2c81ccfdb1adfcb4efadf94e27c335a47092b2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/32c7af/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/32c7af/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO334738",
+    "answerFormat": "term",
     "conditionSha256": "99c15134c60627c0fa21bf2c23db13ae0c0e95e8e6198aab34c350526b0b64eb",
     "answer": "эксперимент",
     "solution": "Два побега помещены в установки с разными условиями, после чего сравнивают их состояние. Исследователь изменяет условие и учитывает результат, а не только наблюдает за растением в природе. Это эксперимент.\n\nОтвет: эксперимент.",
@@ -267,30 +482,55 @@
       "58cc2b12eb0a3aae4e2743842cb6e2a691e3a846b5c36b3b6d070b885dbc029a",
       "97d3a783fc10e3a991ffc9862ee700667ce10a29b19673ca1b2bb80485acc696"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/334738/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/334738/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.1 The Science of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64910",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO339BF0",
+    "answerFormat": "changes",
     "conditionSha256": "2361153aac215872b350b8db1804e3573f68833b13957762f69f6b870d193ede",
     "answer": "33",
     "solution": "Под колпаком растение расходует кислород при дыхании, а на свету ещё и выделяет его при фотосинтезе. Однако спрашивают об азоте воздуха. В изображённой системе растение непосредственно не расходует и не выделяет молекулярный азот в этих процессах. В школьной модели ни днём, ни ночью его содержание существенно не меняется.\n\nОтвет: 33.",
     "assetSha256": [
       "ceaf2457b6dc64fb54922578f82ea0ad3836e9c6e8b532ce917a476775c2c698"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/339bf0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/339bf0/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIO342DCC",
+    "answerFormat": "changes",
     "conditionSha256": "c6ac9e689c6e8e569d96b45cbf5b90f677e249e5be4458e356c6a9e219963444",
     "answer": "23",
     "solution": "В первой установке на свету фотосинтез даёт кислород, который собирается в пробирке. Во второй в темноте такого выделения нет, поэтому кислорода по сравнению с первой меньше (2). Молекулярный азот воздуха в этих процессах непосредственно не участвует, его количество считают одинаковым (3).\n\nОтвет: 23.",
     "assetSha256": [
       "7832e669e2e40cab64f9e1a8b3ecd1aceec59f4907bf23924a3ada3348931699"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/342dcc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/342dcc/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIO34FDAA",
+    "answerFormat": "figure",
     "conditionSha256": "362f106fbf34dd3581773e8d2172c61faa4459016fcad182ba47f5b983d24945",
     "answer": "6",
     "solution": "Морской конёк — рыба с позвоночником, следовательно, представитель хордовых. Его легко узнать по вытянутому рылу и закрученному хвосту в нижнем правом углу. Это номер 6.\n\nОтвет: 6.",
@@ -303,10 +543,21 @@
       "1161a6dcf81a7b5990ddcd3a6a1c715a803ada4ab9fe66f2e46f7e864495cf3c",
       "820e6f90bbc0e1a24d3dc794b023101906555012e5e991643bcdf933582c8e07"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/34fdaa"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/34fdaa",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.1 Chordates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64918",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO39CD44",
+    "answerFormat": "figure",
     "conditionSha256": "3386663d5b08220483e3e96cf7be1f97afe13609956b4e7bedbfbff520d88dda",
     "answer": "6",
     "solution": "Целлюлоза составляет основу клеточной стенки растения. Ищем толстую наружную границу между соседними клетками снаружи от плазматической мембраны. Эту стенку обозначает линия 6.\n\nОтвет: 6.",
@@ -314,10 +565,21 @@
       "582878d8b98dc05851e60dfccb34e054646b38a2213ee55eea9e362764f71eca",
       "cb44b670d2d461b2d842c874fff22281b1bfa715acc5def8c3bce632dc3ccb68"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/39cd44"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/39cd44",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.1 The Plant Body",
+        "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64914",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO3C9F01",
+    "answerFormat": "figure",
     "conditionSha256": "0847500312856f99858a213cc6e388ae9a62033880cece14f41906094bf4bac6",
     "answer": "8",
     "solution": "Тилакоид — плоский мембранный мешочек хлоропласта. На иллюстрации световых реакций несколько таких дисков уложены в стопку. Метка 8 стоит на отдельном диске у её основания.\n\nОтвет: 8.",
@@ -325,10 +587,17 @@
       "219b16b881c89957262fbb3a84879f11d5d44ca5db5ed229e44472a56961711f",
       "dff7e7ebc28e4fc1012e52947513b9d07b28964628f8bb656c52d06dd733a971"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/3c9f01"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/3c9f01",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIO3ED627",
+    "answerFormat": "figure",
     "conditionSha256": "57948329f1b96bdb151a96cafefb7905667e7a3a6bb25141d0b9cc6f84bc92c8",
     "answer": "6",
     "solution": "Диафрагма — широкая куполообразная мышца, отделяющая грудную полость от брюшной. На рисунке она расположена под основаниями обоих лёгких, к ней ведёт линия 6.\n\nОтвет: 6.",
@@ -336,10 +605,21 @@
       "f18e9a589c251163497a663aa246ccb8c996c2222791ecfde55a9ab5ebb7c562",
       "80aad272de5a2cc6a2bfa291dc5edb0680b4545ab07f52d049b5984859468aa0"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/3ed627"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/3ed627",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 22.3 The Process of Breathing",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52164",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO3F8C77",
+    "answerFormat": "figure",
     "conditionSha256": "342611f0b9b870ad520e7913fdd27688df5cab5b52823238d6978bd9b9d149b5",
     "answer": "6",
     "solution": "Серое вещество содержит тела нейронов. В больших полушариях оно образует кору, повторяющую извилины на поверхности. На разрезе к наружной тёмной полосе ведёт линия 6.\n\nОтвет: 6.",
@@ -347,10 +627,21 @@
       "b52fd583e94c57a626bdaa384a40a811ddea82142bf0d5a530fcaa170e86999d",
       "9df20fc7ec83475511be2f84fea2190f61a188f6aa3377d46bf108135e51275f"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/3f8c77"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/3f8c77",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57063",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO4438D7",
+    "answerFormat": "figure",
     "conditionSha256": "09c77468e30d0d3d6c620f1f8aef9a90abdc1f7a857e131abdc04c5a15f31f08",
     "answer": "6",
     "solution": "Куколка входит в цикл насекомых с полным превращением: яйцо, личинка, куколка, взрослое насекомое. Из перечисленных организмов так развивается жук, изображённый под номером 6.\n\nОтвет: 6.",
@@ -363,10 +654,17 @@
       "8923a59efb7814ed680c1abcee5822698e5f75c55e321697c9d578c7ab439fde",
       "b4bc9b8c15287663d9ff40e6e00526466b1e5c9eb8f33626e30d1f7826c4667d"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/4438d7"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/4438d7",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO44D217",
+    "answerFormat": "figure",
     "conditionSha256": "ad48c34d2c1b3c71cdb724022c8446fe1781b83981c0285fbb91c9aa5ab481a2",
     "answer": "7",
     "solution": "Углерод органических соединений растения поступает из углекислого газа. Он входит в цикл фиксации углерода, показанный справа. Входящая извне стрелка к этому циклу обозначена цифрой 7.\n\nОтвет: 7.",
@@ -374,10 +672,21 @@
       "dae861e5aa9fbd5df82aaf9addfbd5779666a709f9938966b1d10a01abc02553",
       "80100be6e15fde47a60ce5357df0b64a15ad3e6f762c12d74ce94efc66f9736a"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/44d217"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/44d217",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63396",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO495791",
+    "answerFormat": "figure",
     "conditionSha256": "809ecf0266511632591921476935a7170c81c0ba53e6e4c19fc83cb8323cbf84",
     "answer": "4",
     "solution": "Зоопланктон включает животных, дрейфующих в толще воды. Под номером 4 изображён мелкий рачок циклоп с длинными антеннами и яйцевыми мешками. Наземные жуки и клещи к этой группе не относятся.\n\nОтвет: 4.",
@@ -390,10 +699,17 @@
       "6d7a4a322d886535e6fa8e051525ebbe3e23d186a7dffe0fae3775891e374f8b",
       "264109b79cc86076ccc11787f2fe9a5a6962ed12f2a7792287eb3b3b5e990734"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/495791"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/495791",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO4A48EC",
+    "answerFormat": "figure",
     "conditionSha256": "ef640ce5fcc4ed7bd31fc6c93eb0f9cd8a65bb3ff40be240e40ee8fe48d3fa96",
     "answer": "5",
     "solution": "В фотосинтезе АТФ образуется на мембранах тилакоидов в световых реакциях. На схеме свет падает на стопку мембран слева. Эта область отмечена цифрой 5. Образованная АТФ затем используется для фиксации углерода.\n\nОтвет: 5.",
@@ -401,10 +717,17 @@
       "badade619a879c63e6eae775de043227075e5ba4bd5a3d6863b3fe20592df629",
       "b91a869c0a371fd4b90dad4e7c5474048cb791853c510aaa033ef9f97434f88c"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4a48ec/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4a48ec/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIO4B85B1",
+    "answerFormat": "figure",
     "conditionSha256": "23c33e8f4eb3a73a0436dff7fa7b59e533806e3695f961e939bac40a35af3e1c",
     "answer": "4",
     "solution": "Гаметы узнаём по их судьбе: две гаплоидные клетки участвуют в оплодотворении и образуют одну зиготу 2n. В левой части схемы сами клетки, а не процесс слияния, обозначены меткой 4.\n\nОтвет: 4.",
@@ -412,10 +735,21 @@
       "ce531b92fdc7f9536912c2968e8e6a855b4726d9ff8e24a7129377263cfdcfb2",
       "1203ef6797039effe8a5bd182e4f6e959255b66ec323d52b710ea488682144c5"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4b85b1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4b85b1/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57041",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO4E6DEB",
+    "answerFormat": "figure",
     "conditionSha256": "f4d0f5c848de170ea7ad09f4fc1741699b1a1d293ac7c04f34612fb322e9d1dc",
     "answer": "6",
     "solution": "Луковица — укороченный побег с запасающими чешуями. На рисунке 6 показана луковица чеснока, разделённая на зубки, из которых могут развиться новые растения.\n\nОтвет: 6.",
@@ -423,10 +757,17 @@
       "5abae74a25dbbdaeea3629b1bb45f0c1f478cb7410a7a52e46050edc65b7f8ac",
       "bb0d625c6443f4e611489eae2d1a0f65e1eef338fca277f789e80f8d47a93082"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/4e6deb"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/4e6deb",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.2 Stems",
+        "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+      }
+    ]
   },
   {
     "id": "EGEBIO512FFA",
+    "answerFormat": "term",
     "conditionSha256": "d8f9a881beecab99bebab37e6fe6002298fd74f2d4c977b0f058f027bda3319b",
     "answer": "самовоспроизведение",
     "solution": "Во втором ряду сначала видна одна жгутиковая клетка, затем удваиваются её структуры, и тело разделяется на две дочерние клетки. Для одноклеточного организма это самовоспроизведение путём бесполого размножения.\n\nОтвет: самовоспроизведение.",
@@ -434,10 +775,17 @@
       "8510f17a0a575605e2598b9d362d1c7f50aa00aec40b9fcc3ecc622e55a901c3",
       "52183abaf8d58f4ac9de9d7ca108785a2c456e3d562242e2a1f4ae3edddcaaf9"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/512ffa"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/512ffa",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO53B575",
+    "answerFormat": "figure",
     "conditionSha256": "9e950d1dc7d63ae20de94818f965c40a85dafe92266aa173078144fee37350cf",
     "answer": "6",
     "solution": "Пептидная связь соединяет атом углерода карбонильной группы одного аминокислотного остатка с атомом азота следующего. На схеме остова белка линии 6 указывают именно на такие связи C–N. Пунктир между витками спирали показывает водородные связи.\n\nОтвет: 6.",
@@ -445,10 +793,17 @@
       "bac9e3536ff62400d8191f6856dd384f553af1239d90a5160770201ec2182c5b",
       "8e8000575b707be80c0a0c81485b8880a158610d1c2c6adc2eb0a5765453245a"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/53b575"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/53b575",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO543010",
+    "answerFormat": "figure",
     "conditionSha256": "a15f2eea8f3f22440a62696c6b58034000f8d3885ce9d42f43ad83aad20e228c",
     "answer": "5",
     "solution": "Границей между цитоплазмой и митохондрией служит её наружная мембрана. На схеме это непрерывный внешний контур под цифрой 5. Внутренняя мембрана образует впячивания — кристы.\n\nОтвет: 5.",
@@ -456,10 +811,21 @@
       "aebff6f93d905ddc815179f574d9db623335616811fa02aa51e61bc1898bab3c",
       "32c1f9a8387349d6cf77a7c4d1bb5f3a97b550c60c473008c81eae6ade7a1d2b"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/543010"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/543010",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=54914",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO565220",
+    "answerFormat": "figure",
     "conditionSha256": "2cb20dd7fdbbd1fc95ae9109f91e0590c9ba7722c439c2a7d0d8f8438c6446ba",
     "answer": "8",
     "solution": "На нижней схеме из четырёх продуктов мейоза три дегенерируют. Оставшаяся гаплоидная мегаспора проходит митозы и образует зародышевый мешок. Она обозначена цифрой 8.\n\nОтвет: 8.",
@@ -467,10 +833,17 @@
       "f7aedc1c787cb250c37be7d78c656573d78dcf6d19c62ae60747f73aa2ad6cf8",
       "444c65928f41dc21b70168540e42a3463d73e2437260f56ce02233b84528cdea"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/565220"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/565220",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.1 Reproductive Development and Structure",
+        "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+      }
+    ]
   },
   {
     "id": "EGEBIO566BAD",
+    "answerFormat": "figure",
     "conditionSha256": "4548185ff1ae400ea209cca69a043fa66a76bc6bcb33645a9d0a6b533176fb7c",
     "answer": "5",
     "solution": "На схеме пузырёк с поглощённой частицей соединяется с пузырьком, содержащим ферменты. После слияния возникает пищеварительная вакуоль, в которой расщепляется содержимое. Она показана под номером 5.\n\nОтвет: 5.",
@@ -478,10 +851,17 @@
       "aaf81ec4c35d954b9b3c85687eea07ab567fbe29edc5f32d34c8b41cdd320c29",
       "35f62018997dec42883af250a6e60e8454041a414093c6a9be8f538c492b94b2"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/566bad"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/566bad",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO586C1B",
+    "answerFormat": "figure",
     "conditionSha256": "bc1dcfdd7a38dcb7246bc2fe1f79d68f7a26cf61b0c937b455f00db117d55180",
     "answer": "5",
     "solution": "Склера — плотная наружная оболочка, сохраняющая форму глазного яблока. Выбираем метку на внешней стенке глаза. К ней ведёт стрелка 5, тогда как метка 4 указывает на хрусталик.\n\nОтвет: 5.",
@@ -491,10 +871,21 @@
       "629464ce5abc8d90b30a1a0d068b047418b1eb69936389a6f7beae6d9898325d",
       "368e6f0dcee63d257efe15dd9c9b7ad6a3d80200368bae8f963670a05bea422c"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/586c1b"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/586c1b",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=76359",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO58B2D8",
+    "answerFormat": "figure",
     "conditionSha256": "92ee031ecfbd5657238a5d7a12e94b2dfe1026ad24858e641370215ada67fb1a",
     "answer": "4",
     "solution": "Нижняя полая вена собирает кровь от нижней части тела и впадает в правое предсердие. На схеме стрелки ведут от нижней капиллярной сети вверх к правой половине сердца. Этот венозный ствол отмечен цифрой 4.\n\nОтвет: 4.",
@@ -502,10 +893,21 @@
       "f46e00c78a155ee69e274e10fe9451d77f16a83d9ddf2f93bfbe10ebda311664",
       "1478102ce12f6be1a6e7380c4b38c6442198935dfb78613b99cd9b8665870a74"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/58b2d8"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/58b2d8",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 20.5 Circulatory Pathways",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63712",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO59F0CD",
+    "answerFormat": "figure",
     "conditionSha256": "5156a72d223e82d1cc4cd024bd4a71f9d81f319670ea794aee1fa6c515aeecf4",
     "answer": "6",
     "solution": "Псилофит узнаётся по простым вильчато ветвящимся побегам без настоящих листьев и вздутым спорангиям на их концах. Такое растение изображено под номером 6.\n\nОтвет: 6.",
@@ -518,10 +920,17 @@
       "dccec950f9f0916f29eea63d1ff0f36ed0cc9e09b829363afe79862ef28b010f",
       "c338a56651e3de1864599d0b3b57c50b741c75cae8bf21be6fd3687c6f7cb52f"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/59f0cd"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/59f0cd",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO5C7908",
+    "answerFormat": "figure",
     "conditionSha256": "d8cdc7efb955b2b127e7f4c2d8fede49248060e154bbe91a37efa46ed126eb00",
     "answer": "9",
     "solution": "Грана — стопка тилакоидов хлоропласта. В левой части схемы световой фазы скобка охватывает сразу несколько плоских дисков. Вся стопка имеет номер 9.\n\nОтвет: 9.",
@@ -529,20 +938,42 @@
       "4fd8231892e6e3d7125499c3448660a3e727f0134f50d203549d3ae663687e2f",
       "1e494d2bf9c621857c8151a8ae467fbde7a0530d680a51ea6a26fb4758d6d917"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/5c7908"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/5c7908",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63401",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO5E7415",
+    "answerFormat": "percent",
     "conditionSha256": "9b934ea7020148364eb9c05aeece5710ad2491dfb4c65f4671189b08918e4e8a",
     "answer": "25",
     "solution": "Родители 1 и 2 обозначены незакрашенными символами, но у них появился ребёнок с признаком. В данной родословной это соответствует рецессивному признаку: ребёнок имеет генотип aa, каждый родитель — Aa. При Aa × Aa рецессивная гомозигота возникает в одном случае из четырёх, то есть с вероятностью 25 %.\n\nОтвет: 25.",
     "assetSha256": [
       "6898a19d0b21fb3fc401fecff8f5c25006cb8459e1ed438fb28d785b97029588"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5e7415/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5e7415/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=24242",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO6625BC",
+    "answerFormat": "figure",
     "conditionSha256": "bc12258a6e0e08561bf6ddc9c4f699ac6ae756e9dbcb3b15d845ef713c64125c",
     "answer": "7",
     "solution": "В клетке водоросли хроматофор — крупная чашевидная пластида. Он занимает основную часть клетки по периферии. На правой стороне схемы к этой области проведена линия 7.\n\nОтвет: 7.",
@@ -550,10 +981,17 @@
       "0f9870f29a5574101d3a27af3ae29436294d472f95b0cd6f9208837c224f7ec7",
       "ab21feb3c45939267cb1a76939c55b622fa46ba0f56201149b027d4abee156fe"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6625bc"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6625bc",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
   },
   {
     "id": "EGEBIO68627D",
+    "answerFormat": "figure",
     "conditionSha256": "57cf00447c12bb5117ffc0d83935f69f73367544e1d487b1f13e245a4848beef",
     "answer": "7",
     "solution": "Лизосомные ферменты упаковываются в мембранные пузырьки в аппарате Гольджи. Справа от ядра нарисована стопка изогнутых цистерн с отпочковывающимися пузырьками. Она обозначена цифрой 7.\n\nОтвет: 7.",
@@ -561,10 +999,17 @@
       "c527692818140243157d4f961ddd176f8ef56cbc118af998b99bbe8baed80553",
       "2648217dbf9d3180ce4bb2152c22404ec1262e4d4a2a35fedc8a4f9e743e1578"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/68627d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/68627d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO68D397",
+    "answerFormat": "figure",
     "conditionSha256": "9e29c4635e7c4bb7c40b6a2522b63296c2a16b329d88a5991d4fa93d3e816af1",
     "answer": "5",
     "solution": "Эритроцит человека — безъядерный двояковогнутый диск. На рисунке видны многочисленные круглые клетки с более светлым центром. Линия 5 указывает на одну из них.\n\nОтвет: 5.",
@@ -572,10 +1017,21 @@
       "33775277ea4804109be4225ae4af6aa5a416ea209e1ebe708b5bee7b6598f2c3",
       "e20ca81c273c596e4c0c811249f97b0d1a222e06cede81e7e751c276e770d67d"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/68d397"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/68d397",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 18.3 Erythrocytes",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64922",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO6ADA52",
+    "answerFormat": "figure",
     "conditionSha256": "b8ad34474f54981fc7ddeed2ceac2125df7c495a143b00ea4280bfac9aeffe8f",
     "answer": "4",
     "solution": "Пробка входит в покровную ткань многолетнего стебля и находится снаружи от более глубоких тканей коры. На секторе поперечного среза внешний узкий слой обозначен цифрой 4.\n\nОтвет: 4.",
@@ -583,10 +1039,21 @@
       "5e59a2161fa1ca1d8e8a37495f5df6ff3cd6bfae2588d19287f397a6ad226e25",
       "113ab2b8a78725415c01315b6b00d9b34a7520867bdca5d0f8721ff825d2d106"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6ada52"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6ada52",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.2 Stems",
+        "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57053",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO6D2825",
+    "answerFormat": "figure",
     "conditionSha256": "b6ea2cab13586f23b50efecc66ed3b797809e0f4b6731d96251b4467ba524f8e",
     "answer": "5",
     "solution": "Для трансляции необходимы рибосомы. На схеме хлоропласта в строме показаны мелкие тёмные точки, и линия 5 указывает на одну из них. Стопки мембран участвуют в фотосинтезе и имеют другие обозначения.\n\nОтвет: 5.",
@@ -594,10 +1061,17 @@
       "d9b88d35f5cadae435fbb9848fafb712da430f1dd3c6da45742604c930144aee",
       "fc235835da6a6ba28886201a6b2bf3add93b5c028aa979b54854e3f568e6298f"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6d2825"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6d2825",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO6E2758",
+    "answerFormat": "figure",
     "conditionSha256": "ca049a81e69c3626d4aea16f52d19c8ee54786dca4027fa70cef993c906b67df",
     "answer": "9",
     "solution": "Лёгочные вены несут кровь из лёгких в левое предсердие. На схеме оно обозначено цифрой 3, а входящий в него сбоку сосуд — цифрой 9. У лёгочной артерии направление кровотока противоположное.\n\nОтвет: 9.",
@@ -605,10 +1079,21 @@
       "824510c121d6a80976cfde190fe104e7d3c4b058f55154c6eea50d26f43197f4",
       "7dccf01bc45decf558554792d708c5199b11bb857085a60395c4b48e6413e5b4"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6e2758"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6e2758",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 20.5 Circulatory Pathways",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55955",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO73E7DB",
+    "answerFormat": "figure",
     "conditionSha256": "e171827bdd1b7bdcf199fc4a49ff69bd4a916bcb5f3be29a402a949c2006fd4b",
     "answer": "4",
     "solution": "Транскрибируемая цепь ДНК служит матрицей для синтеза РНК. Внутри раскрытого участка двойной спирали короткая растущая РНК комплементарно связана именно с нижней цепью ДНК. Линия к ней обозначена цифрой 4.\n\nОтвет: 4.",
@@ -616,10 +1101,17 @@
       "7420822a745b8a25e172268e60248dd84e08854f2f19724d42764dc9f7757ce0",
       "4acd359f96e185c9bbd4f0c0dcafbf335a12eb223bf0ba2ab43ba71476bf9f4c"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/73e7db"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/73e7db",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.3 Eukaryotic Transcription",
+        "url": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription"
+      }
+    ]
   },
   {
     "id": "EGEBIO7B8D75",
+    "answerFormat": "figure",
     "conditionSha256": "e60a7abf55724e9d2ee757cc921cc2e886a26b026ee392217eb67eafedcb45ae",
     "answer": "6",
     "solution": "Предплюсна находится между костями голени и длинными костями плюсны. На рисунке короткие кости у голеностопного сустава и пятки объединены скобкой 6.\n\nОтвет: 6.",
@@ -627,10 +1119,17 @@
       "f5db30a859a626e243673e25a0a4b69d41d70bd1ae6d57e02573dad32ad912a9",
       "955c47511fdc4739d90acd17bd0c14b7a2394b05b42cb2b7e4533b9529d8dec2"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7b8d75"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7b8d75",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 8.4 Bones of the Lower Limb",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+      }
+    ]
   },
   {
     "id": "EGEBIO7E14CF",
+    "answerFormat": "figure",
     "conditionSha256": "f1eb78017ece94122aa82b46ac2c4fc5e9ea7bef61296e2925543971be459e5d",
     "answer": "5",
     "solution": "Ищем ребёнка с двумя X-хромосомами и только одним аллелем аномалии. В нижнем ряду номер 5 присвоен частично закрашенной женской фигуре. По легенде такая заливка обозначает носителя.\n\nОтвет: 5.",
@@ -638,10 +1137,17 @@
       "6f91c16797c561a2a8ef0f6656bfba9b020caed53e3f169093ee1739a392dbc5",
       "f52fd6f556ee91f28f422add0cba522f8c7cd34ffe4c7023892fd59893933430"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7e14cf"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7e14cf",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO7E722C",
+    "answerFormat": "figure",
     "conditionSha256": "592b95e5da69222e0af998526e05c8e987f3e69d51fa8e5611514a23fff9057e",
     "answer": "7",
     "solution": "Чашелистики образуют наружный круг околоцветника. На продольном разрезе под крупными лепестками лежат небольшие заострённые листочки. К одному из них ведёт линия 7.\n\nОтвет: 7.",
@@ -649,20 +1155,42 @@
       "8b7285e28a687aa020866775dba479499c66727daa7c0febe384b031d78b56f9",
       "da1b98835337b58aea3716c3d64496f971d860a3e0cb02d5dc4c3c5bfd84d4a3"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7e722c"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7e722c",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.1 Reproductive Development and Structure",
+        "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55756",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO7EF78E",
+    "answerFormat": "changes",
     "conditionSha256": "d36805393cf38e1ba6643bc74d8cbfb66aaeaab067b9d77944a1a37d3fb1c3ac",
     "answer": "12",
     "solution": "На рисунке предплечья переходят от разогнутого положения к согнутому. Бицепс укорачивается и утолщается, поэтому его диаметр увеличивается (1). Трицепс растягивается и становится тоньше, поэтому его диаметр уменьшается (2).\n\nОтвет: 12.",
     "assetSha256": [
       "d306095b3a4117d842d8a1f331a28bd2770ddb0facc3d349f244083c077d32c8"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7ef78e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7ef78e/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 10.3 Muscle Fiber Contraction and Relaxation",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65456",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO7F281A",
+    "answerFormat": "figure",
     "conditionSha256": "b6ea66bc25f6dfe788410d72e4e544b31aa37ace4157016f22eeaad9df7995ec",
     "answer": "6",
     "solution": "Для полного разделения потоков между правой и левой половиной сердца нужна сплошная перегородка. На рисунке 6 она отделяет два желудочка по всей длине, а над ними видны два предсердия. Это четырёхкамерное сердце.\n\nОтвет: 6.",
@@ -670,10 +1198,21 @@
       "18f47183e3730aed0b02142167fe6744294d59358b4718aaea65ed455ed8b156",
       "3f6d73982559db49b639a9cd9906cd6d63d16518bfdcc6092f9a0b43936dfcea"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7f281a"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7f281a",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63422",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO807A47",
+    "answerFormat": "figure",
     "conditionSha256": "efc5ab6957a1e1dc5814dc3b4b7887ab41dbba3c0806a5ef95ee6af0689c42d6",
     "answer": "5",
     "solution": "Желчь вырабатывают клетки печени. Выбираем крупный орган над желудком, расположенный под диафрагмой справа у самого человека. На переднем виде к нему подведена линия 5.\n\nОтвет: 5.",
@@ -681,10 +1220,17 @@
       "aa2fe8c438c850975d6e38e9399ba6dedff496ed86969721387f566b29ccfa6a",
       "88850c5e0a664893fed9174e9343d1148d118ac0060435086d1a7b3482c8ef2c"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/807a47/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/807a47/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      }
+    ]
   },
   {
     "id": "EGEBIO82140A",
+    "answerFormat": "figure",
     "conditionSha256": "4ad99cd1b4dfeecc3c7382e731795bb3b1bea2bf2a7d8f45f28389eb351b2e47",
     "answer": "6",
     "solution": "На схеме оогенеза сначала образуются многочисленные мелкие клетки, затем одна из них растёт. От крупного ооцита первого порядка отходит неравное деление на ооцит второго порядка и полярное тельце. Это первое деление мейоза, отмеченное цифрой 6.\n\nОтвет: 6.",
@@ -692,10 +1238,17 @@
       "e4eb0a4961ce932f80960ae092e105549d750a4ce80d0ab78fda9fe9ac5b8228",
       "f8a692ff1b8881deeebb19b0a5b311ce6d01449fedbfaf0a2683446bafeb6c27"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/82140a"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/82140a",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO83F686",
+    "answerFormat": "figure",
     "conditionSha256": "d9c13e4258fba737692f7b4ec3faf7bd1b2170ccef098560d8ecce30d5e7fb8b",
     "answer": "4",
     "solution": "Проводниковый отдел передаёт возбуждение от рецепторов к мозгу. Ищем пучок нервных волокон, выходящий из внутреннего уха за улиткой. Слуховой нерв отмечен номером 4.\n\nОтвет: 4.",
@@ -703,10 +1256,21 @@
       "b5ae80732e5b11e99967a3104b43d57672c83eb99f8b1053eb22cee5d3643252",
       "628899334da5aae2c06536fc7f50adb5941385c3a1772f5a7f6964dd6b383693"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83f686/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83f686/reshenie/",
+    "sources": [
+      {
+        "title": "StatPearls. Neuroanatomy, Ear — отделы уха и слуховой путь",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK551658/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=71809",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO8AEEC3",
+    "answerFormat": "term",
     "conditionSha256": "11a6bb2710fec749c3888f1c8d580ed83609080894669be76652493eb09b547b",
     "answer": "экосистемный",
     "solution": "Во второй строке показаны носорог и птицы, обитающие вместе. Взаимодействие представителей разных видов — признак сообщества, или биоценоза. Межвидовые связи изучают на экосистемном, или биогеоценотическом, уровне организации.\n\nОтвет: экосистемный.",
@@ -714,20 +1278,38 @@
       "80341ba661ed1ca0e8c5e3f335216f3cd426a3e06ef4a9086ae0beccd234ecca",
       "56d8250154e6da31d21b190a7ddb21c172c89b6bed5e409f23fe7825281b0d4a"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8aeec3"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8aeec3",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 44.1 The Scope of Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/44-1-the-scope-of-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIO8D34A3",
+    "answerFormat": "percent",
     "conditionSha256": "2272f98e8e2e07c0b0c1057d620dd2cc87b6c877d36dd71538f35e127bcd7d52",
     "answer": "50",
     "solution": "В помеченной паре мужчина имеет доминантный признак, а женщина без признака — генотип aa. У мужчины отец без признака, поэтому мужчина получил от него a и сам имеет генотип Aa. Скрещивание Aa × aa даёт поровну детей Aa с признаком и aa без него. Вероятность равна 50 %.\n\nОтвет: 50.",
     "assetSha256": [
       "b85af4d4b1fedf4f72adde444f5ad355adb24faec5856b392b228a81871474ed"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8d34a3"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8d34a3",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55158",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO8D9432",
+    "answerFormat": "term",
     "conditionSha256": "38ff7a19fdd8d808ec54fef99c66c8fda24725094274a5adaa79a9adc6fd3dd3",
     "answer": "кариотипирование",
     "solution": "На второй иллюстрации хромосомы расположены попарно по размеру и форме. Такое упорядочивание позволяет исследовать их число и строение в кариотипе. Метод называют кариотипированием.\n\nОтвет: кариотипирование.",
@@ -735,10 +1317,17 @@
       "93d4ed67652b7ae833d93e2eb9c26363403029ac32c76b7ee81db9ce6b94b91e",
       "901ca31af45230013a50ed3478d4dd3d61f2a2eb7e08884fdaca24847e6c4427"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8d9432/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8d9432/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO8D991C",
+    "answerFormat": "figure",
     "conditionSha256": "3648c28ae6aa2255c4138af45a3756a92599b55a4b26a9d1e4b3c0f41db8bf57",
     "answer": "4",
     "solution": "У акулы скелет хрящевой. На рисунке морскую акулу можно узнать по форме тела, жаберным щелям и строению хвоста. Она изображена под номером 4.\n\nОтвет: 4.",
@@ -751,10 +1340,21 @@
       "2aa88a28a703d80ced75c7627750610e4301bc12b2db8494d248fc7b173b9209",
       "02098899dc070f9be3c7cfe0cc8021f44d12ae76f41bb4b67d5b1ca56118a5d2"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8d991c"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8d991c",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=71805",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO8E9449",
+    "answerFormat": "figure",
     "conditionSha256": "4dba15793762e8b38c9828133ba261d2526e2cf0b4340bd6f923214fecee8a65",
     "answer": "4",
     "solution": "Глюкоза — исходное вещество гликолиза. На схеме скобкой 1 выделен этап, дающий две молекулы АТФ. Вещество, находящееся в начале этого этапа до образования пирувата, обозначено цифрой 4.\n\nОтвет: 4.",
@@ -762,10 +1362,21 @@
       "83f632c54d5b8fd3dfa935c2823fa2a69f96b9444373c52b5604571bf8916148",
       "92bc631dc0cf3afab92214983ac6743ba34057c8516225aa20f1cf28941807f9"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8e9449"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8e9449",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 7.2 Glycolysis",
+        "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65490",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO8F7ED9",
+    "answerFormat": "figure",
     "conditionSha256": "6dc1cee173faf1f8a890ef4c53373ab16fcf97f2d5250f12c05b5884d6c4a806",
     "answer": "4",
     "solution": "Полярные головки фосфолипидов соприкасаются с водой по обе стороны мембраны. На схеме они изображены небольшими шариками на поверхности двойного слоя. К ним обращены линии от номера 4.\n\nОтвет: 4.",
@@ -773,10 +1384,21 @@
       "2e0540195c2242d1385f601599d3b2db9d8021e3e4a1099cb52907c8e449c613",
       "d84b7f62a7e1f0044918bcd35dba0d19ac14023c827265dffd4c0e895d664af7"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8f7ed9"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8f7ed9",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Membrane Structure",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21055/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56230",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO912DF7",
+    "answerFormat": "figure",
     "conditionSha256": "04038716f2f0e5e985653af5abace39e6f7bfc04324f9a9dc7acbf75d79c6c73",
     "answer": "5",
     "solution": "Аппарат Гольджи изображают как стопку изогнутых уплощённых цистерн с пузырьками по краям. На этой схеме стопка находится над ядром, и к ней ведёт линия 5.\n\nОтвет: 5.",
@@ -784,10 +1406,21 @@
       "52eb212f50e2fdc47e9a5646dd3a5a313ffc39f32524635a86731f209d7cafec",
       "d982b2836507b6145211e8b2fbf8151f494979579cc5e41ee0bd0d52cb30f87f"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/912df7"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/912df7",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65776",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO92E10C",
+    "answerFormat": "figure",
     "conditionSha256": "4e23fe2b0a65adfba85819081a5869209c2083c74a03475b11a182f0f12d7bd0",
     "answer": "6",
     "solution": "Полукружные каналы — петлеобразные части вестибулярного аппарата внутреннего уха. Они расположены над улиткой. К петле на рисунке ведёт метка 6.\n\nОтвет: 6.",
@@ -795,10 +1428,17 @@
       "d7f9125949e4fb4b9b2ed9b7fc676a91f212c8d58a03736dcc20b306192b56bb",
       "0561f87ae3fbbeab54c5a269ef37977b61c83ee2b0201205d04acefd4b83d27b"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92e10c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92e10c/reshenie/",
+    "sources": [
+      {
+        "title": "StatPearls. Neuroanatomy, Ear — отделы уха и слуховой путь",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK551658/"
+      }
+    ]
   },
   {
     "id": "EGEBIO9368EF",
+    "answerFormat": "figure",
     "conditionSha256": "6e0f10de11758fa2177ddc069eb02e26fa872f47ef96500ab6a22943774fe926",
     "answer": "3",
     "solution": "Молоко образуют молочные железы млекопитающих. Среди изображённых животных к ним относится косатка. Она выкармливает детёныша молоком и обозначена цифрой 3.\n\nОтвет: 3.",
@@ -806,10 +1446,17 @@
       "2fa9b6bbc20993b11621aa4f25007f8f72cd4b52d1a211136b8646aed89400b1",
       "0f2659720383eb912c311f9e53eb0526a067aa43c11b5a3179d705e027430823"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9368ef"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9368ef",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIO9478D4",
+    "answerFormat": "figure",
     "conditionSha256": "7079588fc6f5c0db15c4c73973199337260721fd21333eb726146c399c394315",
     "answer": "7",
     "solution": "Фаланги — небольшие кости, расположенные последовательными звеньями в пальцах. Линия 7 указывает на кость пальца ниже костей пясти.\n\nОтвет: 7.",
@@ -817,10 +1464,17 @@
       "9e4b26c84337fc715f1b8d693ef18eabf026695014309b56aadc51b41ce12fe0",
       "47ae9de8b1e1b3aecb5972cdd372185f48bf0de9282c2c7e8cc5b1524d10eaab"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9478d4"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9478d4",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 8.2 Bones of the Upper Limb",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+      }
+    ]
   },
   {
     "id": "EGEBIO9728F5",
+    "answerFormat": "figure",
     "conditionSha256": "4cd82e17734822211c444c01b654485a6944818162f4d35825a4fb7fe77724bb",
     "answer": "4",
     "solution": "Среди изображённых животных есть млекопитающие, птица и ящерица. Температура тела пресмыкающегося существенно зависит от температуры среды. На рисунке ящерица находится под номером 4.\n\nОтвет: 4.",
@@ -833,10 +1487,21 @@
       "6d360189d7a31944c577ef8c402ede0cd7d69484cbe4c3bacba99a854f0b8e86",
       "59afcdf95d8ef20075a8f1fc11ec803f020ec1f4d727227db28fe7d2b44b2d10"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9728f5"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9728f5",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64137",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO997096",
+    "answerFormat": "figure",
     "conditionSha256": "31f76341e34ffffaf51862d74407d66d654b7171c879ec116fa2334a69a1dad6",
     "answer": "9",
     "solution": "После мейоза круглые сперматиды проходят формирование: появляется жгутик, головка приобретает характерную форму. В нижнем ряду изображены уже сформированные подвижные сперматозоиды. На саму клетку указывает цифра 9.\n\nОтвет: 9.",
@@ -844,10 +1509,21 @@
       "7509b2d4283cdcd28d88b9cf8fc9404fc5d1b0de8a12b3076eb069c65d640cb4",
       "5421327c56a79388f38c7eeeed87247734514be85daf2a885b2255a3e9f46698"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/997096"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/997096",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=73298",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO99FD99",
+    "answerFormat": "figure",
     "conditionSha256": "e00151c55f4646e1d30c01b58485dfd2902111d693ab1871a59892c52bfbde67",
     "answer": "8",
     "solution": "Лёгочная артерия уносит кровь из правого желудочка к лёгким. На рисунке это отходящий от сердца сосуд, делящийся на две ветви. К нему ведёт линия 8. Сосуд с высокой дугой и тремя ответвлениями — аорта.\n\nОтвет: 8.",
@@ -855,10 +1531,21 @@
       "3f379aadd3aaf1e08ab77fec46a555ba4e705d147412e2ca83e915ca4bb54dee",
       "fbae1cb86a6e62b9610c0c262273d408d305136883098a24c58ae96c7a01002d"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/99fd99"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/99fd99",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 20.5 Circulatory Pathways",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55955",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO9DEA41",
+    "answerFormat": "figure",
     "conditionSha256": "d7501a4a1fa96dd7dd7d693b84643c0b142aa2b4ef165b8e246d972073859c37",
     "answer": "8",
     "solution": "Сигналы от сетчатки выходят из глазного яблока по зрительному нерву. На задней стороне глаза виден пучок, продолжающийся за его стенку. К нему ведёт линия 8.\n\nОтвет: 8.",
@@ -866,10 +1553,17 @@
       "376f80739628e1abf1a5924ccf1e364e9c8cc0f5f1036b9b493c87fd13bca5a2",
       "2aab691e364320df1734cd806a23400f9eadcbd5cdb2f3bb5588fb6c40a0a779"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9dea41"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9dea41",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ]
   },
   {
     "id": "EGEBIOA3F7F2",
+    "answerFormat": "figure",
     "conditionSha256": "c9632e2ba4f5ce2a0fad443de280239bae42effabf4c92d69017ba86f951d7d9",
     "answer": "3",
     "solution": "Печень получает кровь от органов пищеварения по воротной вене. Если проследить сосуд от кишечника, он идёт к изображённой слева дополнительной сети капилляров. Этот орган отмечен цифрой 3.\n\nОтвет: 3.",
@@ -877,10 +1571,17 @@
       "377501244ff7c5059a8c8514da989a1cfa979b29b9a8446e47b74fd506612232",
       "d82a76153b62a4e1411e2c60e29435ff5bec7506f78f2167ccad332a109d284f"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a3f7f2"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a3f7f2",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 20.5 Circulatory Pathways",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+      }
+    ]
   },
   {
     "id": "EGEBIOA83523",
+    "answerFormat": "figure",
     "conditionSha256": "43b29f0562741aa874b429b84076ecd5de3b69ba6447ca61f05c5c6096dae8d0",
     "answer": "5",
     "solution": "Нуклеотид — отдельное звено, из которого строится новая цепь ДНК. Под цифрой 5 видна одиночная единица у достраиваемого участка. Крупные фигуры белков, участвующих в репликации, изображены иначе.\n\nОтвет: 5.",
@@ -888,10 +1589,21 @@
       "c15575760ca09e4c76acb130b6ac260ba09f67b9cb72910b034386b72cb4d490",
       "cfacce9e6d6ac23553a9efdf01f46e05b44ce72feb9e840963995a6d00afd15e"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a83523/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a83523/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=76351",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOA8833F",
+    "answerFormat": "figure",
     "conditionSha256": "d3cf4729bd9aadeda8e162a2563b2310d11c2dbbedb32941686f0afa5c73fcb1",
     "answer": "6",
     "solution": "У железистого эпителия секреторные клетки располагаются группами вокруг небольшого просвета. На микросхеме 6 хорошо видны округлые секреторные отделы железы, каждый со своим просветом.\n\nОтвет: 6.",
@@ -906,20 +1618,42 @@
       "488bff2b04b571ed08bb8a53634642b7e7ff8a7d1c3eecf5f97f9047260ed1d5",
       "dfbb6dc7244e400c7497cbd06edaa695a4a6cf71460ea5c1c63da854e6cf1976"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a8833f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a8833f/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 4.2 Epithelial Tissue",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65101",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOA90286",
+    "answerFormat": "percent",
     "conditionSha256": "2272f98e8e2e07c0b0c1057d620dd2cc87b6c877d36dd71538f35e127bcd7d52",
     "answer": "50",
     "solution": "Для отмеченной пары достаточно данных о её собственных детях. При заданном в вопросе доминировании незакрашенная женщина имеет генотип aa. У закрашенного мужчины есть незакрашенный ребёнок, поэтому мужчина передал a и имеет генотип Aa. Потомство Aa × aa распределяется поровну: 50 % с признаком. В других ветвях рисунка есть закрашенные дети у незакрашенных родителей, что расходится с простой моделью полного доминирования.\n\nОтвет: 50.",
     "assetSha256": [
       "2208f58c9a7ca5bc229f0dfe3cced0d739008b805a2ecd20c6ec88848e5d4e50"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a90286"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a90286",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55158",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOACD807",
+    "answerFormat": "figure",
     "conditionSha256": "5413599198afb367c1060092b3c4321f9122104fb4653bc5f818b630c55e9bf9",
     "answer": "5",
     "solution": "Артерия несёт кровь от сердца. На схеме туловища стрелка в аорте направлена сверху вниз к органам, а в соседней полой вене — к сердцу. Линия 5 указывает на сосуд с нисходящим током крови.\n\nОтвет: 5.",
@@ -927,10 +1661,17 @@
       "f9b674243a4772b6965b23f57b26f9469fef6fb81bfe1401b687982ecd321890",
       "fab4bfdeb78277cc4d994dc1cc76012c971540bbe6d9c5cbad51f0570748dc39"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/acd807"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/acd807",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 20.5 Circulatory Pathways",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+      }
+    ]
   },
   {
     "id": "EGEBIOAFBF8A",
+    "answerFormat": "figure",
     "conditionSha256": "280f725e6538ccfee374fb7b032cf1dc26cdc4fd3953791a66d4a42689a3add4",
     "answer": "5",
     "solution": "Устьице образуют две замыкающие клетки и щель между ними. На виде эпидермиса сверху такая пара клеток с хлоропластами видна среди извилистых покровных клеток. Это рисунок 5.\n\nОтвет: 5.",
@@ -938,20 +1679,34 @@
       "0b30256003b3ee1fa88c824c0d1b242fac64c61ee803487af0a12f80af9b529b",
       "5726146c2fcfd2a5f6aa9ac05837ef62db43353c0d888391308aea5a6c02861b"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/afbf8a"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/afbf8a",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
+    ]
   },
   {
     "id": "EGEBIOB17908",
+    "answerFormat": "figure",
     "conditionSha256": "01b9dd477611dff23a1bdfede600060baceafca5a7df2054352b122bce4b8e0b",
     "answer": "6",
     "solution": "Синтез органических веществ из углекислого газа и воды за счёт энергии света идёт в хлоропластах. Овальная пластида с внутренними стопками мембран расположена слева и отмечена цифрой 6.\n\nОтвет: 6.",
     "assetSha256": [
       "944bb093284f33b0bf5c7dc01f595dc7c13a6ff95299d45c72d842fff8ee4721",
       "48f02af450930e138af8a57edddf2a606f47d5014cd6e579162a440082f6b1b8"
+    ],
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
     ]
   },
   {
     "id": "EGEBIOB8F26B",
+    "answerFormat": "figure",
     "conditionSha256": "62bb9edf57ecf9191d8270228bb164cf4fbe4eb34ec11318b36251fad704c004",
     "answer": "6",
     "solution": "Макроэргическое соединение, переносящее энергию между реакциями фотосинтеза, — АТФ. На схеме она образуется из АДФ и фосфата. Молекулу с тремя фосфатными остатками обозначает линия 6.\n\nОтвет: 6.",
@@ -959,10 +1714,21 @@
       "ed0e4ce1fa87f37f05c73c4f59fdfc29b05f3f67a3b0df0c8c3e2bd7a13698b9",
       "b8d73c6b11c14f445f01855c2d88ab287ea14f5c6144d60f8ac455a5ded8a0c3"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/b8f26b"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/b8f26b",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.4 ATP: Adenosine Triphosphate",
+        "url": "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65098",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOBAA1A6",
+    "answerFormat": "figure",
     "conditionSha256": "36b41ac71c53fc6fd30b82cb6bae5da3f074be382e6ce8d39b2e7cc9932b1108",
     "answer": "5",
     "solution": "Трахея идёт от гортани к месту разделения на главные бронхи. Её узнаём по поперечным хрящевым полукольцам на стенке. К этой трубке ведёт линия 5.\n\nОтвет: 5.",
@@ -970,10 +1736,21 @@
       "336d201f6b0ac7179a05b6bfac1541e38780a2382e8ba2dfb6b9cb802e5b3ed8",
       "fe6d456ce6dbb5854a0a29671d5d44c81dd69340b322ffa64db1e55b788d8556"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/baa1a6"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/baa1a6",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 22.1 Organs and Structures of the Respiratory System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52166",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOBB0A3C",
+    "answerFormat": "figure",
     "conditionSha256": "61a2db8e468e35c7ff2dcdb765ac73e532a86e9e01b0049aadee673506d12188",
     "answer": "3",
     "solution": "Сравниваем только варианты дрозофил на правой иллюстрации насекомых. У мухи под номером 3 хорошо развиты парные крылья нормальной длины. У ряда соседних вариантов форма или размер крыльев изменены, поэтому выбираем 3.\n\nОтвет: 3.",
@@ -984,10 +1761,21 @@
       "01c8d76b8359785762834a2e59d4479776a32666ccc01135a9653448a22730ca",
       "c49fc32551c4f7a984d86ee42ee323a7f1e3e0dd88713fc537f23d6dabef72e6"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/bb0a3c"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/bb0a3c",
+    "sources": [
+      {
+        "title": "FlyBase. Experiments with Drosophila for Biology Courses — Mutant phenotypes",
+        "url": "https://flybase.org/flybase/associated_files/Experiments_with_Drosophila_for_Biology_Courses.pdf#page=69"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=72936",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOBB2285",
+    "answerFormat": "figure",
     "conditionSha256": "fb858e5b1d66032be7dd14aa845e95edb34849da4fc617b79113b741e8756351",
     "answer": "6",
     "solution": "На схеме линия мейоза разделяет диплоидную и гаплоидную части цикла. Первая гаплоидная стадия после мейоза — спора. Она имеет номер 6 и затем даёт начало гаметофиту.\n\nОтвет: 6.",
@@ -995,10 +1783,17 @@
       "d2417cee072cd045d7d78fd0079234f53c27eaf781a5759dc6241a6aa1459f63",
       "914e3e36871d10eec3a3dbcbcf3a5ada1ec649ed2dd0e10090b06e40516cbed2"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/bb2285"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/bb2285",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIOC11953",
+    "answerFormat": "figure",
     "conditionSha256": "4ad56b7501b475151da5d0c574ec5cda8fa2e790006bee25042a5e493a888dd8",
     "answer": "6",
     "solution": "Почки — парные бобовидные органы, расположенные в поясничной области. На схеме отдельно показаны надпочечники над их верхними полюсами. Линия 6 идёт к самой почке.\n\nОтвет: 6.",
@@ -1006,10 +1801,21 @@
       "1fad6d759d664e02580969208b63c0292fe60d851712c36ea72783e9dc9278b7",
       "b007d5ac256ae9bf08eae1870e5f2721579268db8201b7ffad0abefb1f975ef8"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c11953"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c11953",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.3 Gross Anatomy of the Kidney",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65784",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOC3AB11",
+    "answerFormat": "figure",
     "conditionSha256": "84a580beacbfa6b6d715c37a12ae19d3286ec8ab5a18d3dd063ffa3cfd78c738",
     "answer": "6",
     "solution": "В соматической клетке эукариота диплоидный комплект хромосом заключён в ядре. Слева в растительной клетке линия 6 указывает на округлую структуру с ядерной оболочкой и ядрышком.\n\nОтвет: 6.",
@@ -1017,10 +1823,21 @@
       "55a996d81ea9349e8aa584599c2df2b066d7c5bc23c8d793ed7e5638d0712030",
       "e18c63802a06d9c933cc2d8b0bfe0cdce05c7af491bf5e4a6b3adc1bbeb97727"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c3ab11"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c3ab11",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=70722",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIOC450E8",
+    "answerFormat": "figure",
     "conditionSha256": "40fa13da3aa8552ee1a6e7f6aa0c1afa36c65e48baac0a967c079abfe1cca02a",
     "answer": "3",
     "solution": "При трансляции рибосома считывает кодоны информационной РНК. На схеме одноцепочечная молекула синтезируется на ДНК, выходит из ядра и направляется к рибосоме. Эта матрица обозначена цифрой 3.\n\nОтвет: 3.",
@@ -1028,10 +1845,21 @@
       "6b29ca8a6cdbf97defc08221b774cfcd678e855ea5877c7328f41cdbedd4cc80",
       "36154f6af6d010c1159bc5fe9c4d3b7cb2a9d110390c06886328f78168cf8160"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c450e8"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c450e8",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=50823",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOC7118F",
+    "answerFormat": "figure",
     "conditionSha256": "ac02bc4f5ed64dbb13d55e3084e9185372b28673d4a66f872dffc942c7b0568f",
     "answer": "4",
     "solution": "Сначала отделяем тело зародыша от оболочек, ворсин и заполненной жидкостью полости. Органы будущего организма формируются из тканей самого зародыша. Метка 4 находится на его контуре внутри оболочек.\n\nОтвет: 4.",
@@ -1039,10 +1867,21 @@
       "2e897130b4d6e778c87b5829833a303a5f8b342fdc2a671cc0b47c07c26c871a",
       "a46c319e6b80fadb833030015e9163e25f28cc2c7e1a531d50d95cc0bb0dfbb3"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c7118f"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c7118f",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=71428",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOC903A3",
+    "answerFormat": "term",
     "conditionSha256": "1220b719116a4daadc294b77e709473fd34122518d10fa3740d16d05a0c50864",
     "answer": "измерение",
     "solution": "Во второй строке лист приложен к линейке. По делениям шкалы исследователь получает численное значение длины в принятой единице. Это измерение.\n\nОтвет: измерение.",
@@ -1050,10 +1889,17 @@
       "bccd0a63c6c1c8082516889efed5bc3739127a937eb5be412f0ae7f6fdaba054",
       "5d6024ebd21645ed163ffbc7adfcaa1dca9079c3b7d42baea8ca30fcda43a358"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c903a3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c903a3/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.1 The Science of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIOCBD114",
+    "answerFormat": "term",
     "conditionSha256": "42b148233db90626c1d519aa5381714a4c310c74bbf100944e5c76726329b797",
     "answer": "популяционный",
     "solution": "На первой иллюстрации дан отдельный муравей, на второй — несколько пчёл одного вида, которые взаимодействуют друг с другом. Переход от отдельной особи к совокупности особей одного вида соответствует популяционному, или популяционно-видовому, уровню.\n\nОтвет: популяционный.",
@@ -1061,10 +1907,17 @@
       "29cd5dea5ef357c7fd30c4c9c6855b406de182fd0fbeb862adfd7aa7ea3e8ee8",
       "0083dca3d54b99307b6803414d4be92bcb955cd2c44e39f79c0525d6cbe8eef4"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbd114/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbd114/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIOCBE260",
+    "answerFormat": "term",
     "conditionSha256": "474be7620e5392cbe0bfbb6fbebd7c2abd20c19f5ce7575ec3cfe9c554f1e69b",
     "answer": "экология",
     "solution": "Во второй строке схема связывает растения, животных и атмосферу потоками углерода. Такие связи между организмами и неживой средой, в том числе круговороты веществ, рассматривает экология.\n\nОтвет: экология.",
@@ -1072,20 +1925,38 @@
       "48c1285cb6467a7321156119cfd9088f8667cda2c15b61010b41e1e9f847bb73",
       "a04e6aae8229e9e3d1d24cde582302044e2830a9ae1b82621c494eafb4decd19"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbe260/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbe260/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 44.1 The Scope of Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/44-1-the-scope-of-ecology"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65455",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOCCF899",
+    "answerFormat": "changes",
     "conditionSha256": "05930e8899cf63d398931e17e284e6000dfc905cbd9fc60552cefb4eec7b8ad9",
     "answer": "33",
     "solution": "У реципиента группы III на эритроцитах есть антиген B и отсутствует A. Эритроциты донора группы I не добавляют ни A, ни B. В поставленной задаче учитывают поступление новых антигенов: антиген A не появляется (3), количество антигена B не пополняется (3).\n\nОтвет: 33.",
     "assetSha256": [
       "e0b63c721c7c1949bc1a5fc73563ef543a11ccb30c23e4554242e5c181a44eec"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ccf899/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ccf899/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 18.6 Blood Typing",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing"
+      }
+    ]
   },
   {
     "id": "EGEBIOD1AD04",
+    "answerFormat": "figure",
     "conditionSha256": "70cfb0e8f06203ccb6aa4b7f9c72fc874392eb473578e7fa05d868feed4ad827",
     "answer": "3",
     "solution": "На рисунке показана эндоплазматическая сеть рядом с ядром. Две мембраны образуют ядерную оболочку, видимую как двойной контур крупной овальной структуры. К этому контуру указывает цифра 3.\n\nОтвет: 3.",
@@ -1093,20 +1964,38 @@
       "6453530e4342b670bee1c71bf90b13ec8d2679a5be34a98006f325ab5af5824a",
       "f4e0607f2a91cdad7a91a51dd584290aba8a2bd2336d8b5f10421e6b46787650"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d1ad04"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d1ad04",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOD5DFFC",
+    "answerFormat": "changes",
     "conditionSha256": "0f57c03cfd2015e0bc8daf48d1167153ac25c67b369d6e8efab75d0ad70a3826",
     "answer": "12",
     "solution": "Стрелка показывает переход от согнутого локтя к разогнутому. Места прикрепления сгибателя, двуглавой мышцы, удаляются друг от друга: её длина увеличивается (1). Длина разгибателя, трёхглавой мышцы, при таком движении уменьшается (2).\n\nОтвет: 12.",
     "assetSha256": [
       "ce00c7389cb2605aeb9be4ff8cce6d3eb298903e607c7edcc100bef2ced53dd5"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d5dffc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d5dffc/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 10.3 Muscle Fiber Contraction and Relaxation",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65456",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOD62449",
+    "answerFormat": "figure",
     "conditionSha256": "3a67583e480c26992842bae09e655d52e672f476541ec6f99becf65ad1abc306",
     "answer": "4",
     "solution": "Гаметы — клетки, которые попарно сливаются и образуют зиготу. На схеме показаны мелкие жгутиковые клетки, выходящие из нитей водоросли и направляющиеся к слиянию. Они обозначены цифрой 4.\n\nОтвет: 4.",
@@ -1114,10 +2003,21 @@
       "b037b27511de4ce4678ec378d501143d2ee245d6ed4a9409f6c0dc29404bfce0",
       "1649df098db9a6db04e500ed26ccd39e3245258809a48a5581fddeb3fb069548"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d62449"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d62449",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.2 Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/43-2-fertilization"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52103",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOD83374",
+    "answerFormat": "figure",
     "conditionSha256": "703cb8779e7d55c8bce56b39025c5710d13e7df05f2de0d84e857c8e032352b5",
     "answer": "6",
     "solution": "Женский гаметофит цветкового растения — зародышевый мешок. Он развивается из одной сохранившейся мегаспоры. Конечная крупная структура правой последовательности с яйцевым аппаратом и центральной клеткой обозначена цифрой 6.\n\nОтвет: 6.",
@@ -1126,20 +2026,42 @@
       "6e1c2ba92c6713b09776fd098fb02fd4430b1da7e71bb5cd561600cb938bcd00",
       "5efa37ca23bbf9996d24c8885dcd6a8791899beeadb03420c73c8f1ff3a8c729"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d83374/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d83374/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.1 Reproductive Development and Structure",
+        "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63466",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOD9D356",
+    "answerFormat": "percent",
     "conditionSha256": "9b934ea7020148364eb9c05aeece5710ad2491dfb4c65f4671189b08918e4e8a",
     "answer": "75",
     "solution": "Оба отмеченных родителя закрашены, но среди их детей есть незакрашенная дочь. Оба родителя несут рецессивный аллель: Aa × Aa. Доминантный признак проявится у AA и Aa. Их общая доля составляет ⟦3¦4⟧ = 75 %.\n\nОтвет: 75.",
     "assetSha256": [
       "ea86a7ec2f515320ade70db483956952c10353642f3935330396a36c5583a725"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d9d356/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d9d356/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=24242",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIODC76CE",
+    "answerFormat": "term",
     "conditionSha256": "99c15134c60627c0fa21bf2c23db13ae0c0e95e8e6198aab34c350526b0b64eb",
     "answer": "наблюдение",
     "solution": "Человек рассматривает объект через оптический прибор и фиксирует увиденное. На рисунке нет воздействия, изменяющего условия для объекта. Такой общенаучный метод называется наблюдением.\n\nОтвет: наблюдение.",
@@ -1147,10 +2069,17 @@
       "445f1c5e472c3f0dd36bec1dd5f48f04f53b23102ba11524085c235e7c2b34b5",
       "7398fb17b2044a4b27a62a8fadadae03ada7db5840244da50a7f77ec57d6b6b5"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/dc76ce"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/dc76ce",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 1.1 The Science of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIODFD272",
+    "answerFormat": "figure",
     "conditionSha256": "e672d48a0ab39f618c135cf7fac7cfd42eeea9227f065a81900a660c674ebce2",
     "answer": "6",
     "solution": "Мочеточник — тонкая трубка, по которой моча поступает в мочевой пузырь. На схеме надо проследить ход трубки к пузырю снизу живота. Эту трубку, а не сам пузырь, обозначает цифра 6.\n\nОтвет: 6.",
@@ -1158,10 +2087,17 @@
       "86b07b299de92a50d79592e8c2b76c677b0e89534f4aadd10e13ec8d5aada8ae",
       "01f9b1d998c4a7bfd9664513ff1ffea97c3aab053274220042c4499db3e0ccd3"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/dfd272"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/dfd272",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.2 Gross Anatomy of Urine Transport",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIOE1B001",
+    "answerFormat": "figure",
     "conditionSha256": "3bc7273cb20ce535e7ebdf425e18e5f35a166967a1e0ef2069d13056036541f8",
     "answer": "4",
     "solution": "В дерме видна сеть трубок, от которых отходят тонкие петли в сторону сосочков кожи. Это кровеносные сосуды, к одному из которых ведёт метка 4. Линия 5 указывает на косо расположенную мышцу волоса.\n\nОтвет: 4.",
@@ -1169,10 +2105,21 @@
       "61c46b685fad546379f907b8bfe74dee14e57a227b0a3886f46f0266d597ef68",
       "493414057bd448943e8726c3c155b15e8f0342319b4774364413540e663f5436"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/e1b001"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/e1b001",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=54851",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOE66566",
+    "answerFormat": "figure",
     "conditionSha256": "6e821b519180fb6087efd1abe1f21650a43d4672bcc7cba1d2d5fcba9687dcc6",
     "answer": "7",
     "solution": "Варолиев мост — отдел ствола мозга, расположенный над продолговатым мозгом и спереди от мозжечка. На срединном разрезе характерному округлому утолщению соответствует метка 7.\n\nОтвет: 7.",
@@ -1180,10 +2127,21 @@
       "1df6b3a806e781fa7f7d8a2ec61ee938be291fc9afb66b72ca6c0d1ab7d9fc4e",
       "a4229aee71d2c180158b37671cdd137fece57ea6619288acbad85cf6b9e9c204"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e66566/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e66566/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=72922",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOE69174",
+    "answerFormat": "figure",
     "conditionSha256": "711b88e13c2984cc47704168b8c20c2a725b97f2cec335d02e0c21dfe0a09d97",
     "answer": "5",
     "solution": "У гималайского кролика образование тёмного пигмента зависит от местной температуры кожи. На рисунке пятно появляется там, где спину охлаждали льдом. Номер 5 обозначает воздействие холода, а номер 6 — его видимый результат.\n\nОтвет: 5.",
@@ -1192,10 +2150,17 @@
       "e072b1166073bba8092ae20b39c60b4cf87481c169d1f78a053d2b9dfafbede2",
       "496eeb36a18f4fa69526e87e993adf231593a0b4b88902e97ac82356c28f39d1"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/e69174"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/e69174",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIOEA3E6A",
+    "answerFormat": "percent",
     "conditionSha256": "395919db8275d85d244ea63e484fd24e5366c36636ca6d8a5f305bbefd1b8279",
     "answer": "75",
     "solution": "Оба родителя в браке 1 имеют доминантный признак. У них уже показан ребёнок без него, то есть aa. По одному a он получил от каждого родителя, значит, оба родителя Aa. Для Aa × Aa доминантный фенотип имеют три из четырёх равновероятных сочетаний, или 75 %.\n\nОтвет: 75.",
@@ -1203,10 +2168,21 @@
       "75f30071571c4c33f00ca4c7ee87be6eb5ee76dbae2972bd658a430ef6d3e7b9",
       "3c19881fbf4063227ee3fc7f34c9d0f334b93007fc77209c1bf136ab12d63aea"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ea3e6a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ea3e6a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57025",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOEB345D",
+    "answerFormat": "figure",
     "conditionSha256": "00c72a6d80ad5e5881343bfc3ae9a3a261ba7c24b602422c8533b6413666a949",
     "answer": "6",
     "solution": "Плод развивается из завязи цветка, поэтому искать нужно покрытосеменное растение. На рисунке 6 видны цветущий травянистый побег и листья клевера. Остальные показанные растения размножаются спорами или образуют семена без плода.\n\nОтвет: 6.",
@@ -1219,10 +2195,17 @@
       "673217c07e80a11852fd0ba35fab9ad2d1443996bfde28eb47736edc103fd13c",
       "ed07b4618cbd048242b82e0df25d958cf8f08fe5694d99ac54ff5575307a32f5"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/eb345d"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/eb345d",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
+    ]
   },
   {
     "id": "EGEBIOED4955",
+    "answerFormat": "figure",
     "conditionSha256": "c294247c6cc297c57b84d5f80b030096fe960cbf3bd91d81030c7c6015d20eea",
     "answer": "7",
     "solution": "В остановке кровотечения участвуют тромбоциты. В отличие от дисковидного эритроцита (5) и ядерного лейкоцита (6) тромбоцит показан как небольшой фрагмент неправильной формы с отростками. Это номер 7.\n\nОтвет: 7.",
@@ -1230,10 +2213,21 @@
       "a97a32085d08e1ae4ffa8d26f4f7ed475c759e60c4bfa7179b05f8497747a975",
       "036f44da1315d5580fcb7ede95b5b93abeb7a293754fde2002080d49df09bfff"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/ed4955"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/ed4955",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 18.5 Hemostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=61085",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOEEDC11",
+    "answerFormat": "figure",
     "conditionSha256": "9991b47cd49b23c0928fbc89876e264d7804f8da1a70bfae6b64a150b67eb51a",
     "answer": "5",
     "solution": "У пеницилла спороносные веточки образуют характерные кисточки с цепочками конидий. Такие кисточки видны под номером 5. У плесени под номером 2 на концах ножек расположены шаровидные спорангии.\n\nОтвет: 5.",
@@ -1241,10 +2235,17 @@
       "1e7a6a1925d18aa32d9411685b1137e0274e9bab1dd18ea4ec97c291989d10a1",
       "86e1f73d9916ac9aa5601517be91e649e493275397f8d24b3298cf845af56fb0"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/eedc11"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/eedc11",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.2 Classifications of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-2-classifications-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIOF01B12",
+    "answerFormat": "figure",
     "conditionSha256": "3f59e489087fbc0a3794a0675a47520d4f806b9b9eacd9fee89d26159359902f",
     "answer": "4",
     "solution": "Фильтрация плазмы и последующее образование мочи происходят в нефронах почки. На рисунке бобовидный орган в разрезе, с чашечками и лоханкой внутри, обозначен цифрой 4.\n\nОтвет: 4.",
@@ -1252,20 +2253,38 @@
       "c9843c5471eb86a5987c3f38d3a97707f301054945b58363853b541d1bb22191",
       "31ed09a9d8b5192457e9dcd7d426cef753e411d00e365c2f32b94f8d74f1188d"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f01b12"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f01b12",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.3 Gross Anatomy of the Kidney",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      }
+    ]
   },
   {
     "id": "EGEBIOF274A9",
+    "answerFormat": "percent",
     "conditionSha256": "9b934ea7020148364eb9c05aeece5710ad2491dfb4c65f4671189b08918e4e8a",
     "answer": "25",
     "solution": "У незакрашенных родителей 1 и 2 родилась закрашенная дочь. При аутосомном рецессивном наследовании она имеет генотип aa и получила по аллелю a от каждого родителя. Оба имеют генотип Aa. Вероятность передать a одновременно равна ⟦1¦2⟧ · ⟦1¦2⟧ = 25 %.\n\nОтвет: 25.",
     "assetSha256": [
       "004eef1fa143783d6453123cc853351e25c061eefd974e0caf9cddcd7abd31c3"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f274a9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f274a9/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=24242",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOF47A6B",
+    "answerFormat": "term",
     "conditionSha256": "02d4d3913977f4962b38345d6a8b7092a0b191bd6094366c659afce6ff2a76c5",
     "answer": "микроскопия",
     "solution": "На второй иллюстрации различимы отдельные клетки листа и хлоропласты внутри них. Для рассмотрения таких деталей исследуют тонкий срез под микроскопом. Название метода — микроскопия.\n\nОтвет: микроскопия.",
@@ -1273,10 +2292,17 @@
       "c55d34c10d100faebf32dc4c8961fc75f600130272142c0a6791affffc8dd746",
       "a82c40e0519cd53c5abc94099d2e16c1655440019ea2d8e6fc4ae42b54af5ff6"
     ],
-    "answerSource": "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_biologia_ege_2025.pdf#page=55"
+    "answerSource": "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_biologia_ege_2025.pdf#page=55",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOF4EEEC",
+    "answerFormat": "figure",
     "conditionSha256": "58a8c06bc9970fccb952e69ce33f0caa4d3d7f1165b562d97236f0848b27e0ea",
     "answer": "6",
     "solution": "Локтевая кость — кость предплечья с крупным отростком, образующим выступ локтя при сгибании руки. Если проследить кость от этого выступа вдоль предплечья, на неё указывает линия 6.\n\nОтвет: 6.",
@@ -1284,10 +2310,17 @@
       "b03b5f77fb84a1307bbdeb89df4cc8a3c574e6b0bde89d4f113aa662d0aace21",
       "7b7afbee23b416ef18eff1f3b4e43765cc76dafd503e28a923726a528951b7ec"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f4eeec"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f4eeec",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 8.2 Bones of the Upper Limb",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+      }
+    ]
   },
   {
     "id": "EGEBIOF5AB46",
+    "answerFormat": "figure",
     "conditionSha256": "2c7f9bd7bbfe1e470a4c1a2dc27130b58581da13918baa47614340ac261f35c9",
     "answer": "8",
     "solution": "При гаструляции образуется двухслойная стенка зародыша и первичная кишка, сообщающаяся с внешней средой через первичный рот. На стадии 7 впячивание только начинается, а на стадии 8 видны уже сформированные слои и полость первичной кишки.\n\nОтвет: 8.",
@@ -1295,20 +2328,42 @@
       "37063d1c86796eaf87dba947cb88180415d79f32dd81ee273ee4737a6454388d",
       "22d694c4c6b53bf9ac85d9b8e83c7a0fb3699cd54b4da3b2f1ee151f6e818856"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f5ab46"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f5ab46",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.6 Fertilization and Early Embryonic Development",
+        "url": "https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56146",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOF90B93",
+    "answerFormat": "number",
     "conditionSha256": "cb2ead1a44ff6cf37303c24cfddea482a41bb1777c341544f859f460b383c598",
     "answer": "2",
     "solution": "В нижней части родословной у двух закрашенных родителей есть незакрашенный ребёнок: закрашен доминантный признак. У закрашенной женщины 1 родился сын без признака (aa). Она передала ему a, следовательно, её генотип Aa. Её гаметы бывают двух типов, A и a.\n\nОтвет: 2.",
     "assetSha256": [
       "636528476259ff2d9735560f0d69561b34f3e97d43052c8826e4dc76f16e10c5"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f90b93/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f90b93/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=69476",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOF9255D",
+    "answerFormat": "figure",
     "conditionSha256": "0483adec055cfc6e4f6098a0687189bffa9d99fb0893162949b3e570904a0773",
     "answer": "6",
     "solution": "У ракообразных имеется наружный хитиновый скелет, который у краба образует плотный панцирь. На рисунке краб с клешнями и членистыми ногами находится под номером 6.\n\nОтвет: 6.",
@@ -1316,10 +2371,21 @@
       "3fa5c7bbe0f5eaa279956fe278de5a892a6a60bf3d0372e11f192e830e29150f",
       "b760f63aca1e045eab547fe2bb2e61353654f6248b468d028e40d5986c75fc72"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f9255d"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f9255d",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=77777",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOFB2D75",
+    "answerFormat": "figure",
     "conditionSha256": "ac959498804d95fa9c33c3672045194ab589e8ca0de1884c720ed09263199c14",
     "answer": "6",
     "solution": "Репликация ДНК происходит в синтетическом периоде интерфазы, между периодами роста до и после удвоения. После сектора митоза на схеме последовательно идут 5, 6 и 7. Средний из этих секторов, номер 6, соответствует S-периоду.\n\nОтвет: 6.",
@@ -1327,10 +2393,21 @@
       "7324464870abeee43c87254978b9bd90f7ddabc0bb17441df666a0026d8302ff",
       "0b9c5576963229df6d87279452539c0ca2013c0218bd762d0b1435b234fb4505"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/fb2d75"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/fb2d75",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — The Mechanics of Cell Division",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21065/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=51026",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOFF295F",
+    "answerFormat": "figure",
     "conditionSha256": "ea4dca7f1df0ce573a0409712410dd0a9f4e93a8365d4ce35ebed04748a44859",
     "answer": "8",
     "solution": "После оплодотворения образуется зигота (7). Из неё в нижней области схемы, обозначенной 2n, вырастает многоклеточная стадия. Крупный круг 8 — взрослый диплоидный организм.\n\nОтвет: 8.",
@@ -1338,6 +2415,12 @@
       "3acbf43f1128d2e7955486c7bd382a2ab1f639740778a797d75f4b759177d41f",
       "c5f56d36f4321f67a54dff978903575a1064d0537d17c48b92b56ec6ec503f76"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/ff295f"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/ff295f",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   }
 ]

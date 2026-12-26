@@ -1,76 +1,167 @@
 [
   {
     "id": "EGEBIO0570DC",
+    "answerFormat": "matching",
     "conditionSha256": "504d6b673a85730c61fab119a6860cb7cef6e456c128857d23563a5de67b6e8a",
     "answer": "23131",
     "solution": "Танец самца — последовательность действий, поэтому это поведенческая адаптация. Расход жира и замедление сердцебиения относятся к работе организма. Корневые клубни и форма морды характеризуют внешнее или внутреннее строение.\n\nА — 2, Б — 3, В — 1, Г — 3, Д — 1. Ответ: 23131.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0570dc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0570dc/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 45.7 Behavioral Biology: Proximate and Ultimate Causes of Behavior",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ]
   },
   {
     "id": "EGEBIO0650A8",
+    "answerFormat": "matching",
     "conditionSha256": "b1489ca03e7962a3481ca4777a239576f01966f0e0a584e40132ab84ea90212e",
     "answer": "221211",
     "solution": "Мох нуждается в воде для движения сперматозоидов. На гаметофите образуется спорогон, а из споры вырастает протонема. У цветковых мегаспора образуется в семязачатке, генеративная клетка даёт два спермия, которые участвуют в двойном оплодотворении.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 1, Е — 1. Ответ: 221211.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0650a8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0650a8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 25.3 Bryophytes",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO1848DC",
+    "answerFormat": "matching",
     "conditionSha256": "da01efdae89fcb32d3a6d6f3eb08664a167983ea31523652608b125c5db3c3dd",
     "answer": "122112",
     "solution": "Шляпочные грибы образуют многоклеточный мицелий, плодовые тела, а отдельные виды — микоризу. Дрожжи представлены преимущественно одиночными клетками, часто почкуются и способны получать энергию при спиртовом брожении.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 1, Е — 2. Ответ: 122112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1848dc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1848dc/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO26C6DD",
+    "answerFormat": "matching",
     "conditionSha256": "d066662badecaa28b6476ecf999355f08af38af1af4ace8457ade459ac5d2563",
     "answer": "122112",
     "solution": "У типичного земноводного развитие идёт за счёт желтка икринки; после личиночной стадии происходит метаморфоз. У плацентарного млекопитающего оплодотворение обычно происходит в яйцеводе, а зародыш развивается в матке и связан с организмом матери через плаценту.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 1, Е — 2. Ответ: 122112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/26c6dd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/26c6dd/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIO28B357",
+    "answerFormat": "matching",
     "conditionSha256": "9412729ddf782b52942bbe0bf184d4fceb6a585b77ac5e988ecc74d88581099c",
     "answer": "122112",
     "solution": "Клеточные стенки растений содержат целлюлозу, а рост обеспечивается меристемами. Гормональная регуляция действует у них без нервной системы. Гетеротрофное питание характерно для животных, у ряда животных образуется мочевина, а у членистоногих хитин входит в наружный скелет.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 1, Е — 2. Ответ: 122112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/28b357/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/28b357/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 30.1 The Plant Body",
+        "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"
+      }
+    ]
   },
   {
     "id": "EGEBIO49E8AF",
+    "answerFormat": "matching",
     "conditionSha256": "882f5251d8d9cf8cf24b6a6f5579bdd76d1649572754300a6887ab2debc79049",
     "answer": "12122",
     "solution": "У прокариот генетический материал лежит в нуклеоиде, а мембранных органоидов нет. Для эукариот характерны линейные ядерные хромосомы, окисление органических веществ в митохондриях и возможность мейотического деления.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2. Ответ: 12122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/49e8af/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/49e8af/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO5B6220",
+    "answerFormat": "matching",
     "conditionSha256": "0c0d96d6a3a6ef28b250f16420c74e4928cfea32420105ead6b67c59ceed6040",
     "answer": "21211",
     "solution": "Цистерны Гольджи изменяют, сортируют и упаковывают продукты биосинтеза. Здесь также образуются полисахариды для стенки растительной клетки. В лизосомах ферменты гидролизуют крупные молекулы и участвуют в разрушении отслуживших частей клеток и тканей.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 1. Ответ: 21211.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5b6220/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5b6220/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO6C6320",
+    "answerFormat": "matching",
     "conditionSha256": "cdd2ae41e6141d04da2e7c14d6c43d32eebadac3312a2e261df44281b65201cc",
     "answer": "121122",
     "solution": "У мха спора прорастает в протонему, дающую взрослый гаметофит; коробочка на ножке развивается на нём. У папоротника из споры растёт заросток, а из зиготы — крупный спорофит со спорангиями на листьях.\n\nА — 1, Б — 2, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 121122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6c6320/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6c6320/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 25.3 Bryophytes",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO6E58D3",
+    "answerFormat": "matching",
     "conditionSha256": "73832b8f92dc586b6bd9501c3e208f6ed32c2bb5d4d8a333ce9545ed06cd6eba",
     "answer": "112122",
     "solution": "Споры папоротника, заросток хвоща и мужские гаметы голосеменного несут один набор хромосом. Спорофит мха вырастает из зиготы. Бластомеры и клетки мезодермы животных тоже возникают её митотическими делениями и диплоидны.\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 112122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6e58d3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6e58d3/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO7708D4",
+    "answerFormat": "matching",
     "conditionSha256": "a7c9d4b14fdaf199ce7748d1d6311fe82588e3e035ffef4483f75f869bbfa927",
     "answer": "112211",
     "solution": "Белки состоят из аминокислот, сворачиваются в объёмные структуры, входят в хромосомы как гистоны и выполняют функции ферментов. Фосфолипиды формируют мембранный бислой, а при окислении жиров выделяется около 9 ккал на грамм.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 1, Е — 1. Ответ: 112211.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7708d4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7708d4/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 3.3 Lipids",
+        "url": "https://openstax.org/books/biology-2e/pages/3-3-lipids"
+      }
+    ]
   },
   {
     "id": "EGEBIO789CDF",
+    "answerFormat": "matching",
     "conditionSha256": "6f83cccf9210d82ed9ce08b1d623ed7007c2ffbb74074d684a504509f965ba8d",
     "answer": "212212",
     "solution": "Венозная кровь в сердце рыбы и влажная слизистая кожа земноводного относятся к примерам холоднокровных. Альвеолы млекопитающих, шерсть или перья, разделённые потоки крови в сердце и высокий обмен характерны для перечисленных в задании теплокровных групп.\n\nА — 2, Б — 1, В — 2, Г — 2, Д — 1, Е — 2. Ответ: 212212.",
@@ -78,122 +169,293 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=70736",
       "comparison": "identical"
-    }
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 24.6 Energy and Heat Balance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+      }
+    ]
   },
   {
     "id": "EGEBIO795357",
+    "answerFormat": "matching",
     "conditionSha256": "517a5b74f315f170a962b40ff4681eb972f196aee9e2efff96c2907f85b519ba",
     "answer": "112211",
     "solution": "Цевка и перья указывают на птиц. В предложенном сравнении зубы, длинный хвостовой отдел, отсутствие воздушных полостей в костях и небольшая грудина без киля относятся к типичной рептилии. Каждый из последних признаков по отдельности может встречаться не у всех представителей класса.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 1, Е — 1. Ответ: 112211.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/795357/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/795357/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.5 Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      }
+    ]
   },
   {
     "id": "EGEBIO7AA0D4",
+    "answerFormat": "matching",
     "conditionSha256": "6f792f24b123d2c0ce2596833854775d2b1595df66c0ba64f559692e92b77e09",
     "answer": "112221",
     "solution": "У брюхоногих есть голова с мускулистым языком и тёркой, у многих раковина спиральная, а наземные формы дышат лёгким. У двустворчатых голова редуцирована: тело состоит из туловища и ноги, пищевые частицы отфильтровываются из воды, движущейся через сифоны.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 2, Е — 1. Ответ: 112221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7aa0d4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7aa0d4/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO7CA3D3",
+    "answerFormat": "matching",
     "conditionSha256": "2ef446a29b04118e0b8aa4a94f50c4b248ddb6e27e3dfaa5ce8a762957a73327",
     "answer": "223312",
     "solution": "Многоклеточность открыла возможность специализации клеток и появления тканей. Присоски и крючки, высокая плодовитость и изменение шерсти помогают в определённых условиях. Обширная редукция тела саккулины и потеря фотосинтеза растением-паразитом относятся к общей дегенерации.\n\nА — 2, Б — 2, В — 3, Г — 3, Д — 1, Е — 2. Ответ: 223312.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7ca3d3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7ca3d3/reshenie/",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      }
+    ]
   },
   {
     "id": "EGEBIO7FEBA1",
+    "answerFormat": "matching",
     "conditionSha256": "3c5f4696f110b42c834a24e8d3f440191a0a6ac79dfb8b24bd0e4bdde7a8ec0e",
     "answer": "112212",
     "solution": "АТФ — отдельный нуклеотид с рибозой и тремя фосфатными группами, переносчик энергии в клетке. ДНК — полимер из дезоксирибонуклеотидов; две комплементарные цепи обеспечивают хранение и передачу генетической информации.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 1, Е — 2. Ответ: 112212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7feba1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7feba1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 3.5 Nucleic Acids",
+        "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+      }
+    ]
   },
   {
     "id": "EGEBIO820E25",
+    "answerFormat": "matching",
     "conditionSha256": "eaa1a52bce5be175d515e6ee0dae0c46f876fac0455efd51e669abdecc480154",
     "answer": "111221",
     "solution": "Лимфатические капилляры начинаются слепо в тканях и принимают, в частности, продукты всасывания жиров в кишечнике. Лимфа проходит через узлы и возвращается в кровь по протокам, включая грудной. Кислород переносит кровь, её движение поддерживает сердце с поперечнополосатым миокардом.\n\nА — 1, Б — 1, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 111221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/820e25/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/820e25/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 20.1 Structure and Function of Blood Vessels",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 21.1 Anatomy of the Lymphatic and Immune Systems",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+      }
+    ]
   },
   {
     "id": "EGEBIO83E1DC",
+    "answerFormat": "matching",
     "conditionSha256": "f38bb1f916432854d5760759b79f074af10cdfa80c66f54471b55b79a7d159f7",
     "answer": "21332",
     "solution": "В метафазе митоза хромосомы стоят на экваторе. В анафазе центромеры делятся, поэтому до разделения клетки суммарный набор обозначают 4n4c. В профазе I мейоза происходит кроссинговер и формируется веретено деления; образование веретена встречается и в других профазах, но это единственная профаза среди вариантов.\n\nА — 2, Б — 1, В — 3, Г — 3, Д — 2. Ответ: 21332.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83e1dc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83e1dc/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO83EA5D",
+    "answerFormat": "matching",
     "conditionSha256": "74f3704bced38c5df45f932ac599fc1ef2b79a61daeb45b7c9d75e42abfabd77",
     "answer": "11221",
     "solution": "Белая окраска глаз, гемофилия и отрицательный резус-фактор у потомства могут проявиться при получении соответствующих аллелей от родителей. Число зубчиков листа в пределах одной кроны и яйценоскость при смене рациона варьируют без наследственной смены генотипа.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 1. Ответ: 11221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83ea5d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83ea5d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO8549DE",
+    "answerFormat": "matching",
     "conditionSha256": "d324b8ef8a985e433200747aee993e7a4b97bb103c8778076d9cd3e4180a1318",
     "answer": "112122",
     "solution": "Рост числа тёмных бабочек, устойчивых насекомых или более мелких крабов показывает направленный сдвиг признака. Стабилизирующий отбор поддерживает прежний диапазон размеров ушей и помогает объяснить длительное сохранение признаков гинкго и кистепёрых рыб.\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 112122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8549de/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8549de/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO875853",
+    "answerFormat": "matching",
     "conditionSha256": "61d4a74cec900c12c6bdd0853a4dc0115661214e61a330676118c4b22494c86d",
     "answer": "21212",
     "solution": "Окислительное фосфорилирование идёт на кристах внутренней мембраны митохондрий. Лизосома окружена одной мембраной, содержит расщепляющие ферменты и при слиянии с вакуолью обеспечивает внутриклеточное пищеварение.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 2. Ответ: 21212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/875853/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/875853/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 7.4 Oxidative Phosphorylation",
+        "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      }
+    ]
   },
   {
     "id": "EGEBIO88C8D2",
+    "answerFormat": "matching",
     "conditionSha256": "b8d164b50a1b852f0bf47827ac512f853ecfcedac241fe6bbf86dfa06df518ea",
     "answer": "122211",
     "solution": "Две антипараллельные цепи ДНК хранят последовательность наследственной информации и служат матрицами при репликации. Урацил характерен для РНК. Рибосомная РНК входит в рибосомы, а транспортная доставляет аминокислоты.\n\nА — 1, Б — 2, В — 2, Г — 2, Д — 1, Е — 1. Ответ: 122211.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/88c8d2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/88c8d2/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 3.5 Nucleic Acids",
+        "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ]
   },
   {
     "id": "EGEBIO929B58",
+    "answerFormat": "matching",
     "conditionSha256": "cc468629ec7b47dd7d67505e164a3436be045f3b68d109433d12641b2ec2f016",
     "answer": "12121",
     "solution": "Колючка кактуса и ловушка росянки — листья, клубень картофеля и ус земляники — побеги, нога лошади и крыло птицы — передние конечности позвоночных. Их происхождение общее. Крылья птицы и насекомого различны по происхождению, как и запасающие органы побегового и корневого происхождения.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 1. Ответ: 12121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/929b58/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/929b58/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOA2CD22",
+    "answerFormat": "matching",
     "conditionSha256": "6833f0bb952c7680778028b80b253166d259c1aa41e0e5fc8acb7547e2bf3501",
     "answer": "112122",
     "solution": "Споры и зооспоры обеспечивают размножение без слияния гамет; при митотическом бесполом размножении сохраняется родительский генотип. Слияние гаплоидных ядер образует зиготу с новым сочетанием аллелей. Этим объясняется комбинативная изменчивость при половом размножении.\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 112122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a2cd22/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a2cd22/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 32.3 Asexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.1 Reproduction Methods",
+        "url": "https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods"
+      }
+    ]
   },
   {
     "id": "EGEBIOA41D5B",
+    "answerFormat": "matching",
     "conditionSha256": "c92e45bd8aff8441f715df1618a9c513a55344356b1de99f03f8f2811b7ac471",
     "answer": "121221",
     "solution": "При трансляции рибосома читает матрицу мРНК и соединяет аминокислоты, доставленные тРНК. При хемосинтезе энергия окисления неорганических соединений, например сероводорода, идёт на образование органических веществ из неорганических.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 121221.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a41d5b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a41d5b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 22.3 Prokaryotic Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIOA7ED28",
+    "answerFormat": "matching",
     "conditionSha256": "181c2ced0d5ce82ab5824b2e931c887c6f1ef13d4a59b2a134ae4701f9cd6402",
     "answer": "221112",
     "solution": "В кариоплазме ядра находятся линейные хромосомы, материал которых в интерфазе представлен хроматином. ДНК митохондрии обычно кольцевая; её внутренняя мембрана образует кристы, на которых работают ферменты дыхательной цепи.\n\nА — 2, Б — 2, В — 1, Г — 1, Д — 1, Е — 2. Ответ: 221112.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a7ed28/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a7ed28/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOA80928",
+    "answerFormat": "matching",
     "conditionSha256": "fc9d56dc0efb8e0d0da8b41726e4b7568b6d958468152f2895c05c3846d90d58",
     "answer": "21122",
     "solution": "Окрашенное плодовое тело шляпочного гриба несёт спороносный слой. Подземные нити мицелия поглощают растворённые вещества, могут разрастаться из фрагментов и образовывать с корнями микоризу.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 2. Ответ: 21122.",
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a80928"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a80928",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIOCCDA54",
+    "answerFormat": "matching",
     "conditionSha256": "8dd61f8eb01f37c1fd04d85919592edd2f3297221a0e733c9292d4d6728c222a",
     "answer": "211212",
     "solution": "Чашевидный таз и сводчатая стопа связаны с прямохождением человека; его нижняя челюсть имеет выраженный подбородочный выступ. У шимпанзе сильнее развит лицевой отдел, выступают надбровные дуги, а грудная клетка в этом сравнении относительно сильнее сжата с боков.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 211212.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ccda54/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ccda54/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.7 The Evolution of Primates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates"
+      }
+    ]
   },
   {
     "id": "EGEBIOE5AF53",
+    "answerFormat": "matching",
     "conditionSha256": "2f753d31356330cdb3698910d6f7c4c2a2c784192f357ac4e927795b2abfafb4",
     "answer": "122122",
     "solution": "Клювы вьюрков и передние конечности млекопитающих произошли от соответствующих органов общих предков и специализировались по-разному. Эхолокация, копательные органы, обтекаемая форма и камерные глаза в остальных парах сходны по функции и независимо совершенствовались в разных группах.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 122122.",
@@ -201,34 +463,72 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=65790",
       "comparison": "analogous"
-    }
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOEA8A22",
+    "answerFormat": "matching",
     "conditionSha256": "95a41867cebaad605333626464fc0985c0080829d3fd3cd3921c9024bde36175",
     "answer": "12121",
     "solution": "Свет возбуждает электроны хлорофилла. Перенос электронов, фотолиз воды и создаваемый на мембране градиент обеспечивают синтез АТФ. Далее в строме углекислый газ присоединяется к органическому акцептору, а его углерод восстанавливается.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 1. Ответ: 12121.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ea8a22/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ea8a22/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 8.2 The Light-Dependent Reactions of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 8.3 Using Light Energy to Make Organic Molecules",
+        "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+      }
+    ]
   },
   {
     "id": "EGEBIOECACD6",
+    "answerFormat": "matching",
     "conditionSha256": "d0da909b2dadb2cf8136b60c3e72e377c13c53e5c9b49b13bc8a9f2232b75faa",
     "answer": "212122",
     "solution": "Выбор разной пищи и расхождение сроков размножения могут изолировать популяции даже в пределах одной территории. Расселение и преграды между частями ареала, включая созданные человеком, пространственно разделяют популяции — это географическое видообразование.\n\nА — 2, Б — 1, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 212122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ecacd6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ecacd6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOF262D1",
+    "answerFormat": "matching",
     "conditionSha256": "d3711e9f731f0358a7d56d825c24b508a889f63b3c4adc6cdd27c35930b7a249",
     "answer": "321213",
     "solution": "Наружная фиброзная оболочка защищает глаз и спереди переходит в прозрачную роговицу. Средняя сосудистая оболочка включает радужку и содержит пигмент. Внутренняя сетчатка состоит из слоёв нервных клеток; в месте выхода зрительного нерва расположено слепое пятно.\n\nА — 3, Б — 2, В — 1, Г — 2, Д — 1, Е — 3. Ответ: 321213.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f262d1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f262d1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ]
   },
   {
     "id": "EGEBIOF3D252",
+    "answerFormat": "matching",
     "conditionSha256": "d2284c1a67b34b4b24a6f20645cb3b36fa403ec7ff964331b5a6f7a67cf45422",
     "answer": "233122",
     "solution": "Трахеи обеспечили членистоногим эффективный газообмен на суше — это ароморфоз. Мякоть плода, нектарники и число пальцев страуса — частные приспособления. Редукция головы беззубки и исчезновение кишечника у цепней связаны с упрощением организации.\n\nА — 2, Б — 3, В — 3, Г — 1, Д — 2, Е — 2. Ответ: 233122.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3d252/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3d252/reshenie/",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      }
+    ]
   }
 ]

@@ -1,202 +1,411 @@
 [
   {
     "id": "EGEBIO067F7F",
+    "answerFormat": "choice",
     "conditionSha256": "be4e02b6efee469aa1c0fdd1482df8b7dd5b97b73a98d30b0932725afe03ca90",
     "answer": "134",
     "solution": "Комбинативная изменчивость возникает при новом сочетании уже имеющихся аллелей. Рецессивная окраска глаз появляется у потомков дрозофил, когда передаётся соответствующий аллель (1). Объединение признаков родителей — общий случай (3). Здоровая носительница может передать аллель гемофилии сыну, у которого он проявится (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/067f7f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/067f7f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO0CD40D",
+    "answerFormat": "choice",
     "conditionSha256": "eec928c39a3f11c3fae26160ff4353c7d581cebe17a5dfc31a65c7bc07241276",
     "answer": "34",
     "solution": "Наследственная изменчивость связана с изменениями генотипа или сочетаний аллелей. В данной школьной классификации массовое однотипное изменение под действием среды (4) и описание разброса таких значений вариационным рядом (3) относят к модификационной изменчивости. Сам способ построения ряда можно применять и к другим количественным данным.\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0cd40d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0cd40d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO15E311",
+    "answerFormat": "choice",
     "conditionSha256": "51cc8895f06a6cb1203745819e0dc0c8542c17b723b3b8794e44adf4c9e42f5f",
     "answer": "156",
     "solution": "При индивидуальном отборе оценивают конкретное животное (1). Производителя проверяют по наследуемым качествам его потомства (5). При оценке экстерьера учитывают особенности телосложения (6), связанные с направлением продуктивности.\n\nОтвет: 156.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/15e311/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/15e311/reshenie/",
+    "sources": [
+      {
+        "title": "Penn State. Understanding EPDs and Genomic Testing in Beef Cattle — оценка наследуемых признаков потомства",
+        "url": "https://extension.psu.edu/understanding-epds-and-genomic-testing-in-beef-cattle"
+      }
+    ]
   },
   {
     "id": "EGEBIO15EA12",
+    "answerFormat": "choice",
     "conditionSha256": "4589037bf92081a30c1d586ea0c82371835b94ddf627574433ec799e636c427b",
     "answer": "134",
     "solution": "У мужчины XY рецессивный аллель в единственной X-хромосоме может проявиться сразу (1). В стандартной модели женщине XX для проявления нужны две рецессивные копии (3). Сын получает X-хромосому от матери, а от отца — Y (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/15ea12/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/15ea12/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO1B44A2",
+    "answerFormat": "choice",
     "conditionSha256": "bd837887d5011f40fd5be81427df747249b2f03e9e71b3e928ee531c9bc8153c",
     "answer": "134",
     "solution": "Новые сочетания родительских аллелей могут выявить рецессивную окраску глаз у потомства дрозофил (1) или переданный матерью аллель гемофилии у щенка (4). В обоих случаях ребёнок получает уже существовавший наследственный вариант. Общее проявление комбинативной изменчивости — сочетание родительских признаков (3).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1b44a2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1b44a2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO1B6221",
+    "answerFormat": "choice",
     "conditionSha256": "69280dc5d531f1cb59fcd6b1513df0c595202231b4f33444992d1342c9b37950",
     "answer": "13",
     "solution": "Клеточная инженерия работает с клетками и их крупными компонентами. К ней относят объединение соматических клеток (1) и перенос клеточного органоида, в данном случае хлоропласта (3).\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1b6221/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1b6221/reshenie/",
+    "sources": [
+      {
+        "title": "ОЭСР. Biotechnology Statistics — определение биотехнологии и группы биотехнологических методов",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2009/07/oecd-biotechnology-statistics-2009_g1ghb6d1/9789264073937-en.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "EGEBIO1BB397",
+    "answerFormat": "choice",
     "conditionSha256": "cc215776468a77daf6febb2713a5326beacfd82e32f617d7bbe1149ab5793e56",
     "answer": "25",
     "solution": "Испытание производителя по признакам его потомков (2) и получение более продуктивного первого гибридного поколения при скрещивании линий (5) — классические методы селекции. В задании их отличают от методов, использующих культуры клеток и биотехнологические преобразования.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bb397/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bb397/reshenie/",
+    "sources": [
+      {
+        "title": "Penn State. Understanding EPDs and Genomic Testing in Beef Cattle — оценка наследуемых признаков потомства",
+        "url": "https://extension.psu.edu/understanding-epds-and-genomic-testing-in-beef-cattle"
+      },
+      {
+        "title": "University of Minnesota — Beef cattle genetics, раздел о скрещивании пород и гетерозисе",
+        "url": "https://extension.umn.edu/agriculture/animals-and-livestock/beef/beef-cattle-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO20078E",
+    "answerFormat": "choice",
     "conditionSha256": "4752812cf0ed346f11080d0cad4de6e19951c67b565e30d2919056dfe837639a",
     "answer": "45",
     "solution": "Подбор особей по телосложению (4) и скрещивание чистых линий ради гетерозиса (5) относятся к классической селекции. Их непосредственными объектами служат родительские особи и их потомство.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/20078e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/20078e/reshenie/",
+    "sources": [
+      {
+        "title": "Penn State. Understanding EPDs and Genomic Testing in Beef Cattle — оценка наследуемых признаков потомства",
+        "url": "https://extension.psu.edu/understanding-epds-and-genomic-testing-in-beef-cattle"
+      },
+      {
+        "title": "University of Minnesota — Beef cattle genetics, раздел о скрещивании пород и гетерозисе",
+        "url": "https://extension.umn.edu/agriculture/animals-and-livestock/beef/beef-cattle-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO2C2E5C",
+    "answerFormat": "choice",
     "conditionSha256": "93f47d170e9e64d98935fffcffc8df738051e590bc688b7b707694f78a2489be",
     "answer": "35",
     "solution": "Геномные мутации меняют число хромосом или их наборов. Обычный кроссинговер обменивает участки гомологов, сохраняя число хромосом (3). Вставка отдельного нуклеотида — изменение на уровне последовательности ДНК (5).\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2c2e5c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2c2e5c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO30926C",
+    "answerFormat": "choice",
     "conditionSha256": "fa442bd79d5f9dc5038737426f5481691578da61dfe6323058f73268c1e4aa53",
     "answer": "14",
     "solution": "При разведении домашних млекопитающих обычно отбирают и скрещивают особей с нужными наследственными качествами. Получение полиплоидов (1) и целенаправленный мутагенез (4) не относятся к обычным методам племенной работы с млекопитающими.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/30926c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/30926c/reshenie/",
+    "sources": [
+      {
+        "title": "Penn State. Understanding EPDs and Genomic Testing in Beef Cattle — оценка наследуемых признаков потомства",
+        "url": "https://extension.psu.edu/understanding-epds-and-genomic-testing-in-beef-cattle"
+      }
+    ]
   },
   {
     "id": "EGEBIO3264BA",
+    "answerFormat": "choice",
     "conditionSha256": "b2bae19bc48788c4fd0f55b0cbbd86b53df5c94748a6982357c62ad2c0a1e3cc",
     "answer": "35",
     "solution": "Модификации — обусловленные средой изменения фенотипа в пределах нормы реакции. Сходное воздействие нередко вызывает сходную реакцию у многих особей, поэтому возникновение только у единичной особи не является типичным признаком (3). Случайное сочетание хромосом создаёт генотипическую, комбинативную изменчивость (5).\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3264ba/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3264ba/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO34C9C5",
+    "answerFormat": "choice",
     "conditionSha256": "28015a6e5e3bf8f47340f6eee0451cfa2ebe9700dca315f5ebdf76c8c25765d7",
     "answer": "14",
     "solution": "Хромосомные мутации в этой классификации меняют структуру хромосом. Сокращение числа отдельных хромосом (1) и увеличение числа полных наборов (4) меняют кариотип количественно и относятся к геномным мутациям.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/34c9c5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/34c9c5/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO374A5B",
+    "answerFormat": "choice",
     "conditionSha256": "fa340ddf77ec8e041ce358f6334aaa8cdcb6d7b41bf652481000be602c66bf42",
     "answer": "15",
     "solution": "Мутация изменяет последовательность ДНК, структуру хромосомы либо число хромосом. Независимое распределение негомологичных хромосом в мейозе (1) и обычный кроссинговер (5) только перераспределяют родительские варианты между гаметами. Это механизмы комбинативной изменчивости.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/374a5b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/374a5b/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 14.6 DNA Repair",
+        "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair"
+      }
+    ]
   },
   {
     "id": "EGEBIO3E9610",
+    "answerFormat": "choice",
     "conditionSha256": "90ae520c6a330858a09ee2f72667246a3a9918dc7aa0e903e20ffb6d03e3cf7f",
     "answer": "25",
     "solution": "Для оценки племенных качеств сравнивают потомство производителя (2). Для эффекта гетерозиса скрещивают разные линии (5). Эти пункты описывают подбор и скрещивание в классической селекции.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e9610/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e9610/reshenie/",
+    "sources": [
+      {
+        "title": "Penn State. Understanding EPDs and Genomic Testing in Beef Cattle — оценка наследуемых признаков потомства",
+        "url": "https://extension.psu.edu/understanding-epds-and-genomic-testing-in-beef-cattle"
+      },
+      {
+        "title": "University of Minnesota — Beef cattle genetics, раздел о скрещивании пород и гетерозисе",
+        "url": "https://extension.umn.edu/agriculture/animals-and-livestock/beef/beef-cattle-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO3F7F95",
+    "answerFormat": "choice",
     "conditionSha256": "bb7639d6aceceb9e0ce102be40d6f3cfbf99f5b7d9b9740ec07bac6f3619185c",
     "answer": "45",
     "solution": "Хромосомные перестройки затрагивают участки хромосомы. Изменение количества целых хромосом в половой (4) или соматической клетке (5) к структурной перестройке не относится. Если отклонение числа хромосом является мутацией, её классифицируют как геномную.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3f7f95/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3f7f95/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO4A6754",
+    "answerFormat": "choice",
     "conditionSha256": "6335dfdd7eb667f67fe8c247803494a11416d9f866b9fdeaf5c4ba3f63623753",
     "answer": "25",
     "solution": "Модификация возникает при изменении условий и не требует изменения генотипа. Различия наследуемой окраски глаз в семье (2) связаны с вариантами генов. Синдром Дауна обычно обусловлен дополнительной 21-й хромосомой (5). Оба примера имеют генетическую основу.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4a6754/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4a6754/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO55A407",
+    "answerFormat": "choice",
     "conditionSha256": "ebd2c1c6aaa27cfcad1531130d2b3d6e193bab085a4d38df4465461fdffd0a9c",
     "answer": "25",
     "solution": "Генная мутация относится к последовательности определённого гена. Увеличение числа аутосом (2) или кратное увеличение всего набора хромосом (5) меняет число хромосом в клетке. Это геномные изменения.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/55a407/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/55a407/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 14.6 DNA Repair",
+        "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair"
+      }
+    ]
   },
   {
     "id": "EGEBIO5621F3",
+    "answerFormat": "choice",
     "conditionSha256": "4b62afb32dc39ffcc0bcca586acf446d2db5bbcc5cdd1287c16ea415a6446f2a",
     "answer": "145",
     "solution": "Клонирование животных (1) относится к клеточным биотехнологиям, получение рекомбинантных плазмид (4) — к генной инженерии, а выращивание клеток и тканей вне целого организма (5) — к клеточным культурам. Все три примера относятся к биотехнологии.\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5621f3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5621f3/reshenie/",
+    "sources": [
+      {
+        "title": "ОЭСР. Biotechnology Statistics — определение биотехнологии и группы биотехнологических методов",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2009/07/oecd-biotechnology-statistics-2009_g1ghb6d1/9789264073937-en.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "EGEBIO5DBA79",
+    "answerFormat": "choice",
     "conditionSha256": "f28119de24d4703e1b94770e7b3df627ae90bac6ab0786859e3ec051dfa04e8b",
     "answer": "25",
     "solution": "При модификации на фоне того же генотипа меняется фенотип. Изменение числа хромосом (2) относится к геномной мутации, а изменение последовательности нуклеотидов (5) меняет сам наследственный материал. Поэтому оба примера исключаем.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5dba79/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5dba79/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO69F9F0",
+    "answerFormat": "choice",
     "conditionSha256": "bb7cc8d5a473e893dfd29086052fb8f7a67db075df369d4b62f5f805426dd058",
     "answer": "15",
     "solution": "Для генной мутации меняется последовательность нуклеотидов. Полиплоидная форма несёт дополнительные полные наборы хромосом (1), а нарушение расхождения гомологов может дать клетку с лишней или недостающей хромосомой (5). Оба явления относятся к изменению числа хромосом.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69f9f0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69f9f0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 14.6 DNA Repair",
+        "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair"
+      }
+    ]
   },
   {
     "id": "EGEBIO6D6437",
+    "answerFormat": "choice",
     "conditionSha256": "0f70e08166b196095425457110bdfa314e3db0245e47304c4fdd3a3e1562889e",
     "answer": "35",
     "solution": "В промышленной биотехнологии продукты обмена микроорганизмов могут использоваться для получения витаминов и антибиотиков (3). Богатая белком микробная биомасса служит источником кормового белка (5). Здесь спрашивают о продуктах микробиологического производства.\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6d6437/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6d6437/reshenie/",
+    "sources": [
+      {
+        "title": "ОЭСР. Biotechnology Statistics — определение биотехнологии и группы биотехнологических методов",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2009/07/oecd-biotechnology-statistics-2009_g1ghb6d1/9789264073937-en.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "EGEBIO70520C",
+    "answerFormat": "choice",
     "conditionSha256": "1c0e65c617db369e50c0c8d9b0061db35dd4b85ee090ddfa5611357ad1aef44d",
     "answer": "45",
     "solution": "Изменение числа хромосом в клетке (4) — геномное изменение. Потеря различимого участка хромосомы (5) — хромосомная перестройка, делеция. В школьной классификации оба случая отделяют от мутаций последовательности отдельного гена.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/70520c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/70520c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO7135A5",
+    "answerFormat": "choice",
     "conditionSha256": "47b4c5316a218ea19a3c39b4195f3ac43997fbf4ecb98b2a57f0a44b3c275262",
     "answer": "25",
     "solution": "Комбинативная изменчивость даёт новые сочетания существующих аллелей. Изменение последовательности самой ДНК (2) относится к мутациям. Изменение фенотипа в соответствии с условиями среды (5) характеризует модификацию.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7135a5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7135a5/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO78A7D0",
+    "answerFormat": "choice",
     "conditionSha256": "ab5af1334e5fdbcc60a36fab23b77c985c9957590bf8704bba2385aadb6d0dc9",
     "answer": "23",
     "solution": "В родословной сравнивают наличие признака у родственников разных полов и поколений. Это позволяет определить вероятный тип наследования (2) и оценить вероятность передачи признака потомкам по установленным генотипам (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/78a7d0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/78a7d0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO7E0A0D",
+    "answerFormat": "choice",
     "conditionSha256": "f3a1bb1003ca517f8b1c2beb14a17bb2e11c66d5acbb6ec4bf836cac3a0a7864",
     "answer": "25",
     "solution": "Биотехнология позволяет получать растения с наследственно изменёнными признаками (2) и изменять наследственные свойства клеточных форм, включая микроорганизмы (5). Изучение строения клеток или обычного индивидуального развития само по себе представляет исследование, а не создание биотехнологического продукта.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7e0a0d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7e0a0d/reshenie/",
+    "sources": [
+      {
+        "title": "ОЭСР. Biotechnology Statistics — определение биотехнологии и группы биотехнологических методов",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2009/07/oecd-biotechnology-statistics-2009_g1ghb6d1/9789264073937-en.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "EGEBIO858654",
+    "answerFormat": "choice",
     "conditionSha256": "13e6a378da8595693cd316f6c96ae32ca2d9ae83ad6c460a1756d291ce84c4ac",
     "answer": "24",
     "solution": "При оплодотворении, кроссинговере и независимом расхождении хромосом возникают новые сочетания аллелей. Изменение количества хромосом меняет геном (2), а изменение нуклеотидной последовательности гена — сам аллель (4). Это мутационные механизмы.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/858654/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/858654/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO8B8320",
+    "answerFormat": "choice",
     "conditionSha256": "e982194c6335f364629245ca0c3e80f4d7d659a16180dc0d6aa3bff92016f1e7",
     "answer": "235",
     "solution": "При гаметогенезе распределение родительских хромосом создаёт разные гаметы (2). Обмен участками гомологов формирует новые сочетания внутри хромосомы (5). При оплодотворении случайное соединение двух гамет даёт ещё одно сочетание аллелей (3).\n\nОтвет: 235.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8b8320/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8b8320/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO97BC23",
+    "answerFormat": "choice",
     "conditionSha256": "c5491ce2c8af17caf43cadadcde599ec045fb3eb17bd37ed72d8c582f4042115",
     "answer": "45",
     "solution": "Гетерозисные растения получают скрещиванием родительских линий (4). Племенного производителя испытывают сравнением его потомков (5). Эти примеры в школьной классификации относятся к методам селекции особей.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/97bc23/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/97bc23/reshenie/",
+    "sources": [
+      {
+        "title": "New Zealand Journal of Crop and Horticultural Science — Perceptions of plant breeding methods",
+        "url": "https://doi.org/10.1080/00288233.2023.2187425"
+      }
+    ]
   },
   {
     "id": "EGEBIO9FE363",
+    "answerFormat": "choice",
     "conditionSha256": "4fefcf8f78bb5cb58fb9778e2304cd1d88ba13703baf30664e4b7b1d9b762c7b",
     "answer": "45",
     "solution": "Мутации возникают как изменения наследственного материала, а не как направленный ответ на потребность организма. Направленный характер модификации (4) и ограничение фенотипического изменения нормой реакции (5) описывают действие среды на имеющийся генотип.\n\nОтвет: 45.",
@@ -204,139 +413,278 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=21554",
       "comparison": "analogous"
-    }
+    },
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIOA19C63",
+    "answerFormat": "choice",
     "conditionSha256": "8e8bd6602ce9add64205d517f2c6eb9e17c6277684f133b2551d3a86d95e89b2",
     "answer": "24",
     "solution": "Полиплоидная пшеница отличается числом наборов хромосом (2). Возникновение наследственного варианта длины шерсти у потомка (4) также связано с генотипом. Другие примеры в задании описывают изменения фенотипа в зависимости от условий.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a19c63/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a19c63/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOA86ADA",
+    "answerFormat": "choice",
     "conditionSha256": "bb81d3748590ad6c47b5a3bff89a54db80edb78824eb87dc926ea8342daa2d74",
     "answer": "134",
     "solution": "Общее воздействие среды может давать сходную реакцию у многих особей (1). Пределы изменения фенотипа зависят от генотипа и составляют норму реакции (3). Многие такие ответы помогают приспособиться к текущим условиям (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a86ada/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a86ada/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIOA91CF6",
+    "answerFormat": "choice",
     "conditionSha256": "c4b46402ef5a8dced60b6cb766e9220ecc4cbbb0d4c369f22d6c99686987df71",
     "answer": "35",
     "solution": "Сближение гомологичных хромосом, конъюгация (3), — событие мейоза. Увеличение числа нуклеотидов внутри гена (5) меняет его последовательность. Ни один пункт сам по себе не означает изменения числа целых хромосом или их наборов.\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a91cf6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a91cf6/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOADD3E7",
+    "answerFormat": "choice",
     "conditionSha256": "5ecebcd2532cf36a2aa9b90aac416e98f4fa6b20af3c0ea046532f590945a4a2",
     "answer": "246",
     "solution": "Полиплоидизация связана с увеличением числа полных хромосомных наборов. Из предложенных объектов её применяли в селекции винограда (2), сахарной свёклы (4) и пшеницы (6). Особенно широко такие формы встречаются среди культурных растений.\n\nОтвет: 246.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/add3e7/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/add3e7/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOAE66E9",
+    "answerFormat": "choice",
     "conditionSha256": "125cc4fc9d58a22cbf24938c573714228d416e63a6e463b988b6e44e0aa29b11",
     "answer": "125",
     "solution": "При кроссинговере меняются сочетания аллелей внутри хромосом (2). Независимое расхождение пар распределяет между гаметами разные родительские хромосомы (5). Случайное объединение двух гамет при оплодотворении дополняет эти комбинации (1).\n\nОтвет: 125.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ae66e9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ae66e9/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIOC83CD2",
+    "answerFormat": "choice",
     "conditionSha256": "f19d80e9b3b1a16d1010c2f07881c6c00fb2dd02ee35bf8267de2a9e3d6ed7b0",
     "answer": "45",
     "solution": "В школьном сравнении методов растений и животных слово «производитель» в пункте 4 означает племенное животное, оцениваемое по потомству. Экстерьер (5) — внешнее телосложение племенного животного. Поэтому эти два пункта выделяются среди методов отбора растений.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c83cd2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c83cd2/reshenie/",
+    "sources": [
+      {
+        "title": "New Zealand Journal of Crop and Horticultural Science — Perceptions of plant breeding methods",
+        "url": "https://doi.org/10.1080/00288233.2023.2187425"
+      }
+    ]
   },
   {
     "id": "EGEBIOC8FC91",
+    "answerFormat": "choice",
     "conditionSha256": "1e4b3dc2eb17580fcaff11f466a1e18c4a0c8e4c43e0dd118b9cc5c7bc7dc53f",
     "answer": "145",
     "solution": "Количество хромосом может измениться при геномной мутации (1). Потеря хромосомного участка относится к хромосомным перестройкам (4). Изменение последовательности триплетов затрагивает последовательность ДНК (5). Так представлены разные уровни мутационной изменчивости.\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c8fc91/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c8fc91/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOCBAC01",
+    "answerFormat": "choice",
     "conditionSha256": "bcbaf5a9958a8fe147495679996d96f2d26e5f7cae86ed7ca76723d5aab5ebeb",
     "answer": "12",
     "solution": "Испытание производителей по потомству (1) и межвидовое скрещивание целых организмов (2) — методы классической селекции. Вопрос просит исключить именно эти приёмы из списка биотехнологических методов.\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbac01/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbac01/reshenie/",
+    "sources": [
+      {
+        "title": "Penn State. Understanding EPDs and Genomic Testing in Beef Cattle — оценка наследуемых признаков потомства",
+        "url": "https://extension.psu.edu/understanding-epds-and-genomic-testing-in-beef-cattle"
+      }
+    ]
   },
   {
     "id": "EGEBIOD1AB21",
+    "answerFormat": "choice",
     "conditionSha256": "e7531d184d91cac440152c803a511b3094c33f91af7955ef97d61ea259e787b3",
     "answer": "45",
     "solution": "Мутация митохондриальной ДНК яйцеклетки (4) меняет наследственный материал, а выпадение аминокислоты (5) изменяет состав белковой цепи. При комбинативной изменчивости потомок получает новое сочетание уже существующих аллелей. Само по себе ни одно из названных изменений этого не описывает.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d1ab21/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d1ab21/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIOD1B4C1",
+    "answerFormat": "choice",
     "conditionSha256": "e95ca85980b8722fa610a344aa73bcbdd4593430fefa2370b3fda1fb0f438b82",
     "answer": "13",
     "solution": "На свету у эвглены развивается зелёная окраска (1), а под действием ультрафиолета в коже человека увеличивается количество пигмента (3). Такие изменения вызываются средой в пределах возможностей того же генотипа. Они не требуют нового сочетания родительских аллелей.\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d1b4c1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d1b4c1/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIOD4C5F0",
+    "answerFormat": "choice",
     "conditionSha256": "03ce6b982abf161a29991e96c278c263f630f327a1dd102f61b2be76bd44cb2d",
     "answer": "134",
     "solution": "Геномные мутации затрагивают количество хромосом. Возможно увеличение числа полных наборов (1) или появление одной лишней аутосомы (4). Нерасхождение гомологов в мейозе (3) может дать гамету с отклонением количества хромосом и привести к такому состоянию у потомка.\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d4c5f0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d4c5f0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIODA67C0",
+    "answerFormat": "choice",
     "conditionSha256": "4b4e17f5f867371105186f14bddc3a6a29c7b6d010f9e7c661a7d7fdde7f93bd",
     "answer": "45",
     "solution": "Карпеченко получил межродовой гибрид редьки и капусты. Удвоение числа хромосом дало каждой хромосоме гомологичную пару и восстановило возможность нормального мейоза. Центрифугирование (4) и выращивание культуры клеток (5) не являются этапами этого классического объяснения.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/da67c0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/da67c0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIODE6461",
+    "answerFormat": "choice",
     "conditionSha256": "63ea92c53a619782b3811762e709771ca0a873f9c7da88b6a528606d8736c2f1",
     "answer": "34",
     "solution": "Вегетативное потомство развивается из части материнского организма. Проросток из семени при обычном половом размножении развивается из зародыша (3). Искусственное оплодотворение включает слияние гамет (4). Это исключения.\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/de6461/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/de6461/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.3 Asexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIOE0B0B0",
+    "answerFormat": "choice",
     "conditionSha256": "25988ee89ac4102127f8e94dc807d7a719ee0401670f791ab8cd70081f6a9e4b",
     "answer": "23",
     "solution": "Независимое расхождение разных пар хромосом (2) и кроссинговер после сближения гомологов (3) дают новые сочетания аллелей. Это нормальные процессы мейоза. Они не требуют изменения числа хромосом или появления новой последовательности нуклеотидов.\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e0b0b0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e0b0b0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.2 Sexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIOE81407",
+    "answerFormat": "choice",
     "conditionSha256": "95136d7550381585f9f11722cba563fcd08c6626285e8e7ecf00cbe10285f583",
     "answer": "34",
     "solution": "Гетерозис — повышенная жизнеспособность или продуктивность гибридов первого поколения. Для него не обязательны создание устойчивого нового сорта (3) и бесплодие гибрида (4). Превосходство гибрида по признаку не определяет его способность или неспособность к размножению.\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e81407/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e81407/reshenie/",
+    "sources": [
+      {
+        "title": "New Zealand Journal of Crop and Horticultural Science — Perceptions of plant breeding methods",
+        "url": "https://doi.org/10.1080/00288233.2023.2187425"
+      }
+    ]
   },
   {
     "id": "EGEBIOE929BA",
+    "answerFormat": "choice",
     "conditionSha256": "8670c19815b4c1087cde661ca9de0919176013784ec85228e2a2cc3bdb7d6040",
     "answer": "124",
     "solution": "Генная мутация изменяет последовательность ДНК. Её примерами могут быть выпадение нуклеотида (1) и замена триплета другим (2). Пункт 4 прямо называет общий признак таких мутаций — изменение последовательности нуклеотидов.\n\nОтвет: 124.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e929ba/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e929ba/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 14.6 DNA Repair",
+        "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair"
+      }
+    ]
   },
   {
     "id": "EGEBIOEEC378",
+    "answerFormat": "choice",
     "conditionSha256": "cecfc1f4caa7e970dfa8f0b142632c33f46b33838cf1ab3fbc44d68f85280a03",
     "answer": "25",
     "solution": "Модификация затрагивает проявление признака в определённой среде при сохранении генотипа. Структурное изменение аутосом (2) и изменение кариотипа (5) затрагивают наследственный материал. Внешнее воздействие само по себе не превращает такие изменения в модификации.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/eec378/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/eec378/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIOF5D922",
+    "answerFormat": "choice",
     "conditionSha256": "9b49a66236324530d7bbe1760e0e3f156a3ae7ca017051fd4cf2b05fbef69bd6",
     "answer": "45",
     "solution": "Селекционные методы служат для получения и отбора наследственных вариантов. Атавизм — проявление признака отдалённых предков (4), гомеостаз — поддержание относительного постоянства внутренней среды (5). Это явления, а не способы селекционной работы.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f5d922/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f5d922/reshenie/",
+    "sources": [
+      {
+        "title": "New Zealand Journal of Crop and Horticultural Science — Perceptions of plant breeding methods",
+        "url": "https://doi.org/10.1080/00288233.2023.2187425"
+      }
+    ]
   },
   {
     "id": "EGEBIOFAFE22",
+    "answerFormat": "choice",
     "conditionSha256": "13d624153183fd20905563f3efa0bb318edd9d1aa07ccc1e9b604dd21fd5bed3",
     "answer": "14",
     "solution": "Геномная мутация определяется изменением числа хромосом или их наборов. Изменение нуклеотидной последовательности (1) может быть генной мутацией. Удвоение участка одной хромосомы (4) — хромосомная перестройка, дупликация.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fafe22/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fafe22/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   }
 ]

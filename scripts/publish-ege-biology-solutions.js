@@ -18,11 +18,27 @@ const rows = selectedBiologySolutions(process.argv.slice(2));
 const digest = value => createHash('sha256').update(value).digest('hex');
 const seen = new Set();
 const images = new Map();
+const formatsByType = {
+  'Краткий ответ': ['number', 'decimal', 'term', 'percent', 'statements', 'changes', 'ratio', 'figure'],
+  'Установление соответствия': ['matching'],
+  'Последовательность': ['sequence'],
+  'Расстановка терминов': ['table'],
+  'Выбор ответов из предложенных вариантов': ['choice'],
+  'Развернутый ответ': ['extended', 'corrections', 'variables', 'cross', 'strands', 'pedigree', 'illustration', 'explain']
+};
 for (const row of rows) {
   const task = bank.get(row.id);
   assert.ok(task && !seen.has(row.id), 'Неизвестный или повторный номер: ' + row.id);
   seen.add(row.id);
   assert.ok(row.answer.trim() && row.solution.trim(), 'Нет ответа или решения: ' + row.id);
+  assert.ok(formatsByType[task.answerType]?.includes(row.answerFormat), 'Формат подсказки не соответствует типу задания: ' + row.id);
+  if (row.answerFormat === 'choice') {
+    assert.match(row.answer, /^[1-9]{2,3}$/, row.id);
+    assert.equal(new Set(row.answer).size, row.answer.length, 'Повторён номер выбранного варианта: ' + row.id);
+  }
+  if (row.previousPublishedSha256 !== undefined) {
+    assert.match(row.previousPublishedSha256, /^[a-f0-9]{64}$/, 'Некорректная контрольная сумма предыдущей редакции: ' + row.id);
+  }
   assert.ok(!/\/|<\/?[a-z][^>]*>/i.test(row.solution + row.answer), 'Неподдерживаемое оформление: ' + row.id);
   assert.equal(row.conditionSha256, digest(conditionText(task.fragment)), 'Изменилось условие: ' + row.id);
   const files = [...ogeAssetPaths(conditionHtml(task.fragment), section)];
@@ -43,17 +59,26 @@ const filename = dbArg >= 0 ? args[dbArg + 1] : path.join(root, 'storage', 'solu
 const db = new DatabaseSync(filename, {readOnly: !apply});
 let inserted = 0;
 let existing = 0;
+let updated = 0;
 try {
   db.exec('PRAGMA busy_timeout = 10000');
   if (apply) db.exec('BEGIN IMMEDIATE');
   const read = db.prepare('SELECT answer, solution, published FROM solutions WHERE task_id = ?');
   const insert = apply && db.prepare('INSERT INTO solutions (task_id, answer, solution, published, created_at, updated_at) VALUES (?, ?, ?, 1, ?, ?)');
+  const update = apply && db.prepare('UPDATE solutions SET answer = ?, solution = ?, updated_at = ? WHERE task_id = ?');
   const now = new Date().toISOString();
   for (const row of rows) {
     const current = read.get(row.id);
     if (current) {
-      assert.ok(current.published === 1 && current.answer === row.answer && current.solution === row.solution, 'В базе другая редакция: ' + row.id);
-      existing++;
+      assert.equal(current.published, 1, 'Задание снято с публикации: ' + row.id);
+      if (current.answer === row.answer && current.solution === row.solution) {
+        existing++;
+      } else {
+        const previous = digest(JSON.stringify([current.answer, current.solution]));
+        assert.ok(apply && row.previousPublishedSha256 === previous, 'В базе другая редакция: ' + row.id);
+        update.run(row.answer, row.solution, now, row.id);
+        updated++;
+      }
     } else if (apply) {
       insert.run(row.id, row.answer, row.solution, now, now);
       inserted++;
@@ -66,4 +91,4 @@ try {
 } finally {
   db.close();
 }
-console.log(JSON.stringify({tasks: tasks.length, verified: rows.length, existing, inserted, references: rows.filter(row => row.reference).length}));
+console.log(JSON.stringify({tasks: tasks.length, verified: rows.length, existing, inserted, updated, references: rows.filter(row => row.reference).length}));

@@ -1,240 +1,502 @@
 [
   {
     "id": "EGEBIO0E13BB",
+    "answerFormat": "table",
     "conditionSha256": "c7cc42363556d2baf9546d611e55b9c2ee7c341df4d094fc9762dd6f7b4eab99",
     "answer": "158",
     "solution": "А — пункт 1. Цепи из аминокислот составляют белки. Среди белков есть ферменты и регуляторные молекулы.\n\nБ — пункт 5. Повторяющиеся звенья нуклеиновых кислот — нуклеотиды.\n\nВ — пункт 8. При окислении глюкозы клетка получает энергию, поэтому подходит энергетическая функция.\n\nВ порядке А, Б, В получаем 158.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0e13bb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0e13bb/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO0F0EAD",
+    "answerFormat": "table",
     "conditionSha256": "fe6646e9fa15d1a541c7f07ca2e80c86edf8ac5fad96f34e0537e6e35a3c8455",
     "answer": "258",
     "solution": "А — пункт 2. Четырёхкамерное сердце полностью разделяет потоки артериальной и венозной крови. Такое крупное изменение в школьной классификации называют ароморфозом.\n\nБ — пункт 5. При общей дегенерации утрачиваются или упрощаются органы, например корни у паразитических растений.\n\nВ — пункт 8. Разные ротовые аппараты насекомых приспособлены к разным способам питания. Это частные приспособления — идиоадаптации.\n\nВ порядке А, Б, В получаем 258.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0f0ead/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0f0ead/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIO0F2CAE",
+    "answerFormat": "table",
     "conditionSha256": "f6ef9f939eea5a5e6b20b5e5a852cb44c2b3c39e8eedf67ee09baa89d73304da",
     "answer": "612",
     "solution": "А — пункт 6. Муха-осовидка похожа на жалящую осу. Подражание защищённому виду является мимикрией.\n\nБ — пункт 1. Контрастная окраска божьей коровки сообщает хищнику о её защите и называется предупреждающей.\n\nВ — пункт 2. На теле леопарда чередуются тёмные пятна и светлый фон, поэтому контур животного труднее выделить.\n\nВ порядке А, Б, В получаем 612.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0f2cae/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0f2cae/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIO0FD33C",
+    "answerFormat": "table",
     "conditionSha256": "7101f374759f25904222ce05a884db8239308ac7f4a1fe3640b6a125620c9cee",
     "answer": "375",
     "solution": "А — пункт 3. Спорынья получает питание за счёт тканей пшеницы и живёт на растении-хозяине. Это паразитизм.\n\nБ — пункт 7. Гриб и корни сосны образуют микоризу. Гриб получает органические вещества, а растению помогает получать воду и минеральные соли.\n\nВ — пункт 5. Лисица охотится на мышь и поедает её. Такая связь соответствует хищничеству.\n\nВ порядке А, Б, В получаем 375.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0fd33c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0fd33c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO264248",
+    "answerFormat": "table",
     "conditionSha256": "8730080b611228d20a7dfb30b75887bf6b19406c1973a841dc87687c989e42c6",
     "answer": "348",
     "solution": "А — пункт 3. Тела первых симпатических нейронов лежат в грудном и верхних поясничных сегментах спинного мозга.\n\nБ — пункт 4. Ганглии парасимпатического отдела расположены у органов или в их стенках.\n\nВ — пункт 8. Парасимпатические сигналы усиливают сокращения стенки кишечника, то есть его перистальтику.\n\nВ порядке А, Б, В получаем 348.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/264248/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/264248/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 15.2 Autonomic Reflexes and Homeostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIO268AA2",
+    "answerFormat": "table",
     "conditionSha256": "8d26b92a5704aa725df758f4ee9ec61fe674f7f91cc9d881906874dd0c3b4752",
     "answer": "416",
     "solution": "А — пункт 4. Под эпидермисом находится дерма — соединительнотканный слой с сосудами и чувствительными окончаниями.\n\nБ — пункт 1. Подкожную жировую клетчатку образует жировая ткань, разновидность соединительной.\n\nВ — пункт 6. Эпидермис образует защитный барьер и участвует в обменных процессах, в частности в образовании предшественника витамина D.\n\nВ порядке А, Б, В получаем 416.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/268aa2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/268aa2/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ]
   },
   {
     "id": "EGEBIO2B66E6",
+    "answerFormat": "table",
     "conditionSha256": "513f30230148ced52a708dfc45c4ebc82c3e391652fc404ef3565bba75df7629",
     "answer": "256",
     "solution": "А — пункт 2. Инсулин, способствующий снижению глюкозы крови, образуют бета-клетки поджелудочной железы.\n\nБ — пункт 5. Из перечисленных гормонов щитовидной железе соответствует тироксин.\n\nВ — пункт 6. Адреналин действует на сердце и увеличивает частоту его сокращений.\n\nВ порядке А, Б, В получаем 256.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2b66e6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2b66e6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 17.9 The Endocrine Pancreas",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      }
+    ]
   },
   {
     "id": "EGEBIO34E72E",
+    "answerFormat": "table",
     "conditionSha256": "31591bd7ff8f5ad5a20387248685101c99f8d96bf1c84990fb8dc726a3ebe389",
     "answer": "257",
     "solution": "А — пункт 2. Запоминание лиц и мелодий опирается на зрительные и слуховые образы, то есть на образную память.\n\nБ — пункт 5. Словесно-логическая память позволяет сохранять и воспроизводить мысли с помощью речи.\n\nВ — пункт 7. Освоенная последовательность движений в танце и за рулём опирается на моторную память.\n\nВ порядке А, Б, В получаем 257.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/34e72e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/34e72e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 14.2 Central Processing",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+      }
+    ]
   },
   {
     "id": "EGEBIO35BFB7",
+    "answerFormat": "table",
     "conditionSha256": "ea67bed88486d2a0b8fe98429d2beadcac9a66ba89cfe764164df57d28dce3ff",
     "answer": "347",
     "solution": "А — пункт 3. Сезонная окраска меняется под влиянием среды без изменения наследственного материала особи. Это модификация.\n\nБ — пункт 4. Комбинативная изменчивость даёт потомку новое сочетание уже имевшихся у родителей аллелей, то есть другой генотип.\n\nВ — пункт 7. Появление наследственного нарушения синтеза пигмента может быть результатом мутации. В списке этому соответствует павлин-альбинос.\n\nВ порядке А, Б, В получаем 347.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/35bfb7/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/35bfb7/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO400046",
+    "answerFormat": "table",
     "conditionSha256": "35b4f1e3b7fa94d7d83555024918280693fb575f55a8490edb1921521d96c15a",
     "answer": "147",
     "solution": "А — пункт 1. Инсулин вырабатывают бета-клетки поджелудочной железы.\n\nБ — пункт 4. Тироксин образуется в щитовидной железе и влияет на обмен веществ и возбудимость нервной системы.\n\nВ — пункт 7. Адреналин помогает быстро обеспечить работающие органы кровью, учащая сердцебиение.\n\nВ порядке А, Б, В получаем 147.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/400046/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/400046/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 17.9 The Endocrine Pancreas",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      }
+    ]
   },
   {
     "id": "EGEBIO65CDBA",
+    "answerFormat": "table",
     "conditionSha256": "cd6646627b3aa44df1c897482929db143e459bde2a8804dfdacc04c1effe4d67",
     "answer": "724",
     "solution": "А — пункт 7. В митохондриях идут реакции аэробного этапа. Число 36 в таблице соответствует принятой в задании школьной схеме.\n\nБ — пункт 2. В клетке подготовительное расщепление крупных молекул может происходить в лизосомах.\n\nВ — пункт 4. При гликолизе в гиалоплазме на молекулу глюкозы в итоге накапливаются две молекулы АТФ.\n\nВ порядке А, Б, В получаем 724.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/65cdba/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/65cdba/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — How Cells Obtain Energy from Food",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO76E601",
+    "answerFormat": "table",
     "conditionSha256": "866e9548f2236b25af45986536bd720221a0a7fcbaa2d75c6e7c1f93ecb1d653",
     "answer": "157",
     "solution": "А — пункт 1. Лимфа возвращает жидкость из тканей в кровоток и содержит клетки иммунной системы.\n\nБ — пункт 5. Тканевая жидкость омывает клетки. В её воде растворены, среди прочего, продукты обмена клеток.\n\nВ — пункт 7. Кровь переносит газы, питательные вещества и антитела от места их образования или поступления к тканям.\n\nВ порядке А, Б, В получаем 157.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76e601/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76e601/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 21.1 Anatomy of the Lymphatic and Immune Systems",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+      }
+    ]
   },
   {
     "id": "EGEBIOA4B07B",
+    "answerFormat": "table",
     "conditionSha256": "0fd03a1cef6f40bbaf76e2ba3dff5c82fb3accf8fe7ff1f689d826d279c8fb03",
     "answer": "356",
     "solution": "А — пункт 3. Умеренное увлажнение подходит мезофитам, к которым относят клевер и одуванчик.\n\nБ — пункт 5. Гигрофитам нужен избыток влаги. Тростник и рогоз часто растут на заболоченных берегах.\n\nВ — пункт 6. Ковыль, кактус и верблюжья колючка приспособлены к засушливым местам, поэтому подходят в строку ксерофитов.\n\nВ порядке А, Б, В получаем 356.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a4b07b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a4b07b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 30.5 Transport of Water and Solutes in Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIOA64FCE",
+    "answerFormat": "table",
     "conditionSha256": "b3b75b6cb9c07595667c98203f3fe7e4e8c046e999de6ab0382d95cf77123a43",
     "answer": "436",
     "solution": "А — пункт 4. Лопатка широкая и уплощённая, поэтому относится к плоским костям.\n\nБ — пункт 3. Длинные трубчатые кости составляют основу свободных конечностей.\n\nВ — пункт 6. Плечевая кость и лучевая кость — примеры таких костей верхней конечности.\n\nВ порядке А, Б, В получаем 436.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a64fce/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a64fce/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 6.2 Bone Classification",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification"
+      }
+    ]
   },
   {
     "id": "EGEBIOAA436D",
+    "answerFormat": "table",
     "conditionSha256": "36a01647dad0b97b37395880e0d9c8d6d7c998134c7e7d62d2eac05b06aae891",
     "answer": "136",
     "solution": "А — пункт 1. Чередующиеся полосы зрительно дробят контур тела. Это расчленяющая окраска.\n\nБ — пункт 3. Предупреждающая окраска делает заметным животное с защитными выделениями или жалом.\n\nВ — пункт 6. Осовидка и стеклянница внешне напоминают жалящих насекомых. Для них такое сходство служит защитой.\n\nВ порядке А, Б, В получаем 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/aa436d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/aa436d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOAB3C18",
+    "answerFormat": "table",
     "conditionSha256": "04e4e2ac57d63614d060c92a0d1adb94ef0f15c3a51c2d7af8affae0860145a1",
     "answer": "742",
     "solution": "А — пункт 7. Накопление фосфора в скелетах означает концентрацию химического элемента в организмах.\n\nБ — пункт 4. При разложении опада органическое вещество постепенно превращается в минеральные соединения.\n\nВ — пункт 2. При хемосинтезе энергия окисления неорганических веществ используется для образования органических. Это преобразование энергии.\n\nВ порядке А, Б, В получаем 742.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ab3c18/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ab3c18/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.3 Biogeochemical Cycles",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
   },
   {
     "id": "EGEBIOAD24B6",
+    "answerFormat": "table",
     "conditionSha256": "d95ed669a76d6a6534c655f97e4d58294839813708551a36883b870749446935",
     "answer": "248",
     "solution": "А — пункт 2. Замена одного нуклеотида внутри гена меняет его последовательность. Это генная мутация.\n\nБ — пункт 4. Удвоение участка хромосомы называется дупликацией. В приведённом примере меняется число копий гена.\n\nВ — пункт 8. Если после нерасхождения хромосом образуется зигота с тремя копиями одной хромосомы, возникает трисомия.\n\nВ порядке А, Б, В получаем 248.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad24b6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad24b6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.6 DNA Repair",
+        "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOAD4B8A",
+    "answerFormat": "table",
     "conditionSha256": "7e2891fb3143ab13970ad5fcb9bd8e479ca6fd2aa71fff255d127017361d446b",
     "answer": "247",
     "solution": "А — пункт 2. Если отбор даёт преимущество отклонению от среднего в одном направлении, среднее значение постепенно сдвигается. Это движущий отбор.\n\nБ — пункт 4. Дизруптивный отбор благоприятствует крайним вариантам признака, тогда как промежуточные уступают им.\n\nВ — пункт 7. В школьном примере длительное сохранение характерного облика гинкго иллюстрирует стабилизирующий отбор.\n\nВ порядке А, Б, В получаем 247.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad4b8a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad4b8a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOB7904C",
+    "answerFormat": "table",
     "conditionSha256": "1ac179a2da8b245d9a504e810b28287256ff890ac2308556ec939f49289f7759",
     "answer": "164",
     "solution": "А — пункт 1. Липаза гидролизует жиры. Этим объясняется появление жирных кислот и глицерина.\n\nБ — пункт 6. Среди перечисленных ферментов пептидные связи расщепляет трипсин. Гидролиз коротких пептидов до аминокислот завершают кишечные пептидазы.\n\nВ — пункт 4. Амилаза расщепляет крахмал до более коротких сахаров, а из мальтозы под действием мальтазы образуется глюкоза.\n\nВ порядке А, Б, В получаем 164.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b7904c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b7904c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 23.7 Chemical Digestion and Absorption: A Closer Look",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      }
+    ]
   },
   {
     "id": "EGEBIOBA9753",
+    "answerFormat": "table",
     "conditionSha256": "3ee2b60670084eaddc577b46772762e72bc457b6bf6ee4a9ffdab31d55122712",
     "answer": "418",
     "solution": "А — пункт 4. Свет в наземно-воздушной среде доступен листьям и обеспечивает работу фотосинтезирующей ткани.\n\nБ — пункт 1. Высокая плотность воды создаёт сопротивление при движении, которое уменьшает обтекаемая форма.\n\nВ — пункт 8. У некоторых внутренних паразитов питательные вещества всасываются поверхностью тела, поэтому происходит редукция пищеварительной системы.\n\nВ порядке А, Б, В получаем 418.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba9753/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba9753/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Chloroplasts and Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26819/"
+      }
+    ]
   },
   {
     "id": "EGEBIOBAF4D9",
+    "answerFormat": "table",
     "conditionSha256": "ce4f347251b41060d849e5af6203b983422468202db20895925f13110d806349",
     "answer": "285",
     "solution": "А — пункт 2. Матрицей, с которой рибосома считывает кодоны, служит информационная РНК.\n\nБ — пункт 8. Основные виды рибосомальной РНК в эукариотической клетке синтезируются в ядрышке, где начинается сборка субъединиц.\n\nВ — пункт 5. Транспортная РНК доставляет аминокислоту к рибосоме и узнаёт нужный кодон с помощью антикодона.\n\nВ порядке А, Б, В получаем 285.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/baf4d9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/baf4d9/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      }
+    ]
   },
   {
     "id": "EGEBIOBE60CD",
+    "answerFormat": "table",
     "conditionSha256": "e0b098de64064e259e4b178a50edc46bc56110f75f3c881f315dc2c459c8e0fe",
     "answer": "265",
     "solution": "А — пункт 2. Образование нового вида в результате скрещивания видов называют гибридогенным видообразованием.\n\nБ — пункт 6. Географическое видообразование начинается с пространственной изоляции, например при разделении ареала.\n\nВ — пункт 5. Различия в питании означают освоение разных экологических ниш. Так в задании объясняются различия между видами синиц.\n\nВ порядке А, Б, В получаем 265.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/be60cd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/be60cd/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOC05E48",
+    "answerFormat": "table",
     "conditionSha256": "f763330a48ccfaad86c702c2576b0ac6dba12d7cf0c7d97404a243d0370349a3",
     "answer": "813",
     "solution": "А — пункт 8. Для зимостойкого растения существенна низкая температура. Листопад помогает пережить зиму.\n\nБ — пункт 1. Суккуленты запасают воду в мясистых органах, в данном примере — в листьях.\n\nВ — пункт 3. Тёмно-зелёные листья с большим количеством пигмента позволяют эффективнее использовать слабое освещение.\n\nВ порядке А, Б, В получаем 813.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c05e48/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c05e48/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
+    ]
   },
   {
     "id": "EGEBIOCE9E2D",
+    "answerFormat": "table",
     "conditionSha256": "3909c2604162295e0c98db274bfb232a48222bf7ebc6fec32d236d06944aee48",
     "answer": "175",
     "solution": "А — пункт 1. Почечная лоханка собирает мочу и направляет её в мочеточник.\n\nБ — пункт 7. Первичная моча поступает в капсулу при фильтрации плазмы крови из капилляров клубочка.\n\nВ — пункт 5. В канальцах вода и нужные организму вещества возвращаются в кровь. Так при участии реабсорбции формируется вторичная моча.\n\nВ порядке А, Б, В получаем 175.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ce9e2d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ce9e2d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 25.3 Gross Anatomy of the Kidney",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      }
+    ]
   },
   {
     "id": "EGEBIOD25CDA",
+    "answerFormat": "table",
     "conditionSha256": "911fe23994aa6e132ad8260c9d1c750436f4e38e9bbbe90bbb545bc7815c6399",
     "answer": "472",
     "solution": "А — пункт 4. Из перечисленных структур механическую защиту обеспечивает клеточная стенка. У большинства бактерий её основа — пептидогликан.\n\nБ — пункт 7. В школьной модели бактериальная хромосома представлена замкнутой кольцевой молекулой ДНК.\n\nВ — пункт 2. На рибосоме последовательность кодонов переводится в последовательность аминокислот. Этот этап называется трансляцией.\n\nВ порядке А, Б, В получаем 472.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d25cda/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d25cda/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 4.2 Prokaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOD5C98A",
+    "answerFormat": "table",
     "conditionSha256": "0d3447d0ffe2088e75a9181ca966ab71b5aa0187c46e1481de3d658ba13182fe",
     "answer": "315",
     "solution": "А — пункт 3. Избыток тканевой жидкости оттекает в лимфатические сосуды. Лимфа содержит лейкоциты и возвращается в кровь.\n\nБ — пункт 1. В тканевой жидкости растворены низкомолекулярные вещества, которыми обмениваются кровь и клетки.\n\nВ — пункт 5. Кровь доставляет в ткани кислород и питательные вещества и уносит углекислый газ.\n\nВ порядке А, Б, В получаем 315.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d5c98a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d5c98a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 21.1 Anatomy of the Lymphatic and Immune Systems",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+      }
+    ]
   },
   {
     "id": "EGEBIODA6988",
+    "answerFormat": "table",
     "conditionSha256": "f10c1aa95ed35931475a2db2c29e114da650c828b78bf4967c1f02b728078d13",
     "answer": "358",
     "solution": "А — пункт 3. Амилаза начинает расщепление крахмала, мальтаза завершает гидролиз мальтозы до глюкозы.\n\nБ — пункт 5. Трипсин расщепляет пептидные связи белков. Дальнейший гидролиз пептидов до аминокислот завершают пептидазы.\n\nВ — пункт 8. Липаза расщепляет жиры. В школьной схеме полного гидролиза конечные продукты — глицерин и жирные кислоты.\n\nВ порядке А, Б, В получаем 358.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/da6988/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/da6988/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 23.7 Chemical Digestion and Absorption: A Closer Look",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      }
+    ]
   },
   {
     "id": "EGEBIOE32D30",
+    "answerFormat": "table",
     "conditionSha256": "b32f4a8d28466b7c489ab20b77545d24498d6a800b2618646abe0ac0528384b1",
     "answer": "136",
     "solution": "А — пункт 1. Вставочный нейрон связывает чувствительное и двигательное звенья рефлекторной дуги.\n\nБ — пункт 3. Тело чувствительного нейрона такой дуги находится в спинномозговом узле.\n\nВ — пункт 6. Двигательный нейрон проводит возбуждение от центральной нервной системы к мышце или другому исполнительному органу.\n\nВ порядке А, Б, В получаем 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e32d30/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e32d30/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 12.2 Nervous Tissue",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue"
+      }
+    ]
   },
   {
     "id": "EGEBIOF38D7C",
+    "answerFormat": "table",
     "conditionSha256": "3e8c708e6bc366069856fa7af2e66b512d5982aaae1dca88521666669b75ba94",
     "answer": "638",
     "solution": "А — пункт 6. Яркая окраска божьей коровки и древолаза служит предупреждением о защитных свойствах.\n\nБ — пункт 3. При мимикрии менее защищённое животное напоминает другое, способное защититься. Так осовидка похожа на осу.\n\nВ — пункт 8. Полосы зебры и пятна гепарда визуально разбивают очертания тела.\n\nВ порядке А, Б, В получаем 638.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f38d7c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f38d7c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOF3E2A5",
+    "answerFormat": "table",
     "conditionSha256": "63b4134feabbf36d652f7e51403590a48f94777dadf6327f1497082abbe0ee41",
     "answer": "327",
     "solution": "А — пункт 3. В матриксе митохондрии идёт цикл Кребса, в ходе которого выделяется углекислый газ и образуются восстановленные переносчики.\n\nБ — пункт 2. Дыхательная цепь расположена на внутренней мембране митохондрии, складки которой называют кристами.\n\nВ — пункт 7. Гликолиз расщепляет глюкозу до пирувата и даёт чистый прирост АТФ.\n\nВ порядке А, Б, В получаем 327.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3e2a5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3e2a5/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Mechanism of Oxidative Phosphorylation",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9885/"
+      }
+    ]
   },
   {
     "id": "EGEBIOF41B1A",
+    "answerFormat": "table",
     "conditionSha256": "07b16579c18053e9e7953628c76083b553a70f9f3afc727ab000019176c94bbf",
     "answer": "327",
     "solution": "А — пункт 3. Нарушение работы гена синтеза пигмента может приводить к альбинизму. В таблице это пример мутационной изменчивости.\n\nБ — пункт 2. Новое сочетание аллелей меняет генотип, а в случае ночной красавицы — и окраску цветка.\n\nВ — пункт 7. Густота зимнего подшёрстка лисицы меняется в ответ на сезонные условия. Это модификация.\n\nВ порядке А, Б, В получаем 327.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f41b1a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f41b1a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.1 Population Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIOF72D7D",
+    "answerFormat": "table",
     "conditionSha256": "c936e8ad6fa9fe1851dbeb6adedba483e9603e7542d6b2f448f623118a12f0ed",
     "answer": "436",
     "solution": "А — пункт 4. Контрастные полосы тигра дробят видимый контур его тела. Такая окраска называется расчленяющей.\n\nБ — пункт 3. У палочника форма и цвет тела напоминают веточку. Сходство с предметом среды делает насекомое малозаметным.\n\nВ — пункт 6. Контрастные полосы колорадского жука заметны потенциальному хищнику и служат предупреждающим сигналом.\n\nВ порядке А, Б, В получаем 436.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f72d7d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f72d7d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOF908DE",
+    "answerFormat": "table",
     "conditionSha256": "3d380648b3645e5d20dae6ca7320085e34cc42b79692984d87c379aa351c5aa5",
     "answer": "248",
     "solution": "А — пункт 2. Яркий вид защищённого животного служит сигналом для хищника. Это предостерегающая окраска.\n\nБ — пункт 4. Полосы бурундука и тигра имитируют чередование света и тени и разбивают контур тела.\n\nВ — пункт 8. Рыба-игла и палочник маскируются за счёт сходства очертаний тела с окружающими предметами.\n\nВ порядке А, Б, В получаем 248.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f908de/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f908de/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOFC23CD",
+    "answerFormat": "table",
     "conditionSha256": "03f596cffa43ff58ce9ec91c95cfaa495ead9ccd6df882e15fa9a152143bc436",
     "answer": "284",
     "solution": "А — пункт 2. Бег по земле и наземное гнездование характерны для указанных в таблице птиц открытых ландшафтов.\n\nБ — пункт 8. Длинные ноги позволяют болотным птицам ходить по мелководью, а длинные шея и клюв помогают доставать пищу.\n\nВ — пункт 4. Дятлы, клесты, рябчики и тетерева связаны с древесной растительностью леса.\n\nВ порядке А, Б, В получаем 284.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fc23cd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fc23cd/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.5 Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      }
+    ]
   }
 ]

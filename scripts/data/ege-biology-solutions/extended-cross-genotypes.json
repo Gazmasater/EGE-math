@@ -1,0 +1,183 @@
+[
+  {
+    "id": "EGEBIO3A133F",
+    "answerFormat": "extended",
+    "conditionSha256": "b47b8a237af6300ff443a8d554e03a878faab1f47a1d97b062872d828ad4fc91",
+    "answer": "Вероятность 0,375. Шерсть 30 мкм имеют AAbb, AaBb и aaBB.",
+    "solution": "Каждая из четырёх доминантных копий прибавляет (34 − 26) : 4 = 2 мкм к минимуму 26 мкм. P: AAbb (30 мкм) × aaBB (30 мкм). Гаметы Ab и aB. F₁: все AaBb с двумя доминантными копиями, шерсть 30 мкм.\n\nF₁ × F₁: AaBb × AaBb. По каждому локусу получается 1 : 2 : 1, родители образуют AB, Ab, aB, ab. При независимом расхождении складываем число доминантных копий в 16 комбинациях.\n\n34 мкм: 1 AABB. 32 мкм: 2 AABb + 2 AaBB. 30 мкм: 1 AAbb + 4 AaBb + 1 aaBB. 28 мкм: 2 Aabb + 2 aaBb. 26 мкм: 1 aabb. Это даёт пять фенотипических классов 1 : 4 : 6 : 4 : 1.\n\nСовпадает с F₁ класс 30 мкм, то есть 6 из 16: ⟦6¦16⟧ = 0,375.",
+    "sources": [
+      {
+        "title": "Introduction to Quantitative Genetics — The genetic basis of continuous variation (Box 1.1)",
+        "url": "https://staff-old.najah.edu/sites/default/files/Introduction%20to%20quantitative%20genetics.pdf#page=3"
+      },
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=80216",
+      "comparison": "analogous"
+    }
+  },
+  {
+    "id": "EGEBIO5573ED",
+    "answerFormat": "extended",
+    "conditionSha256": "409a616ea5fdac405c56710972173011a3ea03750baa0991466f0175cae4a4d9",
+    "answer": "В первом браке возможен сын X(ab)Y(a) с обоими заболеваниями после кроссинговера у отца.",
+    "solution": "A — нормальный скелет, a — нарушение. У двух здоровых родителей родилась дочь с нарушением, значит, признак рецессивен. Аллели A и a находятся в псевдоаутосомном локусе, который присутствует и на X, и на Y. B — норма, b — атрофия зрительного нерва; второй локус находится только на X. В скобках после половой хромосомы записаны её аллели.\n\nP₁: ♀ X(ab)X(ab) (оба заболевания) × ♂ X(aB)Y(A) (здоров). От матери с нарушением скелета мужчина получил X с a; его нормальный скелет обусловлен A на Y. Женщина даёт только X(ab). Обычные гаметы мужчины — X(aB), Y(A), кроссоверные — X(AB), Y(a).\n\nF₁: дочери X(ab)X(aB) — только нарушение скелета, X(ab)X(AB) — здорова. Сыновья X(ab)Y(A) — только атрофия зрительного нерва, X(ab)Y(a) — оба заболевания. Последний получил отцовскую Y после обмена псевдоаутосомными участками.\n\nP₂: здоровая дочь X(AB)X(ab) × мужчина X(aB)Y(a) (только нарушение скелета). Женские гаметы X(AB), X(ab), X(Ab), X(aB); мужские X(aB), Y(a). Дочери: X(AB)X(aB) и X(Ab)X(aB) — здоровы; X(ab)X(aB) и X(aB)X(aB) — только нарушение скелета.\n\nСыновья: X(AB)Y(a) — здоров; X(Ab)Y(a) — только атрофия зрительного нерва; X(aB)Y(a) — только нарушение скелета; X(ab)Y(a) — оба заболевания.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52705",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      },
+      {
+        "title": "The Human Pseudoautosomal Region (PAR): Origin, Function and Future",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18660847/"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5F1395",
+    "answerFormat": "cross",
+    "conditionSha256": "ceff23314afa00ab95e48f220661db7b5b03f7eb7927e853cfcf22aabd9eec02",
+    "answer": "В первом скрещивании самки и самцы: серое тело, красные глаза. Во втором у дочерей красные глаза, у сыновей белые глаза; у всех серое тело.",
+    "solution": "Обозначим A — серое тело, a — чёрное тело; Xᴮ — красные глаза, Xᵇ — белые глаза. Соматический признак одинаков у обоих полов в прямом и обратном скрещиваниях. Различие глаз, зависящее от пола родителя, указывает на X-сцепленное наследование.\n\nP₁: ♀ AA XᴮXᴮ (серое тело, красные глаза) × ♂ aa XᵇY (чёрное тело, белые глаза). Гаметы самки AXᴮ, самца aXᵇ и aY. Дочери Aa XᴮXᵇ, сыновья Aa XᴮY, оба пола имеют серое тело и красные глаза.\n\nP₂: ♀ aa XᵇXᵇ (чёрное тело, белые глаза) × ♂ AA XᴮY (серое тело, красные глаза). Гаметы самки aXᵇ, самца AXᴮ и AY. Дочери Aa XᴮXᵇ: серое тело, красные глаза. Сыновья Aa XᵇY: серое тело, белые глаза. Полы ожидаются поровну.\n\nОтец передаёт Xᴮ дочерям и Y сыновьям. У сына единственная X-хромосома получена от матери, поэтому проявляется её рецессивный аллель.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=53895",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO98B73A",
+    "answerFormat": "cross",
+    "conditionSha256": "d16af34df929328448dd5e8d35cc7cc3e76b46bc949cc72391e3fcea119ce9e0",
+    "answer": "Вероятность 0,375. Шерсть 30 мкм имеют AAbb, AaBb и aaBB.",
+    "solution": "Каждая из четырёх доминантных копий прибавляет (34 − 26) : 4 = 2 мкм к минимуму 26 мкм. P: AABB (34 мкм) × aabb (26 мкм). Гаметы AB и ab. F₁: все AaBb с двумя доминантными копиями, шерсть 30 мкм.\n\nF₁ × F₁: AaBb × AaBb. По каждому локусу получается 1 : 2 : 1, родители образуют AB, Ab, aB, ab. При независимом расхождении складываем число доминантных копий в 16 комбинациях.\n\n34 мкм: 1 AABB. 32 мкм: 2 AABb + 2 AaBB. 30 мкм: 1 AAbb + 4 AaBb + 1 aaBB. 28 мкм: 2 Aabb + 2 aaBb. 26 мкм: 1 aabb. Это даёт пять фенотипических классов 1 : 4 : 6 : 4 : 1.\n\nСовпадает с F₁ класс 30 мкм, то есть 6 из 16: ⟦6¦16⟧ = 0,375.",
+    "sources": [
+      {
+        "title": "Introduction to Quantitative Genetics — The genetic basis of continuous variation (Box 1.1)",
+        "url": "https://staff-old.najah.edu/sites/default/files/Introduction%20to%20quantitative%20genetics.pdf#page=3"
+      },
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=80216",
+      "comparison": "analogous"
+    }
+  },
+  {
+    "id": "EGEBIOA0C03D",
+    "answerFormat": "extended",
+    "conditionSha256": "89c4210b9c8608be324088d2d103eef5403bacc2c46839fc814152e3e809175a",
+    "answer": "Да. В первом браке сын X(a)Y(aB) может иметь нормальную кисть и перепонки между пальцами.",
+    "solution": "A — аномалия кисти, a — нормальная кисть. Гетерозиготный мужчина имеет аномалию, поскольку от здоровой гомозиготной матери получил a и носит A на Y. Перепонки задаёт B только на Y; b означает их отсутствие.\n\nP₁: ♀ X(a)X(a), нормальная кисть без перепонок, × ♂ X(a)Y(AB), обе аномалии. Гаметы женщины X(a); у мужчины обычные X(a), Y(AB), а после обмена только в псевдоаутосомной области — X(A), Y(aB). Аллель B остаётся на Y.\n\nДочери X(a)X(a) здоровы или X(A)X(a) имеют аномалию кисти. Сыновья X(a)Y(AB) имеют обе аномалии либо X(a)Y(aB) имеют лишь перепонки. Второй сын получил рекомбинантную Y от отца.\n\nP₂: ♀ X(A)X(a) (аномалия кисти) × ♂ X(a)Y(ab) (без аномалий). Женские гаметы X(A), X(a); мужские X(a), Y(ab). Дочери X(A)X(a) либо X(a)X(a), сыновья X(A)Y(ab) либо X(a)Y(ab): у каждого пола половина с аномалией кисти, половина с нормальной кистью. Перепонок во втором поколении нет.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65799",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      },
+      {
+        "title": "The Human Pseudoautosomal Region (PAR): Origin, Function and Future",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18660847/"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOAAF29B",
+    "answerFormat": "extended",
+    "conditionSha256": "a2db15c049ad5f4057716630e71e94844e06ba09deba138f5ece4a383b06e180",
+    "answer": "В первом браке возможен сын X(ab)Y(a) с обоими заболеваниями после кроссинговера у отца.",
+    "solution": "A — нормальный скелет, a — нарушение. У двух здоровых родителей родилась дочь с нарушением, значит, признак рецессивен. Аллели A и a находятся в псевдоаутосомном локусе, который присутствует и на X, и на Y. B — норма, b — ихтиоз; второй локус находится только на X. В скобках после половой хромосомы записаны её аллели.\n\nP₁: ♀ X(ab)X(ab) (оба заболевания) × ♂ X(aB)Y(A) (здоров). От матери с нарушением скелета мужчина получил X с a; его нормальный скелет обусловлен A на Y. Женщина даёт только X(ab). Обычные гаметы мужчины — X(aB), Y(A), кроссоверные — X(AB), Y(a).\n\nF₁: дочери X(ab)X(aB) — только нарушение скелета, X(ab)X(AB) — здорова. Сыновья X(ab)Y(A) — только ихтиоз, X(ab)Y(a) — оба заболевания. Последний получил отцовскую Y после обмена псевдоаутосомными участками.\n\nP₂: здоровая дочь X(AB)X(ab) × мужчина X(aB)Y(a) (только нарушение скелета). Женские гаметы X(AB), X(ab), X(Ab), X(aB); мужские X(aB), Y(a). Дочери: X(AB)X(aB) и X(Ab)X(aB) — здоровы; X(ab)X(aB) и X(aB)X(aB) — только нарушение скелета.\n\nСыновья: X(AB)Y(a) — здоров; X(Ab)Y(a) — только ихтиоз; X(aB)Y(a) — только нарушение скелета; X(ab)Y(a) — оба заболевания.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52705",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      },
+      {
+        "title": "The Human Pseudoautosomal Region (PAR): Origin, Function and Future",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18660847/"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIODCA283",
+    "answerFormat": "cross",
+    "conditionSha256": "6ae7ca25abd2d127f698ebd59e7cc8b05fd2c20fd708e066d35916680b50676a",
+    "answer": "В первом скрещивании самки и самцы: нормальные крылья, нормальные глаза. Во втором у дочерей нормальные глаза, у сыновей маленькие глаза; у всех нормальные крылья.",
+    "solution": "Обозначим A — нормальные крылья, a — редуцированные крылья; Xᴮ — нормальные глаза, Xᵇ — маленькие глаза. Соматический признак одинаков у обоих полов в прямом и обратном скрещиваниях. Различие глаз, зависящее от пола родителя, указывает на X-сцепленное наследование.\n\nP₁: ♀ AA XᴮXᴮ (нормальные крылья, нормальные глаза) × ♂ aa XᵇY (редуцированные крылья, маленькие глаза). Гаметы самки AXᴮ, самца aXᵇ и aY. Дочери Aa XᴮXᵇ, сыновья Aa XᴮY, оба пола имеют нормальные крылья и нормальные глаза.\n\nP₂: ♀ aa XᵇXᵇ (редуцированные крылья, маленькие глаза) × ♂ AA XᴮY (нормальные крылья, нормальные глаза). Гаметы самки aXᵇ, самца AXᴮ и AY. Дочери Aa XᴮXᵇ: нормальные крылья, нормальные глаза. Сыновья Aa XᵇY: нормальные крылья, маленькие глаза. Полы ожидаются поровну.\n\nОтец передаёт Xᴮ дочерям и Y сыновьям. У сына единственная X-хромосома получена от матери, поэтому проявляется её рецессивный аллель.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=25458",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOE8E081",
+    "answerFormat": "extended",
+    "conditionSha256": "e372a1fe9fd649a5dc6d97b9fa9d47e963a859211388cd8083f50dc68d18e812",
+    "answer": "В первом браке возможен сын X(ab)Y(a) с обоими заболеваниями после кроссинговера у отца.",
+    "solution": "A — нормальный скелет, a — нарушение. У двух здоровых родителей родилась дочь с нарушением, значит, признак рецессивен. Аллели A и a находятся в псевдоаутосомном локусе, который присутствует и на X, и на Y. B — норма, b — красно-зелёный дальтонизм; второй локус находится только на X. В скобках после половой хромосомы записаны её аллели.\n\nP₁: ♀ X(ab)X(ab) (оба заболевания) × ♂ X(aB)Y(A) (здоров). От матери с нарушением скелета мужчина получил X с a; его нормальный скелет обусловлен A на Y. Женщина даёт только X(ab). Обычные гаметы мужчины — X(aB), Y(A), кроссоверные — X(AB), Y(a).\n\nF₁: дочери X(ab)X(aB) — только нарушение скелета, X(ab)X(AB) — здорова. Сыновья X(ab)Y(A) — только красно-зелёный дальтонизм, X(ab)Y(a) — оба заболевания. Последний получил отцовскую Y после обмена псевдоаутосомными участками.\n\nP₂: здоровая дочь X(AB)X(ab) × мужчина X(aB)Y(a) (только нарушение скелета). Женские гаметы X(AB), X(ab), X(Ab), X(aB); мужские X(aB), Y(a). Дочери: X(AB)X(aB) и X(Ab)X(aB) — здоровы; X(ab)X(aB) и X(aB)X(aB) — только нарушение скелета.\n\nСыновья: X(AB)Y(a) — здоров; X(Ab)Y(a) — только красно-зелёный дальтонизм; X(aB)Y(a) — только нарушение скелета; X(ab)Y(a) — оба заболевания.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=52705",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      },
+      {
+        "title": "The Human Pseudoautosomal Region (PAR): Origin, Function and Future",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18660847/"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF4D06D",
+    "answerFormat": "extended",
+    "conditionSha256": "95c0fa9c08bc3c7b658a1e33bb7c3f071e34c9826873c6604739024789ecb35c",
+    "answer": "Во втором браке возможен сын X(Ab)Y(a) с обеими аномалиями.",
+    "solution": "A — аномалия кисти, a — нормальное развитие (гетерозиготный отец имеет аномалию). B — нормальный зрительный нерв, b — атрофия. Первый локус есть на X и Y, второй — только на X.\n\nP₁: ♀ X(ab)X(ab) (нормальная кисть, атрофия) × ♂ X(aB)Y(A) (аномалия кисти, нормальный зрительный нерв). Мужчина получил a на X от своей здоровой гомозиготной матери. Гаметы женщины — X(ab), у мужчины родительские X(aB), Y(A) и кроссоверные X(AB), Y(a).\n\nДочери X(ab)X(aB) — без обеих аномалий, X(ab)X(AB) — только аномалия кисти. Сыновья X(ab)Y(A) — обе аномалии, X(ab)Y(a) — только атрофия.\n\nP₂: дочь X(AB)X(ab) (аномалия кисти) × здоровый мужчина X(aB)Y(a). Женщина образует X(AB), X(ab), X(Ab), X(aB); мужчина — X(aB), Y(a). Дочери X(AB)X(aB) и X(Ab)X(aB) имеют только аномалию кисти, X(ab)X(aB) и X(aB)X(aB) здоровы.\n\nСыновья: X(AB)Y(a) — только аномалия кисти, X(ab)Y(a) — только атрофия, X(aB)Y(a) — здоров, X(Ab)Y(a) — обе аномалии. Последний вариант возникает при передаче рекомбинантной материнской X(Ab).",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57211",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax, Biology 2e — 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      },
+      {
+        "title": "The Human Pseudoautosomal Region (PAR): Origin, Function and Future",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18660847/"
+      }
+    ]
+  }
+]

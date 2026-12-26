@@ -1,6 +1,7 @@
 [
   {
     "id": "EGEBIO062CC0",
+    "answerFormat": "number",
     "conditionSha256": "b9bef92e3a467ee035d8192bea9645d624f3bbff7428bdc0a35aba4afa994c21",
     "answer": "20",
     "solution": "При мейозе в каждую дочернюю клетку попадает по одной хромосоме из каждой пары. Число хромосом после такого деления равно n = 10. Зародыш развивается из зиготы. В ней объединяются два гаплоидных набора, поэтому в клетке зародыша 2n = 2 · 10 = 20.\n\nОтвет: 20.",
@@ -8,10 +9,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=64912",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/062cc0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/062cc0/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      }
+    ]
   },
   {
     "id": "EGEBIO06B994",
+    "answerFormat": "number",
     "conditionSha256": "441dbcdab2e11d3a2a24759cbfe2d978b8e8da0e16d4affc9563a35071872ef2",
     "answer": "2",
     "solution": "В синтетическом периоде интерфазы происходит репликация ДНК. К началу деления каждая удвоенная хромосома состоит из двух сестринских хроматид. В каждой хроматиде по одной молекуле ДНК, во всей хромосоме их две.\n\nОтвет: 2.",
@@ -19,10 +27,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=57023",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/06b994/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/06b994/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ]
   },
   {
     "id": "EGEBIO0BABC0",
+    "answerFormat": "number",
     "conditionSha256": "d326ff4355939f62be6b3e8348ae2487f4ed4805ba3ad25eb5debd0c25158e02",
     "answer": "400",
     "solution": "В трёхзвенной цепи два перехода: трава → растительноядное животное → хищник. По правилу 10 % каждое предыдущее звено должно обеспечить примерно в 10 раз больше биомассы. Для 4 кг хищника требуется 40 кг добычи, а для неё — 40 · 10 = 400 кг травы.\n\nОтвет: 400.",
@@ -30,80 +45,157 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=71799",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0babc0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0babc0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIO0BBFB8",
+    "answerFormat": "percent",
     "conditionSha256": "ff4d86ff9cc0d1bc0ca91d1702a8b29470b09ec2444321bd3a4b20bc77983133",
     "answer": "29",
     "solution": "На Г и Ц вместе приходится 42 % нуклеотидов. Два других основания в сумме дают 100 − 42 = 58 %. Они комплементарны друг другу и представлены поровну, поэтому доля А равна ⟦58¦2⟧ = 29 %.\n\nОтвет: 29.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0bbfb8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0bbfb8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO101979",
+    "answerFormat": "number",
     "conditionSha256": "07bf5d9388d7148d34d87f26d6b529038bd06c69247ed43dc281866a7b1b30cf",
     "answer": "14",
     "solution": "В клетке эндосперма три набора хромосом: 3n = 21. Один набор содержит ⟦21¦3⟧ = 7 хромосом. Лист образуется из тканей спорофита, поэтому его клетки диплоидны: 2 · 7 = 14.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/101979/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/101979/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO1025FB",
+    "answerFormat": "number",
     "conditionSha256": "1d5bf51f1721abe5e5bf010d8119e1c70ab870d54eab231da7933b08e5ee40d8",
     "answer": "2",
     "solution": "В диплоидной соматической клетке имеется одна пара половых хромосом. У гомогаметного пола они одинаковы, у гетерогаметного различаются, но в обоих случаях в паре две хромосомы. Остальные хромосомы кариотипа — аутосомы.\n\nОтвет: 2.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1025fb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1025fb/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO115770",
+    "answerFormat": "number",
     "conditionSha256": "cd89faf75e73932635f2c257c83a18d037b83212b4788dea336e7bf9849386e5",
     "answer": "16",
     "solution": "В клетке тела два набора хромосом, 2n = 32. В половой клетке содержится по одной хромосоме из каждой пары: n = ⟦32¦2⟧ = 16.\n\nОтвет: 16.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/115770/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/115770/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO1A9352",
+    "answerFormat": "number",
     "conditionSha256": "650a95449ce2e6c036a26829463585bb08a0fd369bb9442a50fadd59802ffa5b",
     "answer": "14",
     "solution": "При мейозе в каждую дочернюю клетку попадает по одной хромосоме из каждой пары. Число хромосом после такого деления равно n = 7. Зародыш развивается из зиготы. В ней объединяются два гаплоидных набора, поэтому в клетке зародыша 2n = 2 · 7 = 14.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1a9352/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1a9352/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      }
+    ]
   },
   {
     "id": "EGEBIO2260F5",
+    "answerFormat": "percent",
     "conditionSha256": "96914d8daa045d08560acb33ed51b9c8dad4ac89a6530a026298fb16abe0e0a0",
     "answer": "37",
     "solution": "На А и Т вместе приходится 26 % нуклеотидов. Два других основания в сумме дают 100 − 26 = 74 %. Они комплементарны друг другу и представлены поровну, поэтому доля Г равна ⟦74¦2⟧ = 37 %.\n\nОтвет: 37.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2260f5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2260f5/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO24085E",
+    "answerFormat": "percent",
     "conditionSha256": "ce0f7191a5a9d2fb536e02935f4246ccfe5cda1b56cf095c5170398276e3bdc5",
     "answer": "13",
     "solution": "При транскрипции напротив аденина матричной цепи включается урацил РНК. У каждого У в транскрипте есть соответствующая позиция А в матрице. Поэтому на транскрибируемом участке доля А равна указанной доле У, то есть 13 %.\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/24085e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/24085e/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From DNA to RNA",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      }
+    ]
   },
   {
     "id": "EGEBIO242F38",
+    "answerFormat": "number",
     "conditionSha256": "d8fb019d653bc72de94ddd9046f77c7cfc1edc3e1462e23f503749af88685c9b",
     "answer": "60",
     "solution": "Генетический код триплетен. Три последовательных нуклеотида кодирующего участка задают одну аминокислоту. Разбиваем 180 позиций на неперекрывающиеся тройки: ⟦180¦3⟧ = 60 аминокислот.\n\nОтвет: 60.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/242f38/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/242f38/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIO29DD24",
+    "answerFormat": "number",
     "conditionSha256": "01c0175f688c4b461e5fd3bb0ac1041e98bcb9811df74c268024711494bada73",
     "answer": "22",
     "solution": "При транскрипции с участка матричной цепи из 66 нуклеотидов получается фрагмент иРНК из 66 нуклеотидов. Один кодон занимает три позиции. Число кодонов равно ⟦66¦3⟧ = 22.\n\nОтвет: 22.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/29dd24/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/29dd24/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From DNA to RNA",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      }
+    ]
   },
   {
     "id": "EGEBIO2CF0DD",
+    "answerFormat": "number",
     "conditionSha256": "17c3da4b357aa946f6d3fd9a7810900f8cd46edb6ca0dad0a68480554c50b42d",
     "answer": "46",
     "solution": "Гамета содержит один набор хромосом, n = 23. В клетках тела два таких набора, по одному от каждого родителя. Получаем 2n = 2 · 23 = 46.\n\nОтвет: 46.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2cf0dd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2cf0dd/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO2D3279",
+    "answerFormat": "number",
     "conditionSha256": "81861eae621d41ce0a13701a0357cd910983f58a6f74ce530e8847514bd0796e",
     "answer": "208",
     "solution": "До удвоения каждой хромосоме соответствует одна молекула ДНК. После репликации хромосома содержит две сестринские хроматиды, в каждой по молекуле ДНК. Всего молекул становится 104 · 2 = 208.\n\nОтвет: 208.",
@@ -111,10 +203,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=69365",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2d3279/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2d3279/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ]
   },
   {
     "id": "EGEBIO2D5C00",
+    "answerFormat": "number",
     "conditionSha256": "bf1da36e942ef79d06d001e12ac0e987ab834b69a7920400e343e1700d80e63c",
     "answer": "2",
     "solution": "В диплоидной соматической клетке имеется одна пара половых хромосом. У гомогаметного пола они одинаковы, у гетерогаметного различаются, но в обоих случаях в паре две хромосомы. Остальные хромосомы кариотипа — аутосомы.\n\nОтвет: 2.",
@@ -122,17 +221,31 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=43087",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2d5c00/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2d5c00/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO2F4D68",
+    "answerFormat": "number",
     "conditionSha256": "248edc4d2a2d65b2550b17680b5a815fbae756a9709079944b2e641998cf316b",
     "answer": "2",
     "solution": "В диплоидной соматической клетке имеется одна пара половых хромосом. У гомогаметного пола они одинаковы, у гетерогаметного различаются, но в обоих случаях в паре две хромосомы. Остальные хромосомы кариотипа — аутосомы.\n\nОтвет: 2.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2f4d68/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2f4d68/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO32086D",
+    "answerFormat": "number",
     "conditionSha256": "a88941217afb3d754f0e69bfe69ffbdae9c911252b331790aa47699fdb29dbac",
     "answer": "7",
     "solution": "В клетке тела два набора хромосом, 2n = 14. В половой клетке содержится по одной хромосоме из каждой пары: n = ⟦14¦2⟧ = 7.\n\nОтвет: 7.",
@@ -140,17 +253,31 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=56144",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/32086d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/32086d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO3BD433",
+    "answerFormat": "number",
     "conditionSha256": "af6c421f29f4fc3373603165e3ced711a949716d57c87f89fa9f64e03722dc4d",
     "answer": "82",
     "solution": "В условии указано митотическое деление. Копии каждой хромосомы расходятся к разным полюсам, поэтому дочернее ядро получает столько же хромосом, сколько было в исходном. Если в результате деления получено ядро с 82 хромосомами, то и до деления набор составлял 82.\n\nОтвет: 82.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3bd433/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3bd433/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      }
+    ]
   },
   {
     "id": "EGEBIO3F26E5",
+    "answerFormat": "percent",
     "conditionSha256": "6e75d2dfeabcefa0f6696ab959cb524c54239894b21a7d62cc46479dca92872b",
     "answer": "15",
     "solution": "Основания Г и Ц образуют пару, поэтому каждого в ДНК по 35 %. На два других основания остаётся 100 − 2 · 35 = 30 %. Поскольку и они образуют комплементарную пару, на долю А приходится половина остатка, то есть 15 %.\n\nОтвет: 15.",
@@ -158,10 +285,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=41099",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3f26e5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3f26e5/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO40AD4B",
+    "answerFormat": "number",
     "conditionSha256": "c416ca63dbdc4d7b13d28c2bb741e878df4964441ad3f10cc9dc4255278e8d3a",
     "answer": "18",
     "solution": "При мейозе в каждую дочернюю клетку попадает по одной хромосоме из каждой пары. Число хромосом после такого деления равно n = 9. Диплоидный набор, который требуется определить, вдвое больше: 2n = 2 · 9 = 18.\n\nОтвет: 18.",
@@ -169,10 +303,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=72914",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/40ad4b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/40ad4b/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      }
+    ]
   },
   {
     "id": "EGEBIO4370C9",
+    "answerFormat": "number",
     "conditionSha256": "1d52593307df2357071e3badf7dbf0f8db05a4c7d9481d2b4888f8242224d6c6",
     "answer": "18",
     "solution": "За один акт доставки в рибосому молекула тРНК приносит одну связанную с ней аминокислоту. Чтобы включить в цепь 18 аминокислот, нужно 18 таких доставок. В задаче считают участвующие в них тРНК без различения их разновидностей.\n\nОтвет: 18.",
@@ -180,10 +321,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=70720",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4370c9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4370c9/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIO44BCAB",
+    "answerFormat": "number",
     "conditionSha256": "48a807fca6cd6f89b444cfba3657dd78c8d7be91221471ed2a96002b0412bbf5",
     "answer": "108",
     "solution": "В условии указано митотическое деление. Копии каждой хромосомы расходятся к разным полюсам, поэтому дочернее ядро получает столько же хромосом, сколько было в исходном. Если в результате деления получено ядро с 108 хромосомами, то и до деления набор составлял 108.\n\nОтвет: 108.",
@@ -191,66 +339,133 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=51024",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/44bcab/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/44bcab/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      }
+    ]
   },
   {
     "id": "EGEBIO458AC1",
+    "answerFormat": "percent",
     "conditionSha256": "c63c0e6ac5ba461d5f99e76456647abcf2bf63bb7aefce41a306762ee7a16e95",
     "answer": "37",
     "solution": "В двуцепочечной ДНК каждому нуклеотиду А на одной цепи соответствует Т на противоположной. Поэтому их числа и процентные доли в целой молекуле равны. Доля А составляет 37 %, значит, столько же приходится на Т.\n\nОтвет: 37.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/458ac1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/458ac1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO4BC1B3",
+    "answerFormat": "number",
     "conditionSha256": "fa1969069080b9b90927aaf990aa9fc52d4e7bb2295ddae1f482322d03740d03",
     "answer": "1",
     "solution": "В соматической клетке половые хромосомы образуют пару. В гаплоидную половую клетку попадает только одна хромосома из этой пары. Все остальные хромосомы гаметы относятся к аутосомам.\n\nОтвет: 1.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4bc1b3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4bc1b3/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO4C811D",
+    "answerFormat": "sequence",
     "conditionSha256": "c0fb09c7bdaaea3970ef2209d831fdb5bf43c6f457089fb30f507693b4f92a6c",
     "answer": "12354",
     "solution": "Хрящевые рыбы уже существовали до появления ранних наземных четвероногих — стегоцефалов. Ихтиозавры появились позже, в мезозое. Приматы возникли до представителей человеческого рода, к которым относят питекантропа. Поэтому порядок пунктов — 1, 2, 3, 5, 4.\n\nОтвет: 12354.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c811d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c811d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      }
+    ]
   },
   {
     "id": "EGEBIO4D15A0",
+    "answerFormat": "number",
     "conditionSha256": "5a3e35eae6e28c574ef10b27372ef2b223aa1f18f001a8f1ce73782611e853a6",
     "answer": "8",
     "solution": "За один цикл расщепления глюкозы при гликолизе синтезируется 4 молекулы АТФ и расходуется 2. Чистый выход на одну глюкозу равен 2 АТФ. Для четырёх молекул глюкозы получаем 4 · 2 = 8 молекул АТФ.\n\nОтвет: 8.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4d15a0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4d15a0/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — How Cells Obtain Energy from Food",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+      }
+    ]
   },
   {
     "id": "EGEBIO4DB5B1",
+    "answerFormat": "percent",
     "conditionSha256": "3f869367785ff864c82d53dbef11f9277eee956a41149280b43b656419a118e0",
     "answer": "32",
     "solution": "На А и Т вместе приходится 36 % нуклеотидов. Два других основания в сумме дают 100 − 36 = 64 %. Они комплементарны друг другу и представлены поровну, поэтому доля Г равна ⟦64¦2⟧ = 32 %.\n\nОтвет: 32.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4db5b1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4db5b1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO4E70A0",
+    "answerFormat": "percent",
     "conditionSha256": "f985e8dddcd15321e52ecbd11066e92909bc7efcb7317ff1381af1bcfbb5850d",
     "answer": "19",
     "solution": "РНК образуется по принципу комплементарности. Каждой позиции А матричного участка ДНК соответствует У в образующейся РНК. На обеих последовательностях сравнивают одинаковое число позиций, поэтому доля У в транскрипте равна доле А в матрице, то есть 19 %.\n\nОтвет: 19.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4e70a0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4e70a0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.3 Eukaryotic Transcription",
+        "url": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription"
+      }
+    ]
   },
   {
     "id": "EGEBIO51BC76",
+    "answerFormat": "number",
     "conditionSha256": "8aa5e12356cce432a86411f81f578db2a392d092b121a30324debaef67d11ea2",
     "answer": "75",
     "solution": "Одной аминокислоте соответствует один кодон из трёх нуклеотидов в иРНК и участок той же длины в одной цепи ДНК. Для 25 аминокислот требуется 25 · 3 = 75 нуклеотидов кодирующего участка. Стоп-сигнал аминокислоту не кодирует.\n\nОтвет: 75.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/51bc76/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/51bc76/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      }
+    ]
   },
   {
     "id": "EGEBIO55DA67",
+    "answerFormat": "number",
     "conditionSha256": "1ddf9ad26086af6ea42a13fbae060672b4370fd94919aaf2f7fc80ec2bb8b56d",
     "answer": "25",
     "solution": "При репликации напротив каждого нуклеотида матричной цепи включается один комплементарный нуклеотид. В матрице 25 позиций, поэтому для одной новой цепи требуется 25 нуклеотидов.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/55da67/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/55da67/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From DNA to RNA",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ]
   },
   {
     "id": "EGEBIO571C6D",
+    "answerFormat": "percent",
     "conditionSha256": "f0c9300680b1c38a3deb418537b1cdc00a8fc4d70034d52173e70ca8e153f9de",
     "answer": "40",
     "solution": "Основания А и Т образуют пару, поэтому каждого в ДНК по 10 %. На два других основания остаётся 100 − 2 · 10 = 80 %. Поскольку и они образуют комплементарную пару, на долю Ц приходится половина остатка, то есть 40 %.\n\nОтвет: 40.",
@@ -258,10 +473,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=41099",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/571c6d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/571c6d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO5B57E9",
+    "answerFormat": "percent",
     "conditionSha256": "9a3caedb918f9e5d3c7b27b5415d2099ac3eb115bdff195b45569dcd2940ef72",
     "answer": "36",
     "solution": "Основания Т и А образуют пару, поэтому каждого в ДНК по 14 %. На два других основания остаётся 100 − 2 · 14 = 72 %. Поскольку и они образуют комплементарную пару, на долю Г приходится половина остатка, то есть 36 %.\n\nОтвет: 36.",
@@ -269,10 +491,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=25433",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5b57e9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5b57e9/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO625371",
+    "answerFormat": "number",
     "conditionSha256": "a9d609caaf22e1800b876be808a32091cba6f1597d1b361478f89daf9441f1f6",
     "answer": "1",
     "solution": "В соматической клетке половые хромосомы образуют пару. В гаплоидную половую клетку попадает только одна хромосома из этой пары. Все остальные хромосомы гаметы относятся к аутосомам.\n\nОтвет: 1.",
@@ -280,24 +509,45 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=22822",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/625371/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/625371/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO630ACD",
+    "answerFormat": "number",
     "conditionSha256": "eb507f213145d37e25080abd8ee8c8fa47ce06ece54d7803257a4302f9bda43a",
     "answer": "80",
     "solution": "К началу деления ДНК уже удвоилась. Две сестринские хроматиды ещё соединены и в профазе учитываются как одна хромосома. Таким образом, число хромосом остаётся равным исходным 80.\n\nОтвет: 80.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/630acd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/630acd/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 10.2 The Cell Cycle",
+        "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+      }
+    ]
   },
   {
     "id": "EGEBIO63F2D1",
+    "answerFormat": "percent",
     "conditionSha256": "e917cc2c428cd7dc6269b4356d2727afa9ed62266f8f9e26c539e7c5857aedf9",
     "answer": "72",
     "solution": "Если тимина 14 %, то и аденина 14 %: эти основания комплементарны. Вместе они составляют 28 %. Доля гуанина и цитозина в сумме составляет 100 − 28 = 72 %.\n\nОтвет: 72.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/63f2d1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/63f2d1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO647700",
+    "answerFormat": "number",
     "conditionSha256": "34f99d90df3de30701a9e912eb9fd86b81e55893d53cad918b969de950640a99",
     "answer": "800",
     "solution": "В трёхзвенной цепи два перехода: трава → растительноядное животное → хищник. По правилу 10 % каждое предыдущее звено должно обеспечить примерно в 10 раз больше биомассы. Для 8 кг хищника требуется 80 кг добычи, а для неё — 80 · 10 = 800 кг травы.\n\nОтвет: 800.",
@@ -305,45 +555,87 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=71799",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/647700/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/647700/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIO69C13E",
+    "answerFormat": "number",
     "conditionSha256": "07a9097248365d79928ce09a24b9c45dcaa40f80f92fca0f7e6e6192479200bc",
     "answer": "7000000",
     "solution": "Цепь питания начинается с трав, затем идут грызуны и полярная лисица. На каждом из двух переходов передаётся около десятой части энергии. Поэтому грызунам требовалось 70 000 · 10 = 700 000 кДж в год, а травам — 700 000 · 10 = 7 000 000 кДж в год.\n\nОтвет: 7000000.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69c13e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69c13e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIO6B9E8B",
+    "answerFormat": "number",
     "conditionSha256": "66a898bd6cb54d1b90731e73e2a9bc680f8f6df5c4b27b6fd70984203fb7cdae",
     "answer": "34",
     "solution": "На 15 нуклеотидов А приходится 15 нуклеотидов Т. Для Г и Ц остаётся 98 − 2 · 15 = 68 позиций. В каждой ГЦ-паре один цитозин, поэтому Ц занимает ⟦68¦2⟧ = 34 позиции.\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6b9e8b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6b9e8b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO6C38BA",
+    "answerFormat": "number",
     "conditionSha256": "df5ec38c20028e75b48b91668742272d086f3d1aa5e2957594da19b260515faa",
     "answer": "68",
     "solution": "Каждому А в двойной цепи соответствует Т, каждому Г — Ц. Значит, в данном фрагменте 14 А, 14 Т, 20 Г и 20 Ц. Суммарно 2 · (14 + 20) = 68 нуклеотидов.\n\nОтвет: 68.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6c38ba/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6c38ba/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO6D5F2C",
+    "answerFormat": "number",
     "conditionSha256": "49f00bc5b6611677c7c23d9a7bc05947b369d97f7a5148392d1b13f08f91d3c0",
     "answer": "45",
     "solution": "Одной аминокислоте соответствует один кодон из трёх нуклеотидов в иРНК и участок той же длины в одной цепи ДНК. Для 15 аминокислот требуется 15 · 3 = 45 нуклеотидов кодирующего участка. Стоп-сигнал аминокислоту не кодирует.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6d5f2c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6d5f2c/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      }
+    ]
   },
   {
     "id": "EGEBIO6F09C6",
+    "answerFormat": "number",
     "conditionSha256": "f71cf8f392b021ac437ff3c2c579e7b1c30f5ed237cd7ac0f428f6709ff944e1",
     "answer": "17",
     "solution": "Генетический код триплетен. Три последовательных нуклеотида кодирующего участка задают одну аминокислоту. Разбиваем 51 позиций на неперекрывающиеся тройки: ⟦51¦3⟧ = 17 аминокислот.\n\nОтвет: 17.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6f09c6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6f09c6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIO6FF433",
+    "answerFormat": "number",
     "conditionSha256": "043257c23078e358a8463d96a94d7952f1033e655881935c2981b387605d0f80",
     "answer": "22",
     "solution": "Исходный диплоидный набор равен 44, следовательно, n = ⟦44¦2⟧ = 22. При первом делении расходятся гомологичные хромосомы, при втором — сестринские хроматиды. В каждом новом ядре 22 однохроматидные хромосомы, то есть 22 молекулы ДНК.\n\nОтвет: 22.",
@@ -351,52 +643,101 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=69261",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ff433/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ff433/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 10.2 The Cell Cycle",
+        "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+      }
+    ]
   },
   {
     "id": "EGEBIO745A06",
+    "answerFormat": "number",
     "conditionSha256": "8f353d443c7d4fabae1fc15529dbe5111a35c093f3ad4a18ba918f049768c67a",
     "answer": "28",
     "solution": "Гамета содержит один набор хромосом, n = 14. В клетках тела два таких набора, по одному от каждого родителя. Получаем 2n = 2 · 14 = 28.\n\nОтвет: 28.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/745a06/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/745a06/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO75B24E",
+    "answerFormat": "percent",
     "conditionSha256": "e881c20b47f8b8a04ca42074ddf746186d0abdb0bed0cba4dfe9b5b9f440fb20",
     "answer": "28",
     "solution": "В двуцепочечной ДНК каждому нуклеотиду Г на одной цепи соответствует Ц на противоположной. Поэтому их числа и процентные доли в целой молекуле равны. Доля Г составляет 28 %, значит, столько же приходится на Ц.\n\nОтвет: 28.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/75b24e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/75b24e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO77616A",
+    "answerFormat": "number",
     "conditionSha256": "8738821ad13dc07a6aa7bb712c87b2087ba80ae78d8190d085c08359c055aaad",
     "answer": "14",
     "solution": "Из диплоидного числа, заданного в условии, нужно вычесть одну пару половых хромосом. Остальные хромосомы — аутосомы. Их число по данным задачи: 16 − 2 = 14.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/77616a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/77616a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO7C1D63",
+    "answerFormat": "number",
     "conditionSha256": "04c0f2812e33d8cf6147a6311324a71b32ace3dea5312b31789ece4ba04b004c",
     "answer": "1",
     "solution": "У мужчины в диплоидной клетке 44 аутосомы и пара половых хромосом XY. В этой паре одна Y-хромосома.\n\nОтвет: 1.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7c1d63/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7c1d63/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO7FA103",
+    "answerFormat": "number",
     "conditionSha256": "7157bf0f1d0cc798982e12921271e739579cd869f7636632b0eef58bdfd516c7",
     "answer": "60",
     "solution": "Одной аминокислоте соответствует один кодон из трёх нуклеотидов в иРНК и участок той же длины в одной цепи ДНК. Для 20 аминокислот требуется 20 · 3 = 60 нуклеотидов кодирующего участка. Стоп-сигнал аминокислоту не кодирует.\n\nОтвет: 60.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7fa103/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7fa103/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      }
+    ]
   },
   {
     "id": "EGEBIO814A64",
+    "answerFormat": "percent",
     "conditionSha256": "6226402c3980029f1a21dcebf1cbf0b1b92c42ecc268f2030b6230a2721c9c87",
     "answer": "27",
     "solution": "В двуцепочечной ДНК каждому нуклеотиду Г на одной цепи соответствует Ц на противоположной. Поэтому их числа и процентные доли в целой молекуле равны. Доля Г составляет 27 %, значит, столько же приходится на Ц.\n\nОтвет: 27.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/814a64/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/814a64/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO826C4D",
+    "answerFormat": "number",
     "conditionSha256": "d251e516933d45a9272fe3d107675b27a3f274623bb84d3c810c52c8d612d1e5",
     "answer": "76",
     "solution": "Гамета содержит один набор хромосом, n = 38. В клетках тела два таких набора, по одному от каждого родителя. Получаем 2n = 2 · 38 = 76.\n\nОтвет: 76.",
@@ -404,52 +745,105 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=25471",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/826c4d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/826c4d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO841E04",
+    "answerFormat": "percent",
     "conditionSha256": "a841209414ee22a6500c75975e009ef1d102b8ee529cf81a1ae02c75851625fb",
     "answer": "41",
     "solution": "На Г и Ц вместе приходится 18 % нуклеотидов. Два других основания в сумме дают 100 − 18 = 82 %. Они комплементарны друг другу и представлены поровну, поэтому доля А равна ⟦82¦2⟧ = 41 %.\n\nОтвет: 41.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/841e04/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/841e04/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO84ECD3",
+    "answerFormat": "number",
     "conditionSha256": "59cee9784647049831e2711fcb0750475b129fdd0052f70a8d4fb0f8863ecaa8",
     "answer": "70",
     "solution": "Генетический код триплетен. Три последовательных нуклеотида кодирующего участка задают одну аминокислоту. Разбиваем 210 позиций на неперекрывающиеся тройки: ⟦210¦3⟧ = 70 аминокислот.\n\nОтвет: 70.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/84ecd3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/84ecd3/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIO852BB0",
+    "answerFormat": "number",
     "conditionSha256": "3e787f99907760f2f3bcc837b913601ef4aa427d0f20be718bc5062293f8f767",
     "answer": "24",
     "solution": "Побег и корень относятся к одному спорофиту. Их клетки образуются митозом из клеток зародыша, а при митозе число хромосом сохраняется. Поэтому обе соматические клетки имеют один и тот же диплоидный набор — 24 хромосомы.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/852bb0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/852bb0/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO869077",
+    "answerFormat": "percent",
     "conditionSha256": "71bbb42625b88a4e1d539e37c4eb67b9c3cf167216f898eaecdafd1d2fa45ead",
     "answer": "30",
     "solution": "На А и Т вместе приходится 40 % нуклеотидов. Два других основания в сумме дают 100 − 40 = 60 %. Они комплементарны друг другу и представлены поровну, поэтому доля Ц равна ⟦60¦2⟧ = 30 %.\n\nОтвет: 30.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/869077/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/869077/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO8C2F5E",
+    "answerFormat": "number",
     "conditionSha256": "5735e5e0a83fa70584944b6311438c75e16336d8370af149cdf199dd2070ca70",
     "answer": "2",
     "solution": "В синтетическом периоде интерфазы происходит репликация ДНК. К началу деления каждая удвоенная хромосома состоит из двух сестринских хроматид. В каждой хроматиде по одной молекуле ДНК, во всей хромосоме их две.\n\nОтвет: 2.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8c2f5e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8c2f5e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ]
   },
   {
     "id": "EGEBIO91AB19",
+    "answerFormat": "number",
     "conditionSha256": "a039513545c42e07cefe46a50a28f68684b9eaed8ede22a33f6c773d643298de",
     "answer": "2",
     "solution": "В диплоидной соматической клетке имеется одна пара половых хромосом. У гомогаметного пола они одинаковы, у гетерогаметного различаются, но в обоих случаях в паре две хромосомы. Остальные хромосомы кариотипа — аутосомы.\n\nОтвет: 2.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/91ab19/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/91ab19/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO9210CE",
+    "answerFormat": "number",
     "conditionSha256": "9591037b0bf1554ba0536cc2a1ec95b326a18f512619e75ec77d6853ee0b9f01",
     "answer": "80",
     "solution": "К началу деления ДНК уже удвоилась. Две сестринские хроматиды ещё соединены и в профазе учитываются как одна хромосома. Таким образом, число хромосом остаётся равным исходным 80.\n\nОтвет: 80.",
@@ -457,10 +851,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=31721",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9210ce/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9210ce/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 10.2 The Cell Cycle",
+        "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+      }
+    ]
   },
   {
     "id": "EGEBIO92267D",
+    "answerFormat": "number",
     "conditionSha256": "060893a8157ef657d7e71906e9b39a69bb98da4cd14fa84d780f50e325fd6f67",
     "answer": "42",
     "solution": "Гамета содержит один набор хромосом, n = 21. В клетках тела два таких набора, по одному от каждого родителя. Получаем 2n = 2 · 21 = 42.\n\nОтвет: 42.",
@@ -468,31 +869,59 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=57022",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92267d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92267d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO943CA5",
+    "answerFormat": "number",
     "conditionSha256": "51789949018bdba5a02378573e83e6ad51b933bf11fdef8a12edfd70f1f823b7",
     "answer": "2",
     "solution": "В диплоидной соматической клетке имеется одна пара половых хромосом. У гомогаметного пола они одинаковы, у гетерогаметного различаются, но в обоих случаях в паре две хромосомы. Остальные хромосомы кариотипа — аутосомы.\n\nОтвет: 2.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/943ca5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/943ca5/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO94741B",
+    "answerFormat": "number",
     "conditionSha256": "b1d5f48c1812b05893e4e4daaa7d8a0d10aa1b9037e99999476858aa5d3ff885",
     "answer": "7",
     "solution": "В условии указано митотическое деление. Копии каждой хромосомы расходятся к разным полюсам, поэтому дочернее ядро получает столько же хромосом, сколько было в исходном. Если в результате деления получено ядро с 7 хромосомами, то и до деления набор составлял 7.\n\nОтвет: 7.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/94741b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/94741b/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      }
+    ]
   },
   {
     "id": "EGEBIO96B474",
+    "answerFormat": "number",
     "conditionSha256": "3572fbfb225a6bf7341970a1cfbc499f5cea5b50a8ae980e1cf0760de0b4b5f8",
     "answer": "64",
     "solution": "В двуцепочечной ДНК напротив Т находится А, а напротив Ц — Г. Следовательно, кроме 16 Т и 16 Ц во фрагменте есть 16 А и 16 Г. Общее число нуклеотидов равно 4 · 16 = 64.\n\nОтвет: 64.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/96b474/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/96b474/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO9986E2",
+    "answerFormat": "number",
     "conditionSha256": "3e45d0c570847b11c62a2470381cc576439ea2679bc9e4bad85ef484b4dc099d",
     "answer": "92",
     "solution": "До удвоения каждой хромосоме соответствует одна молекула ДНК. После репликации хромосома содержит две сестринские хроматиды, в каждой по молекуле ДНК. Всего молекул становится 46 · 2 = 92.\n\nОтвет: 92.",
@@ -500,31 +929,63 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=21550",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9986e2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9986e2/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.3 Basics of DNA Replication",
+        "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+      }
+    ]
   },
   {
     "id": "EGEBIO9A8D8D",
+    "answerFormat": "number",
     "conditionSha256": "46d011c7234dc83b401a798fcbd10c992138ffe3aa055cb7fa82cea84165699a",
     "answer": "38",
     "solution": "Гамета содержит один набор хромосом, n = 19. В клетках тела два таких набора, по одному от каждого родителя. Получаем 2n = 2 · 19 = 38.\n\nОтвет: 38.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9a8d8d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9a8d8d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO9C0BA1",
+    "answerFormat": "percent",
     "conditionSha256": "61c4ea3dcffca4aa32ab7bd2031bf9f96592c7f706b844b4793ed192b522a249",
     "answer": "23",
     "solution": "На Г и Ц вместе приходится 54 % нуклеотидов. Два других основания в сумме дают 100 − 54 = 46 %. Они комплементарны друг другу и представлены поровну, поэтому доля Т равна ⟦46¦2⟧ = 23 %.\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9c0ba1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9c0ba1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIOA2EADA",
+    "answerFormat": "number",
     "conditionSha256": "67f784d282cd4bfaeeb381e166a01b7071a202e5c0ffd88a852e3c136ba862e1",
     "answer": "27",
     "solution": "Один триплет кодирует одну аминокислоту. Поэтому для 27 аминокислот требуется 27 смысловых триплетов. Стоп-кодон обозначает завершение трансляции и в число кодирующих аминокислоты триплетов не входит.\n\nОтвет: 27.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a2eada/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a2eada/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIOA33939",
+    "answerFormat": "percent",
     "conditionSha256": "4a7d3727b3c5c6a30c7b512d1d2702cda0a7a269e1c4fb5a668dd056d47cbdd4",
     "answer": "21",
     "solution": "РНК образуется по принципу комплементарности. Каждой позиции А матричного участка ДНК соответствует У в образующейся РНК. На обеих последовательностях сравнивают одинаковое число позиций, поэтому доля У в транскрипте равна доле А в матрице, то есть 21 %.\n\nОтвет: 21.",
@@ -532,24 +993,45 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=65800",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a33939/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a33939/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.3 Eukaryotic Transcription",
+        "url": "https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription"
+      }
+    ]
   },
   {
     "id": "EGEBIOA3EACA",
+    "answerFormat": "number",
     "conditionSha256": "6c4e1cd8c586d65908bdc41f7d10805c78fb60eaa4d93d6ae09fa21ba7b85ce6",
     "answer": "76",
     "solution": "Из диплоидного числа, заданного в условии, нужно вычесть одну пару половых хромосом. Остальные хромосомы — аутосомы. Их число по данным задачи: 78 − 2 = 76.\n\nОтвет: 76.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a3eaca/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a3eaca/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIOA5261F",
+    "answerFormat": "number",
     "conditionSha256": "5ca742d02071be0915f7d58db203866417484fba96d117053c679498ee5f5a29",
     "answer": "8",
     "solution": "В условии указано митотическое деление. Копии каждой хромосомы расходятся к разным полюсам, поэтому дочернее ядро получает столько же хромосом, сколько было в исходном. Если в результате деления получено ядро с 8 хромосомами, то и до деления набор составлял 8.\n\nОтвет: 8.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a5261f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a5261f/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      }
+    ]
   },
   {
     "id": "EGEBIOA6D09B",
+    "answerFormat": "number",
     "conditionSha256": "ba629d2768e21a371ca19b866683a9f17dd2255bdf74d8120b84972065a6d70c",
     "answer": "3000",
     "solution": "В трёхзвенной цепи два перехода: трава → растительноядное животное → хищник. По правилу 10 % каждое предыдущее звено должно обеспечить примерно в 10 раз больше биомассы. Для 30 кг хищника требуется 300 кг добычи, а для неё — 300 · 10 = 3000 кг травы.\n\nОтвет: 3000.",
@@ -557,59 +1039,119 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=71799",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a6d09b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a6d09b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIOAE7F68",
+    "answerFormat": "number",
     "conditionSha256": "81968a79b7ab43494b49a0bb85eac6f68fdeb5e75cc37acfe6b134cc13321107",
     "answer": "27",
     "solution": "Один триплет кодирует одну аминокислоту. Поэтому для 27 аминокислот требуется 27 смысловых триплетов. Стоп-кодон обозначает завершение трансляции и в число кодирующих аминокислоты триплетов не входит.\n\nОтвет: 27.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ae7f68/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ae7f68/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIOB03009",
+    "answerFormat": "number",
     "conditionSha256": "48ff465c294462be8f51e7c5f806f59daa47caddb9b650605ec3cc4461eb7091",
     "answer": "16",
     "solution": "В клетке тела два набора хромосом, 2n = 32. В половой клетке содержится по одной хромосоме из каждой пары: n = ⟦32¦2⟧ = 16.\n\nОтвет: 16.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b03009/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b03009/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIOB83866",
+    "answerFormat": "number",
     "conditionSha256": "de555bac2092d1275e33a078f4ebc729df53683313d6c90fadcaaf4cb96a4fde",
     "answer": "30",
     "solution": "За один акт доставки в рибосому молекула тРНК приносит одну связанную с ней аминокислоту. Чтобы включить в цепь 30 аминокислот, нужно 30 таких доставок. В задаче считают участвующие в них тРНК без различения их разновидностей.\n\nОтвет: 30.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b83866/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b83866/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIOBD880F",
+    "answerFormat": "number",
     "conditionSha256": "9226b65bfa31a9828cb7b4764c33daaa2c22598ea8789a0b6e60d6d5052d0dec",
     "answer": "38",
     "solution": "В двойной цепи каждому Ц соответствует Г, поэтому Ц и Г вместе составляют 17 · 2 = 34 нуклеотида. На А и Т остаётся 110 − 34 = 76. Их поровну, значит, число А равно ⟦76¦2⟧ = 38.\n\nОтвет: 38.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bd880f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bd880f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIOCE3B00",
+    "answerFormat": "number",
     "conditionSha256": "400a6a8be3fd4f9d083258e6f335c22a0c750639921b5c73cf06838b64466ca1",
     "answer": "82",
     "solution": "В условии указано митотическое деление. Копии каждой хромосомы расходятся к разным полюсам, поэтому дочернее ядро получает столько же хромосом, сколько было в исходном. Если в результате деления получено ядро с 82 хромосомами, то и до деления набор составлял 82.\n\nОтвет: 82.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ce3b00/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ce3b00/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      }
+    ]
   },
   {
     "id": "EGEBIOCF3E00",
+    "answerFormat": "number",
     "conditionSha256": "0791604a8acc9dca83ce61256958c4ce4f2e2c3046ad3940a1a5550d8a165d4e",
     "answer": "16",
     "solution": "Гамета содержит один набор хромосом, n = 8. В клетках тела два таких набора, по одному от каждого родителя. Получаем 2n = 2 · 8 = 16.\n\nОтвет: 16.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cf3e00/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cf3e00/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIOD635E4",
+    "answerFormat": "number",
     "conditionSha256": "a9c4b4170e897abf1245bdea61aaccb1f0afdd22c80995c0bd0e16ad66053fcf",
     "answer": "30",
     "solution": "Из диплоидного числа, заданного в условии, нужно вычесть одну пару половых хромосом. Остальные хромосомы — аутосомы. Их число по данным задачи: 32 − 2 = 30.\n\nОтвет: 30.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d635e4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d635e4/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIODBFA00",
+    "answerFormat": "percent",
     "conditionSha256": "2978d91fd4c9f55f8e775c6396cb9f6a8ab6e2235cf534f724283f50958dd329",
     "answer": "30",
     "solution": "Основания Ц и Г образуют пару, поэтому каждого в ДНК по 20 %. На два других основания остаётся 100 − 2 · 20 = 60 %. Поскольку и они образуют комплементарную пару, на долю А приходится половина остатка, то есть 30 %.\n\nОтвет: 30.",
@@ -617,10 +1159,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=41099",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dbfa00/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dbfa00/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIODC9F5C",
+    "answerFormat": "percent",
     "conditionSha256": "4def87d88a04510d458164d4415ffaf806b29f46011a4e47a6cfd2f858fbab6d",
     "answer": "8",
     "solution": "Основания Ц и Г образуют пару, поэтому каждого в ДНК по 42 %. На два других основания остаётся 100 − 2 · 42 = 16 %. Поскольку и они образуют комплементарную пару, на долю А приходится половина остатка, то есть 8 %.\n\nОтвет: 8.",
@@ -628,17 +1177,31 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=41099",
       "comparison": "analogous"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dc9f5c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dc9f5c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIODCB59A",
+    "answerFormat": "number",
     "conditionSha256": "5491f748a298952c249389b0b90aca6d0be2967ec8d81ac8012b262a21f5f6be",
     "answer": "1",
     "solution": "Обычный мужской кариотип человека включает половые хромосомы X и Y. Из двух половых хромосом только одна является X-хромосомой.\n\nОтвет: 1.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dcb59a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dcb59a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOE75E21",
+    "answerFormat": "number",
     "conditionSha256": "04eae367a1d302b15210917e3c008a4f8c18abf5eb6682f9485dab1e5cbb77d5",
     "answer": "22",
     "solution": "В гамете, кроме 21 аутосомы, имеется одна половая хромосома. Общее число хромосом в этой клетке равно 21 + 1 = 22.\n\nОтвет: 22.",
@@ -646,17 +1209,31 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=76349",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e75e21/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e75e21/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIOE98950",
+    "answerFormat": "number",
     "conditionSha256": "a961a41557ecb0fe293d64024cd6f02975e9aca15acb16bde4d5e04a058976ef",
     "answer": "2",
     "solution": "В диплоидной соматической клетке имеется одна пара половых хромосом. У гомогаметного пола они одинаковы, у гетерогаметного различаются, но в обоих случаях в паре две хромосомы. Остальные хромосомы кариотипа — аутосомы.\n\nОтвет: 2.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e98950/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e98950/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOE9A3E4",
+    "answerFormat": "number",
     "conditionSha256": "240d700c23fe3af6bf0c85c2ea26243f394f4a1fd873c69ac3fab8b49e3d8287",
     "answer": "165",
     "solution": "Одной аминокислоте соответствует один кодон из трёх нуклеотидов в иРНК и участок той же длины в одной цепи ДНК. Для 55 аминокислот требуется 55 · 3 = 165 нуклеотидов кодирующего участка. Стоп-сигнал аминокислоту не кодирует.\n\nОтвет: 165.",
@@ -664,38 +1241,73 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=2401",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e9a3e4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e9a3e4/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      }
+    ]
   },
   {
     "id": "EGEBIOED872E",
+    "answerFormat": "number",
     "conditionSha256": "33101fadce1bd8fd88a180f163c87dea54f821c800eadb1dd8d03096019ba0bd",
     "answer": "8",
     "solution": "За один цикл расщепления глюкозы при гликолизе синтезируется 4 молекулы АТФ и расходуется 2. Чистый выход на одну глюкозу равен 2 АТФ. Для четырёх молекул глюкозы получаем 4 · 2 = 8 молекул АТФ.\n\nОтвет: 8.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ed872e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ed872e/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — How Cells Obtain Energy from Food",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+      }
+    ]
   },
   {
     "id": "EGEBIOEDDC56",
+    "answerFormat": "number",
     "conditionSha256": "ca970dd3eed569d911a461b343d5c95e43ae1a5152176c06b9050835b02173f8",
     "answer": "116",
     "solution": "Зелёная железа — орган выделения рака. Её клетки развиваются из зиготы путём митоза и сохраняют тот же диплоидный набор: 2n = 116.\n\nОтвет: 116.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/eddc56/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/eddc56/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — The Events of M Phase",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9958/"
+      }
+    ]
   },
   {
     "id": "EGEBIOF1FCF1",
+    "answerFormat": "number",
     "conditionSha256": "5486418ac2dd02a38add512cf0f238e80da77731886c337253d8322125877e12",
     "answer": "8",
     "solution": "В клетке тела два набора хромосом, 2n = 16. В половой клетке содержится по одной хромосоме из каждой пары: n = ⟦16¦2⟧ = 8.\n\nОтвет: 8.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f1fcf1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f1fcf1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIOF4722B",
+    "answerFormat": "number",
     "conditionSha256": "1dd82c60e8b60ef54879af86cac04883c0631d44ca1b4b799d6cd7cac2848659",
     "answer": "15",
     "solution": "За один акт доставки в рибосому молекула тРНК приносит одну связанную с ней аминокислоту. Чтобы включить в цепь 15 аминокислот, нужно 15 таких доставок. В задаче считают участвующие в них тРНК без различения их разновидностей.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f4722b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f4722b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIOF5DBEC",
+    "answerFormat": "number",
     "conditionSha256": "7d6cd697b48c810d3805cec5655e121fde568b8707a18f5077c9310b58e3ba63",
     "answer": "102",
     "solution": "Один триплет кодирует одну аминокислоту. Поэтому для 102 аминокислот требуется 102 смысловых триплетов. Стоп-кодон обозначает завершение трансляции и в число кодирующих аминокислоты триплетов не входит.\n\nОтвет: 102.",
@@ -703,20 +1315,44 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=31623",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f5dbec/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f5dbec/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   },
   {
     "id": "EGEBIOFDB3C2",
+    "answerFormat": "number",
     "conditionSha256": "47b05ed16f735df757062d67cc6115fb77d0540201ac2249830451a53c62da08",
     "answer": "135",
     "solution": "Одной аминокислоте соответствует один кодон из трёх нуклеотидов в иРНК и участок той же длины в одной цепи ДНК. Для 45 аминокислот требуется 45 · 3 = 135 нуклеотидов кодирующего участка. Стоп-сигнал аминокислоту не кодирует.\n\nОтвет: 135.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fdb3c2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fdb3c2/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      }
+    ]
   },
   {
     "id": "EGEBIOFDCE9E",
+    "answerFormat": "number",
     "conditionSha256": "94da8e8f070ccf6a4fef658176d8ad4525cc33d7cac1df8a2f77bdf0060a3ae2",
     "answer": "36",
     "solution": "Генетический код триплетен. Три последовательных нуклеотида кодирующего участка задают одну аминокислоту. Разбиваем 108 позиций на неперекрывающиеся тройки: ⟦108¦3⟧ = 36 аминокислот.\n\nОтвет: 36.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fdce9e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fdce9e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 15.1 The Genetic Code",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
   }
 ]

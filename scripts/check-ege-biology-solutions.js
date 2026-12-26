@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const {selectedBiologySolutions, renderBiologyReference} = require('../lib/ege-biology-solutions');
+const {selectedBiologySolutions, renderBiologyGuidance, renderBiologyReference} = require('../lib/ege-biology-solutions');
 
 const origin = process.env.OGE_SITE_ORIGIN || 'http://127.0.0.1:8877';
 
@@ -11,8 +11,7 @@ async function get(pathname) {
   return response;
 }
 
-async function main() {
-  const rows = selectedBiologySolutions(process.argv.slice(2));
+async function checkRows(rows) {
   for (const {id, answer, solution} of rows) {
     const data = await (await get('/api/solutions/' + id)).json();
     assert.equal(data.taskId, id);
@@ -21,9 +20,17 @@ async function main() {
     const page = await (await get('/tasks/' + id)).text();
     assert.ok(page.includes('id="solution-' + id + '"'), id);
     assert.ok(page.includes(data.solutionHtml), id);
-    const link = renderBiologyReference(id);
-    if (link) assert.ok(data.solutionHtml.includes(link), id);
+    const guidance = renderBiologyGuidance(id, answer);
+    assert.ok(guidance && data.solutionHtml.includes(guidance), id);
+    const references = renderBiologyReference(id);
+    if (references) assert.ok(data.solutionHtml.includes(references), id);
   }
+}
+
+async function main() {
+  const rows = selectedBiologySolutions(process.argv.slice(2));
+  const queue = rows.values();
+  await Promise.all(Array.from({length: 4}, () => checkRows(queue)));
   console.log('Проверены ответы, разборы и ссылки в API и на страницах заданий: ' + rows.length);
 }
 

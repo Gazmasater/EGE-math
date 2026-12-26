@@ -1,303 +1,604 @@
 [
   {
     "id": "EGEBIO01BB0E",
+    "answerFormat": "choice",
     "conditionSha256": "8501f4ee6d1fd271514634a9b57869adf9d1abc28bd6ef605b17f01d536fb602",
     "answer": "35",
     "solution": "Мендель сформулировал закономерности единообразия первого поколения, расщепления и независимого наследования. Наследование, сцепленное с полом (3), и совместную передачу генов одной хромосомы (5) объясняет хромосомная теория, разработанная позднее.\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/01bb0e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/01bb0e/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIO0537BF",
+    "answerFormat": "choice",
     "conditionSha256": "1e8f7bf44db2c800fab42b6837129bcadcdfd7f24cedc32bd743fd2be9a78d93",
     "answer": "25",
     "solution": "Отпрыск, часть куста и укоренившийся отводок дают новое растение из вегетативного органа. Гетерозисные гибриды получают скрещиванием (2), а семя при обычном половом размножении развивается после оплодотворения (5).\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0537bf/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0537bf/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.3 Asexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO0A024B",
+    "answerFormat": "choice",
     "conditionSha256": "0b3b594f25b66803b6641273e61940d738118656d1b20a960743a4ba9f2c11ad",
     "answer": "134",
     "solution": "Аллели разных локусов одной хромосомы склонны передаваться совместно (4). При полном сцеплении дигетерозигота даёт два родительских типа гамет (1). При обмене участками между гомологами появляются рекомбинантные сочетания (3).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0a024b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0a024b/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIO158E98",
+    "answerFormat": "choice",
     "conditionSha256": "6bcf7ffcc4de8970ff18daff81fb99784ac30add1e6b02f693a694f080e673b5",
     "answer": "23",
     "solution": "При органогенезе формируются зачатки органов, например нервная трубка, хорда и покровы. Бластомеры возникают раньше, при дроблении (2). Наружный и внутренний зародышевые листки образуются на этапе гаструляции (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/158e98/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/158e98/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      }
+    ]
   },
   {
     "id": "EGEBIO162FFD",
+    "answerFormat": "choice",
     "conditionSha256": "26cfcc9bab9f4403d703850f92e4ea954158a317c98c435cadf7d311385475c0",
     "answer": "15",
     "solution": "Наследственная изменчивость включает мутации и образование новых сочетаний генов. Нормой реакции называют диапазон фенотипов одного генотипа в разных условиях (1), а вариационным рядом описывают распределение значений признака (5). В школьном задании эти понятия относятся к анализу модификаций.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/162ffd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/162ffd/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
   },
   {
     "id": "EGEBIO1843B3",
+    "answerFormat": "choice",
     "conditionSha256": "4ff6a81d019e5cd21a046bcbe611a23affce0606ee20bfb4b5a16e554243fe02",
     "answer": "25",
     "solution": "Промежуточный фенотип гетерозиготы, чистые линии и изменение числа хромосом связаны с наследственностью. Поддержание внутреннего постоянства — физиологическая регуляция (2), а окисление органических веществ — энергетический обмен (5).\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1843b3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1843b3/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO1CFC5D",
+    "answerFormat": "choice",
     "conditionSha256": "4169914e15086039646c82424ebf40620f4cad7982d111e7d0b4bc07d1e6a1f3",
     "answer": "23",
     "solution": "Ген назван аутосомным, поэтому его локализация в X-хромосоме исключена (2). Норма реакции характеризует изменение фенотипа под влиянием среды, а не задаёт доминирование и положение аллеля (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1cfc5d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1cfc5d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO213832",
+    "answerFormat": "choice",
     "conditionSha256": "539906faca75d8b1134821bcb73d0e4be40d461aae90db95f386e317d9ed1a15",
     "answer": "24",
     "solution": "При двойном оплодотворении один спермий оплодотворяет яйцеклетку, другой сливается с центральной клеткой, давая начало триплоидной ткани. Образование бластомеров (2) относится к дроблению зародыша; попадание пыльцы на рыльце (4) — это опыление, предшествующее оплодотворению.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/213832/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/213832/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO2FD5C0",
+    "answerFormat": "choice",
     "conditionSha256": "15dbae6043d0c392b633c3b2e566743e6b7f38051f32e99067e505571e20a14f",
     "answer": "124",
     "solution": "У цветковых растений в пыльниках формируется пыльца (1), а в завязи пестика закладываются семязачатки (2). Два спермия участвуют в двойном оплодотворении (4). Заросток с ризоидами характерен для папоротников; обычный эндосперм цветковых триплоиден.\n\nОтвет: 124.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2fd5c0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2fd5c0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO38733D",
+    "answerFormat": "choice",
     "conditionSha256": "35d44c67de820cdc1ce56a4737896bb63379b6c6c6542f76537dbb422f4ac6af",
     "answer": "35",
     "solution": "Морган и его школа показали совместную передачу генов одной хромосомы и сформулировали закон сцепленного наследования (3). Эти наблюдения и результаты изучения кроссинговера вошли в хромосомную теорию наследственности (5).\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/38733d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/38733d/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIO3E1F31",
+    "answerFormat": "choice",
     "conditionSha256": "a024c9e950b9d48beb0058bf0b45f354ec845f13dce5e343b7a893d6ad9bf6da",
     "answer": "14",
     "solution": "Скрещивание Aa × Aa даёт AA, Aa, Aa, aa. При полном доминировании представлены два фенотипа в отношении 3 к 1, поэтому утверждение об однообразии неверно (1). Гетерозигот две из четырёх, то есть 50 %, а не 25 % (4).\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e1f31/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e1f31/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.1 Mendel’s Experiments and the Laws of Probability",
+        "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"
+      }
+    ]
   },
   {
     "id": "EGEBIO449019",
+    "answerFormat": "choice",
     "conditionSha256": "4367721edc842a229eb75beefb4be97ff11ca598af27dedf43cfcf24e4fadded",
     "answer": "25",
     "solution": "Каждый гетерозиготный родитель Aa образует два типа гамет, A и a, поэтому пункт 2 исключается. При неполном доминировании AA, Aa и aa фенотипически различимы. Получаются три класса в отношении 1 к 2 к 1, поэтому пункт 5 также неверен.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/449019/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/449019/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.1 Mendel’s Experiments and the Laws of Probability",
+        "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"
+      }
+    ]
   },
   {
     "id": "EGEBIO485B21",
+    "answerFormat": "choice",
     "conditionSha256": "da82cf4fcc947a9940e0f84ff9c4f81a6bde7684003d448ec39fd8e0baeb1d56",
     "answer": "23",
     "solution": "В предложенной модели альбинизм обусловлен рецессивным аллелем аутосомного гена. Он не расположен в X-хромосоме (2). Причиной признака служит определённый генотип, а норма реакции описывает возможные проявления генотипа в разных условиях (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/485b21/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/485b21/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO49C48D",
+    "answerFormat": "choice",
     "conditionSha256": "c693544e8a53619dc3e9c24a136e5351c093fe24d91235e6ee1ebfa1533b80f8",
     "answer": "134",
     "solution": "Каждый ген занимает определённое место — локус (4). Локусы одной хромосомы связаны в группу сцепления и склонны наследоваться совместно (1). Обмен участками гомологичных хромосом может изменить родительское сочетание аллелей (3).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/49c48d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/49c48d/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIO534FB5",
+    "answerFormat": "choice",
     "conditionSha256": "c326a54fdb220efa8d83f04fbd73e42b16c8008fb52f527a0fa9ea18fd60a140",
     "answer": "25",
     "solution": "Фенотипическое соотношение 9 к 3 к 3 к 1 получают при независимом наследовании двух генов с полным доминированием, поэтому пункт 2 не характеризует сцепление. Влияние нескольких генов на один признак (5) описывает взаимодействие генов независимо от их расположения.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/534fb5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/534fb5/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIO588550",
+    "answerFormat": "choice",
     "conditionSha256": "078a322cef71f1f4b676a3f29096dd042ddff76f5331a9addd28d3d248f1d18d",
     "answer": "12",
     "solution": "При полном доминировании рецессивный аутосомный аллель проявляется у гомозиготы aa, а у гетерозиготы Aa маскируется (1). Положение в Y-хромосоме несовместимо с указанием на аутосому (2).\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/588550/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/588550/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO5AFA6F",
+    "answerFormat": "choice",
     "conditionSha256": "c88cfb9da7f3deb38733df241848cac8364ce0df9f4cd21f2499c7dee7f53334",
     "answer": "12",
     "solution": "В клетках, полученных из околоплодной жидкости, цитогенетическими методами исследуют число и строение хромосом (1). Биохимическими методами можно выявить отклонения в работе ферментов или в составе продуктов обмена (2).\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5afa6f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5afa6f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO5C6B2F",
+    "answerFormat": "choice",
     "conditionSha256": "f38fb80751a28638c0fa0f2ef0f18b9fa9d613cedac4ac9fc409adf02584ac81",
     "answer": "12",
     "solution": "Цитогенетический метод позволяет исследовать хромосомы и их набор (1). Генеалогический метод выявляет передачу признака в поколениях по родословной (2). Плановые скрещивания и искусственное изменение числа наборов не применяют как методы исследования семей человека.\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5c6b2f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5c6b2f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO5F9456",
+    "answerFormat": "choice",
     "conditionSha256": "e633e2bd59ce146a7de722078188eff84bb0556b56abbda1d36be87f8391d3b1",
     "answer": "124",
     "solution": "В культуре клеток используют отдельные клетки или ткани (1). Перенос генетической информации между организмами относится к генной инженерии (2), перенос ядра — к клеточной инженерии (4). Эти направления входят в биотехнологию. Остальные примеры относятся к скрещиванию и оценке наследования.\n\nОтвет: 124.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5f9456/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5f9456/reshenie/",
+    "sources": [
+      {
+        "title": "ОЭСР. Biotechnology Statistics — определение биотехнологии и группы биотехнологических методов",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2009/07/oecd-biotechnology-statistics-2009_g1ghb6d1/9789264073937-en.pdf#page=9"
+      }
+    ]
   },
   {
     "id": "EGEBIO71C77C",
+    "answerFormat": "choice",
     "conditionSha256": "f7076562f7d5e4537eb9e733b8bef39db35447ca01b307c60703e3cedd739c77",
     "answer": "23",
     "solution": "Аутосомы, аллели и кариотип прямо характеризуют носители и варианты наследственной информации. Полисома — несколько работающих на одной РНК рибосом (2). Гаметофит — гаплоидное поколение растения (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/71c77c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/71c77c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO7D919E",
+    "answerFormat": "choice",
     "conditionSha256": "87dea50d9eba983acab315069c4e6a3f22429b2df0c898f6404ca4c6967fafb2",
     "answer": "235",
     "solution": "В школьной модели положительный резус-фактор наследуется как аутосомный доминантный признак. Одной копии аллеля достаточно для проявления у гетерозиготы (3). При передаче от родителя потомку признак часто прослеживается в последовательных поколениях (2) и встречается у обоих полов (5).\n\nОтвет: 235.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7d919e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7d919e/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO849B6C",
+    "answerFormat": "choice",
     "conditionSha256": "6f7df1e3451d283d888eb689c899f997ef6eabbbc00d60e160a34e63c803866b",
     "answer": "12",
     "solution": "Изменение числа хромосом, выпадение участка или полиплоидия меняют наследственный материал. Изменение фенотипа в пределах нормы реакции не требует мутации (1). Обычная передача аутосом от родителей потомству также не является мутацией (2).\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/849b6c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/849b6c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO85EE73",
+    "answerFormat": "choice",
     "conditionSha256": "bbb25ba920261630b61e44c8cb34d04cb6085b23815846eb1a198f88690bb59b",
     "answer": "35",
     "solution": "У животных исходными клетками для образования гамет служат клетки зародышевой линии, поэтому пункт о спорах неверен (3). Число наборов хромосом при формировании гамет уменьшается в ходе мейоза, а митоз его сохраняет (5).\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/85ee73/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/85ee73/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO86DB73",
+    "answerFormat": "choice",
     "conditionSha256": "f9a3d8ce640f0bfcd0ce544f3cf22b35d985eeda9424b62374d205c43e815de7",
     "answer": "245",
     "solution": "Один спермий сливается с ядром центральной клетки (2). Второй соединяется с яйцеклеткой (4), и появляется зигота (5). Образование тычинок и пыльцы предшествует этим событиям, а образование плода следует за ними.\n\nОтвет: 245.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/86db73/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/86db73/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO89F740",
+    "answerFormat": "choice",
     "conditionSha256": "5154e2dbd9bee61b66575bb609dbb745674c7d62d0f2173595973b76c6de7f29",
     "answer": "14",
     "solution": "Рассматриваемая форма гемофилии наследуется как рецессивный признак, сцепленный с X-хромосомой. Поэтому ошибочны указания на аутосому (1) и на митохондриальную ДНК (4): ни один из этих вариантов не задаёт X-сцепленной передачи.\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/89f740/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/89f740/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO8E92A6",
+    "answerFormat": "choice",
     "conditionSha256": "22a51822fa172225101a6d2df278dc76a38d8585d070da70c8b1c3f5b8adbd8c",
     "answer": "13",
     "solution": "При гибридологическом исследовании подбирают родителей, различающихся по альтернативным признакам (1), а затем подсчитывают частоты вариантов в потомстве отдельно по каждому признаку (3). Подсчёт самих хромосом относится к цитогенетике.\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8e92a6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8e92a6/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.1 Mendel’s Experiments and the Laws of Probability",
+        "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability"
+      }
+    ]
   },
   {
     "id": "EGEBIO92411A",
+    "answerFormat": "choice",
     "conditionSha256": "e60e98abaa1b94646048219b0ed06111f66ceb29e533bcb3d8fbdd671809de9c",
     "answer": "24",
     "solution": "Теория связывает каждый ген с определённым локусом, объясняет сцепление и кроссинговер. Независимость любых неаллельных генов не гарантирована (2). Общее определение комбинативной изменчивости (4) не указывает на расположение и передачу локусов одной хромосомы.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92411a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92411a/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIO92A894",
+    "answerFormat": "choice",
     "conditionSha256": "95334daf9a158966e30147e0b8f938748e99189790554d72ac3cfe698753d03b",
     "answer": "14",
     "solution": "Хромосомная теория связывает сцепление с расположением генов в одной хромосоме и объясняет его нарушение кроссинговером. Передача признаков от родителей — общее свойство наследственности (1). Безусловное утверждение о независимости любых неаллельных генов неверно: они могут быть сцеплены (4).\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92a894/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92a894/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIO9497E2",
+    "answerFormat": "choice",
     "conditionSha256": "f757a3f19316a955a9667fe24dace505813674483334fb76194ae5f391d6e5a0",
     "answer": "14",
     "solution": "При гаструляции часть клеток впячивается внутрь, возникают зародышевые листки и первичная кишка. Дробление зиготы происходит до гаструляции (1), а нервная трубка закладывается позднее при нейруляции (4).\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9497e2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9497e2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.6 Fertilization and Early Embryonic Development",
+        "url": "https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIO96BB10",
+    "answerFormat": "choice",
     "conditionSha256": "110f33288bea426c344edf53001d69fc5122f8f5d2a5b524f938f084b6c5f8f1",
     "answer": "13",
     "solution": "Проявление доминантного признака у гетерозиготы (1) относится к взаимодействию аллелей. Определение гена через последовательность нуклеотидов (3) относится к молекулярной генетике. Положения хромосомной теории в списке описывают порядок генов, сцепление и кроссинговер.\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/96bb10/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/96bb10/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIO9E3635",
+    "answerFormat": "choice",
     "conditionSha256": "9ba615231db0a66d18b076c79de365e977a6d7d662974089920561cb3a67fc3b",
     "answer": "24",
     "solution": "Соотношение 9 к 3 к 3 к 1 (2) и независимое расхождение генов разных пар хромосом (4) описывают независимое наследование. При сцеплении гены одной хромосомы обычно передаются вместе, хотя кроссинговер может изменить исходное сочетание.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9e3635/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9e3635/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIOB039DF",
+    "answerFormat": "choice",
     "conditionSha256": "faa6f9bf049f8be481073d279ae39ecb587250f8a4e11be09ae60057f40f9d45",
     "answer": "14",
     "solution": "В зародышевом мешке при двойном оплодотворении образуются диплоидная зигота и триплоидная первичная клетка эндосперма. Опыление — перенос пыльцы до слияния гамет (1). Мейоз участвует в более раннем образовании спор (4).\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b039df/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b039df/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIOB42DB2",
+    "answerFormat": "choice",
     "conditionSha256": "a0657faa84bb1bc7f994831b0b53cf43ad8cfc34994622f06694bfdb676170d3",
     "answer": "146",
     "solution": "Овогенез приводит к формированию яйцеклетки в яичнике (1). Мейоз уменьшает число наборов хромосом (4), при неравном распределении цитоплазмы образуются мелкие полярные тельца (6).\n\nОтвет: 146.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b42db2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b42db2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIOB71173",
+    "answerFormat": "choice",
     "conditionSha256": "60269343873e906cdc302e0558e59ff79a0ae6daf18633ddf4233ac8bc5c9f97",
     "answer": "23",
     "solution": "Поворот, потеря или удвоение участка меняют строение хромосомы. Потеря целой X-хромосомы (2) и удвоение полного гаплоидного набора (3) меняют число хромосом. Это геномные изменения, поэтому исключаем их из списка хромосомных перестроек.\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b71173/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b71173/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIOC2F2F7",
+    "answerFormat": "choice",
     "conditionSha256": "4f115e7c90f3954811065e0c3518323d1a204a56d04e9ea0bf50d8c5b6f6cf42",
     "answer": "14",
     "solution": "При независимом наследовании разные сочетания аллелей в гаметах возникают вследствие независимого расхождения пар хромосом. Поэтому ссылка на кроссинговер как необходимую причину неверна (4). Число групп сцепления (1) — отдельная характеристика кариотипа. Соотношения 9 к 3 к 3 к 1 и 1 к 1 к 1 к 1 относятся соответственно к скрещиванию дигетерозигот и анализирующему скрещиванию.\n\nОтвет: 14.",
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c2f2f7"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c2f2f7",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIOC3024C",
+    "answerFormat": "choice",
     "conditionSha256": "f314931f273d6991e2f31fffa491bf6c73aedf8db01c1f89895e0ff0f25ce0cb",
     "answer": "23",
     "solution": "Гомозиготность, рецессивность и аллели описывают состояние и проявление наследственных вариантов. Конвергенцией называют независимое возникновение сходных признаков в эволюции (2), а бластомером — клетку дробящегося зародыша (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c3024c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c3024c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIOD7691D",
+    "answerFormat": "choice",
     "conditionSha256": "5b194e1501a7d8259f6480585c63f7f45a74908029f0b60a5d41c0c92c156f60",
     "answer": "23",
     "solution": "Гетерозигота, фенотип и кариотип служат для описания наследственных различий и их проявления. Дивергенция обозначает расхождение признаков эволюционных линий (2), атавизм — появление у особи признака отдалённых предков (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d7691d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d7691d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIODCB2D6",
+    "answerFormat": "choice",
     "conditionSha256": "8460c8993677b081cd51a2827bcffc8771457bf9d132d4c19dfa97136aa13106",
     "answer": "35",
     "solution": "Положения хромосомной теории касаются локализации, порядка и совместного наследования генов. Влияние одного гена на несколько признаков (3) называется плейотропией. Совместное проявление двух аллелей у гетерозиготы (5) — кодоминирование.\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dcb2d6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dcb2d6/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIOE7BB8D",
+    "answerFormat": "choice",
     "conditionSha256": "ea0fae90a0cbde5e9723481a9677b9aadbddb9e1696c2ec49ff4be091926a1cc",
     "answer": "234",
     "solution": "У гетерозиготы представлены оба аллеля (3). При полном доминировании доминантный вариант маскирует фенотипический эффект рецессивного (2) и проявляется у гибрида (4). Аутосомное расположение означает, что этот локус не находится в половой хромосоме.\n\nОтвет: 234.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e7bb8d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e7bb8d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIOECF2D6",
+    "answerFormat": "choice",
     "conditionSha256": "4282c8b458a401c9b61388feff4959091524c9c5974c007a6b902172ad9f5750",
     "answer": "15",
     "solution": "Сцепление определяется положением генов в одной хромосоме. Влияние одного гена на несколько признаков (1) описывает плейотропию. Зависимость фенотипа от среды (5) также не указывает, где находятся гены и будут ли они наследоваться совместно.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ecf2d6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ecf2d6/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIOED168F",
+    "answerFormat": "choice",
     "conditionSha256": "04d1400cf2c4d2338dc16b5ce108472e592884fd0e8f4a1cbaf4cd7841156c53",
     "answer": "24",
     "solution": "Аутосомный ген расположен вне половых хромосом, поэтому пункт про X-хромосому неверен (2). Доминантный аллель проявляется и у гетерозигот, что исключает утверждение 4.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ed168f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ed168f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
   },
   {
     "id": "EGEBIOEECCA2",
+    "answerFormat": "choice",
     "conditionSha256": "db3bdaf32c4913ea3b61e8675d294039a77bf0998da12f54adac20f62c035921",
     "answer": "246",
     "solution": "Гаплоидный заросток папоротника формирует гаметы митозом (2). На вайях взрослого растения находятся спорангии (4). Крупное растение, преобладающее в жизненном цикле, — диплоидный спорофит (6). Его развитие начинается из зиготы после оплодотворения при наличии воды.\n\nОтвет: 246.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/eecca2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/eecca2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIOF8DA3F",
+    "answerFormat": "choice",
     "conditionSha256": "4bdcb7fabf28b0d4665904800cb0d8b90eba81210be98f18bbadf8a869789e06",
     "answer": "13",
     "solution": "Клетки спорофита, зиготы и бластомера содержат два набора хромосом. После двойного оплодотворения эндосперм лука обычно содержит три набора (1). Генеративная клетка мужского гаметофита яблони имеет один набор (3).\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8da3f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8da3f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   }
 ]

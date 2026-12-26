@@ -142,15 +142,31 @@ async function main() {
     await waitForPage(origin + `${bank.path}?topic=all&q=${tasks[0].sourceId}`);
     assert.equal(await evaluate('document.querySelectorAll(".qblock[id]").length'), 1);
     report.interactions.push({ width, action: 'search', passed: true });
+    const solutionResponse = await fetch(origin + '/api/solutions/' + tasks[0].id);
+    assert.ok([200, 404].includes(solutionResponse.status), 'Ответ API решений');
+    const published = solutionResponse.ok ? await solutionResponse.json() : null;
+    if (published) assert.equal(published.taskId, tasks[0].id);
     await evaluate('document.querySelector(".solution-button").click()');
-    let unavailable = false;
+    const resultCheck = published
+      ? 'document.querySelector(".solution-controls")?.dataset.loaded === "true" && document.querySelector(".solution-modal")?.checkVisibility()'
+      : 'document.querySelector(".solution-result")?.textContent.includes("Решение ещё не опубликовано.")';
+    let displayed = false;
     for (let i = 0; i < 50; i++) {
-      unavailable = await evaluate('document.querySelector(".solution-result")?.textContent.includes("Решение ещё не опубликовано.")');
-      if (unavailable) break;
+      displayed = await evaluate(resultCheck);
+      if (displayed) break;
       await delay(100);
     }
-    assert.ok(unavailable, 'Честное сообщение об отсутствии решения');
-    report.interactions.push({ width, action: 'unpublished-solution', passed: true });
+    assert.ok(displayed, 'Отображение ответа соответствует состоянию публикации');
+    if (published) {
+      if (section === 'ege-biology') {
+        assert.ok(await evaluate('document.querySelector(".solution-modal-body .biology-answer-guidance")?.checkVisibility()'), 'Подсказка видна в решении');
+      }
+      const links = [...published.solutionHtml.matchAll(/href="([^"]+)"/g)].map(match => match[1].replace(/&amp;/g, '&'));
+      const visibleLinks = await evaluate('Array.from(document.querySelectorAll(".solution-modal-body a[href]"), a => a.getAttribute("href"))');
+      for (const link of links) assert.ok(visibleLinks.includes(link), link);
+      await evaluate('document.querySelector(".solution-modal-close").click()');
+    }
+    report.interactions.push({ width, action: published ? 'published-solution' : 'unpublished-solution', passed: true });
     await call('Emulation.setScriptExecutionDisabled', { value: true });
     const attachment = tasks.find(task => task.fragment.includes('class="fipi-attachment"'));
     for (const url of [bank.path + (shared ? '?topic=practical' : '?topic=all'), `/tasks/${shared?.id || picture.id}`, ...(attachment ? [`/tasks/${attachment.id}`] : [])]) {

@@ -1,0 +1,418 @@
+[
+  {
+    "id": "EGEBIO014CCD",
+    "answerFormat": "extended",
+    "conditionSha256": "51c2ce968dcd5e03b44a71e636e49a0c28eba57cb0525543cdbfd336cc9416d1",
+    "answer": "Сын с обоими заболеваниями возможен в первом браке. Во втором мать больного сына должна быть носительницей отсутствия потовых желёз.",
+    "solution": "Пусть a — куриная слепота, b — отсутствие потовых желёз, A и B — нормальные аллели. Мать первой женщины X(Ab)X(Ab), отец X(aB)Y; отсюда генотип женщины X(Ab)X(aB). Её муж X(AB)Y. При кроссинговере яйцеклетки бывают X(Ab), X(aB), X(AB), X(ab).\n\nДочери X(AB)X(Ab), X(AB)X(aB), X(AB)X(AB), X(AB)X(ab) все здоровы. Сыновья X(Ab)Y — без потовых желёз, X(aB)Y — с куриной слепотой, X(AB)Y — здоровый, X(ab)Y — с обоими признаками. У последнего оба рецессивных аллеля в рекомбинантной материнской X.\n\nВо втором браке ребёнок без потовых желёз при здоровом отце возможен у дочери X(AB)X(Ab), гомозиготной AA по зрению. Её муж X(AB)Y. Дочери X(AB)X(AB), X(AB)X(Ab) здоровы, сыновья X(AB)Y здоровы либо X(Ab)Y без потовых желёз. Если считать дочь гомозиготной сразу по обоим генам, больной сын из такой схемы не получается.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO12B5CC",
+    "answerFormat": "explain",
+    "conditionSha256": "42f651a743661c235758852d33080ddf165aee0f555c0d35215cc653b4f184a0",
+    "answer": "При интенсивной нагрузке образуется лактат. Боль на следующий день не объясняется его накоплением.",
+    "solution": "При большой скорости гликолиза пируват восстанавливается до лактата, регенерируя НАД⁺. Лактат переносится кровью и используется другими тканями как топливо или для образования глюкозы; к следующему дню он не остаётся в мышце причиной боли. Отсроченная мышечная болезненность после непривычной нагрузки связана с изменениями мышечных и соединительнотканных структур, местной воспалительной реакцией и повышением чувствительности болевых окончаний. Питьё возмещает потерю жидкости, но «вымывание молочной кислоты» не объясняет и не гарантирует уменьшения такой боли.",
+    "sources": [
+      {
+        "title": "Hotfiel et al. Advances in Delayed-Onset Muscle Soreness: Pathogenesis and Diagnostics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30537791/"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 7.2 Glycolysis",
+        "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 7.5 Metabolism without Oxygen",
+        "url": "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO18DC91",
+    "answerFormat": "explain",
+    "conditionSha256": "08d7ec37334bb5c190a2d62ed219011c2e8da78fcc7b8f071a67c29131317d11",
+    "answer": "Эвглены соберутся преимущественно в освещённой части. Это положительный фототаксис.",
+    "solution": "При подходящей интенсивности света хлоропласты обеспечивают фотосинтез, поэтому движение к свету благоприятно. Светочувствительная система рядом с глазком позволяет реагировать на направление света, а жгутик меняет траекторию. Раздражимость проявляется движением всей клетки. Рефлекс требует нервной системы и рефлекторной дуги, которых у одноклеточной эвглены нет.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=23225",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO2174C1",
+    "answerFormat": "explain",
+    "conditionSha256": "737615d7db6d282fbb85e18d7cf812ccc5c70c39bf5b1f1cf1bb75b54d68dc99",
+    "answer": "Рубец образован преимущественно плотной волокнистой соединительной тканью.",
+    "solution": "После повреждения фибробласты откладывают коллаген и закрывают дефект, однако первоначальная архитектура кожи полностью не восстанавливается. Участок с плотно уложенными коллагеновыми волокнами и меньшим количеством нормально организованных эластических волокон жёстче и менее растяжим. Описанный светлый рубец содержит мало функционирующих меланоцитов или меланина, поэтому при облучении темнеет слабее соседней кожи. Цвет разных рубцов может различаться.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 4.3 Connective Tissue Supports and Protects",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO2DEEC3",
+    "answerFormat": "extended",
+    "conditionSha256": "6ae80792bf0e8e0be01a7af6c9e6535c9c4e009a25923fd9b84d940c5e357044",
+    "answer": "Хищничество, конкуренция и временный паразитизм личинок беззубки.",
+    "solution": "Щука охотится на более мелкую рыбу, в том числе карасей и окуней. Крупный окунь также поедает рыбью молодь. При общем корме, например мелкой рыбе для окуня и щуки, возникает межвидовая конкуренция. Взрослая беззубка фильтрует взвесь; её личинки-глохидии временно прикрепляются к коже или жабрам рыб, используют хозяина для развития и расселения, а затем отделяются.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO447B9E",
+    "answerFormat": "extended",
+    "conditionSha256": "32112bb12a80563f3d0f13ba3b8c2c9d9041a0fc8f1139269624a222731fb803",
+    "answer": "В первом браке возможен сын с обеими аномалиями: от отца он получает рекомбинантную Y.",
+    "solution": "В модели задачи A — отсутствие ксеродермы, a — ксеродерма, локус есть в псевдоаутосомных участках X и Y; H в специфическом участке Y вызывает рост волос, h — его отсутствие. Здоровый мужчина от гомозиготной больной матери получил X(a), следовательно, у него доминантный A в Y.\n\nI. ♀ X(a)X(a) × ♂ X(a)Y(A,H). Яйцеклетки X(a). Сперматозоиды X(a) и Y(A,H), а после обмена псевдоаутосомными участками — X(A) и Y(a,H). Дочери X(a)X(a) имеют только ксеродерму, X(a)X(A) здоровы. Сыновья X(a)Y(A,H) имеют только избыточный рост волос, X(a)Y(a,H) — оба признака. Аллель H остаётся на Y при обмене.\n\nII. ♀ X(a)X(A) × ♂ X(a)Y(a,h). Дочери X(A)X(a) здоровы, X(a)X(a) имеют ксеродерму; сыновья X(A)Y(a,h) здоровы, X(a)Y(a,h) имеют ксеродерму. Каждая группа составляет ⟦1¦4⟧. Избыточного роста волос во втором браке нет.",
+    "sources": [
+      {
+        "title": "Strachan, Goodship, Chinnery. Genetics and Genomics in Medicine, гл. 5: псевдоаутосомные области",
+        "url": "https://moodle2.units.it/pluginfile.php/271710/mod_resource/content/1/Genetics-Genomics-Medicine.pdf#page=147"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO4BD69B",
+    "answerFormat": "illustration",
+    "conditionSha256": "35611ecb504b70203a920a2caef50db74ee153e460c9a1f599007cfd6ff8c518",
+    "answer": "1 — зародыш, 2 — ворсины хориона в составе формирующейся плаценты.",
+    "solution": "Из собственного тела зародыша (1) развиваются ткани и органы будущего млекопитающего. Ворсины хориона (2) увеличивают площадь контакта с материнскими тканями. Через плаценту к зародышу поступают кислород и питательные вещества, обратно выводятся углекислый газ и продукты обмена. Плацента служит избирательным барьером, разделяющим кровотоки, и выделяет гормоны, поддерживающие беременность.",
+    "assetSha256": [
+      "8bf0717accbd7bd061b0cc5af7f4ef904cb36dce827a33e884d80d4a6ed7ff2d"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.6 Fertilization and Early Embryonic Development",
+        "url": "https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.5 Human Pregnancy and Birth",
+        "url": "https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5495CA",
+    "answerFormat": "illustration",
+    "conditionSha256": "a71d0e6db43db195f4b802da2d0174e5cc366855bd3efe141de6e35e6c9d5581",
+    "answer": "А — улитка, Б — слуховые косточки. В ухе расположен периферический отдел слуховой сенсорной системы.",
+    "solution": "Молоточек, наковальня и стремечко (Б) передают колебания от барабанной перепонки к овальному окну и повышают эффективность передачи из воздуха в жидкость. В улитке (А) движения жидкости и базилярной мембраны возбуждают волосковые клетки кортиева органа. Они преобразуют механическое воздействие в электрический сигнал, который поступает в волокна слухового нерва.",
+    "assetSha256": [
+      "468beb54789e04e7319f67ff58d0915326617dcd4f2ae67bd301846e6647c497"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 36.4 Hearing and Vestibular Sensation",
+        "url": "https://openstax.org/books/biology-2e/pages/36-4-hearing-and-vestibular-sensation"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO6780C0",
+    "answerFormat": "explain",
+    "conditionSha256": "a99f3e83f9a23912d0eece06580b43d3d2e4fc5202f21d7c8a8415fe7c099674",
+    "answer": "Инбридинг уменьшает разнообразие аллелей внутри линии, а скрещивание с генетически отличающейся формой может его восстановить.",
+    "solution": "При родственном скрещивании растёт гомозиготность, часть вариантов утрачивается или фиксируется. Выбор среди сходных особей даёт мало наследственно различающихся потомков, а вредные рецессивные аллели чаще проявляются. Поступление аллелей дикого родственника увеличивает разнообразие, при мейозе появляются новые комбинации, среди которых селекционер может вести отбор. Требование использовать исключительно дикого предка слишком категорично: источником нужной изменчивости может служить и другая генетически отличная линия или сорт.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO78C894",
+    "answerFormat": "extended",
+    "conditionSha256": "93b995d2b1276af37963ddb82748ce2cc0e81b3d30c4bb8c556f7bdc33abbc7f",
+    "answer": "Протоптер и чешуйчатник используют преимущественно атмосферный кислород.",
+    "solution": "Для видов 2 и 3 на диаграмме доля кислорода, получаемого лёгкими, гораздо выше жаберной; для рогозуба преобладают жабры. В тёплой стоячей воде кислород хуже растворяется и хуже восполняется перемешиванием. У поверхности протоптер и чешуйчатник заглатывают воздух, и кислород поступает в кровь через лёгкие. Кислородная ёмкость единицы объёма крови повышается, если растёт число эритроцитов в этом объёме или увеличивается содержание гемоглобина в отдельном эритроците.",
+    "assetSha256": [
+      "136718ca5fecffc90d151c9316b997becb0548bea8ea5a87869b3a8034baeff5"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 18.3 Erythrocytes",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO7DC0CA",
+    "answerFormat": "extended",
+    "conditionSha256": "a4dd8c6ec5723e29746b66cb08af9521341233c7ac4f0b660fc22c212ad67b32",
+    "answer": "Все сыновья во втором браке имеют гипертрихоз, половина из них также имеет арахнодактилию.",
+    "solution": "A — арахнодактилия, a — нормальные пальцы. Yᴴ — хромосома с аллелем гипертрихоза в модели задачи. Нормальная дочь aa могла получить a только от каждого родителя, значит, оба родителя с арахнодактилией — Aa.\n\nI. ♀ Aa XX × ♂ Aa XYᴴ. Дочери AA XX и Aa XX с арахнодактилией, aa XX без обеих патологий. Сыновья AA XYᴴ и Aa XYᴴ с обеими, aa XYᴴ только с гипертрихозом. В пределах каждого пола соотношение AA : Aa : aa равно 1 : 2 : 1.\n\nII. ♀ Aa XX × ♂ aa XYᴴ. Дочери Aa XX имеют арахнодактилию, aa XX здоровы. Сыновья Aa XYᴴ имеют обе патологии, aa XYᴴ — только гипертрихоз. Каждая группа составляет ⟦1¦4⟧ всего потомства. Сыновей без обоих признаков нет: отец каждому передаёт Yᴴ.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO7EC3CA",
+    "answerFormat": "extended",
+    "conditionSha256": "5f86ed7888355f0a0988515bfd24b16ed07948db879a287acdfe8a2260997376",
+    "answer": "Плавательный пузырь регулирует плавучесть. У ряда донных и постоянно плавающих видов он редуцирован или утрачен.",
+    "solution": "При увеличении количества газа объём тела возрастает почти без прибавки массы, средняя плотность снижается и рыбе легче подняться. При удалении газа плотность увеличивается и рыба может опуститься. Газ поступает из крови или, у открыто-пузырных видов, через сообщение с пищеварительным трактом. Донным рыбам важно удерживаться у дна, а у некоторых активных быстро плавающих рыб подъёмную силу создают движение и плавники, поэтому зависимость от пузыря меньше.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO8A21C2",
+    "answerFormat": "illustration",
+    "conditionSha256": "318963e9ed50d2bb8db812f2ab11e721c293250a99b9386470f9f4681fc3647a",
+    "answer": "Это кит. Его ласт содержит кости передней конечности наземного позвоночного, а в теле сохраняются остатки таза.",
+    "solution": "В ласте видны плечо, предплечье и кости кисти с пальцами. Рудименты тазового пояса показывают, что у предков были задние конечности. Общий план скелета соответствует четвероногим млекопитающим. По обтекаемой форме тела и плавательным органам кит сходен с рыбами. Эти особенности независимо сформировались у разных групп в сходной водной среде — это конвергенция.",
+    "assetSha256": [
+      "46b2d7b7fa2bbf85a925588dd6741758e4bda7a361b1935df99f8b194a791d25"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO9486C5",
+    "answerFormat": "illustration",
+    "conditionSha256": "9b3d32c43fd045a2bfcf4249f553ce38852230e1bff24305cd318161a1328e13",
+    "answer": "1 — аппарат аккомодации у края хрусталика, 2 — роговица, 3 — сетчатка.",
+    "solution": "В области 1 ресничная мышца через связки изменяет натяжение хрусталика. При её сокращении натяжение уменьшается, хрусталик становится выпуклее, обеспечивая зрение вблизи. Роговица (2) — прозрачная передняя часть наружной оболочки: она защищает глаз и сильно преломляет свет. Сетчатка (3) содержит палочки и колбочки, преобразующие действие света в электрические сигналы.",
+    "assetSha256": [
+      "74eb9eed1187364ad073c38478653f9736d247d70574bf955dee3def9d39e6fc"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO9CCCC9",
+    "answerFormat": "cross",
+    "conditionSha256": "a0ceff903e6f63423c293cb29caa76d157cf6aa4e263b71c3e3072c84879960f",
+    "answer": "Нормальные крылья доминируют и наследуются аутосомно. Красные глаза доминируют, ген сцеплен с X.",
+    "solution": "A — нормальные крылья, a — растопыренные; Xᴮ — красные глаза, Xᵇ — белые.\n\nI. ♀ AA XᴮXᴮ × ♂ aa XᵇY. Яйцеклетки A Xᴮ, сперматозоиды a Xᵇ или a Y. Дочери Aa XᴮXᵇ и сыновья Aa XᴮY — все с нормальными крыльями и красными глазами.\n\nII. ♀ aa XᵇXᵇ × ♂ AA XᴮY. Яйцеклетки a Xᵇ, сперматозоиды A Xᴮ или A Y. Дочери Aa XᴮXᵇ с нормальными крыльями и красными глазами, сыновья Aa XᵇY с нормальными крыльями и белыми глазами, ожидаются поровну. Единственную X сын получает от белоглазой матери.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=25458",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOB213CA",
+    "answerFormat": "extended",
+    "conditionSha256": "d89f1e9318d5b3322a03a9e4fac4065a619c13c478ffd640122da37c81b610b3",
+    "answer": "Спора — одна гаплоидная клетка, семя — многоклеточная структура с зародышем и оболочкой.",
+    "solution": "Микроспора и мегаспора возникают мейозом. Из микроспоры развивается мужской гаметофит — пыльцевое зерно, из функциональной мегаспоры — женский гаметофит, зародышевый мешок. Семя образуется из семязачатка после оплодотворения, содержит диплоидный зародыш, семенную кожуру и запас питательных веществ, часто в эндосперме или семядолях. При прорастании из зародыша развивается новый спорофит.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOB63891",
+    "answerFormat": "cross",
+    "conditionSha256": "8e675753d7872d29b6855bc528da724556d895c664aff08d4ee384db04011c0c",
+    "answer": "Родительские группы по 30 %, рекомбинантные по 20 %. Гены сцеплены, расстояние 40 картографических единиц.",
+    "solution": "A — высокий рост, a — карликовость; B — простые соцветия, b — сложные. P: AAbb, высокое со сложными соцветиями, × aaBB, карликовое с простыми. Гаметы Ab и aB, F₁ — все (Ab, aB) высокие с простыми соцветиями.\n\nАнализирующее скрещивание (Ab, aB) × (ab, ab). Родительские гаметы Ab и aB дают Aabb — высокие сложные и aaBb — карликовые простые, по 30 %. Рекомбинантные AB и ab дают AaBb — высокие простые и aabb — карликовые сложные, по 20 %. Доля рекомбинантов 20 % + 20 % = 40 %. Школьная двухточечная карта: A — 40 сМ — B. Сцепление неполное, его нарушает кроссинговер.",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=73287",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOB7E6C5",
+    "answerFormat": "illustration",
+    "conditionSha256": "1134ac852cd1b742cc4b9281f7e8ca1af2e79b560b0923ab236f93eb01d3e893",
+    "answer": "Двудольное растение семейства Капустные. А — кочан, Б — плод стручок.",
+    "solution": "Листья имеют сетчатое жилкование, части цветка кратны четырём. Кочан (А) — видоизменённый укороченный побег с верхушечной почкой и густо расположенными мясистыми листьями. В нём накапливаются вещества для последующего роста и цветения. Стручок (Б) — сухой раскрывающийся плод с семенами на перегородке. Он защищает развивающиеся семена и способствует их распространению.",
+    "assetSha256": [
+      "2010304ffc6b3413b90d0d923c17da2eb115133c5e8b8a2a50750817ba81fedc"
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=18352",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOC031CD",
+    "answerFormat": "explain",
+    "conditionSha256": "3c1351ed3ae554fd371374b3fc60fc8ac05c5b7bba43c3698a3963f284cdc624",
+    "answer": "Мочевина поддерживает осмотическое равновесие, а ректальная железа удаляет избыток солей.",
+    "solution": "Концентрация NaCl в крови акулы ниже, чем в морской воде (296 против 550 мМ), но мочевина поднимает суммарное осмотическое давление крови почти до наружного (1096 против 1100 мОсм). Это уменьшает осмотическую потерю воды. Морским хрящевым рыбам нужна более высокая концентрация мочевины, чем пресноводным, у которых подобное накопление усиливало бы приток воды.\n\nСекрет железы богат NaCl (512 мМ), но не содержит мочевины. Следовательно, железа избирательно выводит лишние соли через кишку; множество митохондрий обеспечивает АТФ для активного переноса ионов.",
+    "sources": [
+      {
+        "title": "American Journal of Physiology. Selective permeability barrier to urea in shark rectal gland",
+        "url": "https://journals.physiology.org/doi/10.1152/ajprenal.00456.2004"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 41.1 Osmoregulation and Osmotic Balance",
+        "url": "https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 41.4 Nitrogenous Wastes",
+        "url": "https://openstax.org/books/biology-2e/pages/41-4-nitrogenous-wastes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOCA2BCE",
+    "answerFormat": "extended",
+    "conditionSha256": "a150d48fee3fb3f51656ca1f202723fe5981d105aa6b445974465d0b13f59563",
+    "answer": "Лёгкие выводят углекислый газ, регулируют кислотно-основное состояние, участвуют в водном и тепловом обмене и защите.",
+    "solution": "Удаление CO₂ снижает количество образующейся из него угольной кислоты, поэтому изменение вентиляции влияет на pH крови. Выдыхаемый воздух уносит водяной пар и тепло. Слизь, реснитчатый эпителий дыхательных путей и альвеолярные макрофаги задерживают и удаляют частицы. Лёгочный кровоток также задерживает часть мелких эмболов, а эндотелий лёгочных капилляров участвует в обмене биологически активных веществ.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 22.1 Organs and Structures of the Respiratory System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOD511CA",
+    "answerFormat": "explain",
+    "conditionSha256": "e8e6340a0bd1de29eb0b711e6e18b8f20d6611f885e3f199c6b5721723606d0b",
+    "answer": "Быстрая кривая А соответствует миелиновым волокнам, медленная С — безмиелиновым.",
+    "solution": "Сравним две кривые при одинаковом диаметре. Скорость выше у волокон А: миелин электрически изолирует межузловые участки, и потенциал действия возобновляется в перехватах Ранвье. При увеличении диаметра волокна осевое сопротивление току снижается и скорость проведения возрастает. К скелетным мышцам импульс проводится по быстрым миелинизированным двигательным аксонам типа А, что необходимо для своевременного сокращения.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 12.2 Nervous Tissue",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 12.4 The Action Potential",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF0DF95",
+    "answerFormat": "variables",
+    "conditionSha256": "0c9c8cacc67e68201c7fe41d3be5ce2b2c8ce3a7b6874858ac8b087ecb1a8262",
+    "answer": "Меняли объём перекиси, измеряли скорость выделения кислорода. После варки ферментативная реакция резко ослабеет.",
+    "solution": "Независимая переменная — количество добавленного раствора H₂O₂ одной концентрации при фиксированной массе клубня. Зависимая — объём кислорода, выделяемый за минуту. Пока субстрата мало, его прибавление ускоряет реакцию; при насыщении фермента кривая приближается к плато. Каталаза защищает клетки, разлагая перекись: 2H₂O₂ → 2H₂O + O₂. При кипячении белок денатурирует, поэтому сваренная ткань почти утратит способность ускорять выделение кислорода.",
+    "assetSha256": [
+      "8d1d8fc83fd239ddbe7de34a050d0dc613e6680526c2939d786c94d347db3448"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 6.5 Enzymes",
+        "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF6449F",
+    "answerFormat": "explain",
+    "conditionSha256": "5f87bbd54b771072d102f58f2374a2cb6a4b6bbd22edfa31c64276fbb6770292",
+    "answer": "Шаровидный стебель и погружённые устьица уменьшают потерю воды, поверхностные корни быстро используют короткие осадки.",
+    "solution": "У шара малая площадь поверхности относительно объёма: большой запас воды приходится на относительно небольшую испаряющую поверхность. В углублении устьица воздух менее подвижен и более влажен, поэтому испарение замедляется. Широко расходящиеся неглубокие корни быстро поглощают воду после редких дождей, которые часто смачивают только верхний слой почвы.",
+    "sources": [
+      {
+        "title": "Казанский федеральный университет. Практикум по физиологии растений, раздел «Водный обмен»",
+        "url": "https://kpfu.ru/portal/docs/F1311509096/Praktikum.po.fiziologii.rastenij.pdf#page=23"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
+    ]
+  }
+]

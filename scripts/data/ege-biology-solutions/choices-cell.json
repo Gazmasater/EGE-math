@@ -1,261 +1,524 @@
 [
   {
     "id": "EGEBIO019F16",
+    "answerFormat": "choice",
     "conditionSha256": "8c4a6b1594098b9eaf4e14d22003b7a2382cad6596a9657c2bac248f4c2f7330",
     "answer": "34",
     "solution": "Интерфаза включает рост, синтез клеточных компонентов и удвоение ДНК. Веретено формируется при переходе к делению (3), а конъюгация гомологичных хромосом происходит в профазе первого мейотического деления (4).\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/019f16/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/019f16/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — The Mechanics of Cell Division",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21065/"
+      }
+    ]
   },
   {
     "id": "EGEBIO1EED9A",
+    "answerFormat": "choice",
     "conditionSha256": "fc85d1de704301f6beed7f85f24b35c60c0018aa96eb66ccbbe484b7b3f703ca",
     "answer": "14",
     "solution": "Спермий, клетка заростка и вегетативная клетка пыльцевого зерна относятся к гаплоидному поколению. Эндосперм томата обычно триплоиден после слияния спермия с центральной клеткой (1). Зигота улотрикса образуется при слиянии двух гамет и диплоидна (4).\n\nОтвет: 14.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1eed9a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1eed9a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO2C21DA",
+    "answerFormat": "choice",
     "conditionSha256": "d11cd834d86f2a28e8961449f6fead21d48f698a3fa983d08bad9dc9973d981d",
     "answer": "135",
     "solution": "Для получения энергии органические вещества проходят несколько этапов расщепления. На подготовительном этапе гидролиз возможен в лизосомах (3), в цитоплазме идёт гликолиз (5), а последующие аэробные процессы связаны с митохондриями (1). Полисомы осуществляют синтез белка.\n\nОтвет: 135.",
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/2c21da"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/2c21da",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO31E08A",
+    "answerFormat": "choice",
     "conditionSha256": "c28350cdb83097983780943248b5a6444df9459da4898e31b97c94ac30b6130d",
     "answer": "12",
     "solution": "Комплекс Гольджи накапливает и сортирует поступившие продукты, упаковывает их в секреторные гранулы и участвует в образовании лизосом. Синтез органики из неорганических веществ (1) связан с автотрофным питанием, а гидролиз биополимеров до мономеров (2) выполняют пищеварительные ферменты, в частности в лизосомах.\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/31e08a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/31e08a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO3246AE",
+    "answerFormat": "choice",
     "conditionSha256": "fbb431906527feaa2ed3520e64492d05aa4bd9a6aee3c05e565e801e7e27e91d",
     "answer": "24",
     "solution": "Белковая цепь построена из аминокислот, соединённых пептидными связями. Нуклеотиды (2) служат мономерами нуклеиновых кислот, а репликация (4) означает удвоение ДНК. Белки входят в рибосомы и могут быть ферментами.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3246ae/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3246ae/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO342D39",
+    "answerFormat": "choice",
     "conditionSha256": "497438a2dabe4f9bd3506f3fc3e1bf6827496030248d405b625d67e84f9591fa",
     "answer": "236",
     "solution": "Информационная РНК доставляет запись последовательности аминокислот к рибосоме (2). Рибосомная РНК вместе с белками входит в субъединицы рибосомы (3). Транспортная РНК приносит аминокислоту (6). В РНК содержится рибоза, а её цепь соединяют фосфодиэфирные связи.\n\nОтвет: 236.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/342d39/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/342d39/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.5 Nucleic Acids",
+        "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+      }
+    ]
   },
   {
     "id": "EGEBIO3DC6F3",
+    "answerFormat": "choice",
     "conditionSha256": "ae5bf20d3dd237d267f38efa9b257a8298f76ae7e8a4060a206a51f9cb8eb900",
     "answer": "25",
     "solution": "В интерфазе клетка растёт, синтезирует РНК и АТФ, а в S-периоде удваивает ДНК. Хорошо заметная спирализация хромосом соответствует профазе (2), восстановление ядерной оболочки — телофазе (5). Оба события относятся к делению.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3dc6f3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3dc6f3/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — The Mechanics of Cell Division",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21065/"
+      }
+    ]
   },
   {
     "id": "EGEBIO4847A6",
+    "answerFormat": "choice",
     "conditionSha256": "2c914d3dd559ee0eabf651c3f66efdb5ef6526ab364b52bd206779c966bed8d2",
     "answer": "126",
     "solution": "Водородные связи удерживают, в частности, спирали и складчатые слои полипептида (1). Остатки цистеина могут образовать дисульфидный мостик (2). Сворачивание цепи в пространстве даёт третичную структуру (6). Антикодон и триплет относятся к нуклеиновым кислотам.\n\nОтвет: 126.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4847a6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4847a6/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO4FEACC",
+    "answerFormat": "choice",
     "conditionSha256": "75bf6f2d6107b62dc0e64e870aafc8d216eea85bd22cd1410a9ace8a9ae23d5f",
     "answer": "25",
     "solution": "Нуклеиновые кислоты состоят из цепочек нуклеотидов; две комплементарные цепи ДНК образуют двойную спираль. Аминокислоты (2) и соединяющие их пептидные связи (5) характеризуют полипептид.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4feacc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4feacc/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.5 Nucleic Acids",
+        "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+      }
+    ]
   },
   {
     "id": "EGEBIO573BC0",
+    "answerFormat": "choice",
     "conditionSha256": "d4caffdb8465829f141191efd3d3c51edfa37e380f444a468032284d7a97a635",
     "answer": "13",
     "solution": "Световой микроскоп позволяет увидеть границы растительных клеток, образованные их стенками (1), и крупную центральную вакуоль (3). Отдельные рибосомы, микротрубочки и мембраны эндоплазматической сети ниже его разрешающей способности.\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/573bc0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/573bc0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO5AD0C0",
+    "answerFormat": "choice",
     "conditionSha256": "66ae030ba5f08e9079d8b55d5672e41b9edf2fb9be7738ef2b663da1dce711af",
     "answer": "134",
     "solution": "Мономер белка — аминокислота (4). При сворачивании цепь может образовать глобулу (3), а дисульфидные мостики между остатками цистеина помогают закрепить её форму (1). Нуклеотиды и фосфодиэфирные связи характеризуют другой класс биополимеров.\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5ad0c0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5ad0c0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO64BC15",
+    "answerFormat": "choice",
     "conditionSha256": "f8fc258201944332099a7baac7c598a6882f408800e11cde71eb1a05502dafd7",
     "answer": "34",
     "solution": "При сперматогенезе клетки-предшественники размножаются митозом, удваивают ДНК и в итоге дают подвижные гаметы. Запас питательных веществ (3) и образование полярных телец при неравном делении (4) характерны для развития яйцеклеток.\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/64bc15/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/64bc15/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO64E5D8",
+    "answerFormat": "choice",
     "conditionSha256": "641c32568df75c6ea4576b88a7fe8a5b194d80642ff9249fa97ec00d5cce5c3c",
     "answer": "13",
     "solution": "При делении прокариот отсутствует делящееся ядро, поэтому митоза (1) у них нет. Гаметы (3) у них также не образуются. Наследственный материал расположен в нуклеоиде, а некоторые бактерии образуют покоящиеся споры. Мезосома — исторический термин из школьных описаний бактериальной клетки.\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/64e5d8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/64e5d8/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 10.5 Prokaryotic Cell Division",
+        "url": "https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division"
+      }
+    ]
   },
   {
     "id": "EGEBIO66368F",
+    "answerFormat": "choice",
     "conditionSha256": "31787ffb06750b3c06a4b982a8bedb3a59b88f9deea0de5d0098daa4bc7c6988",
     "answer": "245",
     "solution": "Для изменения набора и сочетания признаков в селекции используют растения с кратно увеличенным числом хромосом (2) и скрещивают разные формы (4). Клонирование позволяет размножить отобранный генотип (5). Подкормка, окучивание и пикировка — приёмы выращивания растений.\n\nОтвет: 245.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/66368f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/66368f/reshenie/",
+    "sources": [
+      {
+        "title": "New Zealand Journal of Crop and Horticultural Science — Perceptions of plant breeding methods",
+        "url": "https://doi.org/10.1080/00288233.2023.2187425"
+      }
+    ]
   },
   {
     "id": "EGEBIO7372B1",
+    "answerFormat": "choice",
     "conditionSha256": "de00d910a3051d856c642fe9a88b9a5ab420d2d555a1cd1df6a96d2219ac4bc8",
     "answer": "15",
     "solution": "Зооспора хламидомонады, спермий сосны и спора хвоща несут по одному набору хромосом. Клетка спорофита папоротника имеет два набора (1), так же как и зигота кошки, образованная двумя гаметами (5). Ищем исключения, поэтому записываем 1 и 5.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7372b1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7372b1/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO757C0D",
+    "answerFormat": "choice",
     "conditionSha256": "4d88d575eefd5d7eca721dfad1412ec85dcc76e25536b62974f5bcec5769e850",
     "answer": "23",
     "solution": "Пластический обмен объединяет синтез сложных веществ: при трансляции строится белок, при фотосинтезе образуются углеводы. Диссимиляция (2) объединяет процессы распада, и гликолиз (3) относится к ним. Именно эти два пункта нужно исключить.\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/757c0d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/757c0d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO806A17",
+    "answerFormat": "choice",
     "conditionSha256": "893dc21f6b1cc47680837c486691ff7986c4a31fed4283f507e9f51c9f220a86",
     "answer": "15",
     "solution": "В строме хлоропласта углерод углекислого газа включается в органические вещества с затратой АТФ. Кислород образуется при фотолизе воды (1), а хлорофилл возбуждается светом (5). Оба процесса принадлежат световой фазе.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/806a17/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/806a17/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIO88AD41",
+    "answerFormat": "choice",
     "conditionSha256": "d1c07b0feb74d29b28c71c557322d44029d504fd72e022d8fc56fa517d6bcc25",
     "answer": "145",
     "solution": "Пластический обмен называют ассимиляцией (4): организм строит сложные молекулы из более простых. Его примеры — сборка полипептида при трансляции (1) и синтез органических соединений за счёт энергии окисления при хемосинтезе (5).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/88ad41/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/88ad41/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO8AFCFF",
+    "answerFormat": "choice",
     "conditionSha256": "798e92c10b823be856d4e37ab684d3664f06b78e46db673932bd442170dbcd0f",
     "answer": "15",
     "solution": "При трансляции рибосома читает триплеты матричной РНК — кодоны — и соединяет аминокислоты в цепь. Фотолиз (1) означает разложение под действием света, а репликация (5) — копирование ДНК. Исключаем оба процесса.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8afcff/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8afcff/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO91C0FC",
+    "answerFormat": "choice",
     "conditionSha256": "c75b3101ec96dcf4770d9ecadc7eaccefe91de30c9a8fd9aceb8dd0900606d7d",
     "answer": "156",
     "solution": "Белковая цепь образуется из аминокислот (1), соединённых пептидными связями (6). При сворачивании между серосодержащими остатками цистеина могут возникать дисульфидные мостики (5). Триплеты и антикодоны участвуют в передаче закодированной информации.\n\nОтвет: 156.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/91c0fc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/91c0fc/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO921C17",
+    "answerFormat": "choice",
     "conditionSha256": "b70cc5c5f3c893286a524d66014e4399a599f6400ba8a871e7caf51f196279bb",
     "answer": "123",
     "solution": "Спора мха образуется мейозом и имеет набор n (1). У цветкового растения спермий — гаплоидная гамета (2), а у папоротника заросток сам является гаметофитом, и его клетки также имеют n (3). Зигота и спорофит диплоидны, эндосперм обычно триплоиден.\n\nОтвет: 123.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/921c17/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/921c17/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO9482A0",
+    "answerFormat": "choice",
     "conditionSha256": "391f02875160668746adc0581ee18f47e0129c239a7cd6835e19df50c8c52518",
     "answer": "15",
     "solution": "Экзоцитоз выводит содержимое пузырьков наружу, пиноцитоз переносит жидкость внутрь, а диффузия обеспечивает перемещение частиц по градиенту концентрации. Окисление (1) и гликолиз (5) описывают химические превращения веществ. Выбираем их как исключения.\n\nОтвет: 15.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9482a0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9482a0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 5.4 Bulk Transport",
+        "url": "https://openstax.org/books/biology-2e/pages/5-4-bulk-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIO971288",
+    "answerFormat": "choice",
     "conditionSha256": "f2b77f6d16ca8d7fde1181cf386e4bb528a0fdd05d65cfbfc650846179d25469",
     "answer": "45",
     "solution": "Грибная клетка имеет ядро и стенку и может запасать гликоген. Грибы используют готовые органические вещества. Автотрофное питание (4) и его вариант хемосинтез (5) к ним не относятся.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/971288/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/971288/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIOA1FDE5",
+    "answerFormat": "choice",
     "conditionSha256": "935ab1c7339373036ae31e757513d5af74fc3aa5a7bd20b4be39fb0e8fa4953a",
     "answer": "24",
     "solution": "Эндоплазматическая сеть образует мембранные отсеки, участвует в переносе веществ и синтезе липидов. Окислительное фосфорилирование у эукариот идёт на внутренней мембране митохондрий (2), а основная функция расщепления белков характерна для лизосом и протеасом (4).\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a1fde5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a1fde5/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIOA78D5A",
+    "answerFormat": "choice",
     "conditionSha256": "05c0c165dbc3c0d9e1efbe71ae5fb651eb7a56e813230436f40f5a5dd099a419",
     "answer": "24",
     "solution": "Тилакоиды хлоропласта содержат пигменты; их стопки называют гранами. Гликокаликс расположен на внешней поверхности клеточной мембраны (2), кристы — складки внутренней мембраны митохондрии (4). Поэтому исключаем эти два термина.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a78d5a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a78d5a/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIOAD6BBB",
+    "answerFormat": "choice",
     "conditionSha256": "6227aab18db08422c0d24c558a067fa23535527e43a80742c5e1ca6ff1133316",
     "answer": "24",
     "solution": "В строме при фиксации углекислого газа расходуются восстановленные переносчики, в том числе НАДФ·Н. Фотолиз (2) идёт в световой фазе, а грана (4) представляет собой стопку тилакоидов, в мембранах которых протекают световые реакции. Это два лишних термина.\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad6bbb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad6bbb/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIOAD95F7",
+    "answerFormat": "choice",
     "conditionSha256": "9a89ac292d8aadb7657e4eb132544e805de120b51e62e79303785378e8ef9bb2",
     "answer": "125",
     "solution": "В митохондриях животной клетки идёт клеточное дыхание (1), ядерная ДНК организована в хромосомы (2), аппарат Гольджи модифицирует и сортирует вещества (5). Клеточная стенка и крупная центральная вакуоль характерны для растений, нуклеоид — для прокариот.\n\nОтвет: 125.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad95f7/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ad95f7/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOAE3F15",
+    "answerFormat": "choice",
     "conditionSha256": "3d18bfd57de17dacbeae5fdc7611733d3ecb70a6e969dbe7eb4102df51c40752",
     "answer": "25",
     "solution": "Лизосома ограничена одной мембраной и содержит ферменты гидролиза: они расщепляют биополимеры. Окислительное фосфорилирование (2) у эукариот происходит в митохондриях. Репликация (5) требует молекулы ДНК, собственного генома у лизосомы нет.\n\nОтвет: 25.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ae3f15/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ae3f15/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIOBAF7E4",
+    "answerFormat": "choice",
     "conditionSha256": "e40bc26fcc04757cd3cf017fed213e0d5505e54afd60828fa86b67b6eb26715a",
     "answer": "245",
     "solution": "Гидролиз крахмала до более простых углеводов относится к подготовительному этапу распада (4). Цикл Кребса участвует в окислении продуктов расщепления (2). Часть высвобождаемой энергии запасается при синтезе АТФ (5). Остальные варианты описывают световые реакции фотосинтеза.\n\nОтвет: 245.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/baf7e4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/baf7e4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIOBB926E",
+    "answerFormat": "choice",
     "conditionSha256": "3b7fd4f86b886fbbd45ccc7fae571c8eda6e25fd776ec9ce28982dba9ed72cf2",
     "answer": "23",
     "solution": "При пластическом обмене расходуются ресурсы на биосинтез. К нему относятся образование РНК при транскрипции и синтез белка при трансляции. Диссимиляция (2) означает распад, а гликолиз (3) — процесс расщепления глюкозы. Они выпадают из списка.\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bb926e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bb926e/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIOC868C4",
+    "answerFormat": "choice",
     "conditionSha256": "dd03c3c04422a2564208f7d51bc72cddb3753a1b1a1e9fa7a0c80f5a44d343d4",
     "answer": "34",
     "solution": "Типичная соматическая клетка позвоночного диплоидна и ограничена плазматической мембраной. Гаплоидный набор (3) характерен для гамет, а жёсткая клеточная стенка (4) у животных отсутствует. Гликоген, митоз делящихся клеток и половые хромосомы соответствуют условию.\n\nОтвет: 34.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c868c4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c868c4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIODACA58",
+    "answerFormat": "choice",
     "conditionSha256": "8373ef7e9a35f5ec9dfb6ca4fafe40985eed02674e522b4929a31bbb47f63290",
     "answer": "24",
     "solution": "Для белка характерны аминокислотный состав и возможность денатурации. Многие белки работают как ферменты. Из перечисленного двойная спираль (2) и взаимная комплементарность оснований (4) описывают прежде всего строение двухцепочечной ДНК.\n\nОтвет: 24.",
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/daca58"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/daca58",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIODE4537",
+    "answerFormat": "choice",
     "conditionSha256": "fb42b041e5fdb6856d5764030091af089fea9583752578f84d35903498cc57ef",
     "answer": "234",
     "solution": "Хлоропласт окружён оболочкой из двух мембран (2). Внутри расположены тилакоиды (4), на мембранах которых световые реакции включают фотолиз воды (3). Цикл Кребса относится к клеточному дыханию, а клеточный сок находится в вакуоли.\n\nОтвет: 234.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/de4537/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/de4537/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      }
+    ]
   },
   {
     "id": "EGEBIOF151A4",
+    "answerFormat": "choice",
     "conditionSha256": "fd7818a3e19f6137e3f13b79803020425aad1769fefb0da37d917728c6b3f3f1",
     "answer": "45",
     "solution": "Размах равен разности наибольшего и наименьшего значений в серии. Во второй серии он составляет 39 − 33 = 6 мл, больше, чем в остальных (4). При росте освещённости от 100 до 600 люмен средний объём поглощённого газа увеличился с 16 до 101 мл в минуту (5). Более сильный свет и изменение содержания углекислого газа не исследовались.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f151a4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f151a4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 8.2 The Light-Dependent Reactions of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIOF27F60",
+    "answerFormat": "choice",
     "conditionSha256": "4f7e3063550bc146edb481301cc6f5f0c7a8469fc82f0f5667cf730c61cbbe00",
     "answer": "134",
     "solution": "Пластический обмен даёт новые сложные молекулы. При трансляции синтезируется полипептид (1), при репликации — цепи ДНК (3), при фотосинтезе углерод включается в состав углеводов (4). Гликолиз и брожение относятся к распаду.\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f27f60/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f27f60/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIOF6D1F2",
+    "answerFormat": "choice",
     "conditionSha256": "8ba43758fbc71aee873a983e9341620615f74c6693ded47a51cbda0e4414bf73",
     "answer": "24",
     "solution": "Световые реакции идут на мембранах тилакоидов и приводят к образованию АТФ и выделению кислорода. На расщепление воды требуется энергия света, поэтому формулировка о выделении энергии при разложении воды неверна (2). Углеводы образуются за счёт процессов фиксации углерода в строме (4).\n\nОтвет: 24.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f6d1f2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f6d1f2/reshenie/",
+    "sources": [
+      {
+        "title": "Cooper. The Cell: A Molecular Approach — Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK9861/"
+      },
+      {
+        "title": "Biology 2e (OpenStax) — 8.2 The Light-Dependent Reactions of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIOF71605",
+    "answerFormat": "choice",
     "conditionSha256": "d78ac2fc1c29f4ed581a1646ae8207dffc84072a9861fb51d9c432dff5f43913",
     "answer": "45",
     "solution": "В митозе перемещаются хромосомы с ДНК, а клеточный центр участвует в организации веретена. Транскрипция (4) — синтез РНК. Рибосома (5) синтезирует белок. Эти два понятия описывают реализацию информации, а не механизм распределения хромосом.\n\nОтвет: 45.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f71605/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f71605/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — The Mechanics of Cell Division",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21065/"
+      }
+    ]
   }
 ]

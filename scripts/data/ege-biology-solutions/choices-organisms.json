@@ -1,167 +1,329 @@
 [
   {
     "id": "EGEBIO011635",
+    "answerFormat": "choice",
     "conditionSha256": "345f653f3488ebb1d0e048152e29d97fb246bc11610535ba3f7bb059c2aa55e9",
     "answer": "346",
     "solution": "Высокая плодовитость позволяет быстро увеличивать численность (3). Разные ротовые аппараты дают возможность использовать разные источники пищи (4). Крылья обеспечивают быстрое расселение и поиск новых местообитаний (6).\n\nОтвет: 346.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/011635/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/011635/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO0D3BB1",
+    "answerFormat": "choice",
     "conditionSha256": "66efa9948938a591c4214cec6bf14842c4c6ac762e001cc3836e6a18c1a39ed9",
     "answer": "135",
     "solution": "Кислород диффундирует через влажную кожу червя (1) и поступает в капилляры. Кровь циркулирует только по сосудам — система замкнута (3). Вторичная полость тела разделена поперечными перегородками на сегменты (5).\n\nОтвет: 135.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0d3bb1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0d3bb1/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO0E9422",
+    "answerFormat": "choice",
     "conditionSha256": "7648b36bd3a660663965a78f30bc38803fb9da38995494a0fae25bd2a8b9343c",
     "answer": "134",
     "solution": "Гриб получает готовые органические вещества из среды (1), а его клетки окружены стенкой с хитином (3). Грибы-сапротрофы разлагают остатки организмов, возвращая минеральные вещества в круговорот (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0e9422/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0e9422/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO1055BC",
+    "answerFormat": "choice",
     "conditionSha256": "af3b58c48b7cad7a4b4e8a0768a0eec1ea322276e4e2b28eb6ac349f3d55e3f1",
     "answer": "135",
     "solution": "Корневой волосок — вырост одной клетки кожицы корня, увеличивающий всасывающую поверхность (1). Запас питательных веществ может накапливаться в утолщённом корнеплоде (3). У большинства двудольных сохраняется хорошо заметный главный корень — основа стержневой системы (5).\n\nОтвет: 135.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1055bc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1055bc/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      }
+    ]
   },
   {
     "id": "EGEBIO106523",
+    "answerFormat": "choice",
     "conditionSha256": "2413bc50b5cf291f5c22f0d3a3fb51dccf8f97403932a3abf34fc17623da5cf1",
     "answer": "125",
     "solution": "У грибов клеточная стенка содержит хитин (1), а запасной углевод — гликоген (2). Для роста гриб получает готовую органику, то есть питается гетеротрофно (5).\n\nОтвет: 125.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/106523/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/106523/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO131210",
+    "answerFormat": "choice",
     "conditionSha256": "56cefce0edb488d7e2dbf9bc49685a2613ae1808beb2e5589c6e998e9d5c08c8",
     "answer": "235",
     "solution": "Мантия покрывает внутренностный мешок моллюска (2). Пища проходит через пищеварительный тракт от рта к анальному отверстию (3). У виноградной улитки кровь, как у типичных моллюсков, приводит в движение сердце (5).\n\nОтвет: 235.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/131210/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/131210/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO146941",
+    "answerFormat": "choice",
     "conditionSha256": "7ef193d31220a3e7043f2bf8e42d420f70798c7724ee707e3d6102eaddffd4a4",
     "answer": "136",
     "solution": "Для соединительной ткани характерно развитое межклеточное вещество (1). У крови оно жидкое, у кости минерализованное и твёрдое (3). Кровь переносит газы, питательные вещества и продукты обмена (6).\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/146941/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/146941/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 4.3 Connective Tissue Supports and Protects",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+      }
+    ]
   },
   {
     "id": "EGEBIO156E52",
+    "answerFormat": "choice",
     "conditionSha256": "330ee96562e2b1a50f2ba732f86a6581050b246fbddc520b2d3336198fa87f2e",
     "answer": "145",
     "solution": "Цветок объединяет структуры полового размножения (1), а привлекающие насекомых части цветка способствуют переносу пыльцы (5). Деревья, кустарники и особенно многочисленные травы освоили разные местообитания (4).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/156e52/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/156e52/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
+    ]
   },
   {
     "id": "EGEBIO1BF520",
+    "answerFormat": "choice",
     "conditionSha256": "27b77bfc465a5c178d1cfe56f97388571812bb5807645ce23738305014cf646a",
     "answer": "136",
     "solution": "На рыльце цветка попадает пыльца при опылении (1). В пыльниках и семязачатках в результате мейоза образуются микро- и мегаспоры (3). После оплодотворения из семязачатка развивается семя, из завязи — плод (6).\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bf520/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bf520/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO2369EC",
+    "answerFormat": "choice",
     "conditionSha256": "b06b6cc5045e0efa0878c5233a03b724b8e8dde546238e3d55d265175ee3ad17",
     "answer": "236",
     "solution": "У крестовика различимы головогрудь и брюшко (2). На головогруди находятся четыре пары ходильных ног (6), усиков у паука нет (3). Именно это сочетание отличает паука от насекомых.\n\nОтвет: 236.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2369ec/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2369ec/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO25C605",
+    "answerFormat": "choice",
     "conditionSha256": "7f224e562fe9f2f06675f3f463f460952f5f8f3b90f46e106d72e9197eda9ad9",
     "answer": "125",
     "solution": "У типичного моллюска мягкое несегментированное тело (1), нервные узлы соединены нервными стволами (2). У большинства моллюсков гемолимфа выходит из сосудов в полости между органами, то есть система незамкнутая (5). У головоногих система замкнутая.\n\nОтвет: 125.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/25c605/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/25c605/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO278C3B",
+    "answerFormat": "choice",
     "conditionSha256": "3345ccb77643e9edfa1188c924a136640ba4b972ecc78a97155b4bc949440195",
     "answer": "136",
     "solution": "Ламинария образует заросли крупных бурых талломов в холодных морях (1, 6). В талломе различают пластинку, стволик и прикрепляющие к грунту ризоиды (3). Настоящих листьев, стебля и корней у неё нет.\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/278c3b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/278c3b/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
   },
   {
     "id": "EGEBIO2E38C9",
+    "answerFormat": "choice",
     "conditionSha256": "749c63d3cf7cf13c57af7c840189da24791fa5589e998df492ab203a82f38a8d",
     "answer": "146",
     "solution": "У папоротника тело разделено на органы, состоящие из разных тканей, включая проводящие (1). Характерны крупные листья — вайи (4) и подземный побег — корневище (6). У водорослей тело представлено слоевищем.\n\nОтвет: 146.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2e38c9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2e38c9/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO35DCC9",
+    "answerFormat": "choice",
     "conditionSha256": "6cb1453ba75b19a576b626c52e20483e57cc25df396dc0c48e78ec8ed1e1bad2",
     "answer": "145",
     "solution": "В школьной классификации бактерии и грибы выделены в самостоятельные царства (1). Среди тех и других есть разрушители органических остатков (4) и участники симбиоза, например клубеньковые бактерии и микоризные грибы (5).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/35dcc9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/35dcc9/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO362370",
+    "answerFormat": "choice",
     "conditionSha256": "37dcd281b1b784ac0045886c416edf520b1dbe3482e0b517e1b95f9b403506ef",
     "answer": "136",
     "solution": "В ягеле гриб живёт совместно с фотосинтезирующим партнёром (1). Они образуют общее тело — слоевище (3), отделившийся фрагмент которого может дать начало новому лишайнику (6).\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/362370/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/362370/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO379792",
+    "answerFormat": "choice",
     "conditionSha256": "ab2e3073463b4e8bd30c11dd27b53dba49b977574d69625705ece02d97948e22",
     "answer": "125",
     "solution": "У типичной взрослой лягушки нет замкнутой грудной клетки (1). Газообмен идёт через лёгкие и влажную кожу (2). В сердце два предсердия и один желудочек, всего три камеры (5).\n\nОтвет: 125.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/379792/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/379792/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      }
+    ]
   },
   {
     "id": "EGEBIO3E6660",
+    "answerFormat": "choice",
     "conditionSha256": "a737185915719d23527daf0da20c7d56bee436cf556cf6ee66d492f40efacbd1",
     "answer": "256",
     "solution": "Центральная нервная система позвоночных развивается из нервной трубки (2), передний отдел которой даёт головной мозг, остальная часть — спинной (6). Наряду с нейронами в нервной ткани находятся поддерживающие их клетки нейроглии (5).\n\nОтвет: 256.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e6660/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e6660/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.1 Chordates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      }
+    ]
   },
   {
     "id": "EGEBIO4392C6",
+    "answerFormat": "choice",
     "conditionSha256": "db62a71f848b4aeb4e88c0c796607b1f7b5357718cb6cacc9f9efee9857f5768",
     "answer": "125",
     "solution": "У паукообразных обычно простые глаза (1). На переднем отделе тела расположены хелицеры и педипальпы — первые две пары придатков (2). Мужские и женские половые органы типично развиваются у разных особей (5).\n\nОтвет: 125.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4392c6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4392c6/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO493821",
+    "answerFormat": "choice",
     "conditionSha256": "9cb2c7fd76711981597c695dc505c7ef01898d0ce43cd8043ef86111b8f00150",
     "answer": "256",
     "solution": "Кость и хрящ относятся к соединительным тканям (2): их свойства зависят от большого количества межклеточного вещества (5). В школьном описании для этой группы указывают происхождение из мезодермы (6); часть соединительной ткани головы имеет иное эмбриональное происхождение.\n\nОтвет: 256.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/493821/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/493821/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 4.3 Connective Tissue Supports and Protects",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+      }
+    ]
   },
   {
     "id": "EGEBIO4C06F4",
+    "answerFormat": "choice",
     "conditionSha256": "6eddec8e979838af252421b7f25f2c79b18fe94d659ba941ec45ab8532fb51cb",
     "answer": "124",
     "solution": "У обеих групп спорофит образует споры (1), а на гаметофите образуются подвижные сперматозоиды (2). После оплодотворения возникает новое поколение спорофита: так чередуются половое и бесполое поколения (4).\n\nОтвет: 124.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c06f4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c06f4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO59E227",
+    "answerFormat": "choice",
     "conditionSha256": "603e8bd044f4863d05283ba1c01d83705c270ab07dceffc33527b4a40ba8bd0a",
     "answer": "135",
     "solution": "Среди бактерий есть хемоавтотрофы, получающие энергию при окислении неорганических веществ (1). В бактериальной клетке нет мембранных органоидов (3), а у некоторых бактерий образуется покоящаяся спора для перенесения неблагоприятных условий (5). Рибосомы есть и у водорослей.\n\nОтвет: 135.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/59e227/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/59e227/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 22.2 Structure of Prokaryotes: Bacteria and Archaea",
+        "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      }
+    ]
   },
   {
     "id": "EGEBIO69EC3C",
+    "answerFormat": "choice",
     "conditionSha256": "0b12388f0da9ae89854a00992d47425680a90314d0ea46b776e0c34021454456",
     "answer": "124",
     "solution": "Основной план строения хордовых включает хорду над кишкой (2) и нервную трубку на спинной стороне (4). У зародыша в глоточном аппарате закладываются структуры жаберных щелей (1), даже если взрослое животное дышит лёгкими.\n\nОтвет: 124.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69ec3c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69ec3c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.1 Chordates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      }
+    ]
   },
   {
     "id": "EGEBIO6B290A",
+    "answerFormat": "choice",
     "conditionSha256": "d24095b6c424cedc80493389037f9c27e961567c6a9c55a5d9d9c94eb119df99",
     "answer": "246",
     "solution": "Испарение с поверхности листа создаёт силу, поддерживающую подъём воды по ксилеме (2). При испарении расходуется тепло и лист охлаждается (4). Меняя ширину устьичной щели, растение регулирует потерю воды (6).\n\nОтвет: 246.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6b290a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6b290a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.5 Transport of Water and Solutes in Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO6C91C4",
+    "answerFormat": "choice",
     "conditionSha256": "b616a4535fed0d19b2bcd139e73149163d9386f25e8b2616a592058e52d14ae5",
     "answer": "145",
     "solution": "У бактерий и грибов наследственная информация хранится в ДНК (1). Типичные клетки обеих групп имеют стенку разного состава (5). Представители обеих групп разлагают органические остатки и выполняют функцию редуцентов (4).\n\nОтвет: 145.",
@@ -169,80 +331,157 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=69269",
       "comparison": "analogous"
-    }
+    },
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 22.2 Structure of Prokaryotes: Bacteria and Archaea",
+        "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      }
+    ]
   },
   {
     "id": "EGEBIO6EC30E",
+    "answerFormat": "choice",
     "conditionSha256": "b5908cfbefe5c209a8d2346bd8142af330be030b8863ab0961189a9c911e28e7",
     "answer": "236",
     "solution": "Хорда образует внутреннюю осевую опору, которую у большинства позвоночных сменяет позвоночник (2). На ранних стадиях развития характерны закладки жаберных щелей в глотке (3) и нервная трубка на спинной стороне (6).\n\nОтвет: 236.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ec30e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ec30e/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.1 Chordates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      }
+    ]
   },
   {
     "id": "EGEBIO7174E0",
+    "answerFormat": "choice",
     "conditionSha256": "6ef9a4602b31b5034643064a749fbdc19ab052975a12cad0a814aea602eaaf83",
     "answer": "156",
     "solution": "Настоящие корни есть у сосудистых растений. Из списка к ним относятся плауны (1), хвощи (5) и голосеменные (6). Ризоиды у ряда других групп выполняют сходную функцию, но настоящими корнями не являются.\n\nОтвет: 156.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7174e0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7174e0/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO71A700",
+    "answerFormat": "choice",
     "conditionSha256": "93aadf8fa949aa28b16a49a379d4cbdf5c306a592d3b1236a0527d024a5e6548",
     "answer": "234",
     "solution": "У зародыша млекопитающего формируются спинная нервная трубка (2) и глоточные структуры, соответствующие жаберным щелям (3). Сердце закладывается на брюшной стороне относительно пищеварительной трубки (4). Это признаки плана строения хордовых.\n\nОтвет: 234.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/71a700/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/71a700/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.1 Chordates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-1-chordates"
+      }
+    ]
   },
   {
     "id": "EGEBIO71B479",
+    "answerFormat": "choice",
     "conditionSha256": "54c81e3bbc39efea31b036569d8980ebd70ff36061fd9f0362598b0330be873a",
     "answer": "134",
     "solution": "Наружный скелет всех этих групп содержит хитин (1). Сегменты тела объединены в отделы (3), а конечности состоят из подвижно сочленённых звеньев, действующих как рычаги (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/71b479/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/71b479/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO732DED",
+    "answerFormat": "choice",
     "conditionSha256": "82691905091ae1636696721411fd0a922922c0364882ac20047390997aa77af1",
     "answer": "136",
     "solution": "Стенка тела построена из наружного и внутреннего клеточных слоёв (1). Через продольную ось можно провести несколько плоскостей симметрии (3). Стрекательные клетки с капсулой служат для нападения и защиты (6).\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/732ded/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/732ded/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.2 Phylum Cnidaria",
+        "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria"
+      }
+    ]
   },
   {
     "id": "EGEBIO73A8E7",
+    "answerFormat": "choice",
     "conditionSha256": "ded0d117af9f81f84e15e32b21cc3ca2743745be8bc3dbed8707b7ed5e406d32",
     "answer": "134",
     "solution": "Растворённый кислород проходит через влажную кожу в её капилляры (1). Кольцевые сосуды соединяют продольные сосуды, а часть из них продвигает кровь сокращениями (3). Кровь остаётся внутри сосудов, кровообращение замкнутое (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/73a8e7/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/73a8e7/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO74C125",
+    "answerFormat": "choice",
     "conditionSha256": "ed4b2883e246c02c27ac67514ea2a14a589813e30dfdd4120560488ad68d4f0e",
     "answer": "35",
     "solution": "Мухомор — гриб, получающий готовую органику (3). Бактериофаг — вирус, у него нет самостоятельного обмена веществ (5). Из перечисленных организмов автотрофам соответствуют серобактерия, спирогира и сфагнум.\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74c125/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74c125/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO76C431",
+    "answerFormat": "choice",
     "conditionSha256": "10334de02d0dcb76b2986176408d475aac60eae81a242b71303612d210ecf1f8",
     "answer": "146",
     "solution": "У перечисленных пресмыкающихся два предсердия и желудочек с неполной перегородкой (1), поэтому артериальная и венозная кровь разделяются не полностью (4). Слияние гамет происходит внутри организма самки (6).\n\nОтвет: 146.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76c431/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76c431/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
   },
   {
     "id": "EGEBIO7CA837",
+    "answerFormat": "choice",
     "conditionSha256": "b1ab8f70d9927676bc4721d03152f7281840a7248d25a00a6b5b4f6fde92c062",
     "answer": "245",
     "solution": "Водоросль в составе лишайника представлена фотосинтезирующими клетками (2). Хлорофилл поглощает свет (4), а источником углерода для образования органических веществ служит углекислый газ воздуха (5).\n\nОтвет: 245.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7ca837/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7ca837/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO834A5A",
+    "answerFormat": "choice",
     "conditionSha256": "77396d2ed90570a4b03efef7ed5f8aa808ace1943c9092e348e58d815bad2db6",
     "answer": "135",
     "solution": "У типичных свободноживущих плоских червей широкое, уплощённое тело (1). Покровы и прилежащие мышечные слои образуют кожно-мускульный мешок (3). Работа мышц и ресничек обеспечивает активное перемещение (5).\n\nОтвет: 135.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/834a5a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/834a5a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.3 Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+        "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+      }
+    ]
   },
   {
     "id": "EGEBIO8369E3",
+    "answerFormat": "choice",
     "conditionSha256": "abfa12fce0980421ec00b8be21f7f5aee7b3cb430ab56074228ce30547725655",
     "answer": "235",
     "solution": "У кишечнополостных встречается бесполое размножение почкованием и половое размножение (2). Добычу они удерживают стрекательными клетками (3). Части тела располагаются вокруг продольной оси, образуя лучевую симметрию (5).\n\nОтвет: 235.",
@@ -250,52 +489,101 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=70728",
       "comparison": "identical"
-    }
+    },
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.2 Phylum Cnidaria",
+        "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria"
+      }
+    ]
   },
   {
     "id": "EGEBIO8EE285",
+    "answerFormat": "choice",
     "conditionSha256": "3ed2c5465f2a5091cc44b47f688c7f06aeead4e4a9b08efeb0b025a7dc5889ec",
     "answer": "345",
     "solution": "Скелетная поперечнополосатая ткань образует мышцы, приводящие в движение скелет (3). Её волокно длинное и содержит много ядер (4). Упорядоченное чередование участков сократительных белков создаёт поперечную исчерченность (5).\n\nОтвет: 345.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8ee285/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8ee285/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+      }
+    ]
   },
   {
     "id": "EGEBIO9B184E",
+    "answerFormat": "choice",
     "conditionSha256": "8238e0827134d06c4ee9a5279586536ad4ba18f8373e76c35b1de6f8e3f947be",
     "answer": "236",
     "solution": "Внутреннее оплодотворение (3) и защита зародыша оболочками яйца позволяют размножаться на суше (2). Из яйца выходит молодая рептилия, сходная по строению со взрослой: развитие прямое (6).\n\nОтвет: 236.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9b184e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9b184e/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
   },
   {
     "id": "EGEBIO9C46CF",
+    "answerFormat": "choice",
     "conditionSha256": "1865f13df9ba2cef5e26f9fcd5807ef081dc54769a8f0a8f35b9193ac2e402e0",
     "answer": "35",
     "solution": "Подосиновик получает органические вещества от растения-партнёра, дрожжи используют готовые органические соединения среды. Оба организма относятся к грибам-гетеротрофам, поэтому выпадают пункты 3 и 5.\n\nОтвет: 35.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9c46cf/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9c46cf/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIOA42410",
+    "answerFormat": "choice",
     "conditionSha256": "e01ef501d8cddfa0fda809db3dddc3b32917a76d07d20290243a8b74d1cd37db",
     "answer": "134",
     "solution": "Главный корень вырастает из зародышевого корешка (1). У большинства однодольных преобладают придаточные корни, что образует мочковатую систему (3). Для их корней типично отсутствие обычного сосудистого камбия и вторичного утолщения (4).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a42410/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a42410/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      }
+    ]
   },
   {
     "id": "EGEBIOAB5967",
+    "answerFormat": "choice",
     "conditionSha256": "e9540e98cd9d253f741a6483dc6832c4d8bef26a3efd6223b00fe77c062b8ae4",
     "answer": "146",
     "solution": "Цианобактерии фотосинтезируют, хотя их клетки не имеют оформленного ядра (1). Они могут быть фотосинтезирующим партнёром гриба в лишайнике (4). Массовое развитие цианобактерий в водоёме вызывает «цветение» воды (6).\n\nОтвет: 146.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ab5967/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ab5967/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 22.3 Prokaryotic Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIOB0AD87",
+    "answerFormat": "choice",
     "conditionSha256": "a7f7aba7ef7ee36b51ea9509d79cbe99e137878d31c7efcdf75c1bbd84b623f8",
     "answer": "146",
     "solution": "Для плацентарных типичны зубы разного строения и назначения (1). Зародыш развивается в матке и связан с материнским организмом плацентой (4). В коже развиты сальные железы (6).\n\nОтвет: 146.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b0ad87/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b0ad87/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIOBFC4D8",
+    "answerFormat": "choice",
     "conditionSha256": "a0d6ab76540caf37ff3a2eb270f4dd0f28255b4f79d2407c017f41c14f6439da",
     "answer": "456",
     "solution": "У георгина запас откладывается в утолщённых придаточных корнях — корневых клубнях (4). У моркови в образовании корнеплода участвует главный корень (5). У орхидеи воздушные корни приспособлены к поглощению влаги (6).\n\nОтвет: 456.",
@@ -303,45 +591,87 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=64920",
       "comparison": "analogous"
-    }
+    },
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      }
+    ]
   },
   {
     "id": "EGEBIOC168BB",
+    "answerFormat": "choice",
     "conditionSha256": "f449970e9e7001b6da42da0753936ad4f29521b85e4f5c537fa086f55b055c02",
     "answer": "145",
     "solution": "Среди водорослей есть как одноклеточные, так и многоклеточные формы (1). Их слоевище не разделено на настоящие органы и ткани (4), поэтому в школьной классификации водоросли относят к низшим растениям (5).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c168bb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c168bb/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
   },
   {
     "id": "EGEBIOC1B5D2",
+    "answerFormat": "choice",
     "conditionSha256": "16661f32810fb4d41d9e74ee1fe18e9246c162294b65cb4c7aad366db9cbf619",
     "answer": "136",
     "solution": "В семязачатке цветка формируется зародышевый мешок (1), в гаметофитах развиваются половые клетки (3). После опыления один спермий сливается с яйцеклеткой, второй — с центральной клеткой, что составляет двойное оплодотворение (6).\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c1b5d2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c1b5d2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIOC81D08",
+    "answerFormat": "choice",
     "conditionSha256": "ae6be3ef96988ea268ee0d1b3fef150efb81932bd292e287644473fdd8ebec5e",
     "answer": "126",
     "solution": "Семязачатки хвойных располагаются открыто на чешуях женских шишек (2). Пыльцевая трубка доставляет мужские гаметы к яйцеклетке, поэтому для оплодотворения свободная вода не нужна (1). У многих хвойных листья игольчатые (6).\n\nОтвет: 126.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c81d08/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c81d08/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.2 Gymnosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms"
+      }
+    ]
   },
   {
     "id": "EGEBIOCD8C92",
+    "answerFormat": "choice",
     "conditionSha256": "ee3145e74e35db81b18a3def99625d53477db4e760a2bd24224509a2b2792f88",
     "answer": "135",
     "solution": "У прыткой ящерицы гаметы соединяются в организме самки (1), а зародыш развивается в яйце под защитой оболочек (3). Вылупляется молодая ящерица без личиночной стадии и метаморфоза (5).\n\nОтвет: 135.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cd8c92/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cd8c92/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
   },
   {
     "id": "EGEBIOD271F9",
+    "answerFormat": "choice",
     "conditionSha256": "6eb4680f9beb1b066a22aa23e75db03082f0a3e578f7f9bbb24a4079498a5223",
     "answer": "145",
     "solution": "У насекомого различают голову, грудь и брюшко (1). На голове находятся одна пара усиков (4) и обычно пара сложных глаз, каждый из которых образован множеством зрительных элементов (5).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d271f9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d271f9/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIOD3B128",
+    "answerFormat": "choice",
     "conditionSha256": "20ebefd7b5b9afacfe2d62cc9cfba18c7bedfad3c4032cca656216ec05c7c049",
     "answer": "145",
     "solution": "Мох и цветковое растение состоят из клеток (1). В клетках зелёных частей находятся хлоропласты с хлорофиллом (4), который поглощает свет для фотосинтеза (5). Семена и цветки у мхов отсутствуют.\n\nОтвет: 145.",
@@ -349,73 +679,143 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=76357",
       "comparison": "analogous"
-    }
+    },
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.3 Bryophytes",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      }
+    ]
   },
   {
     "id": "EGEBIOD59E1C",
+    "answerFormat": "choice",
     "conditionSha256": "5a2d586ea657f09a83361d902034c182b3b66636e56e00aed95d3a1d0766b726",
     "answer": "245",
     "solution": "У кишечнополостного части тела расположены вокруг оси (2), а нервные клетки соединены в сеть, то есть система диффузная (4). Кишечная полость имеет одно отверстие: через рот пища поступает и удаляются её непереваренные остатки (5).\n\nОтвет: 245.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d59e1c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d59e1c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.2 Phylum Cnidaria",
+        "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria"
+      }
+    ]
   },
   {
     "id": "EGEBIODA19D9",
+    "answerFormat": "choice",
     "conditionSha256": "4f5ceb3ff118176cf4967e7cf32aee66eea6919233aedb0796d1aa7abb3d8a18",
     "answer": "156",
     "solution": "Минеральные соли придают плотность межклеточному веществу кости (1). Благодаря прочности костная ткань служит опорой (5). В зрелой пластинчатой кости межклеточное вещество организовано в костные пластинки (6).\n\nОтвет: 156.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/da19d9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/da19d9/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 6.3 Bone Structure",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+      }
+    ]
   },
   {
     "id": "EGEBIOE2B012",
+    "answerFormat": "choice",
     "conditionSha256": "d4806d1b4cc4e1fc1e53f9605a5a36dd9a7f4b83fdcc7f946a36ff8b1a53b1a1",
     "answer": "134",
     "solution": "Ветер переносит пыльцевое зерно — мужской гаметофит — к семязачатку (4). Затем спермий сливается с яйцеклеткой (3), в результате образуется диплоидная зигота (1).\n\nОтвет: 134.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e2b012/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e2b012/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.2 Gymnosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms"
+      }
+    ]
   },
   {
     "id": "EGEBIOE44AE9",
+    "answerFormat": "choice",
     "conditionSha256": "db46691a57038ac34c09af05dd57a37ffb8796d1983cc2eff234534d038bf1ef",
     "answer": "136",
     "solution": "Для большинства костных рыб характерна костная чешуя (1). Плавательный пузырь помогает поддерживать плавучесть (3). Костные жаберные крышки защищают жабры и участвуют в проведении через них воды (6).\n\nОтвет: 136.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e44ae9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e44ae9/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      }
+    ]
   },
   {
     "id": "EGEBIOF0A606",
+    "answerFormat": "choice",
     "conditionSha256": "c6fae627c599f2deb081eaaeae7d7b2ed4f9c76e2a6ad6b7b0afe9fba4bb169c",
     "answer": "345",
     "solution": "У покрытосеменных развиваются цветки разнообразного строения (3). Семязачатки защищены завязью пестика (4). После оплодотворения из семязачатков развиваются семена, а из завязи обычно образуется окружающий их плод (5).\n\nОтвет: 345.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f0a606/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f0a606/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
+    ]
   },
   {
     "id": "EGEBIOF2253B",
+    "answerFormat": "choice",
     "conditionSha256": "5e206de231519da034d486cfe53e6b0684696d9d4d29408d9104bf62da97441c",
     "answer": "145",
     "solution": "Венозная кровь возвращается от органов в двухкамерное сердце (4), откуда направляется в жабры. Насыщенная кислородом кровь идёт непосредственно к органам, включая головной мозг (5), и вновь возвращается в сердце. Это один круг кровообращения (1).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f2253b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f2253b/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      }
+    ]
   },
   {
     "id": "EGEBIOF2C66B",
+    "answerFormat": "choice",
     "conditionSha256": "3afac04d685ce03d817cf5c8f9527acf1d48ca81ff80224385cc0e217627c03a",
     "answer": "236",
     "solution": "Кровь у ящериц и змей движется по сосудам (2). Сердце состоит из двух предсердий и желудочка с неполной перегородкой (3), поэтому кровь, поступающая к большинству органов, смешанная (6).\n\nОтвет: 236.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f2c66b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f2c66b/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 40.1 Overview of the Circulatory System",
+        "url": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system"
+      }
+    ]
   },
   {
     "id": "EGEBIOF8F2DD",
+    "answerFormat": "choice",
     "conditionSha256": "8c930f6b71574ec5c04d3564d2d724e0f9cef752177c64d3fb0899d53840c2b7",
     "answer": "236",
     "solution": "Тело зелёной водоросли — слоевище без настоящих органов (2). Многие виды расселяются подвижными бесполыми спорами — зооспорами (3). Зелёную окраску клеток определяет преобладание хлорофилла (6).\n\nОтвет: 236.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8f2dd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8f2dd/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
   },
   {
     "id": "EGEBIOFD6894",
+    "answerFormat": "choice",
     "conditionSha256": "56c5fade6b7d1211a611e0b4569be78451316f8942552e99b6541321f432e51b",
     "answer": "145",
     "solution": "Покровы крокодила сухие, эпидермис образует роговые щитки (1). Оплодотворение внутреннее, для откладки яиц самка выходит на сушу (4). Дыхание обеспечивают лёгкие с развитой внутренней ячеистой поверхностью (5).\n\nОтвет: 145.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fd6894/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fd6894/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
   },
   {
     "id": "EGEBIOFF11EC",
+    "answerFormat": "choice",
     "conditionSha256": "0ed2c9488d0dc43139a9262ad1873474928b4b909cd5ae40cd751a69b74d8431",
     "answer": "236",
     "solution": "У земноводных тонкая влажная кожа обеспечивает газообмен (2). У типичных представителей из личинки в результате метаморфоза развивается взрослая особь (3). Сердце взрослого земноводного трёхкамерное, единственный желудочек не имеет перегородки (6).\n\nОтвет: 236.",
@@ -423,6 +823,12 @@
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=57057",
       "comparison": "analogous"
-    }
+    },
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      }
+    ]
   }
 ]

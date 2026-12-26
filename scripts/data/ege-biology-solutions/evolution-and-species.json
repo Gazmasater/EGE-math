@@ -1,13 +1,25 @@
 [
   {
     "id": "EGEBIO06BAF1",
+    "answerFormat": "statements",
     "conditionSha256": "f5a6d92e34c598335b50e9fd5ff8425d66476e09653d9f5a23158d7ac6b3160f",
     "answer": "345",
     "solution": "Для экологического критерия ищем связи кита со средой. Состав добычи указывает на пищевую нишу (3), пребывание у поверхности — на используемую часть водоёма (4), сезонная миграция — на смену условий кормления и размножения (5).\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/06baf1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/06baf1/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO0A0E21",
+    "answerFormat": "statements",
     "conditionSha256": "158f013f7ab22b57ca8056bc147af4347c0e4a4944cda49816d1716f2e6d36e1",
     "answer": "124",
     "solution": "Появление сложных органов чувств расширило возможности восприятия (1). Наружный скелет обеспечивает опору и защиту (2). Членистые конечности позволяют сочетать подвижность с выполнением разных функций (4). Это крупные изменения общего плана строения членистоногих.\n\nНомера предложений: 1, 2, 4.",
@@ -15,31 +27,71 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=69379",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0a0e21/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0a0e21/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO0DCE52",
+    "answerFormat": "statements",
     "conditionSha256": "015ad3ef061eb12c67890fbf5dc0b9a2e64950027646cea6f266f0bcb9cda77a",
     "answer": "456",
     "solution": "Суточная активность и укрытия описывают использование среды (4). Список добычи раскрывает пищевые связи (5). Сезон и место гнездования показывают, в каких условиях филин размножается (6).\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0dce52/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0dce52/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO14E0CC",
+    "answerFormat": "statements",
     "conditionSha256": "6ccbe5c06d17f1115fea49ec62faada2dc22bd52caeb760076380e18e0e3ca18",
     "answer": "136",
     "solution": "Круглые и плоские черви принадлежат разным типам, но паразитический образ жизни привёл к сходным приспособлениям (1). В тексте отмечены сходные защитные свойства (3) и независимое упрощение органов зрения (6). Это признаки конвергенции.\n\nНомера предложений: 1, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/14e0cc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/14e0cc/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO16B3DC",
+    "answerFormat": "statements",
     "conditionSha256": "19b50128f6df2cc73ed413b947659c430ce9811c0038a81328e0bff8ef4e7835",
     "answer": "145",
     "solution": "Разделение исходного ареала здесь не требуется (1). Условия в разных местах внутри ареала неодинаковы (4). Указанные формы традесканции заселяют разные участки одной территории (5), что иллюстрирует экологическую специализацию.\n\nНомера предложений: 1, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/16b3dc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/16b3dc/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO17E44A",
+    "answerFormat": "statements",
     "conditionSha256": "332b615bce8b60dd447a49f520237c8b50c292360172d0d62077625a2d8a5cf4",
     "answer": "246",
     "solution": "Местообитания пузырчатки привязаны к определённым водоёмам (2). Сезон цветения описывает сроки её жизненной активности в среде (4). Насекомоядность характеризует способ получения питательных веществ (6).\n\nНомера предложений: 2, 4, 6.",
@@ -47,17 +99,39 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=21562",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/17e44a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/17e44a/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO1B4354",
+    "answerFormat": "statements",
     "conditionSha256": "f4cc3a9c0c3b39b0e38b4d9ad77ed224a487aa1dffba375ff483b44eb60a0c62",
     "answer": "123",
     "solution": "Основная окраска оперения (1), рисунок затылка самца (2), форма и прочность клюва (3) описывают внешний облик дятла. Это морфологические признаки.\n\nНомера предложений: 1, 2, 3.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1b4354/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1b4354/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO1CAA94",
+    "answerFormat": "statements",
     "conditionSha256": "c5b6a6fd78dd050537b4e3afd15dbd0baa1f0926bbe3d2eae1c5fc1d6fdcd847",
     "answer": "123",
     "solution": "Эндемики встречаются в пределах ограниченной природной области (1). Трубкозубы и их экологические аналоги служат примерами групп, приуроченных к разным материкам (2). Многие из названных австралийских сумчатых вне Австралии в природе не встречаются (3).\n\nНомера предложений: 1, 2, 3.",
@@ -65,10 +139,17 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=77468",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1caa94/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1caa94/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIO231839",
+    "answerFormat": "statements",
     "conditionSha256": "4fe4b330a222e8b5a1e18a70abb4778fba623e92e2fcff8c9ae4bd2ee0b3cab5",
     "answer": "246",
     "solution": "Географический критерий задаёт область распространения. В тексте названы арктические моря (2), широтные пределы в океанах (4) и конкретные моря промыслового сбора (6), подтверждающие присутствие ламинарии в этих районах.\n\nНомера предложений: 2, 4, 6.",
@@ -76,87 +157,199 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=51036",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/231839/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/231839/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO284E4A",
+    "answerFormat": "statements",
     "conditionSha256": "452b4cbb86004b00543930723a1f3e7701121bbebb9f3bb8f4a5141eb8b2adc1",
     "answer": "146",
     "solution": "Для сравнительно-анатомического доказательства сопоставляют строение органов. В пункте 1 речь о сходстве производных глоточного аппарата позвоночных, в пункте 4 — об общем плане строения, в пункте 6 — о рудиментах. Кости и отпечатки из древних слоёв относятся к палеонтологическим данным.\n\nНомера предложений: 1, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/284e4a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/284e4a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
+    ]
   },
   {
     "id": "EGEBIO2B842A",
+    "answerFormat": "statements",
     "conditionSha256": "d59110b9c94531b088a3567ed9ee01ec07d9e19948ef8c58a665e4b8e715f170",
     "answer": "126",
     "solution": "Наследственная изменчивость даёт материал для отбора (1). Переселения изменяют состав генофондов (2). Географическая изоляция, отбор и генетический дрейф могут менять частоты наследственных вариантов в популяциях (6). Во всех случаях названы биологические процессы.\n\nНомера предложений: 1, 2, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2b842a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2b842a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO3A0FD7",
+    "answerFormat": "statements",
     "conditionSha256": "4af88edde965acf9c06bd31ce3bbfa4ef118d02ad6dba076b331f22bf5fa21fa",
     "answer": "345",
     "solution": "Биологический регресс проявляется в сокращении численности или ареала. У приматов сокращается площадь местообитаний (3), у китов рассматривается падение численности (4), а у соболя прежний ареал распадается на отдельные участки (5).\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3a0fd7/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3a0fd7/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO4B0E79",
+    "answerFormat": "statements",
     "conditionSha256": "c7a5e68333bec1c3713eac125c4b1bef919beab369e7bd4dffff633a14337875",
     "answer": "124",
     "solution": "У берёзы и овса сходные признаки сформировались при приспособлении к опылению ветром (1). Сходство проявилось в открытых тычинках и малозаметном околоцветнике (2), а также в образовании множества мелких пыльцевых зёрен (4). Различие соцветий не служит примером сближения признаков.\n\nНомера предложений: 1, 2, 4.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4b0e79/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4b0e79/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO4BCAC8",
+    "answerFormat": "statements",
     "conditionSha256": "3beff36e637caecc7e7e64cdd8959d308d298a869968ee8ecb52d5587ad5ae83",
     "answer": "346",
     "solution": "В устойчивой среде отбор сохраняет характерное значение признака (3). Примеры гинкго и латимерии иллюстрируют длительное сохранение ряда черт (4). Ещё один пример — сходство строения современных и древних двустворчатых моллюсков (6).\n\nНомера предложений: 3, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4bcac8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4bcac8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO4C3E5B",
+    "answerFormat": "statements",
     "conditionSha256": "1b822426899170ac5fda659b8c9471176a139bfdc41df3188b89b9c4021e222f",
     "answer": "136",
     "solution": "Географический критерий отвечает на вопрос, где встречается вид. Перечислены части света (1), участок российского побережья (3) и страны Южного Кавказа (6). Все три предложения уточняют границы ареала черепахи.\n\nНомера предложений: 1, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c3e5b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c3e5b/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO4C8658",
+    "answerFormat": "statements",
     "conditionSha256": "516b90829974d7888c86c3f81838fc3dab2c687477a14d3b5b99910c5b65eacd",
     "answer": "235",
     "solution": "Воздухоносная ткань помогает водному растению проводить газы (2). Раннее цветение облегчает перенос пыльцы ветром до распускания листьев (3). Крылышки, зацепки и сочный околоплодник связаны с разными способами распространения (5). Это специализации к конкретным условиям.\n\nНомера предложений: 2, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c8658/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c8658/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO5185DF",
+    "answerFormat": "statements",
     "conditionSha256": "a5df9c95eb599ccd3ee303c28dd5797bbad75d4fd72e2b645e9609dc1662db8c",
     "answer": "146",
     "solution": "Вода отделяет островную группу от исходной популяции (1). Разделение общего ареала уменьшает обмен генами и позволяет группам эволюционировать раздельно (4). Изменения Берингова пролива — конкретный пример появления или исчезновения пространственной преграды (6).\n\nНомера предложений: 1, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5185df/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5185df/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO51DFA3",
+    "answerFormat": "statements",
     "conditionSha256": "c686d812de63f2d8582620937b12ffc387bf4b6f11efed0643356fac384871a9",
     "answer": "135",
     "solution": "Класс Однодольные указывает на одну семядолю зародыша (1). Разброс высоты и различия в опушении побегов описывают морфологическую изменчивость (3). Конкуренция с культурными растениями на полях показывает, почему пырей относят к сорнякам (5).\n\nНомера предложений: 1, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/51dfa3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/51dfa3/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIO54FCB3",
+    "answerFormat": "statements",
     "conditionSha256": "aff9e1cf7a45d2ff3cbb3842fb16d66fe1c0b8d62859f710be8d3bd93abea7e2",
     "answer": "236",
     "solution": "Размеры, пропорции тела и окраска головы описывают внешний вид воробья (2). Масса даёт количественную характеристику тела (3). Окраска и крапины скорлупы — видимые признаки яиц (6).\n\nНомера предложений: 2, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/54fcb3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/54fcb3/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO552E0D",
+    "answerFormat": "statements",
     "conditionSha256": "ca58f79e6137084b1e13409841676a0420bf214a88f277384fcf92334a824967",
     "answer": "456",
     "solution": "Физиологический критерий описывает процессы, происходящие у растения. Выделение нектара — секреторный процесс (4), складывание листа — реакция на раздражение (5), выброс семян связан с изменением состояния покровов семени (6).\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/552e0d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/552e0d/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO59AC3B",
+    "answerFormat": "statements",
     "conditionSha256": "7090456ce0b53b91121265c7771d80f8a97af0010c0d165e2da1945121376ff7",
     "answer": "246",
     "solution": "При движущем отборе распределение наследственного признака смещается в одном направлении (2). Это иллюстрируют увеличение доли тёмных бабочек при изменении фона (4) и преимущество уже имеющегося устойчивого варианта в изменившейся среде (6).\n\nНомера предложений: 2, 4, 6.",
@@ -164,31 +357,71 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=70734",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/59ac3b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/59ac3b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO5EC280",
+    "answerFormat": "statements",
     "conditionSha256": "a638f843a583d73899ea01f8bb7a93dda8fa189cbc140516f5f6c97dd1725bdb",
     "answer": "456",
     "solution": "Яркие цветки и нектар привлекают животных-опылителей (4). У ветроопыляемых растений околоцветник может быть редуцирован (5), а длинные тычиночные нити облегчают унос пыльцы ветром (6). Это разные специализации цветка к способу опыления.\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5ec280/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5ec280/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO5FD049",
+    "answerFormat": "statements",
     "conditionSha256": "d97cdd47af9b731088ece97316e370ee9da57a6869547b29c0ae564a4c3e3327",
     "answer": "456",
     "solution": "Пространственная изоляция возникает и при сильном удалении краевых популяций (4), и при появлении физической преграды внутри ареала (5). Разобщение популяций ландыша ледником (6) — пример второго случая.\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5fd049/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5fd049/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO6055ED",
+    "answerFormat": "statements",
     "conditionSha256": "846bad3d6431c2341ea6997fafe348df2c8e79475f807e5b0064c06720272aeb",
     "answer": "126",
     "solution": "Лёгкие обеспечили газообмен с воздухом (1), конечности рычажного типа помогли передвигаться по суше (2), перестройка сердца и появление двух кругов кровообращения были связаны с лёгочным дыханием (6).\n\nНомера предложений: 1, 2, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6055ed/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6055ed/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO655924",
+    "answerFormat": "statements",
     "conditionSha256": "d746a819543a3bec6352e5727fc32d15b2fc30b94bb12ec8c034e1f0dc7b425d",
     "answer": "235",
     "solution": "Плотные покровы аскариды защищают её в среде хозяина (2). Пункт 3 также описывает частную защитную особенность. Присоски и крючья цепней выполняют конкретную функцию закрепления (5). Эти приспособления связаны с определённым образом жизни.\n\nНомера предложений: 2, 3, 5.",
@@ -196,171 +429,411 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=31635",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/655924/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/655924/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO67C05D",
+    "answerFormat": "statements",
     "conditionSha256": "74207f892080b0f9ec0108fb1530334e9a8a0b4ab85e598c29ad55b6bb549b64",
     "answer": "235",
     "solution": "Островная изоляция помогает объяснить обособление форм на Галапагосах (2). Пролив стал барьером между популяциями бобров (3). При расширении ареала чайки удалённые группы также оказались разобщены (5).\n\nНомера предложений: 2, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/67c05d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/67c05d/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO6BD367",
+    "answerFormat": "statements",
     "conditionSha256": "f8d3be6e1dacfe0ca18a652feb07adc7da11982b7169ae7085b20c0c128ef37f",
     "answer": "236",
     "solution": "Для биологического прогресса существенны разнообразие дочерних групп, численность и ареал. У птиц отмечены множество отрядов и видов (2), высокая численность (3) и освоение разных природных зон (6).\n\nНомера предложений: 2, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6bd367/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6bd367/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO6C5F54",
+    "answerFormat": "statements",
     "conditionSha256": "cef38bdb8e2ab5b1aadb959efb845294c53e6fe5a6f3790fd777b522c2bd7d6b",
     "answer": "456",
     "solution": "Добывание насекомых из-под коры характеризует питание (4). Переход на семена в холодный сезон раскрывает ту же пищевую нишу в другое время года (5). Дупло служит местом обитания и гнездования (6).\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6c5f54/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6c5f54/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO6EE507",
+    "answerFormat": "statements",
     "conditionSha256": "afb12a12748d35cb661ed1e7de2a346efb1b0d849f8ab5de6c174fc3c69e3b63",
     "answer": "145",
     "solution": "Гифы гриба и клетки водоросли образуют совместное слоевище (1). Из приведённых фраз с упомянутыми в вопросе свойствами связано традиционное применение ягеля (4), а его кормовое значение прямо подтверждает питание оленей зимой (5). Само по себе традиционное применение ещё не доказывает лечебную эффективность.\n\nНомера предложений: 1, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ee507/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ee507/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO76B14A",
+    "answerFormat": "statements",
     "conditionSha256": "19800ce5b84fede07e6d40125d4f3a6aa7bd7768eb034ef4f77aa99022dd4c23",
     "answer": "123",
     "solution": "В пункте 1 популяции занимают разные ниши на общей территории. Пункт 2 поясняет, как расходятся группы: у них меняются корм и сроки размножения. Погремок из пункта 3 показывает начало такого расхождения в пределах одного луга.\n\nНомера предложений: 1, 2, 3.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76b14a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/76b14a/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO77CAE4",
+    "answerFormat": "statements",
     "conditionSha256": "999a38bb294b8a2f4344340aa467705fda32872c68990bb13c524b7d385a032a",
     "answer": "356",
     "solution": "Для освоения суши требовалось ограничить высыхание, переносить вещества между частями организма и поддерживать тело. Этим задачам отвечают соответственно покровные ткани (3), проводящие ткани (5) и механические ткани (6).\n\nНомера предложений: 3, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/77cae4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/77cae4/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO7E5466",
+    "answerFormat": "statements",
     "conditionSha256": "d96ac8732d37e3c575400bef7796ea37a24478f6cab33af30d1b34e45668a146",
     "answer": "136",
     "solution": "Дивергенция означает расхождение признаков у родственных форм. На общем плане ротового аппарата возникли специализации для разных способов питания (1). Их иллюстрируют разнообразие питания двукрылых (3) и различия челюстей у родственных жуков (6).\n\nНомера предложений: 1, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7e5466/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7e5466/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO89B3EC",
+    "answerFormat": "statements",
     "conditionSha256": "6eab5475a1d4f971bd7606c68de7ea2b3b5e24c69db179803cf724ebd6daa892",
     "answer": "245",
     "solution": "Весенний спороносный и летний вегетативный побеги показывают диморфизм (2). Накопление соединений кремния иллюстрирует концентрационную функцию (4). Связь встречаемости хвоща с кислотностью почвы позволяет использовать его как индикатор (5).\n\nНомера предложений: 2, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/89b3ec/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/89b3ec/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO8E9491",
+    "answerFormat": "statements",
     "conditionSha256": "e9f3e4d4554b0116078cfd191ece69483d02aba280445d4bc694d5245ae1f468",
     "answer": "123",
     "solution": "Палеонтология опирается на ископаемые свидетельства: отпечатки (1) и сохранившиеся кости (2). Сравнение возраста слоёв, в которых сделаны находки, помогает восстановить последовательность изменений (3).\n\nНомера предложений: 1, 2, 3.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8e9491/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8e9491/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO92BBC6",
+    "answerFormat": "statements",
     "conditionSha256": "742ac3418730d7d4aa2cc27a33184d3e2dab266f76654bd8f4199b53557d2120",
     "answer": "356",
     "solution": "Макроэволюцию рассматривают в масштабе надвидовых групп. К нему относятся формирование крупных таксонов (3), появление ароморфозов (5) и возникновение принципиально новых структур у предковых групп (6).\n\nНомера предложений: 3, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92bbc6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92bbc6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
+    ]
   },
   {
     "id": "EGEBIO98247E",
+    "answerFormat": "statements",
     "conditionSha256": "05b306419a71300bb4b2b18fe7cea10da10ab31c8b9cd7035cf7dbb04fda7512",
     "answer": "146",
     "solution": "Конкуренция за пищу влияет на выживание и размножение (1). Гибель до размножения уменьшает передачу наследственных вариантов (4). Давление хищников также меняет шансы на выживание (6). Эти процессы относятся к биологическим факторам антропогенеза.\n\nНомера предложений: 1, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/98247e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/98247e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIO9A1333",
+    "answerFormat": "statements",
     "conditionSha256": "a55a7321a9f3d3b8d4b7203d1d79f76058dc580483b6ec8536ce185d558cd0a7",
     "answer": "125",
     "solution": "Посевы зерновых — одно из местообитаний василька (1), обочины дорог и края лесополос — другие (2). Потребность в хорошем освещении характеризует отношение к фактору среды (5). Высота стебля и окраска цветков относятся к морфологии.\n\nНомера предложений: 1, 2, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9a1333/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9a1333/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIO9A4C41",
+    "answerFormat": "statements",
     "conditionSha256": "1a12036f98e964176532cac7bd49fef2e90c20c5532e7f968fcc4fe2b05fdb17",
     "answer": "356",
     "solution": "В разных группах один план строения специализируется под разные задачи. Различия ротовых аппаратов связаны с пищей (3), клешни помогают удерживать объекты (5), широкие конечности плавунца работают как вёсла (6). Это частные приспособления — идиоадаптации.\n\nНомера предложений: 3, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9a4c41/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9a4c41/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO9F776A",
+    "answerFormat": "statements",
     "conditionSha256": "9c7ed8216abc6c8b739c7a7a8a396e84a6092a49bb380ef2510f3f3aef9bf51c",
     "answer": "235",
     "solution": "Социальные факторы проявляются во взаимодействии людей. К ним относятся сотрудничество в устойчивой группе (2), создание и использование орудий (3), забота о людях, переживших тяжёлые повреждения (5).\n\nНомера предложений: 2, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9f776a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9f776a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.7 The Evolution of Primates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates"
+      }
+    ]
   },
   {
     "id": "EGEBIOA3D49E",
+    "answerFormat": "statements",
     "conditionSha256": "36f867f7b44c1c605903998a5654f6ac1cd6a56336a1493f20f15ae36c732632",
     "answer": "234",
     "solution": "Для морфологического описания важны форма и прикрепление листьев (2), тип и расположение соцветий (3), окраска цветков (4). Эти признаки устанавливают по внешнему строению василька.\n\nНомера предложений: 2, 3, 4.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a3d49e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a3d49e/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOA3F992",
+    "answerFormat": "statements",
     "conditionSha256": "6cad451a4ccd3bc81dffa9a8c7bf7c1d140ab97d1903375c6c383ce735f12686",
     "answer": "345",
     "solution": "У водного паука есть частное приспособление к подводной жизни (3). Жало скорпиона помогает обездвиживать добычу (4), специализированный ротовой аппарат клещей связан с их способом питания (5). Каждая особенность отвечает конкретным условиям.\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a3f992/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a3f992/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOA70C8B",
+    "answerFormat": "statements",
     "conditionSha256": "f370f36a3fd807a5e135681d4b8f01fd3fbb2f101ab57729f4c6e1c14b0eb07a",
     "answer": "145",
     "solution": "Крупные изменения общего плана строения связаны с появлением надвидовых групп (1). У растений к таким новшествам относятся специализированные ткани (4) и появление плода у покрытосеменных (5), защищающего семена и участвующего в их распространении.\n\nНомера предложений: 1, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a70c8b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a70c8b/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOA88E10",
+    "answerFormat": "statements",
     "conditionSha256": "ed44129089e95eca80a5377bc3e62400ac4551d1d98c926638b293c7af59a6be",
     "answer": "156",
     "solution": "При экологическом видообразовании общий ареал может сохраняться (1). У форм люцерны расходятся требования к высотному поясу (5). У дроздов проявляется разделение на группы, связанные с лесом или поселениями (6). Последний пример показывает начальную дифференциацию, а не завершённое образование видов.\n\nНомера предложений: 1, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a88e10/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a88e10/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOABBDE8",
+    "answerFormat": "statements",
     "conditionSha256": "233239254423c21333c33070116b809dd4323dcdb6748949d7d869c1c850901e",
     "answer": "236",
     "solution": "При сохранении общей территории группы могут специализироваться на разных кормах (2). В задании этот принцип иллюстрируют синицы с разными пищевыми предпочтениями (3) и расхождение на множество форм в пределах Байкала (6).\n\nНомера предложений: 2, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/abbde8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/abbde8/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOB2E90D",
+    "answerFormat": "statements",
     "conditionSha256": "f023376ffd9329a421c0951938e98552b93a2e4977fbfd826a21cc342dcddc91",
     "answer": "236",
     "solution": "Описание лесов и опушек характеризует местообитание ландыша (2). Состав и кислотность почвы задают условия его роста (3). Предпочтение тени и влаги показывает отношение к двум факторам среды (6).\n\nНомера предложений: 2, 3, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b2e90d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b2e90d/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOB31488",
+    "answerFormat": "statements",
     "conditionSha256": "b1f6f7335122157dd20a227ce7e931092fb912122222d547b798b4d8f31af629",
     "answer": "126",
     "solution": "О внешнем строении филина говорят размеры тела и размах крыльев (1), строение глаз, клюва, когтей и оперения (2), цвет оперения молодых птиц (6). Это морфологический критерий.\n\nНомера предложений: 1, 2, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b31488/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b31488/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOB345E5",
+    "answerFormat": "statements",
     "conditionSha256": "70f6ad31e932b14d6363b735eca03cd1ff5d5f28d76c2a7f837d5c49ffe75177",
     "answer": "146",
     "solution": "Дарвин связывал видообразование с наследственными различиями, борьбой за существование и отбором (1). Расхождение признаков у потомков общего предка он объяснял дивергенцией (4). Лучше приспособленные особи в среднем оставляют больше потомства (6).\n\nНомера предложений: 1, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b345e5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b345e5/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOB4F7F2",
+    "answerFormat": "statements",
     "conditionSha256": "6df9f1572d7b087c356207a544358d0bd75e62df2dc93ffa3169adc55071d165",
     "answer": "346",
     "solution": "Репродуктивная изоляция препятствует обмену генами. Несовместимость пыльцы с рыльцем мешает оплодотворению (3), стерильность гибридов прерывает передачу генов следующему поколению (4), а видоспецифичный ритуал препятствует образованию смешанной пары (6).\n\nНомера предложений: 3, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b4f7f2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b4f7f2/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOB652E9",
+    "answerFormat": "statements",
     "conditionSha256": "2238ba8e1a0d8824f0eab0026277272421b75440243361b68e82dcf4ddab4ff6",
     "answer": "246",
     "solution": "В водной среде у разных групп млекопитающих независимо возникли сходные признаки: обтекаемая форма уменьшает сопротивление (2), миоглобин помогает запасать кислород (4), подкожный жир ограничивает теплопотери (6).\n\nНомера предложений: 2, 4, 6.",
@@ -368,45 +841,99 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=76363",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b652e9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b652e9/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIOBA2A59",
+    "answerFormat": "statements",
     "conditionSha256": "922ccee17ff54b48bfa107324a0877b1d4ad55434a4424ebae5aff776626946b",
     "answer": "235",
     "solution": "На острове потомки исходной формы осваивают разные условия (2). В одном озере цихлиды различаются по используемой пище (3). Пункт 5 относится к изоляции групп в общей области: различия песен могут препятствовать образованию пар. В этом примере непосредственный барьер поведенческий.\n\nНомера предложений: 2, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba2a59/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba2a59/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOBA5939",
+    "answerFormat": "statements",
     "conditionSha256": "f17a6a9784012cf03042a32c119d741811abfcb71687cc861fa9458a6c0183b5",
     "answer": "456",
     "solution": "Во всех трёх примерах уже существующий орган специализируется. Корнеплод запасает вещества (4), луковица и корневище участвуют в переживании неблагоприятного периода и размножении (5), клубень картофеля служит вегетативному возобновлению (6).\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba5939/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ba5939/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOC0AB1F",
+    "answerFormat": "statements",
     "conditionSha256": "183065893150536f15aaab03b547d61735ac8cc75fcf502062bc4358d90bac4a",
     "answer": "256",
     "solution": "Для эволюции популяции нужна наследственная неоднородность, а состав её генофонда меняется со временем (2). Мутации вносят новые варианты, частоты которых могут изменяться под действием отбора (5). Свободное скрещивание связывает особей общим генофондом (6).\n\nНомера предложений: 2, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c0ab1f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c0ab1f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOC28686",
+    "answerFormat": "statements",
     "conditionSha256": "176dbe07e3f97cd311601b28853bcbc19a4ebcce67e69e1d9c6159f750e89ddc",
     "answer": "246",
     "solution": "Ароморфозы изменяют общий уровень организации групп (2). Появление органов воздушного дыхания сделало доступной наземную среду для ряда членистоногих (4). Теплокровность и живорождение существенно расширили возможности освоения среды у позвоночных (6).\n\nНомера предложений: 2, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c28686/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c28686/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOC3B319",
+    "answerFormat": "statements",
     "conditionSha256": "40ed4db642133674a065e0776c915faf8625eb05a96f1b6d03cc79b0a8615df1",
     "answer": "245",
     "solution": "Серо-бурый рисунок позволяет жабе сливаться с грунтом (2). Самец оплодотворяет выметанную в воду икру, что указывает на наружное оплодотворение (4). Головастик — личинка, поэтому его появление означает развитие с превращением (5).\n\nНомера предложений: 2, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c3b319/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c3b319/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOCA3C11",
+    "answerFormat": "statements",
     "conditionSha256": "5c771c386bbd30c0b00c7c79890646f408b4de80b6cc6a8341c5dd21538bf882",
     "answer": "345",
     "solution": "Приспособления квакш связаны с передвижением среди ветвей. Диски на пальцах помогают удерживаться на поверхности (3), перепонки участвуют в планировании (4), а направленные вперёд глаза помогают оценить расстояние при прыжке (5).\n\nНомера предложений: 3, 4, 5.",
@@ -414,24 +941,57 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=43099",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ca3c11/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ca3c11/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOCB0595",
+    "answerFormat": "statements",
     "conditionSha256": "b71f03298f9bd0b4116edfe2022af55326fa219e83c027b84490af65860dbb66",
     "answer": "456",
     "solution": "С расширением ареала группы могут оказаться пространственно разделены (4). Подвиды большой синицы соотносятся с разными географическими областями (5). Островные эндемики иллюстрируют длительную изоляцию водной преградой (6).\n\nНомера предложений: 4, 5, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cb0595/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cb0595/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOD16BDC",
+    "answerFormat": "statements",
     "conditionSha256": "fc30620affff5dba029ff5d653e2119fb8b7058771fbafe87b052be3dea23471",
     "answer": "245",
     "solution": "Внутри исходного ареала группа осваивает иные условия и накапливает наследственные различия (2). Отбор закрепляет разные признаки в разных местообитаниях (4). Лесные и луговые лютики приводятся как пример такого расхождения (5).\n\nНомера предложений: 2, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d16bdc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d16bdc/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOD21C80",
+    "answerFormat": "statements",
     "conditionSha256": "fb042bcbce3464ff1716939c0f7416f686310da25cb3f8de211764c97caf84ba",
     "answer": "234",
     "solution": "Пункт 2 указывает местообитания кабана. Пункт 3 описывает растительные и животные корма. В пункте 4 перемещения связаны с доступностью пищи. Эти сведения раскрывают экологическую нишу вида.\n\nНомера предложений: 2, 3, 4.",
@@ -439,31 +999,67 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=25445",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d21c80/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d21c80/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOD54981",
+    "answerFormat": "statements",
     "conditionSha256": "ff718fa3b406d435a95e2efa87f4b4dc8603639582d91d7838318fdb194e1d4e",
     "answer": "345",
     "solution": "Появление многоклеточной организации (3) и третьего зародышевого листка (4) характеризует крупные изменения плана строения животных. Длительное изменение признаков в линии птиц, включая утрату зубов (5), тоже рассматривается в надвидовом масштабе.\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d54981/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d54981/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      }
+    ]
   },
   {
     "id": "EGEBIOD841C6",
+    "answerFormat": "statements",
     "conditionSha256": "02e8d860ff4a54b2dc8ab5521e745265c8f1334e528b8d76053b7387d89cc9e3",
     "answer": "125",
     "solution": "Размер тела — измеримый морфологический признак (1). Расположение желёз позади глаз характеризует строение головы (2). Цвет перепонок на лапах — ещё один признак внешнего облика (5).\n\nНомера предложений: 1, 2, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d841c6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d841c6/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIODD9864",
+    "answerFormat": "statements",
     "conditionSha256": "48c797aec2390a61ee749ddc266c0c73fc5fa0d9e45b3a0e5fc15212337062f1",
     "answer": "135",
     "solution": "Ламарк предложил раннюю целостную теорию исторического изменения видов (1). Он объяснял усложнение живого последовательными ступенями организации (3) и предполагал внутреннее стремление организмов к совершенствованию (5). Последнее — исторический взгляд самого учёного.\n\nНомера предложений: 1, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd9864/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd9864/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIODDCFF1",
+    "answerFormat": "statements",
     "conditionSha256": "52c6261cbaffccc71ba9a17ca4622a49b58abc5c4a1bd29478ac7c70b421e749",
     "answer": "356",
     "solution": "Идиоадаптации повышают приспособленность к конкретному образу жизни (3). Разные формы зубов и черепа связаны со способом питания (5), а специализация передних конечностей — со способом передвижения (6).\n\nНомера предложений: 3, 5, 6.",
@@ -471,31 +1067,75 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=31733",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ddcff1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ddcff1/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOE22108",
+    "answerFormat": "statements",
     "conditionSha256": "4e70dde5e13923bf1ddb7c667b187c5102d06126a2dd931ab2b866646e4830e0",
     "answer": "345",
     "solution": "Пункты 3, 4 и 5 описывают работу репродуктивной системы жабы: срок полового созревания, плодовитость самки и ход икрометания с наружным оплодотворением. Пища и дневные укрытия характеризуют экологию вида.\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e22108/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e22108/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOE4D722",
+    "answerFormat": "statements",
     "conditionSha256": "0ede43b8f0c89ac6994eabfe400aa355e6a8846ea4c3f20e438431a69781f0ea",
     "answer": "145",
     "solution": "Биологический прогресс определяют по успешности группы. У крыс отмечены широкий ареал (1), высокая численность (4) и дальнейшее расселение с образованием популяций (5). Для ответа достаточно этих признаков, оценка точной мировой численности не требуется.\n\nНомера предложений: 1, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e4d722/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e4d722/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOE4D910",
+    "answerFormat": "statements",
     "conditionSha256": "b9f7371b0a985f217331dd168949d3425f2dd79d803767484e8e3b495f57ea4d",
     "answer": "345",
     "solution": "Внутри одного ареала группы заселяют разные местообитания и всё реже скрещиваются (3). Традесканции иллюстрируют расхождение по влажности среды (4), лютики — освоение разных участков той же территории (5).\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e4d910/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e4d910/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOE7EFBE",
+    "answerFormat": "statements",
     "conditionSha256": "af0583d741fe1376c2b8f30eb5d2249a8afcef0da0f7b52b138d75856af1b45d",
     "answer": "235",
     "solution": "Образование гормонов и гамет — работа половых желёз (2). Формирование яйцеклеток относится к гаметогенезу (3). Возраст наступления половой зрелости характеризует созревание репродуктивной системы (5). Это разные стороны физиологии размножения.\n\nНомера предложений: 2, 3, 5.",
@@ -503,31 +1143,71 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=56158",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e7efbe/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e7efbe/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOEC410B",
+    "answerFormat": "statements",
     "conditionSha256": "528d10e7a4e3bfa04fb89fadbe71e0dbcb7bad770c05a74d90bcbcd824420e1f",
     "answer": "345",
     "solution": "При расширении ареала его окраинные группы могут оказаться далеко друг от друга (3). В разобщённых популяциях накапливаются и закрепляются различия (4). Горный барьер уменьшает обмен генами между ними (5). Все три звена относятся к географической изоляции.\n\nНомера предложений: 3, 4, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ec410b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ec410b/reshenie/",
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOED8C7F",
+    "answerFormat": "statements",
     "conditionSha256": "e9ea43da6c1e5479dc99e9455a09f67e0533e5799f90d9f2276282892b9322a9",
     "answer": "235",
     "solution": "Дарвин связывал различия в выживании и размножении с борьбой за существование (2). Накопление отобранных наследственных вариантов со временем ведёт к формированию приспособлений (3). В его классификации выделены борьба внутри вида, между видами и с условиями среды (5).\n\nНомера предложений: 2, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ed8c7f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ed8c7f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOEE37DF",
+    "answerFormat": "statements",
     "conditionSha256": "a66e92a37e8d88fd75f0cc400e818723a7737494453dece691d1d1837f4dd792",
     "answer": "135",
     "solution": "Высота и строение стебля — признаки побега (1). Тройчатая форма и пятна характеризуют строение и окраску листа (3). Форма соцветия и соотношение частей цветка описывают генеративные органы (5). Всё это можно определить при осмотре растения.\n\nНомера предложений: 1, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ee37df/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ee37df/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ]
   },
   {
     "id": "EGEBIOF0F23C",
+    "answerFormat": "statements",
     "conditionSha256": "bf3ddc6d404826bd716b89f14aa0a834389ccd265ee0fada289c580a564a214c",
     "answer": "136",
     "solution": "Рудимент — сохранившаяся в уменьшенном виде часть структуры, сильнее развитой у предков (1). Остатки пояса задних конечностей у питонов (3) и остатки боковых пальцев у лошадей (6) указывают на прежнее строение конечностей.\n\nНомера предложений: 1, 3, 6.",
@@ -535,24 +1215,53 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=65788",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f0f23c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f0f23c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
+    ]
   },
   {
     "id": "EGEBIOF48B2F",
+    "answerFormat": "statements",
     "conditionSha256": "c6b20bbe0ebbb9a6a741b38f3bc60ba878d71a15aa333c54a40747c18f04894f",
     "answer": "246",
     "solution": "Запас желтка и зародышевые оболочки обеспечивают развитие зародыша на суше (2). Роговой покров ограничивает потерю воды (4). Внутренняя ячеистость лёгких увеличивает поверхность газообмена с воздухом (6).\n\nНомера предложений: 2, 4, 6.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f48b2f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f48b2f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
   },
   {
     "id": "EGEBIOF84521",
+    "answerFormat": "statements",
     "conditionSha256": "54bf0d879cf43c7daff7bfbb39cccc06a876b9520f73d85d943a53bd2c331f3b",
     "answer": "135",
     "solution": "Ароморфозы расширяют возможности большой группы и могут сделать доступной новую среду (1). Лёгкие и опорные конечности связаны с освоением суши (3), внутреннее оплодотворение и защищённое яйцо — с размножением на суше (5).\n\nНомера предложений: 1, 3, 5.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f84521/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f84521/reshenie/",
+    "sources": [
+      {
+        "title": "А. С. Северцов. Теория главных направлений эволюционного процесса, в сборнике РАН «Создатели современного эволюционного синтеза»",
+        "url": "https://ipae.uran.ru/sites/default/files/publications/ipae/5775_2012_SozdateliSovremennogoEvolutsionnogoSinteza.pdf#page=101"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOFE3913",
+    "answerFormat": "statements",
     "conditionSha256": "78fcb090b7c636e86129fb6493d6fa127a7cfe1f17747b77492ff80c17928e8d",
     "answer": "123",
     "solution": "Эндемичный вид в природе ограничен определённой территорией (1). Примеры нелетающих птиц привязаны к отдельным материкам (2), а в пункте 3 прямо выделены виды лемуров, встречающиеся только на Мадагаскаре.\n\nНомера предложений: 1, 2, 3.",
@@ -560,6 +1269,12 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=64926",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fe3913/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fe3913/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 44.2 Biogeography",
+        "url": "https://openstax.org/books/biology-2e/pages/44-2-biogeography"
+      }
+    ]
   }
 ]

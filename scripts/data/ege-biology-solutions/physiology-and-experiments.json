@@ -1,69 +1,133 @@
 [
   {
     "id": "EGEBIO078386",
+    "answerFormat": "changes",
     "conditionSha256": "9691d7b03a5d25459c70f5aee3c290b09a9788be326f1a328463dbf4e8d6bb08",
     "answer": "11",
     "solution": "При окучивании нижние участки стебля засыпаются рыхлой влажной почвой. На этом участке могут образоваться дополнительные придаточные корни (1) и подземные боковые побеги — столоны (1).\n\nОтвет: 11.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/078386/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/078386/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      }
+    ]
   },
   {
     "id": "EGEBIO0B12DF",
+    "answerFormat": "changes",
     "conditionSha256": "280dc085ffcd3f43ac7ab44f0419cd8246df6d3e8f6d200acea24fa0e668a1b4",
     "answer": "12",
     "solution": "При высушивании вода покидает зерновку, а растворённые минеральные соли остаются. Воды становится меньше (2), концентрация солей в оставшейся воде растёт (1). Первым в ответе требуется указать изменение концентрации.\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0b12df/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0b12df/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO1231E4",
+    "answerFormat": "changes",
     "conditionSha256": "4e0a57fb8d7680b7acf580a6b4c589a81ced80d39347674d4547bdb1b08fbc9d",
     "answer": "22",
     "solution": "Температура тела тритона зависит от среды. При охлаждении снижается скорость обменных реакций (2), а вместе с ней и потребность в кислороде для клеточного дыхания (2).\n\nОтвет: 22.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1231e4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1231e4/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 33.3 Homeostasis",
+        "url": "https://openstax.org/books/biology-2e/pages/33-3-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIO14C4AA",
+    "answerFormat": "changes",
     "conditionSha256": "05784b1343000102b1227c57a600f662e8997545b3d0499b6899e6ca40a4b7f1",
     "answer": "11",
     "solution": "В сравнении с дистиллированной водой питательный раствор даёт проростку доступные азот и калий. При подходящей для питания концентрации это поддерживает рост и корней (1), и надземных побегов (1).\n\nОтвет: 11.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/14c4aa/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/14c4aa/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      }
+    ]
   },
   {
     "id": "EGEBIO161DB5",
+    "answerFormat": "changes",
     "conditionSha256": "c8d0800a3f42dfd181a86cd6875facfabc7ba376442ebb1e85a89bdcbd1980d5",
     "answer": "23",
     "solution": "В лёгких кислород переходит из воздуха в кровь. Поэтому его доля в выдыхаемом воздухе ниже (2). Азот практически не участвует в метаболическом газообмене, и в принятом школьном приближении его доля остаётся прежней (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/161db5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/161db5/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange"
+      }
+    ]
   },
   {
     "id": "EGEBIO194182",
+    "answerFormat": "changes",
     "conditionSha256": "ba81beac04f83c96a0cbd674fca408f4f580dc4e440a89d6b0f01860b960d87c",
     "answer": "33",
     "solution": "По условию предполагается только эффект, связанный с осознанным ожиданием действия лекарства. Действующее вещество или предварительно выработанная условная реакция не заданы. Поэтому модель задачи не предсказывает изменения частоты сердцебиения собаки ни после первого (3), ни после повторных приёмов (3).\n\nОтвет: 33.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/194182/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/194182/reshenie/",
+    "sources": [
+      {
+        "title": "NCCIH, Национальные институты здоровья США — Placebo Effect",
+        "url": "https://www.nccih.nih.gov/health/placebo-effect"
+      }
+    ]
   },
   {
     "id": "EGEBIO2F8D6F",
+    "answerFormat": "changes",
     "conditionSha256": "76d6b7c7d9e1044b08ed46b82487c395770969bb7cdce767481d31d334dc947f",
     "answer": "11",
     "solution": "При сквашивании молока молочнокислые бактерии используют молочный сахар, а одним из продуктов обмена является молочная кислота. По мере развития закваски её становится больше (1), численность бактерий также возрастает (1).\n\nОтвет: 11.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2f8d6f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2f8d6f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 7.5 Metabolism without Oxygen",
+        "url": "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen"
+      }
+    ]
   },
   {
     "id": "EGEBIO3E8DCF",
+    "answerFormat": "changes",
     "conditionSha256": "aa0e505713c3137bb673380d8d61be4ed408067d132db5fedbdace5e48f55be3",
     "answer": "11",
     "solution": "Белковая пища стимулирует секрецию желудочного сока, в том числе соляной кислоты (1). В кислой среде пепсин расщепляет белки до более коротких пептидов. При переваривании пищи количество таких продуктов увеличивается (1).\n\nОтвет: 11.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e8dcf/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3e8dcf/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 23.7 Chemical Digestion and Absorption: A Closer Look",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+      }
+    ]
   },
   {
     "id": "EGEBIO455E58",
+    "answerFormat": "changes",
     "conditionSha256": "05ad797830d6d9d37a2cc436df8cdcea95e565f3cc8d568f60ee6bbf8265ad69",
     "answer": "22",
     "solution": "За время после объявления результатов острое эмоциональное возбуждение проходит. Концентрация адреналина снижается (2). При ослаблении симпатического влияния расширенные прежде зрачки становятся уже (2).\n\nОтвет: 22.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/455e58/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/455e58/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 15.2 Autonomic Reflexes and Homeostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIO4734F1",
+    "answerFormat": "changes",
     "conditionSha256": "9a61b05f622d8640531f3828bf4bf4027e3c31a8728989c6b7333772bc80874f",
     "answer": "31",
     "solution": "Вода входит в плазмолизированную клетку по осмотическому градиенту, и объём протопласта восстанавливается (1). Перемещение воды непосредственно не меняет число рибосом (3). В таблице первой стоит величина для рибосом.\n\nОтвет: 31.",
@@ -71,38 +135,73 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=71798",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4734f1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4734f1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 5.2 Passive Transport",
+        "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIO4D6C91",
+    "answerFormat": "changes",
     "conditionSha256": "1819e068396607b35c979cf4ae3520fecb606f4115e1cd126f5e8e4b2fd4f7fe",
     "answer": "23",
     "solution": "Пыльцевая трубка доставляет спермии к зародышевому мешку. Нарушение её роста уменьшает число успешных оплодотворений и образование плодов (2). Семязачатки закладываются в завязи до опыления, поэтому их исходное число сохраняется (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4d6c91/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4d6c91/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO4D89F6",
+    "answerFormat": "changes",
     "conditionSha256": "63faf7c2f0aa5dff87d785cd0fccfa38f26f23cb0705b738df942d84318c7679",
     "answer": "13",
     "solution": "При галопе мышцы требуют больше кислорода. Сердце подаёт в них больше крови за единицу времени, поэтому сердечный выброс растёт (1). Скорость распространения отдельного импульса по тому же волокну при этом сохраняется (3).\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4d89f6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4d89f6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 19.4 Cardiac Physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+      }
+    ]
   },
   {
     "id": "EGEBIO5A5B3F",
+    "answerFormat": "changes",
     "conditionSha256": "90c17f358e6868cfba62863a9c7b2a3baf98c469b3dde8d8416e7c54e384d0d2",
     "answer": "32",
     "solution": "При обработке кости кислотой растворяются минеральные компоненты, поэтому солей кальция остаётся меньше (2). Основу сохраняющегося гибкого каркаса составляет органический матрикс. В школьной модели количество его белков существенно не меняется (3).\n\nОтвет: 32.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5a5b3f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5a5b3f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 6.3 Bone Structure",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+      }
+    ]
   },
   {
     "id": "EGEBIO5B4B91",
+    "answerFormat": "changes",
     "conditionSha256": "d928060c22c84a0bb1b36e1ad29ff6208ab0d8eb5d2cf3ff19560e14a6b8488d",
     "answer": "12",
     "solution": "При беге усиливается кровоснабжение работающих скелетных мышц, в их сосудистом русле крови становится больше (1). Часть кровотока перераспределяется от пищеварительных органов, поэтому в сосудах стенок желудка объём крови уменьшается (2).\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5b4b91/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5b4b91/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 20.4 Homeostatic Regulation of the Vascular System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system"
+      }
+    ]
   },
   {
     "id": "EGEBIO5F8986",
+    "answerFormat": "changes",
     "conditionSha256": "f61b090e862bd2c355d4a2a28c5dbd842297f0f118ef1554e499b1b107be68bf",
     "answer": "12",
     "solution": "При метаморфозе головастика растут и становятся функциональными передние конечности (1). Личиночный хвост постепенно рассасывается и уменьшается (2).\n\nОтвет: 12.",
@@ -110,59 +209,119 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=70719",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5f8986/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5f8986/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      }
+    ]
   },
   {
     "id": "EGEBIO67D8EA",
+    "answerFormat": "changes",
     "conditionSha256": "7c0650572377c68d411939945454a3614af335714a55ec7161caa666c5b45270",
     "answer": "13",
     "solution": "На галопе мышечные клетки расходуют больше АТФ и усиливают аэробное дыхание. Потребление кислорода возрастает (1). Более частая подача нервных сигналов не требует изменения скорости проведения каждого импульса по тому же волокну (3).\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/67d8ea/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/67d8ea/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — How Cells Obtain Energy from Food",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 19.4 Cardiac Physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+      }
+    ]
   },
   {
     "id": "EGEBIO6A5944",
+    "answerFormat": "changes",
     "conditionSha256": "414780eda5472eeff69555b3fee09438ede6f7d2765e2ebce2040475a89fb53e",
     "answer": "21",
     "solution": "Парасимпатические сигналы по блуждающему нерву урежают сердцебиение, поэтому интенсивность работы сердца снижается (2). Адреналин, наоборот, усиливает и учащает сокращения (1).\n\nОтвет: 21.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6a5944/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6a5944/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 15.2 Autonomic Reflexes and Homeostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIO713A73",
+    "answerFormat": "changes",
     "conditionSha256": "ed69309a9f205e4f73d0d3b3e8623cff47057c4444da2024b02e5a822c187458",
     "answer": "33",
     "solution": "Каталаза — белковый фермент. При варке и картофеля, и мяса он теряет активность. Если, как в задаче, учитывать только ферментативное разложение, содержание пероксида заметно не меняется ни в первой (3), ни во второй пробирке (3).\n\nОтвет: 33.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/713a73/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/713a73/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 6.5 Enzymes",
+        "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      }
+    ]
   },
   {
     "id": "EGEBIO74B85A",
+    "answerFormat": "changes",
     "conditionSha256": "f35d86da249729b3c820614b9d33db0f211fd680c1b2c970a3b496eaa7fb3f98",
     "answer": "22",
     "solution": "По мере ветвления крупная артерия переходит в сосуды с меньшим индивидуальным просветом (2). При этом суммарная площадь поперечного сечения всех параллельных ветвей растёт, и средняя линейная скорость кровотока падает (2).\n\nОтвет: 22.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74b85a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74b85a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 20.2 Blood Flow, Blood Pressure, and Resistance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"
+      }
+    ]
   },
   {
     "id": "EGEBIO78E571",
+    "answerFormat": "changes",
     "conditionSha256": "d327adbc9011381bfd86938ac84e622395a42d9946e757c9b41842d2a9c3f342",
     "answer": "11",
     "solution": "Лягушка — животное с непостоянной температурой тела. При указанном потеплении ускоряются ферментативные реакции обмена (1). Для обеспечения возросших потребностей органов сердце сокращается чаще (1).\n\nОтвет: 11.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/78e571/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/78e571/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 44.5 Climate and the Effects of Global Climate Change",
+        "url": "https://openstax.org/books/biology-2e/pages/44-5-climate-and-the-effects-of-global-climate-change"
+      }
+    ]
   },
   {
     "id": "EGEBIO7F378A",
+    "answerFormat": "changes",
     "conditionSha256": "6c73bebe6536ea720d198bca1b4eef5f431bb39c1c7dc15642abf02acd42686e",
     "answer": "22",
     "solution": "В сырых тканях и картофеля, и мяса сохраняется активная каталаза. Она ускоряет разложение пероксида водорода до воды и кислорода. Следовательно, количество исходного пероксида уменьшается в обеих пробирках (2 и 2).\n\nОтвет: 22.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7f378a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7f378a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 6.5 Enzymes",
+        "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      }
+    ]
   },
   {
     "id": "EGEBIO7F7CC8",
+    "answerFormat": "changes",
     "conditionSha256": "5612d9b0a2e495f48e6a86093643cd8c55cfbc2ed34556349d542d6f05faeee1",
     "answer": "12",
     "solution": "В дистиллированной воде внешний раствор менее концентрированный, вода поступает в клетку осмотически. До разрушения мембраны объём клетки увеличивается (1), а концентрация её минеральных солей из-за разведения уменьшается (2).\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7f7cc8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7f7cc8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 5.2 Passive Transport",
+        "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIO89F268",
+    "answerFormat": "changes",
     "conditionSha256": "ad1fbe98066e704d27aec0f9e009b71a7b988afe1606ca91fc5807a8a2f82fa7",
     "answer": "13",
     "solution": "В фазе выхода в трубку растут уже заложенные междоузлия соломины. Из-за их удлинения соседние узлы удаляются друг от друга (1). Само растяжение междоузлий не прибавляет новых узлов (3).\n\nОтвет: 13.",
@@ -170,95 +329,192 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=64911",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/89f268/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/89f268/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 30.2 Stems",
+        "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+      }
+    ]
   },
   {
     "id": "EGEBIO916109",
+    "answerFormat": "changes",
     "conditionSha256": "91e094480abc3b0e75f103d81daf67e00711355647d55a7eb939d946e6b4733a",
     "answer": "11",
-    "solution": "При длительном увеличении солнечного воздействия формируется защитная реакция кожи: эпидермис утолщается (1), а в нём накапливается больше меланина, поглощающего часть излучения (1).\n\nОтвет: 11."
+    "solution": "При длительном увеличении солнечного воздействия формируется защитная реакция кожи: эпидермис утолщается (1), а в нём накапливается больше меланина, поглощающего часть излучения (1).\n\nОтвет: 11.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ]
   },
   {
     "id": "EGEBIO943C11",
+    "answerFormat": "changes",
     "conditionSha256": "d56249abe0a5eb509fefe0895fd2f37faa2ec26e247d8a5409705fcb78a45480",
     "answer": "12",
     "solution": "Разность концентраций вызывает поступление воды из внешней среды в клетки. В ходе набухания объём увеличивается (1), а растворённые в цитоплазме соли разбавляются (2). Это ожидаемое направление изменений до возможного разрушения клеток.\n\nОтвет: 12.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/943c11/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/943c11/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 5.2 Passive Transport",
+        "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIOA18E16",
+    "answerFormat": "changes",
     "conditionSha256": "82e0ff5d9b01ccb02988d8b2e59e914e8ecbb8235f124f367d185a97210b755d",
     "answer": "23",
     "solution": "В период восстановления уменьшается нагрузка на кровообращение, и повышенное при интенсивной работе давление снижается (2). Миелиновая оболочка и диаметр волокон остаются прежними, поэтому скорость проведения единичного импульса существенно не меняется (3).\n\nОтвет: 23.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a18e16/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a18e16/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 19.4 Cardiac Physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+      }
+    ]
   },
   {
     "id": "EGEBIOA40B7A",
+    "answerFormat": "changes",
     "conditionSha256": "3520ab47dc57673909db6848806c1a75d1f4d9da8ff3e7fe9977a502e08f94a1",
     "answer": "21",
     "solution": "В капиллярах большого круга кислород уходит из крови в ткани, поэтому в венозной крови его меньше (2). Углекислый газ движется из тканей в кровь, и его содержание увеличивается (1).\n\nОтвет: 21.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a40b7a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a40b7a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 22.5 Transport of Gases",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+      }
+    ]
   },
   {
     "id": "EGEBIOB5520A",
+    "answerFormat": "changes",
     "conditionSha256": "0158af55193584a8e14ee42bbd0ceaff51a8dae448a16ebd24cb5300f7b80910",
     "answer": "11",
     "solution": "Эмоциональное возбуждение при объявлении результатов активирует симпатический ответ. Уровень адреналина возрастает (1), а сокращение радиальной мышцы радужки расширяет зрачки (1).\n\nОтвет: 11.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b5520a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b5520a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 15.2 Autonomic Reflexes and Homeostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIOBDF329",
+    "answerFormat": "changes",
     "conditionSha256": "bba2e17f1f2c4a1d7169c0c8298c288b6f189d3b4ac6937bd3c734f2cae737d3",
     "answer": "11",
     "solution": "В задаче сравниваются скорость возникновения мутаций и их суммарное число за одинаковое время. Под действием мутагенного фактора частота изменений ДНК возрастает (1). При прочих равных условиях за тот же интервал накапливается больше мутаций (1). Поэтому обеим величинам соответствует увеличение.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bdf329/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/bdf329/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.1 Population Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-1-population-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIOC38F01",
+    "answerFormat": "changes",
     "conditionSha256": "2dcc9a89b6dd410dc9f8bdef101111bdd48bbf0cd045524f006545c60873a37e",
     "answer": "32",
     "solution": "Кислота растворяет минеральную часть кости, в том числе соли кальция, поэтому неорганических веществ становится меньше (2). Органический каркас сохраняется, и его количество в условиях школьного опыта считают неизменным (3). Сначала записывают изменение органической части.\n\nОтвет: 32.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c38f01/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c38f01/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 6.3 Bone Structure",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+      }
+    ]
   },
   {
     "id": "EGEBIOD4E73D",
+    "answerFormat": "changes",
     "conditionSha256": "22d4d16f48541a48a990eabbcb4223c57cc5c85a71d773474e96a864c0330104",
     "answer": "11",
-    "solution": "При повторяющемся воздействии солнечного излучения в течение указанного срока эпидермис утолщается (1). Под действием ультрафиолета в коже образуется предшественник витамина D₃, что в условиях задачи увеличивает образование витамина D (1).\n\nОтвет: 11."
+    "solution": "При повторяющемся воздействии солнечного излучения в течение указанного срока эпидермис утолщается (1). Под действием ультрафиолета в коже образуется предшественник витамина D₃, что в условиях задачи увеличивает образование витамина D (1).\n\nОтвет: 11.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ]
   },
   {
     "id": "EGEBIOD5522C",
+    "answerFormat": "changes",
     "conditionSha256": "f17a9122d26b12acc18ade73c2e7b89ef7366c29799252ea307df472442b9222",
     "answer": "21",
     "solution": "Инсулин способствует использованию и запасанию глюкозы. Её концентрация в крови снижается (2). В печени больше глюкозы включается в гликоген, поэтому его содержание растёт (1).\n\nОтвет: 21.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d5522c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d5522c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 17.9 The Endocrine Pancreas",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      }
+    ]
   },
   {
     "id": "EGEBIOD9FC35",
+    "answerFormat": "changes",
     "conditionSha256": "933f83e1ef04a01a854bdd448da5e17ee3dd5635fbc1e3f8ef8295eb65dc8552",
     "answer": "21",
     "solution": "Кровь движется к правому предсердию по градиенту давления, поэтому давление по ходу движения падает (2). При слиянии множества капилляров и венул в более крупные вены суммарная площадь сечения русла уменьшается и линейная скорость возрастает (1).\n\nОтвет: 21.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d9fc35/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d9fc35/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 20.2 Blood Flow, Blood Pressure, and Resistance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"
+      }
+    ]
   },
   {
     "id": "EGEBIODBB9DE",
+    "answerFormat": "changes",
     "conditionSha256": "c1b885e95540d01f3f9b7f22d481de41a49cf6632d28dfaaccc62eb92dde19b7",
     "answer": "31",
     "solution": "Тироксин стимулирует обмен веществ, поэтому его интенсивность возрастает (1). В рамках данного опыта скорость распространения импульса по уже сформированному нервному волокну считают неизменной (3). Вопрос требует записать её первой.\n\nОтвет: 31.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dbb9de/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dbb9de/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 17.4 The Thyroid Gland",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
+      }
+    ]
   },
   {
     "id": "EGEBIOE39231",
+    "answerFormat": "statements",
     "conditionSha256": "38237705247b7314e3135ffe51cde5c0db31ca105c3a8332b76f2dfa0871dac3",
     "answer": "456",
     "solution": "Биохимический критерий описывает вещества и их содержание. В пункте 4 указаны соли кремния, в пункте 5 — доля муравьиной кислоты в соке, в пункте 6 — витамины в молодых листьях. Размер клетки и строение корневища относятся к морфологии.\n\nОтвет: 456.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e39231/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e39231/reshenie/",
+    "sources": [
+      {
+        "title": "Н. В. Чебышев и др. Биология. Вид и его критерии, с. 152–153",
+        "url": "https://www.nsmu.ru/student/pr_education/doc/Chebyshev_-_Biologia_Noveyshy_spravochnik.pdf#page=77"
+      }
+    ]
   },
   {
     "id": "EGEBIOF249A5",
+    "answerFormat": "changes",
     "conditionSha256": "b32b3eb6a6dfa646d22052bbff92bba357f01da22c707c7c9193f76cb3b663e7",
     "answer": "13",
     "solution": "Между линьками личинка растёт, а новый покров после очередной линьки охватывает более крупное тело. Его площадь увеличивается (1). Число сегментов груди — постоянный признак плана строения насекомого: их три (3).\n\nОтвет: 13.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f249a5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f249a5/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   }
 ]

@@ -19,7 +19,7 @@ const taskHeadingsBySection = {
   physics: require('./lib/ege-physics-task-headings.json')
 };
 const { renderSolutionBlocks } = require('./lib/solution-blocks');
-const {renderBiologyReference} = require('./lib/ege-biology-solutions');
+const {renderBiologyGuidance, renderBiologyReference} = require('./lib/ege-biology-solutions');
 const { renderSolutionFileLink, serveSolutionFile } = require('./lib/solution-files');
 const { expandMathmlFences } = require('./lib/mathml-fences');
 const {restorePhysicsFigures} = require('./lib/physics-condition-figures');
@@ -2911,7 +2911,7 @@ function renderPublishedSolution(taskId, topicName = '', sourceIds = []) {
   return `<section class="seo-task-solution" aria-labelledby="solution-${escapeHtml(taskId)}">
     <h2 id="solution-${escapeHtml(taskId)}">${sourceIds.filter(id => id !== taskId).map(id => `<span id="solution-${escapeHtml(id)}" aria-hidden="true"></span>`).join('')}Решение задания ${escapeHtml(taskId)}</h2>
     ${answer}
-    <div class="formatted-solution">${renderMathSolution(solution.solution)}${renderSolutionFileLink(taskId)}${renderBiologyReference(taskId)}</div>
+    <div class="formatted-solution">${renderMathSolution(solution.solution)}${renderSolutionFileLink(taskId)}${renderBiologyGuidance(taskId, solution.answer)}${renderBiologyReference(taskId)}</div>
     ${diagram}
   </section>`;
 }
@@ -3765,7 +3765,7 @@ http.createServer(async (req, res) => {
         answer: solution.answer,
         answerHtml: renderMathText(solution.answer),
         solution: solution.solution,
-        solutionHtml: renderMathSolution(solution.solution) + renderSolutionFileLink(taskId) + renderBiologyReference(taskId),
+        solutionHtml: renderMathSolution(solution.solution) + renderSolutionFileLink(taskId) + renderBiologyGuidance(taskId, solution.answer) + renderBiologyReference(taskId),
         diagramSvg: solution.diagram_svg,
         diagramCaption: solution.diagram_caption,
         diagramCaptionHtml: renderMathText(solution.diagram_caption),

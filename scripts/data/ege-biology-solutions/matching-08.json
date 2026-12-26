@@ -1,26 +1,41 @@
 [
   {
     "id": "EGEBIO00F0F4",
+    "answerFormat": "matching",
     "conditionSha256": "284b9ac037f1131f2fdaae69358b7aed959be25befef2257c36779f0b254e250",
     "answer": "233211",
     "solution": "Кровь движется от артерии (1) к капиллярной сети (2) и затем в вену (3). В артерии давление выше; в большом круге она несёт артериальную кровь. Однослойные стенки капилляров обеспечивают газообмен. Вены возвращают кровь к сердцу, а венозные клапаны препятствуют обратному току.\n\nА — 2, Б — 3, В — 3, Г — 2, Д — 1, Е — 1. Ответ: 233211.",
     "assetSha256": [
       "13f13bccba3ddcfc652568925d444c4a6a3443338a23fe3d2b54d84123a4db08"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/00f0f4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/00f0f4/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 20.1 Structure and Function of Blood Vessels",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+      }
+    ]
   },
   {
     "id": "EGEBIO08C1B9",
+    "answerFormat": "matching",
     "conditionSha256": "7bb6e8c0179632059290585bf7c930b3fa38979b6988c742fc91c0ea384ba54d",
     "answer": "221221",
     "solution": "Верхний слой кожи (1) — эпидермис, наружные клетки которого ороговевают; из эпидермиса формируются и ногти. Ниже лежит дерма (2) с сосудами, волосяными луковицами и многочисленными нервными окончаниями. Её волокна придают коже упругость.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 221221.",
     "assetSha256": [
       "f25aa1f77ed54f9317cc5e29e19c242b865c8a2b2513a82726a1365ba0439456"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/08c1b9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/08c1b9/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ]
   },
   {
     "id": "EGEBIO0BA387",
+    "answerFormat": "matching",
     "conditionSha256": "063beef697cf49d0162540f869c47cb3b792ffb66dc4945aaf6fc8d459183ed7",
     "answer": "323121",
     "solution": "В точке 1 две клетки n сливаются в зиготу 2n — это оплодотворение. Переход 2 от зиготы к многоклеточному организму обеспечивают митозы. Переход 3 даёт гаплоидные половые клетки за счёт мейоза, то есть редукционного деления.\n\nА — 3, Б — 2, В — 3, Г — 1, Д — 2, Е — 1. Ответ: 323121.",
@@ -28,10 +43,21 @@
       "1e3fa564915871b490c928c3ef9ef9b5820efc5184f65e514e6ef740511b95ca",
       "175977a3680e19786803fbe251fe6e2b551503dcf5bfa998e8e78e772a1d4e29"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0ba387"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/0ba387",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.6 Fertilization and Early Embryonic Development",
+        "url": "https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIO0FE0C0",
+    "answerFormat": "matching",
     "conditionSha256": "d67a7d0a6728242feb5106f6f7377b0fc8c7d88da30270b43d0805c76c33d23c",
     "answer": "211212",
     "solution": "Под 1 изображена вирусная частица с повторяющимися белковыми элементами оболочки. Она бесклеточна, лишена собственного обмена веществ и воспроизводится в живой клетке. Справа (2) — бактерия с нуклеоидом и рибосомами. Бактерии размножаются делением; некоторые переживают неблагоприятные условия в виде спор.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 211212.",
@@ -39,20 +65,38 @@
       "b96c5aa563c7e70ce1e396c66e5085b7537951f8d2729b9b366cffcb89d6a7e4",
       "ae7cef3eea31ad159a9bb1855e59f01680a97435592a6304ba976fe2024214ac"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0fe0c0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0fe0c0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 21.1 Viral Evolution, Morphology, and Classification",
+        "url": "https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification"
+      }
+    ]
   },
   {
     "id": "EGEBIO12038D",
+    "answerFormat": "matching",
     "conditionSha256": "6aa4ef5a15247d7f714706669e98aef6d187a5db7760d1423053f36520cd1e9b",
     "answer": "122212",
     "solution": "Стрелка 1 отмечает наружную эктодерму. Она даёт нервную ткань и эмаль зубов. Стрелка 2 — средний листок, мезодерма; из него развиваются кровь, кости, мышцы и почки.\n\nА — 1, Б — 2, В — 2, Г — 2, Д — 1, Е — 2. Ответ: 122212.",
     "assetSha256": [
       "960763e2f437e2e1e155285447219fdf00d9e12cfba2712cbb06dada3dd0b382"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/12038d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/12038d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIO1BEC1B",
+    "answerFormat": "matching",
     "conditionSha256": "c421ca25d9a5c7af19c315fae979930586f2b1001be361b5a25963d2c7485b55",
     "answer": "221112",
     "solution": "Голый беспомощный птенец слева (1) нуждается в обогреве и кормлении. Такие птенцы у голубей, ворон и скворцов. Пуховой птенец справа (2) уже стоит на ногах: выводковые птенцы кур, уток и гусей вскоре после вылупления могут сами искать корм.\n\nА — 2, Б — 2, В — 1, Г — 1, Д — 1, Е — 2. Ответ: 221112.",
@@ -60,10 +104,17 @@
       "b3689dd9f10e067a616734464d6d3b774dfc37865182bb1c3e28b865c9e1b552",
       "06eded6cd7a3692ae9f297ac43ca9f2bac35ce8e5cf3fc023700b0b7e02d474a"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bec1b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bec1b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.5 Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      }
+    ]
   },
   {
     "id": "EGEBIO1F609F",
+    "answerFormat": "matching",
     "conditionSha256": "575a222f209abd4b42d720c3267c8404c124e7e6000a52f990cf1744bc8173e0",
     "answer": "211122",
     "solution": "Слева (1) показан двустворчатый моллюск. Мантия образует полость, пища отфильтровывается из воды, а для движения служит мускулистая нога. Справа (2) членистоногое, распознаваемое по сегментам и членистым конечностям. Фасеточные глаза относят к признакам взрослых представителей его группы.\n\nА — 2, Б — 1, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 211122.",
@@ -71,10 +122,21 @@
       "6fdeb7f5801e673d071f8527ddf1260f39e3cd501b6e49c917a73f1b1deed965",
       "1eaebc95b2e37587cefcbd8df13a1718e0b59ae8249b3f6fb367c69a1263f038"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1f609f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1f609f/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO1F6437",
+    "answerFormat": "matching",
     "conditionSha256": "7466b9eef7acc64b73a40fcbeea5f58c7d1c8f2fa9e46a941514dfd2075e080a",
     "answer": "12221",
     "solution": "Слева (1) — гидра с почкой на боковой стенке тела; её нервные клетки образуют диффузную сеть. Справа (2) — паразитический плоский червь-сосальщик. Ему свойственна смена хозяев, а внутри хозяина он приспособлен к условиям с дефицитом кислорода.\n\nА — 1, Б — 2, В — 2, Г — 2, Д — 1. Ответ: 12221.",
@@ -82,20 +144,42 @@
       "219663b0c96390226b968b73e16afa4abb04d69574ac6351dfbc87b258e99a7f",
       "3245c339ffb7099f8fe06264b3c12a831c23ef956a89ce43bdad83d755493a3b"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1f6437"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1f6437",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.2 Phylum Cnidaria",
+        "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 28.3 Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+        "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+      }
+    ]
   },
   {
     "id": "EGEBIO259353",
+    "answerFormat": "matching",
     "conditionSha256": "eef768e880b5551c1d967c1245c494c70d9a2b984665253b994ae9f94157e1a9",
     "answer": "122121",
     "solution": "Цифра 1 — наружная эктодерма, дающая эпидермис и нервную ткань, включая нейроны коры и светочувствительные клетки сетчатки. Цифра 2 — мезодерма: её производные включают скелетную мускулатуру, кровь и хрящ.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 2, Е — 1. Ответ: 122121.",
     "assetSha256": [
       "0da8b4119ba8abe6f21629e06d55dc29b0b24f311b39b3fb80a13eda1dd11f8b"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/259353/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/259353/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIO2EB5DC",
+    "answerFormat": "matching",
     "conditionSha256": "dd49f3479df19953062b84c0c2395dcebfe35b79608958909e3b4d13749ae46d",
     "answer": "21121",
     "solution": "Слева (1) показана пара центриолей — немембранных цилиндров клеточного центра. Центр организует микротрубочки цитоскелета и веретена деления. Справа (2) — стопка цистерн комплекса Гольджи, где белки модифицируются после синтеза и формируются пузырьки, участвующие в образовании лизосом.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 1. Ответ: 21121.",
@@ -103,20 +187,38 @@
       "b047bbaaf187f8d79f329828b66ce9fd462865485fe39752068492ebacc9f503",
       "3b666f4a43772211b6cf8338ab976b6a1eff56f857864f369b813bf7334810f9"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2eb5dc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2eb5dc/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 4.5 The Cytoskeleton",
+        "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton"
+      }
+    ]
   },
   {
     "id": "EGEBIO353C9A",
+    "answerFormat": "matching",
     "conditionSha256": "f7fa8efee331874ed09efc7eeca2da65b7f2e217d374551c07afe53414ea1723",
     "answer": "221121",
     "solution": "Слева (1) пеницилл с ветвящейся «кисточкой» на конце гифы. Его мицелий разделён перегородками и способен разрастаться фрагментами; у представителей этого рода обнаружен пенициллин. Справа (2) видны округлые клетки дрожжей с почками. Пекарские дрожжи используют для разрыхления теста.\n\nА — 2, Б — 2, В — 1, Г — 1, Д — 2, Е — 1. Ответ: 221121.",
     "assetSha256": [
       "7a223835bb099021eeb47010a1db7492131a134d887c11b6942c69ec950b0546"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/353c9a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/353c9a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO36AC2B",
+    "answerFormat": "matching",
     "conditionSha256": "1566ec23ac789b84e506be0339b7dbed9e5bfdaa84067555ae2173b7fe19c1da",
     "answer": "212211",
     "solution": "Первая цепь начинается с зелёной травы, которую поедает растительноядное животное второго трофического уровня. Это пастбищная цепь. Вторая начинается с мёртвого органического вещества и организмов, его разлагающих; исходным детритом бывают опад на суше или останки животных в море.\n\nА — 2, Б — 1, В — 2, Г — 2, Д — 1, Е — 1. Ответ: 212211.",
@@ -124,30 +226,55 @@
       "f9312b6162df4ade03f505e0ced104752d865f7cb788c6bf6a57be6c0f0cce0a",
       "64ae1eb028edcad9c805156670fc93431faa5ed249a1cc2d8ed0b9e1fc5c88f5"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/36ac2b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/36ac2b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 46.1 Ecology of Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIO44D5B8",
+    "answerFormat": "matching",
     "conditionSha256": "289779752a21c20468b819c1880b172f5ba72a8fe39485c4166272a5b002045a",
     "answer": "111222",
     "solution": "Верхушка пестика (1) — рыльце, принимающее пыльцу при опылении. Здесь прорастает пыльцевая трубка. В семязачатке (2) развивается зародышевый мешок и происходит двойное оплодотворение, после которого семязачаток превращается в семя.\n\nА — 1, Б — 1, В — 1, Г — 2, Д — 2, Е — 2. Ответ: 111222.",
     "assetSha256": [
       "6b2e7a8005fb4b0bedf56f7fdbc2b639cf29a74dd79f6b290e51c15b0fa851e2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/44d5b8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/44d5b8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO58D58C",
+    "answerFormat": "matching",
     "conditionSha256": "447d4f70725e7bf9b52248489fec4cef32182b6329446020cda9ebb3c82d75c0",
     "answer": "12212",
     "solution": "Нижняя часть ствола мозга (1) — продолговатый мозг, где находятся центры, регулирующие дыхание и сердечную деятельность. Цифра 2 указывает на область промежуточного мозга. Его гипоталамус регулирует температуру, жажду, голод и насыщение.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 2. Ответ: 12212.",
     "assetSha256": [
       "8d758d2324d32b8c16a766f1e5e18f251ae98ffc2cf90a9b0b9e9bffaf26b41a"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/58d58c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/58d58c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIO66CD1D",
+    "answerFormat": "matching",
     "conditionSha256": "405179c0f3a75a10fb527ef00f8be10bb7aa06cd54744e8ace26347949f73b24",
     "answer": "122121",
     "solution": "На рисунке 1 — отец XY, а 2 — мать с двумя разными аллелями на Х-хромосомах. У мужчины одна Х-хромосома, унаследованная от матери, поэтому по рассматриваемому гену он не гетерозиготен. Мать — носительница, и каждый сын получает Х-хромосому именно от неё.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 2, Е — 1. Ответ: 122121.",
@@ -155,10 +282,25 @@
       "6f91c16797c561a2a8ef0f6656bfba9b020caed53e3f169093ee1739a392dbc5",
       "f52fd6f556ee91f28f422add0cba522f8c7cd34ffe4c7023892fd59893933430"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/66cd1d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/66cd1d/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
   },
   {
     "id": "EGEBIO69BC76",
+    "answerFormat": "matching",
     "conditionSha256": "c37bf72d7328ba2cdf527c7385c7c43588d21bc7d3a891aa65f7c87a06620252",
     "answer": "11222",
     "solution": "Слева (1) видны головка и хвостовые отростки бактериофага. Вирусу нужна клетка хозяина, так как у него нет самостоятельного обмена веществ. Справа (2) амёба: это гетеротрофная эукариотическая клетка с хромосомами в ядре, делящаяся митозом.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 2. Ответ: 11222.",
@@ -166,10 +308,17 @@
       "af68d8b8d37c63e10a52077764ca1c1a911298d6bc33f93716de9d0918da96c7",
       "499a8b8eed019f30e48c79e6f717b0088141c43a05ddbed685205506e0266f08"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69bc76/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/69bc76/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 21.1 Viral Evolution, Morphology, and Classification",
+        "url": "https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification"
+      }
+    ]
   },
   {
     "id": "EGEBIO6DC0E4",
+    "answerFormat": "matching",
     "conditionSha256": "72211fa2b9a8ded97775b459c58e5c308af7a0ef78116df6ba6ab8fe40f34464",
     "answer": "112122",
     "solution": "Слева (1) скелет кита. Он относится к млекопитающим, для которых типичны семь шейных позвонков, лопатка и грудная клетка. Справа (2) — костная рыба с лучами плавников, жаберными дугами и делением позвоночника на туловищный и хвостовой отделы.\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 112122.",
@@ -177,40 +326,80 @@
       "2db2a59512fdbaf3fe3fca50788ca670b5c30ffb7125c6715968306a4f3b25d7",
       "b5a098f0d14158a02305b67271daead4dabf39968aceb30118b7bb8efb79b4a8"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6dc0e4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6dc0e4/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
   },
   {
     "id": "EGEBIO74F8A0",
+    "answerFormat": "matching",
     "conditionSha256": "76d992f2e30ae35307124d5418c69025beebf2deb2fd03df31ce8aefb81764df",
     "answer": "112122",
     "solution": "Цифра 1 указывает на эктодерму, из которой развиваются эпидермис и его производные — волосы и сальные железы. Цифра 2 — энтодерма, выстилающая первичную кишку. Из неё развиваются кишечный эпителий и эпителиальные зачатки печени и поджелудочной железы.\n\nА — 1, Б — 1, В — 2, Г — 1, Д — 2, Е — 2. Ответ: 112122.",
     "assetSha256": [
       "34eeaa038e0c559b6ec9323bb99d990c46f846bdeb0e07cba26f5f1441d01aac"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74f8a0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74f8a0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIO83A646",
+    "answerFormat": "matching",
     "conditionSha256": "ea320c85aaae023f909dd3335ccafdc7e9007b0812a5adc018279632000fe092",
     "answer": "221211",
     "solution": "Крупный запас питательных веществ зерновки отмечен цифрой 1. Это эндосперм, обычно триплоидный, возникающий при слиянии спермия с центральной клеткой. Цифра 2 указывает на части зародыша: он развивается из зиготы, включает зачаточные органы и одну семядолю — щиток.\n\nА — 2, Б — 2, В — 1, Г — 2, Д — 1, Е — 1. Ответ: 221211.",
     "assetSha256": [
       "4f9ba77d67c040bee76ed24ed26d1a561058c4cd139094c23421cb86872559c3"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83a646/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83a646/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIO854468",
+    "answerFormat": "matching",
     "conditionSha256": "cc201e612a47256f1656f94b9bb0b41c25a113bce3d095e58e77e0a3b037a82d",
     "answer": "12333",
     "solution": "В зоне 1 идёт размножение исходных клеток митозом, в зоне 2 один сперматоцит увеличивается в размере. Зона 3 — созревание: мейоз даёт гаплоидные клетки, а кроссинговер и распределение хромосом создают новые сочетания наследственного материала.\n\nА — 1, Б — 2, В — 3, Г — 3, Д — 3. Ответ: 12333.",
     "assetSha256": [
       "d95a704938992a4a28e5d54a67465928c67a55ec3f4cd48fe6833745e5087e62"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/854468/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/854468/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO952806",
+    "answerFormat": "matching",
     "conditionSha256": "2507cf98a04ad6b34d0db72ef7378449f07552477f6db60b91d8c8d366ba60a0",
     "answer": "12211",
     "solution": "Слева (1) — веслоногий рачок циклоп с непарным глазом и заметными антеннами, представитель зоопланктона. Справа (2) — клещ с четырьмя парами ходильных ног. Иксодовые клещи питаются на млекопитающих и могут переносить вирус клещевого энцефалита.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 1. Ответ: 12211.",
@@ -218,50 +407,105 @@
       "1df16a60e05d17a6184acc08cbe0d32d3b96d07cc4bfe61efacd3dc5f58d4334",
       "fbd7dfb824f9dbee317d2b656882d9cb64dc2bf2bdc50b17d85b07e86f7b7c26"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/952806/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/952806/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIO9DB7A5",
+    "answerFormat": "matching",
     "conditionSha256": "78b392db745cc674716c24c35619f353000c475928a662afab6c99236b8d09ce",
     "answer": "211212",
     "solution": "Снаружи от древесины находится луб (1) — часть коры с ситовидными трубками и лубяными волокнами. В древесине (2) видны крупные просветы сосудов. Её проводящие элементы мертвы и обеспечивают основной восходящий ток воды с минеральными солями.\n\nА — 2, Б — 1, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 211212.",
     "assetSha256": [
       "45e5fa52a22a3fd6dd4af3badc2770a52fca00a0706b7993b6718066e631b16e"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9db7a5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9db7a5/reshenie/",
+    "sources": [
+      {
+        "title": "University of Wisconsin–Madison. Botany 130: Vascular Tissue System",
+        "url": "https://pringlelab.botany.wisc.edu/botany_130/anatomy/Vascular-Tissue-System.html"
+      },
+      {
+        "title": "Universidad de Vigo. Atlas of Plant and Animal Histology: Vascular Tissues",
+        "url": "https://mmegias.webs.uvigo.es/02-english/1-vegetal/guiada_v_conductores.php?tema=b"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.3 Roots",
+        "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.5 Transport of Water and Solutes in Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIOA26A08",
+    "answerFormat": "matching",
     "conditionSha256": "7593224347aa7f78d680d0379f24e3b7f23301dc416fce2f072e277417bb92ce",
     "answer": "121221",
     "solution": "Слева (1) видны ножка и шляпка плодового тела. Спороносный слой шляпочных грибов бывает пластинчатым или трубчатым, многие виды образуют микоризу. Справа (2) мукор с шаровидными спорангиями и многоядерным мицелием без обычных поперечных перегородок; такая плесень портит продукты.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2, Е — 1. Ответ: 121221.",
     "assetSha256": [
       "5e84393c76cf606e7ba82cf25073a8258d2e6c5cf56bfb7f60035143bce717ea"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a26a08/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a26a08/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 24.3 Ecology of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIOA7EDF0",
+    "answerFormat": "matching",
     "conditionSha256": "786bc5a8b34a54df90c59f1e0c9f9fc5548b37c400a3c3e4b53c1f8f4b2cc4bd",
     "answer": "12211",
     "solution": "Цифра 1 указывает на промежуточный мозг. Его гипоталамус вырабатывает нейрогормоны, регулирует обмен, голод и насыщение. Средний мозг (2) участвует в регуляции мышечного тонуса и ориентировочных рефлексах, например в повороте головы на резкий звук.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 1. Ответ: 12211.",
     "assetSha256": [
       "cc8be1b842139b2daf2c23aa9236e73b07a4d00ba604616e8061dd9706d4efbf"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a7edf0"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a7edf0",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIOAADC6E",
+    "answerFormat": "matching",
     "conditionSha256": "d32502bbdd5aa2fb01e967ba6aa88be15c7985a7ca4b5cc14c3b10aacdb4368a",
     "answer": "21221",
     "solution": "Наружный зародышевый листок (1) даёт нервную систему и её специализированные рецепторные клетки, включая палочки и колбочки. Из мезодермы между наружным и внутренним листками (2) развиваются соединительная ткань, сердечная мышца и почки.\n\nА — 2, Б — 1, В — 2, Г — 2, Д — 1. Ответ: 21221.",
     "assetSha256": [
       "17287c0672458c985bf5df5729871f618e7cbc8b25b59d77b9f4a5226c9ad8d2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/aadc6e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/aadc6e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIOABCDFB",
+    "answerFormat": "matching",
     "conditionSha256": "16f2c677e9037684ecad944185872452f4110dc3393f4e6b29956d1fcd8ea4f5",
     "answer": "211122",
     "solution": "Слева (1) видны вытянутые веретеновидные клетки гладкой мышцы с одним ядром. Такая ткань входит в стенки сосудов. Справа (2) чередуются тёмные и светлые поперечные полосы: скелетные волокна быстро сокращаются и перемещают тело.\n\nА — 2, Б — 1, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 211122.",
@@ -269,40 +513,76 @@
       "854fdbf180d5b3806a5c5cc998d8f7931cb90c765e53c4675de35959ad39bdd0",
       "de73698c5b39209aa6a07c906d13ff2b3f2015bcd0e92e92c98421e909775b2d"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/abcdfb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/abcdfb/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 4.4 Muscle Tissue and Motion",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-4-muscle-tissue-and-motion"
+      }
+    ]
   },
   {
     "id": "EGEBIOC59B8E",
+    "answerFormat": "matching",
     "conditionSha256": "c591d56cb8d28acc3da3feeb0cc4ee07d189cdb5526d066b7865e96ce54a834a",
     "answer": "12112",
     "solution": "Наружный слой (1), эктодерма, даёт нервную ткань, эмаль зубов и ногти как производные эпидермиса. Внутренний слой (2), энтодерма, служит источником эпителия лёгочных альвеол и эпителиальной ткани печени.\n\nА — 1, Б — 2, В — 1, Г — 1, Д — 2. Ответ: 12112.",
     "assetSha256": [
       "63d31ae0104abbbeff0af30803d7328c2abd5201ae8305f209b0f93d7cd825cb"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c59b8e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c59b8e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIOD4163F",
+    "answerFormat": "matching",
     "conditionSha256": "f615f8d0a4a6985354dd1a6af1c5b68852c79747f242ea10602018dde06412a8",
     "answer": "223132",
     "solution": "Почка (1) способна развиться в новый побег. На донце (2), укороченном стебле, сидят почки и листья, снизу отрастают придаточные корни. Мясистая чешуя (3) — видоизменённый лист, накапливающий воду и питательные вещества.\n\nА — 2, Б — 2, В — 3, Г — 1, Д — 3, Е — 2. Ответ: 223132.",
     "assetSha256": [
       "ca5bfd8c5ccd47901b683c8d1978ab35d89b7f13f2a51805ae75869b317f7d97"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d4163f"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d4163f",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 30.1 The Plant Body",
+        "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"
+      }
+    ]
   },
   {
     "id": "EGEBIOD4454E",
+    "answerFormat": "matching",
     "conditionSha256": "f1cebe55498c6ee20a9c817a159802cf9bcf88453db5899fe8468fbd8c695f8e",
     "answer": "211122",
     "solution": "Слева, у стопки тилакоидов (1), свет возбуждает электрон, идёт фотолиз воды с выделением кислорода, а перенос протонов создаёт градиент. Справа, в строме (2), расходуется образованная АТФ; углерод углекислого газа включается в органику и восстанавливается.\n\nА — 2, Б — 1, В — 1, Г — 1, Д — 2, Е — 2. Ответ: 211122.",
     "assetSha256": [
       "5ad832c41faf6eaba9d0d16d575fffda984b9dbc7bee2ef1a991299df137556f"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d4454e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d4454e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 8.2 The Light-Dependent Reactions of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 8.3 Using Light Energy to Make Organic Molecules",
+        "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+      }
+    ]
   },
   {
     "id": "EGEBIOD56779",
+    "answerFormat": "matching",
     "conditionSha256": "1779bc1cf1af1531068144cba142c48ce6569bd11ae22719d18018c7e1c3e97b",
     "answer": "11221",
     "solution": "Слева (1) по ресничкам узнаём инфузорию: она гетеротрофна, захватывает пищевые частицы и обменивается генетическим материалом при конъюгации. Справа (2) двужгутиковая хламидомонада с хлоропластом. Ей свойственны фотосинтез и бесполое размножение зооспорами.\n\nА — 1, Б — 1, В — 2, Г — 2, Д — 1. Ответ: 11221.",
@@ -310,20 +590,38 @@
       "4f9f2b2386195b82cee3e4b1b899897ecd58e4574e4e1d46ee115b49876ed084",
       "35ccf3ef676e96ab005d92913e355acf965ff07261f56527af95b9511da75536"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d56779/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d56779/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      }
+    ]
   },
   {
     "id": "EGEBIODD7225",
+    "answerFormat": "matching",
     "conditionSha256": "d4833e9c8f62712d7339974c3e49c4e106fa9bbf191358476e6e374107460f65",
     "answer": "122121",
     "solution": "Наружный слой зародыша (1) — эктодерма. Из неё образуются нервная система и эпидермис с его производными, включая потовые железы. Средний слой (2) — мезодерма, источник мышц и соединительных тканей, в том числе крови и хряща.\n\nА — 1, Б — 2, В — 2, Г — 1, Д — 2, Е — 1. Ответ: 122121.",
     "assetSha256": [
       "17287c0672458c985bf5df5729871f618e7cbc8b25b59d77b9f4a5226c9ad8d2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd7225/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd7225/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIOE67488",
+    "answerFormat": "matching",
     "conditionSha256": "bb053693129ebeb8faff74039a37089a051368295d910974db284a5206dec550",
     "answer": "111212",
     "solution": "Под 1 изображён бактериофаг: в белковом капсиде находится нуклеиновая кислота, собственных рибосом и обмена веществ нет. Он воспроизводится в бактериях. Под 2 изображена бактериальная клетка. Бактерии делятся надвое и в зависимости от вида питаются автотрофно или гетеротрофно.\n\nА — 1, Б — 1, В — 1, Г — 2, Д — 1, Е — 2. Ответ: 111212.",
@@ -331,46 +629,92 @@
       "1e0294bf9360f28ed3fd38eaf638b47d06952af8812aae478a4299737e54d85e",
       "ffd30ae91dc905a4a342274aaa79a2033a55146d5db6df9512097ad9080917d2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e67488/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e67488/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 21.1 Viral Evolution, Morphology, and Classification",
+        "url": "https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification"
+      }
+    ]
   },
   {
     "id": "EGEBIOEF3A4A",
+    "answerFormat": "matching",
     "conditionSha256": "01bbd6d7b5c6a7a2d2ea20ad23ea90a7e118ae0b905b1b9656bb5f64bcdda64e",
     "answer": "12122",
     "solution": "Цифра 1 отмечает внутренний слой, выстилающий первичную кишку, — энтодерму. Из неё развиваются эпителиальные зачатки печени и поджелудочной железы. Между внутренним и наружным слоями находится мезодерма (2), источник сердца, костной ткани и крови.\n\nА — 1, Б — 2, В — 1, Г — 2, Д — 2. Ответ: 12122.",
     "assetSha256": [
       "a94094ed6ed20e5820d4be9c6e000a1ab4b84e2cc2195a7ddcbca2d2b07aa7a7"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/ef3a4a"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/ef3a4a",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIOF8EB49",
+    "answerFormat": "matching",
     "conditionSha256": "bbd54b5aba1080ba48bd417dfbcc66e12a5fefcefae7ea29b7c2278736467e72",
     "answer": "221112",
     "solution": "Стрелки 1 указывают на ткани плода яблока, в формировании которого участвуют завязь и цветоложе. Плод характерен для цветковых и способствует расселению. Стрелки 2 отмечают семена из семязачатков: зигота даёт зародыш с двумя семядолями, а вторая оплодотворённая клетка — триплоидный эндосперм.\n\nА — 2, Б — 2, В — 1, Г — 1, Д — 1, Е — 2. Ответ: 221112.",
     "assetSha256": [
       "997e3ebec469798b679894b6c7042c43c644f0b0c63edb4fb97e3d40bd64d246"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8eb49/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8eb49/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
   },
   {
     "id": "EGEBIOF8FFFD",
+    "answerFormat": "matching",
     "conditionSha256": "95a34873dab46043850f96e7c9699adcf80c393a59150302830f8952f72a1507",
     "answer": "311322",
     "solution": "Под 1 показан микроскопический планктонный рачок — представитель зоопланктона. Цапля (2) ловит рыб и земноводных, а как птица поддерживает постоянную температуру тела. Речной рак (3) обитает у дна и питается в том числе падалью.\n\nА — 3, Б — 1, В — 1, Г — 3, Д — 2, Е — 2. Ответ: 311322.",
     "assetSha256": [
       "9bea05675fa6459e6a07dfc4ec51f32bc97b0666ce506b54792a36dc5e419a69"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8fffd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f8fffd/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIOFA7647",
+    "answerFormat": "matching",
     "conditionSha256": "b3bffca1612728f490d1ca009d571340e83f2d00dc541060edbbde8553f72862",
     "answer": "33312",
     "solution": "В области 1 число мелких клеток растёт за счёт митоза. В области 2 отдельный сперматоцит увеличивается в размерах. В области 3 два мейотических деления дают гаплоидные клетки: в первом делении гомологи конъюгируют, обмениваются участками и расходятся, уменьшая число хромосом вдвое.\n\nА — 3, Б — 3, В — 3, Г — 1, Д — 2. Ответ: 33312.",
     "assetSha256": [
       "93687a7422cbc182d911be9e77b9d9fb3add1311b8257aa5ad24180511a29974"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fa7647/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fa7647/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   }
 ]

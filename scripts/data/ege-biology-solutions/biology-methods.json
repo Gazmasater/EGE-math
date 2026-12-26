@@ -1,38 +1,78 @@
 [
   {
     "id": "EGEBIO054EB7",
+    "answerFormat": "term",
     "conditionSha256": "ff61d30e0098494d9a66b3297e45df30b70395f2ceabf5d4354c2c8b0bd8f225",
     "answer": "цитология",
-    "solution": "Общий для примеров объект — клетка. Сравнение строения клеток разных царств относится к цитологии.\n\nОтвет: цитология."
+    "solution": "Общий для примеров объект — клетка. Сравнение строения клеток разных царств относится к цитологии.\n\nОтвет: цитология.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO109914",
+    "answerFormat": "term",
     "conditionSha256": "1e8a8f507aab2bef9c00513c26f30e948f00413484349d0e9bb85ada9e1033e2",
     "answer": "генеалогический",
-    "solution": "Признак прослеживают у родственников в нескольких поколениях. Для этого составляют родословную и сопоставляют родственные связи с наличием признака. Так работает генеалогический метод.\n\nОтвет: генеалогический."
+    "solution": "Признак прослеживают у родственников в нескольких поколениях. Для этого составляют родословную и сопоставляют родственные связи с наличием признака. Так работает генеалогический метод.\n\nОтвет: генеалогический.",
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — Inheritance Patterns",
+        "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 28.7 Patterns of Inheritance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIO124BB6",
+    "answerFormat": "term",
     "conditionSha256": "898493ecc2e9560fc82f2be678407d9610bed725fd70a92e71640a8645d531d0",
     "answer": "эмбриология",
     "solution": "Зародыш — это развивающийся организм на эмбриональной стадии. Образование и развитие зародышей изучает эмбриология.\n\nОтвет: эмбриология.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/124bb6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/124bb6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 28.2 Embryonic Development",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+      }
+    ]
   },
   {
     "id": "EGEBIO164D14",
+    "answerFormat": "term",
     "conditionSha256": "b471be65bf213a01cea3c2f2b6b2520260f36c0d5b90b455385cbe45bc0e254c",
     "answer": "наблюдение",
-    "solution": "Исследователь регистрирует происходящее в естественных условиях и не изменяет условия опыта. Такой способ сбора фактов — наблюдение.\n\nОтвет: наблюдение."
+    "solution": "Исследователь регистрирует происходящее в естественных условиях и не изменяет условия опыта. Такой способ сбора фактов — наблюдение.\n\nОтвет: наблюдение.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 1.1 The Science of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO19255C",
+    "answerFormat": "term",
     "conditionSha256": "bdd122199806d20481e8366fc5629f3d0ceae12d7db9a98da9110331b07a63a4",
     "answer": "микроскопия",
     "solution": "Чтобы различить детали на масштабе клетки, исследователь рассматривает препарат под микроскопом. Увеличение и разрешение прибора позволяют описать видимые клеточные структуры. Название метода — микроскопия.\n\nОтвет: микроскопия.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/19255c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/19255c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO1BB8F6",
+    "answerFormat": "term",
     "conditionSha256": "bddb175353876603e839c890ae6e9ba1bd6b39de9f7147b0ffd58b2a8f5c1197",
     "answer": "наблюдение",
     "solution": "Исследователь регистрирует происходящее в естественных условиях и не изменяет условия опыта. Такой способ сбора фактов — наблюдение.\n\nОтвет: наблюдение.",
@@ -40,175 +80,362 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=77452",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bb8f6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/1bb8f6/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 1.1 The Science of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO21991D",
+    "answerFormat": "term",
     "conditionSha256": "ad9fbb1ecd6528f24964ca0843e9ff9295afae4fa21b232f0796e44ad7aca9ab",
     "answer": "физиология",
-    "solution": "Вопрос касается работы органов и механизмов, которые согласуют их деятельность. Эти функции и их регуляцию изучает физиология.\n\nОтвет: физиология."
+    "solution": "Вопрос касается работы органов и механизмов, которые согласуют их деятельность. Эти функции и их регуляцию изучает физиология.\n\nОтвет: физиология.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 1.1 Overview of Anatomy and Physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology"
+      }
+    ]
   },
   {
     "id": "EGEBIO2B44F9",
+    "answerFormat": "term",
     "conditionSha256": "5c80976a65978717fa014c12cb38184468d416fbc0cb2bb6d1d4c9af68f274db",
     "answer": "микроскопия",
     "solution": "Чтобы различить детали на масштабе клетки, исследователь рассматривает препарат под микроскопом. Увеличение и разрешение прибора позволяют описать видимые клеточные структуры. Название метода — микроскопия.\n\nОтвет: микроскопия.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2b44f9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2b44f9/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO2F9250",
+    "answerFormat": "term",
     "conditionSha256": "9ca1e8630da69be68c0d58b3dd7635643f8cbce6392d930439186e954485aca1",
     "answer": "клонирование",
     "solution": "Существенный признак в условии — получение генетически однотипных копий исходного организма. Такой способ получения организмов называют клонированием.\n\nОтвет: клонирование.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2f9250/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2f9250/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 32.3 Asexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+      }
+    ]
   },
   {
     "id": "EGEBIO2FCA7A",
+    "answerFormat": "term",
     "conditionSha256": "66379ff7bdd15af16f7b9933d83175749061d99a516513e6687b646e81aef145",
     "answer": "биоценотический",
     "solution": "В примере рассматриваются два разных вида одного лесного сообщества. Их совместное существование и пищевые связи относятся к биоценотическому уровню.\n\nОтвет: биоценотический.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2fca7a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/2fca7a/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIO3402E8",
+    "answerFormat": "term",
     "conditionSha256": "7a79cebac2d740e7d51bd53841cd48a099ea1c3376f8e1c6ed71fc1667eeecd2",
     "answer": "центрифугирование",
     "solution": "Во вращающейся системе частицы разного размера и плотности оседают с разной скоростью. На этом основано разделение клеточных компонентов на фракции. Метод называется центрифугированием.\n\nОтвет: центрифугирование.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3402e8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3402e8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO3438E3",
+    "answerFormat": "term",
     "conditionSha256": "3b816d18bd07222ee16d2f82ac502c4e9ed51ba57e2279133830f97c40c4a4cd",
     "answer": "классификация",
-    "solution": "Организмы сравнивают по признакам, затем объединяют в группы по принятой системе. Действие по распределению объектов по таким группам называется классификацией.\n\nОтвет: классификация."
+    "solution": "Организмы сравнивают по признакам, затем объединяют в группы по принятой системе. Действие по распределению объектов по таким группам называется классификацией.\n\nОтвет: классификация.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 20.1 Organizing Life on Earth",
+        "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth"
+      }
+    ]
   },
   {
     "id": "EGEBIO351658",
+    "answerFormat": "term",
     "conditionSha256": "c85d0b67f51d154becb67ffdccbc946a0825735472b5f48d95314183dcd6f94f",
     "answer": "развитие",
     "solution": "В ходе жизни особи формируются новые структуры и возрастные признаки. Появление рогов у самца — качественное изменение в индивидуальном развитии.\n\nОтвет: развитие.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/351658/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/351658/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO39D400",
+    "answerFormat": "term",
     "conditionSha256": "cb5628454adee574cfdb55bc272241324eeb3d38294cd333b77a32c8a8ddc4d7",
     "answer": "генеалогический",
     "solution": "Признак прослеживают у родственников в нескольких поколениях. Для этого составляют родословную и сопоставляют родственные связи с наличием признака. Так работает генеалогический метод.\n\nОтвет: генеалогический.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/39d400/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/39d400/reshenie/",
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — Inheritance Patterns",
+        "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 28.7 Patterns of Inheritance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIO47A1D0",
+    "answerFormat": "term",
     "conditionSha256": "dc0ee2cf86cbc7883f9deb017f22ece524cdc7e02fd1b333bdcd7eaeff97f02a",
     "answer": "раздражимость",
-    "solution": "Укорочение светового дня служит внешним сигналом. У птиц в ответ меняется поведение и начинается миграция. Способность отвечать на воздействие среды — раздражимость.\n\nОтвет: раздражимость."
+    "solution": "Укорочение светового дня служит внешним сигналом. У птиц в ответ меняется поведение и начинается миграция. Способность отвечать на воздействие среды — раздражимость.\n\nОтвет: раздражимость.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO4C5E78",
+    "answerFormat": "term",
     "conditionSha256": "6baf9f46b9073f0aba79f7f8178ac94401fe93d3d83d760a2cb78461f74d1732",
     "answer": "цитогенетический",
     "solution": "Здесь нужно исследовать кариотип: определить число хромосом и оценить состав набора. Признак выявляют непосредственно на уровне хромосом, что характерно для цитогенетического метода.\n\nОтвет: цитогенетический.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c5e78/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4c5e78/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      }
+    ]
   },
   {
     "id": "EGEBIO4DA6EE",
+    "answerFormat": "term",
     "conditionSha256": "2bfea86ad4daf237a469c5b3516c4954860b9457b7ccbedd1b93ad3bf049237d",
     "answer": "микроскопия",
     "solution": "Чтобы различить детали на масштабе клетки, исследователь рассматривает препарат под микроскопом. Увеличение и разрешение прибора позволяют описать видимые клеточные структуры. Название метода — микроскопия.\n\nОтвет: микроскопия.",
     "reference": {
       "url": "https://bio-ege.sdamgia.ru/problem?id=25432",
       "comparison": "identical"
-    }
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 4.1 Studying Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO577B3A",
+    "answerFormat": "term",
     "conditionSha256": "101b67efb7d9f6e276e755da85c8133693982cfc984adc0e58c1c80fb8b9ed4e",
     "answer": "гибридологический",
-    "solution": "Исследователь подбирает родителей и сравнивает признаки потомков от их скрещивания. По наследованию признаков у гибридов устанавливают закономерности наследственности. Такой способ исследования называют гибридологическим методом.\n\nОтвет: гибридологический."
+    "solution": "Исследователь подбирает родителей и сравнивает признаки потомков от их скрещивания. По наследованию признаков у гибридов устанавливают закономерности наследственности. Такой способ исследования называют гибридологическим методом.\n\nОтвет: гибридологический.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIO58CDFD",
+    "answerFormat": "term",
     "conditionSha256": "95248bc04cc329cf911990e9a2bfe241456c1b34232639d2b84fa03107251102",
     "answer": "физиология",
     "solution": "Вопрос касается работы органов и механизмов, которые согласуют их деятельность. Эти функции и их регуляцию изучает физиология.\n\nОтвет: физиология.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/58cdfd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/58cdfd/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 1.1 Overview of Anatomy and Physiology",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology"
+      }
+    ]
   },
   {
     "id": "EGEBIO5D7242",
+    "answerFormat": "term",
     "conditionSha256": "3198290beebaaa75f34ad47bef292fc544f94c91a869abf03492b9d483cb8d69",
     "answer": "кариотипирование",
     "solution": "Обнаружить несколько полных наборов хромосом можно, исследуя кариотип: хромосомы подсчитывают и сопоставляют. Это кариотипирование, частный случай цитогенетического исследования.\n\nОтвет: кариотипирование.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5d7242/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5d7242/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   },
   {
     "id": "EGEBIO6921CA",
+    "answerFormat": "term",
     "conditionSha256": "9aa1dcf61183610fd7f00fe473b004dd747916e9f318d5f1ba10f3a2aab9492c",
     "answer": "организменный",
     "solution": "В условии задано место расщепления пищевых веществ — пищеварительный тракт. Здесь процесс рассматривают как работу системы органов целого организма, то есть на организменном уровне.\n\nОтвет: организменный.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6921ca/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6921ca/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 1.2 Structural Organization of the Human Body",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      }
+    ]
   },
   {
     "id": "EGEBIO6CFCA6",
+    "answerFormat": "term",
     "conditionSha256": "aa01792491205953e4855c71f4a9ac0ac003a4cea618440d09ff4f0514129261",
     "answer": "молекулярный",
     "solution": "Во время трансляции последовательность нуклеотидов РНК определяет последовательность аминокислот в белке. Здесь описано взаимодействие биологических молекул, то есть молекулярный уровень.\n\nОтвет: молекулярный.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6cfca6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6cfca6/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — From RNA to Protein",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO75AD90",
+    "answerFormat": "term",
     "conditionSha256": "590b21665101052084c1efa4f9ea1d3f49ae73b40fdb8c1806ea124fd7f39a5f",
     "answer": "биосферный",
     "solution": "Живые организмы меняют состав среды и участвуют в круговороте элементов на всей планете. Процесс такого масштаба относится к биосферному уровню.\n\nОтвет: биосферный.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/75ad90/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/75ad90/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.3 Biogeochemical Cycles",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
   },
   {
     "id": "EGEBIO7736CB",
+    "answerFormat": "term",
     "conditionSha256": "3aa0cf70daacb9b2a7d77bd1dc458d369478c4a40a9ab63d5bded93151976f9e",
     "answer": "клеточный",
     "solution": "Хлоропласты и хромопласты — разновидности пластид. Их превращения происходят внутри клетки и затрагивают её органоиды. Это клеточный уровень организации.\n\nОтвет: клеточный.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7736cb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7736cb/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Chloroplasts and Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26819/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIO79DB45",
+    "answerFormat": "term",
     "conditionSha256": "19a4bd2ede43081b68b49b5cdb3c7ed58f0718fb8070d3f1ae4292d48b7d6296",
     "answer": "гибридологический",
-    "solution": "Исследователь подбирает родителей и сравнивает признаки потомков от их скрещивания. По наследованию признаков у гибридов устанавливают закономерности наследственности. Такой способ исследования называют гибридологическим методом.\n\nОтвет: гибридологический."
+    "solution": "Исследователь подбирает родителей и сравнивает признаки потомков от их скрещивания. По наследованию признаков у гибридов устанавливают закономерности наследственности. Такой способ исследования называют гибридологическим методом.\n\nОтвет: гибридологический.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIO7E5197",
+    "answerFormat": "term",
     "conditionSha256": "48af0f88e6d43d3c60bf1bb63817efed092514b65d5159ca8c075ce5f07077b0",
     "answer": "селекция",
-    "solution": "При выведении сорта человек оставляет для размножения растения с нужными наследственными признаками. Теорию и практику создания сортов изучает селекция, а искусственный отбор служит её методом.\n\nОтвет: селекция."
+    "solution": "При выведении сорта человек оставляет для размножения растения с нужными наследственными признаками. Теорию и практику создания сортов изучает селекция, а искусственный отбор служит её методом.\n\nОтвет: селекция.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO83015E",
+    "answerFormat": "term",
     "conditionSha256": "12e53f8c952443e17c8aaea012be5b3f967173ba41de4221e8f497a77a45916a",
     "answer": "палеонтология",
     "solution": "Историческое развитие позвоночных восстанавливают по ископаемым остаткам и их положению в слоях пород. Наука, которая изучает древние организмы по такой летописи, называется палеонтологией.\n\nОтвет: палеонтология.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83015e/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/83015e/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
+    ]
   },
   {
     "id": "EGEBIO8F13D0",
+    "answerFormat": "term",
     "conditionSha256": "6564f59b637a79d83319c38f33bcdf2b22eb53a942965150efb376e453682f40",
     "answer": "биосферный",
     "solution": "Живые организмы меняют состав среды и участвуют в круговороте элементов на всей планете. Процесс такого масштаба относится к биосферному уровню.\n\nОтвет: биосферный.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8f13d0/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8f13d0/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.3 Biogeochemical Cycles",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
   },
   {
     "id": "EGEBIO9E2CEF",
+    "answerFormat": "term",
     "conditionSha256": "5df1b310abd2448ed32cd38e99b9082c940cf6f13e4d1f45f7fab5880cb2fab5",
     "answer": "метаболизм",
     "solution": "При расщеплении высокоэнергетических молекул клетка получает доступную для работы энергию. Это катаболическая сторона обмена веществ. Общий термин для совокупности реакций обмена — метаболизм.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9e2cef/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9e2cef/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIO9F965B",
+    "answerFormat": "term",
     "conditionSha256": "bfed18b64f57139fa760345f5b78282c74e58537b75844153765d5c23074b9e1",
     "answer": "гомеостаз",
     "solution": "Температура тела, давление и концентрация глюкозы колеблются в определённых пределах. Саморегуляция возвращает их к рабочему диапазону. Такое относительное постоянство внутренней среды называют гомеостазом.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9f965b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/9f965b/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 1.5 Homeostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIOAC41F8",
+    "answerFormat": "term",
     "conditionSha256": "8faae3c5e405bae830405f13464d93a4553b66fce7032adc480dcb515ab37184",
     "answer": "размножение",
     "solution": "Птенцы представляют новое поколение того же вида. Образование родителями новых особей — размножение, или самовоспроизведение.\n\nОтвет: размножение.",
@@ -216,100 +443,208 @@
       "url": "https://bio-ege.sdamgia.ru/problem?id=51022",
       "comparison": "identical"
     },
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ac41f8/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ac41f8/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 1.2 Themes and Concepts of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIOAFE854",
+    "answerFormat": "term",
     "conditionSha256": "ba7f932df8fe308c74aed1eb197fc70f7ab60862e3518aa94ccac03ef6c653b3",
     "answer": "биосферный",
     "solution": "Живые организмы меняют состав среды и участвуют в круговороте элементов на всей планете. Процесс такого масштаба относится к биосферному уровню.\n\nОтвет: биосферный.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/afe854/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/afe854/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 46.3 Biogeochemical Cycles",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
   },
   {
     "id": "EGEBIOC08371",
+    "answerFormat": "term",
     "conditionSha256": "99af4de279d2643bb742773c118c2a6a9bd85f34fa040128a7c8bf8cb7517e6d",
     "answer": "саморегуляция",
-    "solution": "Организм с помощью внутренних механизмов меняет деятельность органов в соответствии со своим состоянием. Такое управление помогает поддерживать физиологические показатели в рабочем диапазоне. Свойство называется саморегуляцией.\n\nОтвет: саморегуляция."
+    "solution": "Организм с помощью внутренних механизмов меняет деятельность органов в соответствии со своим состоянием. Такое управление помогает поддерживать физиологические показатели в рабочем диапазоне. Свойство называется саморегуляцией.\n\nОтвет: саморегуляция.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 1.5 Homeostasis",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis"
+      }
+    ]
   },
   {
     "id": "EGEBIOC42067",
+    "answerFormat": "term",
     "conditionSha256": "565c711e21f4f691b1fa6f43548032970b645d61f2602c8327189e8fc3e317bb",
     "answer": "биотехнология",
     "solution": "В описании объединены практические способы использования организмов и биологических процессов для получения нужной человеку продукции. Эта область называется биотехнологией.\n\nОтвет: биотехнология.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c42067/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c42067/reshenie/",
+    "sources": [
+      {
+        "title": "ООН. Конвенция о биологическом разнообразии, статья 2 — определение биотехнологии",
+        "url": "https://www.cbd.int/convention/articles/?a=cbd-02"
+      }
+    ]
   },
   {
     "id": "EGEBIOC464F7",
+    "answerFormat": "term",
     "conditionSha256": "783455bb0a60cdd7bd6cb2522334ba2a604998a6c9d6d8615e04614387e2e4df",
     "answer": "цикличность",
     "solution": "Спячка и активность ежа сменяют друг друга в соответствии с годовым ходом сезонов. Такое регулярное повторение состояний — цикличность, или биологическая ритмичность.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c464f7/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c464f7/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.7 Behavioral Biology: Proximate and Ultimate Causes of Behavior",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ]
   },
   {
     "id": "EGEBIOCB25E1",
+    "answerFormat": "term",
     "conditionSha256": "396ece07eda536614b53a78a693a32db3d8499670ae2c7b971635a8dfe0c6ab1",
     "answer": "наблюдение",
     "solution": "Исследователь регистрирует происходящее в естественных условиях и не изменяет условия опыта. Такой способ сбора фактов — наблюдение.\n\nОтвет: наблюдение.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cb25e1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cb25e1/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 1.1 The Science of Biology",
+        "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology"
+      }
+    ]
   },
   {
     "id": "EGEBIOCBF502",
+    "answerFormat": "term",
     "conditionSha256": "abae17f971f16351312fa33b5eee6106a54f44c2b9b299314324f71e8143954c",
     "answer": "обмен веществ",
     "solution": "Реакции расщепления относятся к катаболизму, реакции синтеза — к анаболизму. Вместе они составляют обмен веществ, или метаболизм. Расщепление молекул представляет одну из его сторон.\n\nОтвет: обмен веществ.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbf502/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cbf502/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 6.1 Energy and Metabolism",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      }
+    ]
   },
   {
     "id": "EGEBIOD003AD",
+    "answerFormat": "term",
     "conditionSha256": "cad4d0a2be846e7082d8d4934985d8f54304a8a1e3c4613516365e3ccef87449",
     "answer": "гибридологический",
     "solution": "Исследование основано на подборе родительских форм и анализе их гибридного потомства. Это гибридологический метод. Родительские линии принадлежат одному виду и не состоят в близком родстве. Для такого неродственного скрещивания используется термин «аутбридинг». Гетерозис обозначает возможный эффект у потомства.\n\nОтвет: гибридологический.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d003ad/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d003ad/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIOD1ED00",
+    "answerFormat": "term",
     "conditionSha256": "5c1db232464fe54118ce7d3ae696a383316a87a363efd619f246b42c85e15148",
     "answer": "гибридологический",
     "solution": "Исследователь подбирает родителей и сравнивает признаки потомков от их скрещивания. По наследованию признаков у гибридов устанавливают закономерности наследственности. Такой способ исследования называют гибридологическим методом.\n\nОтвет: гибридологический.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d1ed00/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d1ed00/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 12.3 Laws of Inheritance",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIOD8B07C",
+    "answerFormat": "term",
     "conditionSha256": "17eccbc6efdd3c1d0e19e9918a1b16bc4f01f96a8b5ead58ce2b55b00e926a51",
     "answer": "ритмичность",
     "solution": "Периоды активности и спячки регулярно сменяют друг друга в течение года. Закономерное повторение биологических процессов во времени называется ритмичностью.\n\nОтвет: ритмичность.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d8b07c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d8b07c/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 45.7 Behavioral Biology: Proximate and Ultimate Causes of Behavior",
+        "url": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+      }
+    ]
   },
   {
     "id": "EGEBIODC2AFA",
+    "answerFormat": "term",
     "conditionSha256": "7e57dcb11ca3f1feb3f20d721d694a079e338b6ca7ac9d1c0615c55c14791c2f",
     "answer": "генеалогический",
-    "solution": "Признак прослеживают у родственников в нескольких поколениях. Для этого составляют родословную и сопоставляют родственные связи с наличием признака. Так работает генеалогический метод.\n\nОтвет: генеалогический."
+    "solution": "Признак прослеживают у родственников в нескольких поколениях. Для этого составляют родословную и сопоставляют родственные связи с наличием признака. Так работает генеалогический метод.\n\nОтвет: генеалогический.",
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — Inheritance Patterns",
+        "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 28.7 Patterns of Inheritance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance"
+      }
+    ]
   },
   {
     "id": "EGEBIODD1DC6",
+    "answerFormat": "term",
     "conditionSha256": "138bc9fd8fa23568e36d9458884b3180445543ccacf720121bc1086326db5325",
     "answer": "биотехнология",
     "solution": "В описании объединены практические способы использования организмов и биологических процессов для получения нужной человеку продукции. Эта область называется биотехнологией.\n\nОтвет: биотехнология.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd1dc6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd1dc6/reshenie/",
+    "sources": [
+      {
+        "title": "ООН. Конвенция о биологическом разнообразии, статья 2 — определение биотехнологии",
+        "url": "https://www.cbd.int/convention/articles/?a=cbd-02"
+      }
+    ]
   },
   {
     "id": "EGEBIOE91294",
+    "answerFormat": "term",
     "conditionSha256": "3c44d311a1451f8de95b5f2e325fdb5c9a16fb6025528e625998844c07df5239",
     "answer": "сравнительно-эмбриологический",
     "solution": "Сопоставляют признаки зародышей разных видов на сходных стадиях развития. Сходство зародышевых структур помогает оценить общее происхождение видов. Такой метод называется сравнительно-эмбриологическим.\n\nОтвет: сравнительно-эмбриологический.",
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e91294/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/e91294/reshenie/",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
+    ]
   },
   {
     "id": "EGEBIOF1F8DD",
+    "answerFormat": "term",
     "conditionSha256": "650d445b6d6d8a6328339fdcbbbec97c9202d990c4811b188bb0c2916e35f27f",
     "answer": "размножение",
-    "solution": "Бактерия — одноклеточный организм. В результате её деления вместо одной особи появляются две дочерние. На уровне организма это размножение.\n\nОтвет: размножение."
+    "solution": "Бактерия — одноклеточный организм. В результате её деления вместо одной особи появляются две дочерние. На уровне организма это размножение.\n\nОтвет: размножение.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 10.5 Prokaryotic Cell Division",
+        "url": "https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division"
+      }
+    ]
   },
   {
     "id": "EGEBIOFFBDDF",
+    "answerFormat": "term",
     "conditionSha256": "208947a92035e86f0ca46286e29ba587cced569455cf89571e62fd4ced7a42a7",
     "answer": "полиплоидизация",
-    "solution": "У гибрида становится больше целых наборов хромосом. Такое кратное увеличение числа наборов называют полиплоидизацией.\n\nОтвет: полиплоидизация."
+    "solution": "У гибрида становится больше целых наборов хромосом. Такое кратное увеличение числа наборов называют полиплоидизацией.\n\nОтвет: полиплоидизация.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ]
   }
 ]

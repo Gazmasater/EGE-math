@@ -1,551 +1,936 @@
 [
   {
     "id": "EGEBIO046B74",
+    "answerFormat": "choice",
     "conditionSha256": "d79c9239dbd7d4136e6db289a759ef4bc3d8731073825fcac5e44c2645869062",
     "answer": "126",
     "solution": "Под 1 показана косая гладкая мышца, которая соединена с волосяным фолликулом и поднимает волос. Наружный слой кожи под 2 — эпидермис. Скопления жировых клеток под дермой обозначены цифрой 6.\n\nОтвет: 126.",
     "assetSha256": [
       "2f746956f8e54a7a0fa08ed178c7c225efaf0275c033e1fee7c628aae713cb03"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/046b74"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/046b74",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ]
   },
   {
     "id": "EGEBIO069525",
+    "answerFormat": "choice",
     "conditionSha256": "e7cc7153e46ac98ade7b9e2f8b28a4729ecaa28920c9e526325b0bdd905ff063",
     "answer": "136",
     "solution": "Метка 1 стоит у наружной ушной раковины. Метка 3 указывает на перепонку в конце слухового прохода. Метка 6 — на спирально закрученную улитку внутреннего уха.\n\nОтвет: 136.",
     "assetSha256": [
       "7452d0026bb7d7e20dd4ce68f5f111a7e0b45264012ebe3dfa38489c754c5851"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/069525"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/069525",
+    "sources": [
+      {
+        "title": "StatPearls. Neuroanatomy, Ear — отделы уха и слуховой путь",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK551658/"
+      }
+    ]
   },
   {
     "id": "EGEBIO0ABCE2",
+    "answerFormat": "choice",
     "conditionSha256": "a0f7553f1b81b113bc3e80e756dc541765d5bf89bbc121f895787e24b2ceb7cb",
     "answer": "45",
     "solution": "Хлоропласты, стенка и крупная вакуоль позволяют узнать растительную клетку. Её ДНК заключена в ядре, а нуклеоид характерен для прокариот (4). Жёсткая стенка препятствует захвату крупных частиц способом фагоцитоза (5).\n\nОтвет: 45.",
     "assetSha256": [
       "a55bf83f22360c794d0b4d30cc63895cd711970d0e3045d7ffa00fcccfd6083a"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0abce2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0abce2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIO0CD1F3",
+    "answerFormat": "choice",
     "conditionSha256": "21b26907cdedbac167f3ec7c5a502cb9a25a7f5b5d8b19754ddbfa2ef906a7f3",
     "answer": "125",
     "solution": "Цифра 1 отмечает средний слой между наружным и внутренним — мезодерму. Из неё развиваются сердечная мышца (1), костная ткань бедренной кости (2) и основная ткань почек (5).\n\nОтвет: 125.",
     "assetSha256": [
       "0139ead92a8cdece98c6ca318b834591e73599ec3b257a7adc366e361bea8c93"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0cd1f3/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/0cd1f3/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      }
+    ]
   },
   {
     "id": "EGEBIO14A752",
+    "answerFormat": "choice",
     "conditionSha256": "0b3d944ff0fbba413a4ee375966056a752119f3e1b1dec130fbecaefc692e66f",
     "answer": "156",
     "solution": "Цифра 1 отмечает лобную кость над глазницей. Цифра 5 указывает на подвижную нижнюю челюсть, а метка 6 — на скуловую кость у наружной и нижней границы глазницы.\n\nОтвет: 156.",
     "assetSha256": [
       "c2c42218e356c06152eb70563ecb2cd34b0fbdf16dcfbce19fa720bf01b92014"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/14a752/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/14a752/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 7.2 The Skull",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+      }
+    ]
   },
   {
     "id": "EGEBIO160126",
+    "answerFormat": "choice",
     "conditionSha256": "23e280e7bd0ad9968ea490cb326034be2a6fbc0147205fc055b25d9a0c8034c8",
     "answer": "15",
     "solution": "У ежа указано 849,50 клетки на исследуемый объём, у каждого представленного примата — более 1600 (1). Высоты столбцов и подписанные значения различаются у всех пяти видов (5). Общую численность нейронов по плотности без объёма мозга определить нельзя.\n\nОтвет: 15.",
     "assetSha256": [
       "237d7e93b815070ea99339eab2097731886c39f0e5ab7c933f7db46fa54832b2"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/160126/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/160126/reshenie/",
+    "sources": [
+      {
+        "title": "Национальная академия наук США. In the Light of Evolution — сравнительный анализ количества и плотности нейронов у млекопитающих",
+        "url": "https://www.nationalacademies.org/read/13462/chapter/11"
+      }
+    ]
   },
   {
     "id": "EGEBIO22C333",
+    "answerFormat": "choice",
     "conditionSha256": "6ce03ada6f84dd88b8264f6634816e11234fbb735e5b444aaf38d715abc922ad",
     "answer": "25",
     "solution": "Уже при промежуточном загрязнении число тихоходок велико: при уровне 2 в стандартной пробе около 130 особей (2). При предельном уровне 5 линия опускается до нуля (5). Состояние самих мхов на графике не измерено.\n\nОтвет: 25.",
     "assetSha256": [
       "2af8d26bb69c71696090cdad78de2f7eb8f57ebb54c7171cf4879012a89029a4"
+    ],
+    "sources": [
+      {
+        "title": "Исследование загрязнения тяжёлыми металлами по тихоходкам, обитающим во мхах",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12498580/"
+      }
     ]
   },
   {
     "id": "EGEBIO237FCE",
+    "answerFormat": "choice",
     "conditionSha256": "47330fd1565128b3daa96746d4965d7411115d640563b39f531963e3d044793a",
     "answer": "245",
     "solution": "Под 2 видна радиально исчерченная почечная пирамида. Метка 4 указывает на трубку, по которой моча отводится в мочевой пузырь, — мочеточник. Её расширенная начальная часть внутри почки — лоханка (5).\n\nОтвет: 245.",
     "assetSha256": [
       "de20f0120c9271593d8b7b87d5bd65ac8b8181eb9e684022069642a694a77696"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/237fce"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/237fce",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.3 Gross Anatomy of the Kidney",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      }
+    ]
   },
   {
     "id": "EGEBIO30EC89",
+    "answerFormat": "choice",
     "conditionSha256": "c461201e2bbb8c5f291f51fa0c61a370ffb11ace13faecd09781556b3bb0642f",
     "answer": "24",
     "solution": "Сравниваем одноимённые столбцы двух диаграмм. При высокой интенсивности использования почвы столбец урожайности выше (2). Для разложения детрита соотношение обратное: при низкой интенсивности показатель больше (4).\n\nОтвет: 24.",
     "assetSha256": [
       "fdeead3b9eb836cf36642ba2b27ebc2d9a113ed3ad40dd3559a5df69a960f5a0"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/30ec89/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/30ec89/reshenie/",
+    "sources": [
+      {
+        "title": "Ecology Letters — Land use intensification alters ecosystem multifunctionality via loss of biodiversity and changes to functional composition",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26096863/"
+      }
+    ]
   },
   {
     "id": "EGEBIO32F7F5",
+    "answerFormat": "choice",
     "conditionSha256": "4ae6db770b8a6882d8239409acb3721771990e708142b1d9b27cc9e647cf947c",
     "answer": "146",
     "solution": "Перистые вайи и свёрнутая молодая вайя указывают на папоротник. Видимое растение имеет корни, стебель и листья (1) и представляет преобладающее поколение спорофита (6). Из его споры развивается маленький самостоятельный заросток (4).\n\nОтвет: 146.",
     "assetSha256": [
       "058e5e7530f98ed2828932f218bd94a45a134d48c84b80e310ea1fdcf599b3b9"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/32f7f5/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/32f7f5/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 25.4 Seedless Vascular Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"
+      }
+    ]
   },
   {
     "id": "EGEBIO35FC63",
+    "answerFormat": "choice",
     "conditionSha256": "766eeb6291dbaba76f7730fd15c0ee28b97316f30fc1ed4b26de587c95434c84",
     "answer": "12",
     "solution": "Виден конденсированный участок ДНК, две хроматиды и соединяющая их центромерная область: это хромосома. Рибосома синтезирует белок (1), центриоль организует микротрубочки (2). Они не являются частями хромосомы.\n\nОтвет: 12.",
     "assetSha256": [
       "d4386eab11bd212aebdfb429b7f18f1a3584ac2f9d5d51191718db86a6643045"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/35fc63/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/35fc63/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 14.2 DNA Structure and Sequencing",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
   },
   {
     "id": "EGEBIO378A2C",
+    "answerFormat": "choice",
     "conditionSha256": "0398b7d5523fcc7fce53215c0d5dd5068a7aea633db6512f7e1499598dd57e9a",
     "answer": "14",
     "solution": "Чёрные столбцы соответствуют группе с токсикозом. Первый из них показывает общую частоту осложнений около 43 % (1). Он выше серого столбца группы без токсикоза, что указывает на большую общую частоту сопутствующих состояний в этой выборке (4).\n\nОтвет: 14.",
     "assetSha256": [
       "b69e3f14b8d17548757a0246261d72c0660d4aa8c1463bdfac735353db27d881"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/378a2c"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/378a2c",
+    "sources": [
+      {
+        "title": "ВОЗ — Преэклампсия: проявления и осложнения беременности",
+        "url": "https://www.who.int/ru/news-room/fact-sheets/detail/pre-eclampsia"
+      }
+    ]
   },
   {
     "id": "EGEBIO385846",
+    "answerFormat": "choice",
     "conditionSha256": "8f2968d4890f28afe6f3f3f3f2eff49a47a3bb31bb4d17d1bc917ba05746a4a3",
     "answer": "24",
     "solution": "Первые ненулевые значения возникают у кустарникового сообщества с пустыми кружками, и в начале вегетации его кривая выше (4). Во второй половине наблюдений выше проходит линия с чёрными кружками — кустарнико-травянистое сообщество эффективнее использует воду (2).\n\nОтвет: 24.",
     "assetSha256": [
       "96fdac2a4dfebfb87a4aeba098a7ec8f918bd023e6469bd62cf98ead9385114f"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/385846"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/385846",
+    "sources": [
+      {
+        "title": "Journal of Hydrology — Vegetation factors and atmospheric dryness regulate the dynamics of ecosystem water use efficiency in a temperate semiarid shrubland",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022169424010400"
+      }
+    ]
   },
   {
     "id": "EGEBIO39FF22",
+    "answerFormat": "choice",
     "conditionSha256": "8dd9814bfbdd3a682e13775eaba8e6b0754126b3392b9072300198c2e8ed5dbd",
     "answer": "136",
     "solution": "У гидры щупальца окружают вход в кишечную полость, где начинается переваривание пищи, а завершается оно внутри клеток (1). Нервные клетки образуют диффузную сеть (3), а стрекательные клетки помогают захватывать добычу (6).\n\nОтвет: 136.",
     "assetSha256": [
       "0df07b70b45cf71d89f2b7c2fec4c833d642163bf4da77c080e9c129ffbeacb9"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/39ff22/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/39ff22/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.2 Phylum Cnidaria",
+        "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria"
+      }
+    ]
   },
   {
     "id": "EGEBIO41123A",
+    "answerFormat": "choice",
     "conditionSha256": "45e893f11feed84298e7888e459d08568b7f39f1e3599d80b5921ea345a067cd",
     "answer": "25",
     "solution": "Два поперечно ориентированных цилиндра из микротрубочек — центриоли клеточного центра. Они связаны с цитоскелетом и формированием веретена. Основу центриоли составляют белки микротрубочек, а не полисахариды (2). Клеточная оболочка — наружная структура клетки (5).\n\nОтвет: 25.",
     "assetSha256": [
       "af4828f6d880d52fc5edbd68d45a2b26605ef1d3eaeb5610f19b715e907c88ad"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/41123a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/41123a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.5 The Cytoskeleton",
+        "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton"
+      }
+    ]
   },
   {
     "id": "EGEBIO499B87",
+    "answerFormat": "choice",
     "conditionSha256": "0193138d59dc50d0ac9c4e63407c6292a1745e0e274dd39a5af0db45e84dcd9f",
     "answer": "245",
     "solution": "Оформленное ядро, вакуоль, клеточная стенка и отсутствие пластид указывают на грибную клетку. У гриба есть стенка (2), он получает готовую органику (4), а на рибосомах синтезирует собственные белки (5). Нуклеоид и муреин характерны для бактерий.\n\nОтвет: 245.",
     "assetSha256": [
       "d5ff6a5e4efb46015b234f0d524a3f509b75680432d6676066320927a0b22bde"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/499b87/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/499b87/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 24.1 Characteristics of Fungi",
+        "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+      }
+    ]
   },
   {
     "id": "EGEBIO4BDBD1",
+    "answerFormat": "choice",
     "conditionSha256": "9ca418ac25330215d534302cfecaf41b7f9d9e34de345efdd88acf8d8220dc3c",
     "answer": "124",
     "solution": "Цифрой 1 отмечена крупная печень над желудком, цифрой 2 — ротовая полость в начале пищеварительного тракта. Под 4 показана продолговатая поджелудочная железа, лежащая возле желудка и двенадцатиперстной кишки.\n\nОтвет: 124.",
     "assetSha256": [
       "da0c1c79d50d54db3ea0515e425d3378a3bdbb13d0434970ccb580a157369464"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/4bdbd1"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/4bdbd1",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 23.1 Overview of the Digestive System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      }
+    ]
   },
   {
     "id": "EGEBIO4CDCB2",
+    "answerFormat": "choice",
     "conditionSha256": "48433d252eedfbbeab96e431c258136148f906affe7aea8249da35e9367e182c",
     "answer": "356",
     "solution": "Стрелка указывает на продолговатый мозг — часть ствола ниже моста. Здесь находятся центры, участвующие в защитном рвотном рефлексе (3), регуляции сосудистого тонуса (5) и рефлекторном слюноотделении (6).\n\nОтвет: 356.",
     "assetSha256": [
       "16fdce5d0f3ae89737b9d6a2025ae19d6be3e768b5d85ced46d9972833fc5085"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4cdcb2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/4cdcb2/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIO51B435",
+    "answerFormat": "choice",
     "conditionSha256": "ea7b184498b254a6078e5642e6238fd64d80cfd1c2808fb075c15a7956f3d105",
     "answer": "245",
     "solution": "По кольцевым сегментам (5) узнаём дождевого червя. Пищеварительная трубка сквозная и оканчивается анальным отверстием (2), а кровь циркулирует по замкнутой системе сосудов (4).\n\nОтвет: 245.",
     "assetSha256": [
       "1f33fd4439e025b2022a137d9366463080a703db205dc7e795bf347f716ce03f"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/51b435/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/51b435/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.4 Superphylum Lophotrochozoa: Mollusks and Annelids",
+        "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids"
+      }
+    ]
   },
   {
     "id": "EGEBIO5501C4",
+    "answerFormat": "choice",
     "conditionSha256": "28ad46415e52e3674e58c0becff7aa54e3c411c7e744d2427b3179d72a04d7b0",
     "answer": "15",
     "solution": "После 140-го дня линия кустарников с чёрными кружками расположена выше линии трав (1). У трав общий тренд нисходящий: продуктивность снижается примерно с 2 до нуля, несмотря на отдельные небольшие подъёмы (5).\n\nОтвет: 15.",
     "assetSha256": [
       "6cb37d4e7c325693727aad2efb7135ea374afdb083b21b516914bc8d3ceef2a5"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/5501c4"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/5501c4",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
   },
   {
     "id": "EGEBIO5F8787",
+    "answerFormat": "choice",
     "conditionSha256": "071993b68f1c078130d54e3472a5b16a444b69551497820e30fb8e77bfaf6baf",
     "answer": "246",
     "solution": "Верхняя ветвь несёт возбуждение к спинному мозгу, цифра 2 указывает на аксон чувствительного нейрона. В сером веществе под 4 показано тело двигательного нейрона. Его аксон под цифрой 6 идёт к мышце.\n\nОтвет: 246.",
     "assetSha256": [
       "23b6d6907bcdf3ead42b13384f4697703bea39626f28dfc36a289dfac82b150b"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/5f8787"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/5f8787",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 14.2 Central Processing",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+      }
+    ]
   },
   {
     "id": "EGEBIO67F7EC",
+    "answerFormat": "choice",
     "conditionSha256": "1151a2e7bda2478bf639afb313df3457871f778f50047b3345664f852295aaba",
     "answer": "35",
     "solution": "Изображена бактерия: наследственный материал не отделён ядерной оболочкой, а белок синтезируется на рибосомах. У неё нет растительной вакуоли с клеточным соком (3) и оформленного ядра (5).\n\nОтвет: 35.",
     "assetSha256": [
       "823a5641a9914c241a75228137c32466b96aa539a3494ed641e782beb0c32b1f"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/67f7ec/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/67f7ec/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 22.2 Structure of Prokaryotes: Bacteria and Archaea",
+        "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      }
+    ]
   },
   {
     "id": "EGEBIO6EF3B9",
+    "answerFormat": "choice",
     "conditionSha256": "9c6a1adb3812d67dbb44dbdba994e34c427f98c05b83079af0251a96453b0d16",
     "answer": "256",
     "solution": "Передняя прозрачная выпуклая часть наружной оболочки под 2 — роговица. Внутренний светочувствительный слой под 5 — сетчатка. От задней стенки глаза выходит пучок нервных волокон под 6 — зрительный нерв.\n\nОтвет: 256.",
     "assetSha256": [
       "f1b7d5997a6bb800a5b135fd3bb573006490f14b3a3892ac388169b055ddf43d"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ef3b9/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6ef3b9/reshenie/",
+    "sources": [
+      {
+        "title": "University of Utah. Webvision — Photoreceptors",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK11522/"
+      }
+    ]
   },
   {
     "id": "EGEBIO702DEA",
+    "answerFormat": "choice",
     "conditionSha256": "3676f45383823d408bb3812d66ef933d635c0e79c3ee9ce2291bdfea232e446e",
     "answer": "12",
     "solution": "Мембрана впячивается и отделяет внутрь клетки пузырёк с частицами — показан эндоцитоз. Фотосинтез преобразует энергию света (1), гликолиз расщепляет глюкозу (2). Оба процесса отличаются от показанного переноса частиц через мембрану.\n\nОтвет: 12.",
     "assetSha256": [
       "2a1f13ac7ffdb7b41a0e0ea5c693386ce38ec3785d2053d094a2fcb68da95caf"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/702dea/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/702dea/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 5.4 Bulk Transport",
+        "url": "https://openstax.org/books/biology-2e/pages/5-4-bulk-transport"
+      }
+    ]
   },
   {
     "id": "EGEBIO70CA53",
+    "answerFormat": "choice",
     "conditionSha256": "6e30da19048d2e46739a2bb33bc9e08081622afaee2774c785166815f9b0d34b",
     "answer": "123",
     "solution": "Под 1 показан наружный слуховой проход. Он заканчивается барабанной перепонкой под 2. За ней, в среднем ухе, расположена цепочка слуховых косточек под 3.\n\nОтвет: 123.",
     "assetSha256": [
       "3f471bb72f108423b40bd6209d7438ca772b04097a9a7025f18b7f0d83214c64"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/70ca53"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/70ca53",
+    "sources": [
+      {
+        "title": "StatPearls. Neuroanatomy, Ear — отделы уха и слуховой путь",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK551658/"
+      }
+    ]
   },
   {
     "id": "EGEBIO74B282",
+    "answerFormat": "choice",
     "conditionSha256": "e6e790f82db194869cc1f5c37aa6ff2eb624460258908804cfa81d57b971af05",
     "answer": "34",
     "solution": "По нуклеоиду без ядерной оболочки узнаём бактериальную клетку. Типичных мембранных органоидов эукариот у неё нет (3). Клеточного центра с центриолями и связанным с ним веретеном деления тоже нет (4).\n\nОтвет: 34.",
     "assetSha256": [
       "d2ddba30063945e4388a9f19fed3b261371854b47e1dccf549c31591e4d4f7db"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74b282/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/74b282/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 22.2 Structure of Prokaryotes: Bacteria and Archaea",
+        "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      }
+    ]
   },
   {
     "id": "EGEBIO77935B",
+    "answerFormat": "choice",
     "conditionSha256": "d238089466aed3490f569469bff30280d4bbade5fb6ecc59003486cb9740f367",
     "answer": "23",
     "solution": "Показана бактерия с нуклеоидом и мелкими рибосомами. При её размножении происходит деление надвое без митоза (2). Половые клетки, или гаметы, бактерия не образует (3).\n\nОтвет: 23.",
     "assetSha256": [
       "e93d14c23470b55346119b1815eb3208a32e76d87c9c0051cbe7c837218da925"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/77935b/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/77935b/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 10.5 Prokaryotic Cell Division",
+        "url": "https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division"
+      }
+    ]
   },
   {
     "id": "EGEBIO7BE823",
+    "answerFormat": "choice",
     "conditionSha256": "7cf108c407f927f1847d5355e9ec4465e02146b96ee8ace8563027e37d12cfcb",
     "answer": "123",
     "solution": "Метка 1 указывает на пищевод между глоткой и желудком, метка 2 — на печень. Под 3 виден широкий отдел, окаймляющий петли тонкой кишки, — толстая кишка.\n\nОтвет: 123.",
     "assetSha256": [
       "96fa876ce6fdd0d3f7eda9b99e17f037c85b649b249dea74f08b00ccbaf26cff"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7be823/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7be823/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 23.1 Overview of the Digestive System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      }
+    ]
   },
   {
     "id": "EGEBIO7C8E55",
+    "answerFormat": "choice",
     "conditionSha256": "8f7e3c64adfcda62c404c30bd6e4c07fb8979d23f09425abb7f1b4201a8bba72",
     "answer": "346",
     "solution": "На ветви видна шишка хвойного растения. Для этой группы голосеменных характерны древесные жизненные формы (3), открыто расположенные на чешуях семязачатки (4) и перенос пыльцы преимущественно ветром (6).\n\nОтвет: 346.",
     "assetSha256": [
       "a4a7631894903d61d5fd29692a6daf55c7d75f04bf32af06002436da43c160d3"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7c8e55/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/7c8e55/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 26.2 Gymnosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms"
+      }
+    ]
   },
   {
     "id": "EGEBIO865DE9",
+    "answerFormat": "choice",
     "conditionSha256": "ce718bf2e46df6c5c2b2e904831c41e32c48b5166bf1a3e68739edd165ffa580",
     "answer": "124",
     "solution": "Метка 1 указывает на ресничное тело около хрусталика, 2 — на радужную оболочку перед хрусталиком. Метка 4 находится в пространстве между роговицей и радужкой — передней камере глаза.\n\nОтвет: 124.",
     "assetSha256": [
       "c30264ddaca08f61b401e74191c185413e47641c150fc6e97e44afc278a983f4"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/865de9"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/865de9",
+    "sources": [
+      {
+        "title": "University of Utah. Webvision — Photoreceptors",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK11522/"
+      }
+    ]
   },
   {
     "id": "EGEBIO866513",
+    "answerFormat": "choice",
     "conditionSha256": "88a1c17095eb0e11f34dd4db1044e6745edc7e3b788cb3dc86ee3d8b74948038",
     "answer": "15",
     "solution": "Стрелка указывает на мембранные каналы эндоплазматической сети около ядра. Сеть участвует во внутриклеточном транспорте, её гладкий отдел — в синтезе липидов. Расщепление крупных молекул характерно для лизосом (1), а кристы — складки внутренней мембраны митохондрий (5).\n\nОтвет: 15.",
     "assetSha256": [
       "a219e7ab7f75084eb11e94dc592bc9b02eb2ae38b6108496a3416f23e58fc0a3"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/866513/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/866513/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIO8E0710",
+    "answerFormat": "choice",
     "conditionSha256": "6a4c653bfa478b30139209a24fed5b53014dcb1bf9988abe6642f95fa0d2ddf0",
     "answer": "13",
     "solution": "Обе кривые в начале и конце года лежат около нуля, а в середине года достигают максимума: выражена сезонность (1). В основной период испарения линия кустарникового сообщества ниже линии смешанного, поэтому в целом оно испаряет меньше воды (3).\n\nОтвет: 13.",
     "assetSha256": [
       "ad1fb2aa9c97bbc02534f759c76877ef6d4d15faff56bf23e1eaa836ecd0314a"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8e0710"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/8e0710",
+    "sources": [
+      {
+        "title": "Journal of Hydrology — Vegetation factors and atmospheric dryness regulate the dynamics of ecosystem water use efficiency in a temperate semiarid shrubland",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022169424010400"
+      }
+    ]
   },
   {
     "id": "EGEBIO94FD59",
+    "answerFormat": "choice",
     "conditionSha256": "183a02d2e298f261bcb0c64c92320cafea6e2768e114d0c78e73630e839ab14a",
     "answer": "456",
     "solution": "Слева на цепи ДНК образуется РНК, что соответствует транскрипции (4). Транспортные РНК доставляют аминокислоты (5), а рибосома соединяет их в полипептид при трансляции (6).\n\nОтвет: 456.",
     "assetSha256": [
       "51b62724aa2432bd157689b5418619fff254311554961a86480732b083c44471"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/94fd59/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/94fd59/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO99CC0F",
+    "answerFormat": "choice",
     "conditionSha256": "02a57adff06d01171c57252bb171b845ea18f384d3c78a4db351e6fd5038bce1",
     "answer": "356",
     "solution": "Метка 3 соответствует участку ствола над мостом — среднему мозгу. Цифра 5 указывает на большое полушарие с извилинами, 6 — на мозжечок, лежащий позади ствола.\n\nОтвет: 356.",
     "assetSha256": [
       "6e4dc54bb99ab8a98d5ea94133ecfe8e7950584146e0fb1b221b74e669d8c952"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/99cc0f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/99cc0f/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIOA09CC1",
+    "answerFormat": "choice",
     "conditionSha256": "c98840eb1c156d208ff7eb3b5f0d155ddfd233793381b2273525248fcb840dde",
     "answer": "134",
     "solution": "На рисунке центриоли клеточного центра. Этот центр организует микротрубочки цитоскелета (3) и участвует в образовании веретена деления (4). Нити веретена обеспечивают направленное расхождение хромосом к полюсам (1).\n\nОтвет: 134.",
     "assetSha256": [
       "0827682a215994f41491503c99fa47403816c7faa3d48b2d5f23a66608ae0c79"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a09cc1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a09cc1/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.5 The Cytoskeleton",
+        "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton"
+      }
+    ]
   },
   {
     "id": "EGEBIOA38B06",
+    "answerFormat": "choice",
     "conditionSha256": "84e3008dbe20d4cfb3fe37cb60d1ba8fd890e649662443c5e315d9c7f24bfa22",
     "answer": "25",
     "solution": "Пара цилиндров из микротрубочек — центриоли. Их работа связана с организацией микротрубочек и делением клетки. Синтез РНК осуществляет РНК-полимераза (2), а доставку аминокислот к рибосоме — тРНК (5).\n\nОтвет: 25.",
     "assetSha256": [
       "369019c0cc8604c7a3d1a9dd52425cf4272f49c743964cadb3d39c1ccfc15d42"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a38b06/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a38b06/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.5 The Cytoskeleton",
+        "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton"
+      }
+    ]
   },
   {
     "id": "EGEBIOA41EE1",
+    "answerFormat": "choice",
     "conditionSha256": "164d56e6e221039d86dfc8ff1c11c0aa70085c2fb8e674e9d9cf3a83d4d61f19",
     "answer": "156",
     "solution": "Цифра 1 указывает на крупное полушарие с извилинами. Средний мозг под 5 лежит непосредственно над мостом, а промежуточный мозг под 6 — выше среднего мозга, под большими полушариями.\n\nОтвет: 156.",
     "assetSha256": [
       "1668953aeaea565629b87e1277f113411d92276b2dc2c7740200f1f382988a42"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a41ee1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a41ee1/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIOA7F45C",
+    "answerFormat": "choice",
     "conditionSha256": "be0e0b390f2fcd89846a6de4d2fcb9022cd5772572015a95c90b354e7fe107c0",
     "answer": "24",
     "solution": "Стенка, крупная вакуоль и хлоропласты указывают на растительную клетку. Стенка мешает фагоцитозу (2), а её основной структурный полисахарид — целлюлоза. Хитин характерен для клеточных стенок грибов (4).\n\nОтвет: 24.",
     "assetSha256": [
       "a126b890044e4908a975ccd07da0eaaae3fed0a0e92da3604a2580c00b37cc60"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a7f45c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a7f45c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOA85361",
+    "answerFormat": "choice",
     "conditionSha256": "d0bac7a577b029f8f4b156a8181cd367dd726b965b34f91edc54cb9fbc415b81",
     "answer": "356",
     "solution": "Между плечевым и локтевым суставами расположена плечевая кость (3). Длинная кость между тазобедренным и коленным суставами — бедренная (5). Дистальная часть нижней конечности под цифрой 6 — стопа.\n\nОтвет: 356.",
     "assetSha256": [
       "781940328682a317fb5fb76a41603a5098d9e8331fc3d1908da2b1c6a30cdce4"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a85361/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/a85361/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 8.4 Bones of the Lower Limb",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+      }
+    ]
   },
   {
     "id": "EGEBIOB383CD",
+    "answerFormat": "choice",
     "conditionSha256": "ddaf935da453591f4918d995db913c4cf520411e3224f3f19b02237209bd3bb2",
     "answer": "14",
     "solution": "На рисунке бактерия с нуклеоидом. Мембранных органоидов типа митохондрий у неё нет (1), поэтому дыхание в митохондриях невозможно (4). У дышащих бактерий перенос электронов связан с плазматической мембраной.\n\nОтвет: 14.",
     "assetSha256": [
       "d2ddba30063945e4388a9f19fed3b261371854b47e1dccf549c31591e4d4f7db"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b383cd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b383cd/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 22.2 Structure of Prokaryotes: Bacteria and Archaea",
+        "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea"
+      }
+    ]
   },
   {
     "id": "EGEBIOB85309",
+    "answerFormat": "choice",
     "conditionSha256": "bd2774580a509c0d7af321d6953c12da27ffd1fffbafb375ca0485e671aeb094",
     "answer": "12",
     "solution": "Вопросительным знаком отмечен клеточный центр около ядра. Его центриоли состоят из микротрубочек и не окружены мембраной (1). Репликация — копирование ДНК (2), тогда как клеточный центр организует веретено деления.\n\nОтвет: 12.",
     "assetSha256": [
       "4c02716dde0339dee4099399989f4bfb3f1aa8cfa226046a64f86283357d85fe"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b85309/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b85309/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.5 The Cytoskeleton",
+        "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton"
+      }
+    ]
   },
   {
     "id": "EGEBIOC57F94",
+    "answerFormat": "choice",
     "conditionSha256": "6e302b5e26ee8f29291d5a6a3f9e31e19ae165f3ea7e809a55028c543752a758",
     "answer": "124",
     "solution": "Две спирально закрученные цепи с поперечными парами оснований — ДНК. Её цепи построены из нуклеотидов (2). Основания двух цепей комплементарны (4), а пары А–Т и Г–Ц удерживаются водородными связями (1).\n\nОтвет: 124.",
     "assetSha256": [
       "ba7a5a48e02646b6d11eadbd32341de78f751a7aa64c33d39f0fbbef9db46b7f"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c57f94/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c57f94/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.5 Nucleic Acids",
+        "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+      }
+    ]
   },
   {
     "id": "EGEBIOCD9B5D",
+    "answerFormat": "choice",
     "conditionSha256": "0f2798d7898772d1175a1e9e17945b57e4b19a1154c1179c31afc7472a02e072",
     "answer": "136",
     "solution": "Под 1 показано большое полушарие с корой. Под 3 — мозжечок с ветвящимся белым веществом на разрезе. Метка 6 указывает на промежуточный мозг под мозолистым телом.\n\nОтвет: 136.",
     "assetSha256": [
       "44ace67d80fddea5acfab19fcd4f09ac72cf97ba3ceaa924346849c429657da1"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cd9b5d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/cd9b5d/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIOD258CF",
+    "answerFormat": "choice",
     "conditionSha256": "b397af04aa5d56e85608a201ab3ba8aa8be8153d46c1f171497818e44fcc51ba",
     "answer": "25",
     "solution": "В каждый следующий указанный год площадь городских земель больше предыдущей: от 82,24 до 219,20 км² (2). За 2004–2009 годы прибавка составляет 64 км², около 12,8 км² в год. В предыдущем интервале она составляла около 7,05 км² в год, поэтому темп возрос (5).\n\nОтвет: 25.",
     "assetSha256": [
       "eca21151e9e141d36e53231851c08ea29a91347335b14df149b04455c73e4532"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d258cf/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/d258cf/reshenie/",
+    "sources": [
+      {
+        "title": "Environmental Research Letters — Expansion and growth in Chinese cities, 1978–2010",
+        "url": "https://doi.org/10.1088/1748-9326/9/2/024008"
+      }
+    ]
   },
   {
     "id": "EGEBIOD93ED4",
+    "answerFormat": "choice",
     "conditionSha256": "545f3bbcc2c0f9942bc8cea0fca3438905d0e7bfd097f4b0670b88beae86964e",
     "answer": "136",
     "solution": "Внизу ствола под мостом расположен продолговатый мозг (1). Метка 3 указывает на гипоталамус у основания промежуточного мозга, а 6 — на расположенный сзади мозжечок.\n\nОтвет: 136.",
     "assetSha256": [
       "280839484d68eb78ad667101f2b69ea73c652886e420d0a5c1010a6d768ea575"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d93ed4"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/d93ed4",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.2 The Central Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIODCA3FC",
+    "answerFormat": "choice",
     "conditionSha256": "7b50c8d0bafa0b1c889fcdae3388545bb9ff4b6c08aa23f648cb9ef4d78e9668",
     "answer": "45",
     "solution": "Стрелка упирается в наружную плазматическую мембрану. Она содержит фосфолипиды и белки и регулирует транспорт. Рибосомы — отдельные структуры для синтеза белка (4), а целлюлозная оболочка — наружная стенка растительной клетки (5).\n\nОтвет: 45.",
     "assetSha256": [
       "3c524d84417d0d566982c0caca6035bd957e5532117a835b2098e60caa636122"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dca3fc/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dca3fc/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Membrane Structure",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21055/"
+      }
+    ]
   },
   {
     "id": "EGEBIODD9A36",
+    "answerFormat": "choice",
     "conditionSha256": "641608baab5e785c77330738935421a07c8554e8c6ccb721ea544e10a6c78c80",
     "answer": "34",
     "solution": "Стопка уплощённых цистерн с пузырьками — аппарат Гольджи. Здесь модифицируются и сортируются белки, образуются пузырьки и лизосомы. Автотрофный синтез органики из неорганики (3) и синтез АТФ как основная функция органоида (4) ему не свойственны.\n\nОтвет: 34.",
     "assetSha256": [
       "b9049000301b80fa1703bc9dd282af1f2615f5e491f8ed35a0cafa34f31aa226"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd9a36/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dd9a36/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.4 The Endomembrane System and Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      }
+    ]
   },
   {
     "id": "EGEBIODDE992",
+    "answerFormat": "choice",
     "conditionSha256": "d6a5cb22fa611099ceb1a92c7bfa33cfee36c0e773b57325eeae7464027888eb",
     "answer": "234",
     "solution": "У паука четыре пары ходильных ног на головогруди (4). Его нервные узлы образуют сильно сближенную брюшную нервную цепочку (3). Органами воздушного дыхания у пауков служат лёгочные мешки и трахеи (2).\n\nОтвет: 234.",
     "assetSha256": [
       "fa8b7a5ec43d92ee7c1c0a78a051dc74158d0931b9037a3fb8fb6c6cb9ca3956"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dde992/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/dde992/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
+    ]
   },
   {
     "id": "EGEBIOEC5D73",
+    "answerFormat": "choice",
     "conditionSha256": "9470916743eeaa6afda198df457e5281bfa69494f4ce023bca20fe87fa4325e1",
     "answer": "24",
     "solution": "Видно ограниченное оболочкой ядро, а также митохондрии, поэтому это эукариотическая клетка животного. Нуклеоид характерен для прокариот (2), хлоропласты — для фотосинтезирующих эукариот (4).\n\nОтвет: 24.",
     "assetSha256": [
       "36d1c3fd2e92d8de90b4329f80878181daf5c2ebf8bc32f3f1a3e20cd33e4921"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ec5d73/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ec5d73/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 4.3 Eukaryotic Cells",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      }
+    ]
   },
   {
     "id": "EGEBIOEF28D6",
+    "answerFormat": "choice",
     "conditionSha256": "e11679003067e4d0fc4be3156858459fee2125439fc7e8239458b61cbac644c1",
     "answer": "456",
     "solution": "У заднего чувствительного корешка (4) есть характерное утолщение — спинномозговой узел (5). Нижняя на схеме ветвь без узла — передний корешок (6), по которому двигательные сигналы выходят из спинного мозга.\n\nОтвет: 456.",
     "assetSha256": [
       "0c561c04ecb7d752cf442961b83e89c2cb068a1e586e4e9fae2b4a1018ec028d"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ef28d6/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ef28d6/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 13.4 The Peripheral Nervous System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+      }
+    ]
   },
   {
     "id": "EGEBIOF2AFA3",
+    "answerFormat": "choice",
     "conditionSha256": "3c5fdc40e170966e906abbab9026354aebdb3e7aa45d9b2d000dab3b5a6ca1e6",
     "answer": "124",
     "solution": "Неравные деления с образованием маленьких полярных телец указывают на оогенез. Под 1 показан оогоний, под 2 — выросший ооцит первого порядка. Стрелка 4 соответствует второму делению мейоза, после которого образуется крупная клетка и малое полярное тельце.\n\nОтвет: 124.",
     "assetSha256": [
       "08a730e20a2550301861e8e097087ef20709595055e3626410e37e1e21e9daf8"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f2afa3"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f2afa3",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIOF807B2",
+    "answerFormat": "choice",
     "conditionSha256": "dd895a93ff988b2a6d224f8cd9c0a9f8c12d9e725ca01b3683d9060f5af8e24e",
     "answer": "24",
     "solution": "По вертикали показана доля энергии из гликогена. В начале изображённого интервала она максимальна и затем убывает (2). В точке 40 минут кривая достигает нуля (4). Это характеристика данной схемы тренировки.\n\nОтвет: 24.",
     "assetSha256": [
       "e8ce534cfa563471f9af4ba60b241c81640375d046323cca027c4ba85aef4cdf"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f807b2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f807b2/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 10.3 Muscle Fiber Contraction and Relaxation",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+      }
+    ]
   },
   {
     "id": "EGEBIOFB4E4E",
+    "answerFormat": "choice",
     "conditionSha256": "48af7daa3bb4ee573d928783e52641e962ae5210f42eacb2338347f0d6bd83ae",
     "answer": "123",
     "solution": "По порядку изнутри наружу различаем светочувствительную сетчатку (1), питающую ткани глаза сосудистую оболочку (2) и плотную наружную оболочку — склеру (3).\n\nОтвет: 123.",
     "assetSha256": [
       "9ec012abe1b4117fed42e9fa5c07273603f47c06b00b8e071d18917237c4599b"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/fb4e4e"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/fb4e4e",
+    "sources": [
+      {
+        "title": "University of Utah. Webvision — Photoreceptors",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK11522/"
+      }
+    ]
   },
   {
     "id": "EGEBIOFD0B60",
+    "answerFormat": "choice",
     "conditionSha256": "8e8d6cb25891aa5abad05c45598dffb4be934ff3d3dc7389b1184af8edd67d3e",
     "answer": "345",
     "solution": "Под 3 находится расположенная в центре почечная лоханка, в которую собирается моча. Наружный слой паренхимы — корковое вещество (4), а треугольный участок с радиальной исчерченностью — мозговая пирамида (5).\n\nОтвет: 345.",
     "assetSha256": [
       "b4bf05cc464304bb6821c574033a5c93eefc7f22f64d11f0af612b7537e1d49f"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fd0b60/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/fd0b60/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 25.3 Gross Anatomy of the Kidney",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      }
+    ]
   },
   {
     "id": "EGEBIOFF6700",
+    "answerFormat": "choice",
     "conditionSha256": "7027617029edcbf45b04bd34f88f48f00eb49d8c339243cb34f5aa576b2ff765",
     "answer": "23",
     "solution": "Бактерию узнаём по отсутствию оформленного ядра и по нуклеоиду. Она делится надвое без митоза (2) и не образует гамет (3). Рибосомы и собственная ДНК у неё есть.\n\nОтвет: 23.",
     "assetSha256": [
       "d2ddba30063945e4388a9f19fed3b261371854b47e1dccf549c31591e4d4f7db"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ff6700/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ff6700/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 10.5 Prokaryotic Cell Division",
+        "url": "https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division"
+      }
+    ]
   }
 ]

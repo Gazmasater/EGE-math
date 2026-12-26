@@ -1,79 +1,164 @@
 [
   {
     "id": "EGEBIO0F6A05",
+    "answerFormat": "explain",
     "conditionSha256": "e134789740c15da6347ea65237268eff2f8a7ee35fb9aea273ab678517aed951",
     "answer": "Экологическая изоляция, в том числе по месту и срокам нереста. Это популяции одного вида с ограниченным ареалом.",
     "solution": "Рыбы обитают в общей системе озера Севан, но нерестятся в разных участках и сезонах. Это ограничивает встречи производителей и обмен генами. Полная репродуктивная несовместимость между формами не установлена. Для принадлежности одному виду важно сохранение возможности скрещивания с плодовитым потомством.\n\nОзеро и связанные с ним нерестилища занимают ограниченную территорию. Изменение уровня воды, состояния притоков или вылов могут повлиять сразу на большую часть популяций, поэтому важны охрана мест нереста и сохранение разнообразия форм.",
     "assetSha256": [
       "95a3dac3754a2355fb901643d329ef47c27c2fca86f1145b347b34a4beb2e979"
+    ],
+    "sources": [
+      {
+        "title": "Большая российская энциклопедия — Видообразование",
+        "url": "https://old.bigenc.ru/biology/text/1912720"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
     ]
   },
   {
     "id": "EGEBIO182606",
+    "answerFormat": "illustration",
     "conditionSha256": "44c69b11282399a3f3dd48835eb7561ac2e8f275bd2cd785bfe0f31ffe11b59d",
     "answer": "1 — жёлтый костный мозг, 2 — надкостница. На концах кость образует суставы.",
     "solution": "Первая метка находится в костномозговой полости диафиза взрослого человека. Жёлтый костный мозг содержит жировые клетки и запасает питательные вещества. Вторая указывает на отогнутый наружный слой. Сосуды надкостницы питают кость, её внутренний слой участвует в росте в толщину и заживлении.\n\nНа рисунке длинная трубчатая кость конечности. Её эпифизы имеют суставные поверхности. В подвижном соединении соприкасающиеся поверхности покрыты хрящом, между ними находится полость, снаружи сустав окружён капсулой.",
     "assetSha256": [
       "7dd94de161928fbb5d6c771f9efa66e273905422bc0dad9f428551262e3512c7"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 6.3 Bone Structure",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 9.4 Synovial Joints",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+      }
     ]
   },
   {
     "id": "EGEBIO1E8070",
+    "answerFormat": "illustration",
     "conditionSha256": "21bb6aff9c35d6a257bc707c4a30e9954810eb9047a6532aa3f7e4e9c848b1b0",
     "answer": "1 — Моховидные, 2 — Покрытосеменные, или Цветковые.",
     "solution": "У первого растения видны зелёные листостебельные побеги с коробочками на ножках. Зелёное растение — гаметофит. Спорофит мха представлен развивающимся на нём спорогоном, состоящим из стопы, ножки и коробочки со спорангием.\n\nУ второго растения есть цветки и плоды-бобы. Семена развиваются внутри плода, что характерно для покрытосеменных. Спорофит — всё взрослое растение с корнями, стеблем, листьями и органами размножения.",
     "assetSha256": [
       "aa230b262a4f34028d8d41d80748e0eb06778378bf41a02e1e0baf026f59f1bd",
       "4a870574f8ac59c7d66da56178e331c4f0b1637711622fb71523d768d419ca2c"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 25.3 Bryophytes",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
     ]
   },
   {
     "id": "EGEBIO205D77",
+    "answerFormat": "explain",
     "conditionSha256": "8a3469c5432f2223b09789ffc29163d7c9435ea6abe37545623e9ba885f35de6",
     "answer": "Разорванный ареал — биогеографическое свидетельство истории группы, которое рассматривают с учётом движения литосферных плит.",
     "solution": "Древние родственные формы могли расселяться вдоль прежних береговых линий. При движении материков менялись расположение побережий, морские преграды и пути обмена между популяциями. Последующее вымирание в части районов также могло сделать распространение прерывистым.\n\nЭто объяснение опирается на тектонику плит и дрейф материков. Современное расположение родственных реликтовых форм согласуется с историей расселения и изоляции. Одна карта без ископаемых и филогенетических данных не устанавливает единственный маршрут.",
     "assetSha256": [
       "ba493aa23a4e8d4c4c56cea4eb4837f295792542f89ff7767c5d99d2af3d31e5"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 44.2 Biogeography",
+        "url": "https://openstax.org/books/biology-2e/pages/44-2-biogeography"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
     ]
   },
   {
     "id": "EGEBIO2B6708",
+    "answerFormat": "extended",
     "conditionSha256": "a6423f2acf1059dd4d3fe287f91141d34dd6fd665f42d5fe414521d1844b40f8",
     "answer": "Мужской кариотип, трисомия 21 — синдром Дауна. Запись 47,XY,+21.",
     "solution": "В последней паре изображены разные половые хромосомы — X и Y. На месте 21-й пары находятся три хромосомы.\n\nЕсли в мейозе I не разделятся гомологичные хромосомы 21 или в мейозе II не разойдутся сестринские хроматиды этой хромосомы, может возникнуть гамета с двумя копиями хромосомы 21. После её слияния с обычной гаметой, несущей одну копию, зигота получит три копии, всего 47 хромосом.",
     "assetSha256": [
       "8b96db6342ef0bb749fe991be9be29047535e032331cfd570117d9b3dc1e56e7"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 13.2 Chromosomal Basis of Inherited Disorders",
+        "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+      },
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      }
     ]
   },
   {
     "id": "EGEBIO2C6C7D",
+    "answerFormat": "explain",
     "conditionSha256": "9897ee259108d6467700a22674c88ac5e64362ea48b5086172679b939aab72c3",
     "answer": "Угол между бедром и голенью связан с прямохождением. В состав сустава входят бедренная и большеберцовая кости и надколенник.",
     "solution": "У человека бедренная кость идёт от таза вниз и к середине, поэтому колено оказывается ближе к линии тяжести тела. При шаге это позволяет устойчиво опираться на одну ногу и меньше отклонять туловище в сторону.\n\nУ афарского австралопитека взаимное положение суставных поверхностей сходно с человеческим. Из трёх основных признаков гоминид это указывает на двуногое передвижение.",
     "assetSha256": [
       "1b050a0f980b3eef33543484ebbe3f4b4cb8b87cac29f62899c86c7503f2471d"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 29.7 The Evolution of Primates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+      }
     ]
   },
   {
     "id": "EGEBIO313C70",
+    "answerFormat": "explain",
     "conditionSha256": "2909fdfee4872ab92966a990dd843cddd0c3d0c9ecfb3525797b506104b2769d",
     "answer": "Гондвана. По предложенной схеме раньше обособилась африканско-мадагаскарская ветвь, затем новозеландская, далее расходятся австралийская и южноамериканская.",
     "solution": "Читаем дерево от корня. Первой отделяется группа страуса и эпиорниса, затем группа моа и киви. Оставшаяся развилка разделяет птиц Австралии и Южной Америки. В модели задачи ветвление сопоставляют с распадом южного суперконтинента. Это биогеографические доказательства эволюции, геологическая основа — тектоника плит.\n\nТочное время отделения суши по дереву птиц установить нельзя. Расселение по воздуху или морю, вымирание отдельных линий, изменение ареалов и независимая утрата способности к полёту могут нарушить соответствие между ветвлением и географией.",
     "assetSha256": [
       "834c5127f27e7667e576415cf719e3d5d1146f4c98277b4a5c8f6bbabfe5b6f3"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 44.2 Biogeography",
+        "url": "https://openstax.org/books/biology-2e/pages/44-2-biogeography"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 20.2 Determining Evolutionary Relationships",
+        "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships"
+      }
     ]
   },
   {
     "id": "EGEBIO317109",
+    "answerFormat": "illustration",
     "conditionSha256": "608be311ce3343d42d9991f5e5be87057130e8a6ed6bfba5ceba4c544e8c200a",
     "answer": "Кишечнополостные, или Стрекающие. А — стрекательная клетка, Б — пищеварительно-мускульная.",
     "solution": "У гидры мешковидное двухслойное тело с кишечной полостью и щупальцами вокруг рта. Клетка А находится в наружном слое и содержит капсулу со свёрнутой стрекательной нитью. Происходит из эктодермы, служит для захвата добычи и защиты.\n\nКлетка Б выстилает кишечную полость, имеет жгутики, пищеварительные вакуоли и сократительное основание. Это производная энтодермы. Она захватывает пищевые частицы, переваривает их внутри клетки и участвует в движении тела.",
     "assetSha256": [
       "fcfb3d4101156af4c441c7ee397df2f9d296c5b7eaf379c545ec32f020c5ab6d"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 28.2 Phylum Cnidaria",
+        "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria"
+      }
     ]
   },
   {
     "id": "EGEBIO3214FB",
+    "answerFormat": "illustration",
     "conditionSha256": "876d7959caed49332ca3b477587aa9e57ef0205e05964968ed456e0579d4982e",
     "answer": "Палеозойская эра, пермский период. В школьном сравнении выделяют признаки пресмыкающихся и млекопитающих.",
     "solution": "Интервал 282–260 млн лет назад укладывается в пермский период. Распластанное положение конечностей, общий облик туловища и хвоста сходны с рептилиями.\n\nДля сближения с млекопитающими особенно показательна специализация зубов. На черепе видны разные по форме зубы и крупные клыки. Также развит участок прикрепления жевательной мускулатуры. Такие сочетания встречались у древних синапсид, к ветви которых относятся млекопитающие.",
@@ -82,103 +167,208 @@
       "30be5bebfbfb9d0f7fbf5311e9c3b3cc72135e6673e98746208b756e32b23a1d",
       "664e9e1383d902072ec9e3e57d7280f0dd48e6590bad14fb64c5f0bffc68de99",
       "02960ff265c9ddea64c1ceb7e7f194bd2bbfef604644aeb8e5ee5889faf9d195"
+    ],
+    "sources": [
+      {
+        "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart",
+        "url": "https://stratigraphy.org/chart"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
     ]
   },
   {
     "id": "EGEBIO3A3974",
+    "answerFormat": "explain",
     "conditionSha256": "0b29f863e82f329dcd04a4e0d5337b0b1a083e61b8ce8ad139a09fd43042e4f8",
     "answer": "По дереву исходная область предков современных сумчатых — Южная Америка. Объяснение связано с дрейфом материков.",
     "solution": "Тёмным цветом обозначена Южная Америка. Именно так окрашены корень и ранние ветви дерева. Светлые австралийские ветви появляются позднее и происходят от общего с южноамериканскими формами предка.\n\nЮжная Америка, Антарктида и Австралия были связаны в составе южных материков, что делало возможным расселение. Расхождение плит прервало связь, и группы эволюционировали изолированно. Современные ареалы отражают и расселение, и исчезновение древних популяций.",
     "assetSha256": [
       "9535ecebd690e9087833b4f0de62613e823be85be44184e90c9df0201ac93bb7"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 44.2 Biogeography",
+        "url": "https://openstax.org/books/biology-2e/pages/44-2-biogeography"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
     ]
   },
   {
     "id": "EGEBIO3AD07C",
+    "answerFormat": "pedigree",
     "conditionSha256": "a559e02f9aa0a2c6573da43edb135d29ee7e54f36393fef9ac873bdb8fcafb69",
     "answer": "Аутосомно-доминантный признак. Для пары 3 и 4 возможны 75% или 100%.",
     "solution": "В правой ветви у двух родителей с признаком есть ребёнок без него. Это исключает рецессивное наследование. В левой части отец 1 передал признак сыну 5 при матери 2 без признака, что исключает Х-сцепленный доминантный вариант. Женщины также имеют признак, поэтому связь с Y исключена.\n\nПусть A задаёт признак. Мать 2 — aa, отец 1 — AA или Aa. Дети 4 и 5 с признаком получили a от матери, поэтому оба Aa. Мужчина 3 может иметь AA или Aa. Их дети 6 и 7 имеют признак, допустимы AA и Aa.\n\nЕсли отец 3 гетерозиготен, в скрещивании Aa × Aa вероятность признака 75%. Если отец AA, все дети пары AA × Aa унаследуют A и проявят признак.",
     "assetSha256": [
       "d9d684a0457d79672dd53f7bf73c071e299e55c010ab3d5d745803d2ba496f8b"
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — Inheritance Patterns",
+        "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 28.7 Patterns of Inheritance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance"
+      }
     ]
   },
   {
     "id": "EGEBIO3BD3FD",
+    "answerFormat": "extended",
     "conditionSha256": "aecb67eb788f92f3ba3877d7abfbd109f45ff1772fba5cb5733fc8ffc4d5f014",
     "answer": "Ветроопыление.",
     "solution": "1. Длинные тычиночные нити выносят пыльники за пределы цветка, где их легко раскачивает ветер.\n\n2. Большие перистые рыльца имеют широкую поверхность для улавливания переносимой воздухом пыльцы.\n\n3. Яркого крупного венчика, привлекающего животных-опылителей, на рисунке нет, околоцветник сильно редуцирован.",
     "assetSha256": [
       "9037ce8c94140ac65bec25f5fb9bc1013beaefcd1647a58ff4d7e850fbecf8fb"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
     ]
   },
   {
     "id": "EGEBIO450777",
+    "answerFormat": "illustration",
     "conditionSha256": "9c850522983ef8c7ca2c1576aec541e2602c3e81032e3d68f440f46a073fd510",
     "answer": "Разные формы клюва возникли в ходе дивергенции, частный случай — адаптивная радиация.",
     "solution": "Предковая популяция расселилась по островам. Наследственная изменчивость, возникавшая за счёт мутаций и рекомбинации, давала разные варианты клюва. Географическая и экологическая изоляция ограничивала обмен генами.\n\nРазная пища обеспечивала преимущество разным вариантам клюва. Естественный отбор, а в малых группах также дрейф, меняли частоты аллелей. Накапливались различия, могла возникнуть репродуктивная изоляция. Дивергенция выражается в расхождении признаков у потомков общего предка при освоении разных ниш.",
     "assetSha256": [
       "7cf11af5b02b6fdb48b44348397fa9397ed22a1105cd4e661da7d981638cc0a5",
       "1a50ec096e80b7a6b8cfb48dc7ac9bc9da85f933cc3d0a840be2e1c598637b45"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
     ]
   },
   {
     "id": "EGEBIO48ACFD",
+    "answerFormat": "illustration",
     "conditionSha256": "e4702fc102c7f9034cb8d1f4d2afe4ca736927a335a4102b3ff748290c42dde6",
     "answer": "Химический синапс. 1 — нейромедиатор, 2 — рецепторные ионные каналы.",
     "solution": "Окончание аксона передаёт сигнал следующей клетке. В пузырьках находится медиатор. При возбуждении он выделяется в синаптическую щель и диффундирует к постсинаптической мембране.\n\nСначала медиатор связывается с рецептором канала и изменяет его форму. Канал открывается, и ионы Na⁺ входят в клетку по электрохимическому градиенту. Постсинаптическая мембрана деполяризуется. Если возбуждение достигает порога, в нейроне возникает потенциал действия. После удаления медиатора каналы закрываются.",
     "assetSha256": [
       "11101f26f3156bbe403e457ff4322a3002a77b99e5b0bb1394db3a940edb8a50"
+    ],
+    "sources": [
+      {
+        "title": "Purves и др. Neuroscience — Chemical Synapses",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK11009/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 12.5 Communication Between Neurons",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+      }
     ]
   },
   {
     "id": "EGEBIO547874",
+    "answerFormat": "illustration",
     "conditionSha256": "e1098f217413da1b76d440b7cf74d8e139e5f014a9137dbf4f3e251b4adf8d4b",
     "answer": "Отдел Покрытосеменные, класс Однодольные.",
     "solution": "У растения видны соцветие и плод зерновка. Семя заключено в плод, имеется цветок — признаки покрытосеменных. У зародыша одна семядоля, у злаков она называется щитком. Видны узкие листья с параллельным жилкованием и мочковатая корневая система, что подтверждает принадлежность к однодольным.",
     "assetSha256": [
       "2427248ec0218be798a06f5624227fea16f4a33b1f404d878117922f96330fa7",
       "659b2bb25f67c15f9b133541349a50cb78bb26c840c608ad0f7f06b49154e4bb"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
     ]
   },
   {
     "id": "EGEBIO5B1905",
+    "answerFormat": "illustration",
     "conditionSha256": "816ef1d9760ab10f67865bf652dcc7b30e25961760cb11bd1e4d37c8a06f8ca0",
     "answer": "Палеозойская эра, каменноугольный период. Класс Насекомые.",
     "solution": "348 млн лет назад приходятся на каменноугольный период палеозоя. По реконструкции видны голова, грудь и брюшко, три пары грудных ног и крылья, прикреплённые к груди.\n\nЦветковые растения появились значительно позже, в мезозое, поэтому это насекомое не могло опылять их цветки. У видимого на рисунке стрекозоподобного организма нет признаков специализации к опылению. Передача пыльцы древних семенных растений в принципе более широкий вопрос, чем опыление цветков.",
     "assetSha256": [
       "194fe899c308232a00445387ad06b359f8cc6551e34c7e2d29e520f5a4934179",
       "d2b18845c5459914cde227fc78f1ab42391854a0b9633efeb458bed489f5f7ad"
+    ],
+    "sources": [
+      {
+        "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart",
+        "url": "https://stratigraphy.org/chart"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 28.6 Superphylum Ecdysozoa: Arthropods",
+        "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods"
+      }
     ]
   },
   {
     "id": "EGEBIO6198F0",
+    "answerFormat": "illustration",
     "conditionSha256": "fa782a8bfe33835f08d7e83f09e758867e637432d97e27e421cc397aa08a3ebd",
     "answer": "Овогенез. III — созревание, при котором происходит мейоз.",
     "solution": "Деления неравномерны. В итоге почти вся цитоплазма остаётся в одной крупной клетке, а остальные продукты — малые направительные тельца. Это отличает образование яйцеклеток от образования сперматозоидов.\n\nПри мейозе хромосомный набор уменьшается вдвое. После оплодотворения восстанавливается диплоидное число, и оно сохраняется в ряду поколений. Кроссинговер и независимое расхождение хромосом создают новые сочетания аллелей в половых клетках.",
     "assetSha256": [
       "ad937226586a3aa74866428b13971dc91848ded647a8b3f4b44ecb6e9ba05cca"
+    ],
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system"
+      }
     ]
   },
   {
     "id": "EGEBIO7AB67D",
+    "answerFormat": "illustration",
     "conditionSha256": "a8c95da1eeba9a15cb8307c7b1c4c901eb21feab0d643f6b9e53c0402c84ae14",
     "answer": "Кишечник коалы изображён на рисунке 1.",
     "solution": "У первого животного видна крупная длинная слепая кишка и сильно развит толстый кишечник. В них дольше удерживается пища и обитают микроорганизмы, ферментирующие клетчатку листьев. Их продукты используются организмом коалы.\n\nУ собаки на рисунке 2 слепая кишка мала, а общий план кишечника проще. Для усвоения богатого белком животного корма столь длительная микробная переработка не требуется.",
     "assetSha256": [
       "0ffa4a7bf015c39cb0670f21de5564a08e2e90e1d1183d8ec4f04ea74673465f"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 34.1 Digestive Systems",
+        "url": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems"
+      }
     ]
   },
   {
     "id": "EGEBIO95B070",
+    "answerFormat": "illustration",
     "conditionSha256": "5cd6c3c3df987f7d596ccd02d199549290d8ba23b8a9006b4c196de562816872",
     "answer": "Профаза II мейоза.",
     "solution": "Исходная клетка была диплоидной, но на схеме осталась только одна двухроматидная хромосома каждого размера. Значит, гомологи уже разошлись в мейозе I. Ядерная оболочка разрушается, формируется веретено, хромосомы ещё не выстроились на экваторе. Это начало второго деления.\n\nМейоз уменьшает число хромосом в половых клетках и тем самым позволяет сохранять его постоянным при чередовании оплодотворения и образования гамет. Кроссинговер и независимое распределение гомологов обеспечивают комбинативную изменчивость.",
     "assetSha256": [
       "5e9637f7aa8fd554e473dbffed063dea06dab5c80ba0a1be6d67509ff31378e9"
+    ],
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      }
     ]
   },
   {
     "id": "EGEBIO98DA40",
+    "answerFormat": "explain",
     "conditionSha256": "e5b291d8767c47004805346b9a25bd0db719b17b523e09f2982bd6521b37f572",
     "answer": "Палеозой, каменноугольный и пермский периоды. Голосеменное однодомное растение.",
     "solution": "По таблице 350 млн лет назад продолжался каменноугольный период, а 275 млн лет назад — пермский. Оба входят в палеозой.\n\nНа рисунках показаны семя и компактные мужские и женские органы размножения. Семена располагаются открыто, плод и цветок отсутствуют. Такой набор признаков соответствует голосеменным. Мужские и женские органы нарисованы на побегах одного растения, что указывает на однодомность.",
@@ -186,73 +376,157 @@
       "89acf5c170396bcdc2b06a6ee385bf1394c298f910541bbfbe4c0b6288f7dda2",
       "f1c86e3f92a66875948b2541d74d329568f360091b951f05b212c5096cb20992",
       "242172c4bdfe4a959380aa38f54a748154ec0c1d388ca709f253ea9c67b04762"
+    ],
+    "sources": [
+      {
+        "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart",
+        "url": "https://stratigraphy.org/chart"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 26.2 Gymnosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms"
+      }
     ]
   },
   {
     "id": "EGEBIOAC9B09",
+    "answerFormat": "pedigree",
     "conditionSha256": "104214a52c49c7c60d1a6cf90db60ec09fe649a7551affc082d3ea2ee75129fc",
     "answer": "Аутосомно-доминантный признак. Для сына 6 и женщины с признаком возможны 75% или 100%.",
     "solution": "У двух родителей с признаком на вершине родословной есть дети без признака. Это исключает рецессивность. У отца с признаком есть дочь без него, что исключает Х-сцепленное доминантное наследование. Обозначим аллель признака A.\n\nЖенщина 1 получает по одному аллелю от гетерозиготных родителей. Её генотип AA или Aa. Мужчина 2 без признака — aa. Их сын 3 с признаком обязательно Aa. Его дочь 5 унаследовала a от матери 4 без признака и имеет Aa. Аналогично сын 6 получил a от отца без признака и A от матери 5, его генотип Aa.\n\nЕсли жена сына 6 имеет Aa, скрещивание Aa × Aa даёт 75% детей с признаком. При жене AA признак будет у всех детей. Знать только её фенотип недостаточно для выбора вероятности.",
     "assetSha256": [
       "2ad3930a35a44dde1db614fce3a3e9cd59f34b04d8165e19108f69ed730d1135"
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — Inheritance Patterns",
+        "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 28.7 Patterns of Inheritance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance"
+      }
     ]
   },
   {
     "id": "EGEBIOAD1C7D",
+    "answerFormat": "extended",
     "conditionSha256": "8d53f22eb11e3bb1a018d1ab96b4a9a785f59bb074bc83d19ab7c681df6c1f10",
     "answer": "У пустынных грызунов относительная толщина мозгового вещества и максимальная концентрация мочи выше. У бобров ожидается более низкое отношение.",
     "solution": "На графике правее и выше расположены точки с более толстой мозговой зоной и высокой осмотической концентрацией мочи. Длинные петли Генле глубоко погружены в мозговое вещество и помогают создавать осмотический градиент. Благодаря ему вода интенсивнее возвращается из собирательных трубочек в кровь.\n\nЭто экономит воду в пустыне. У полуводных бобров дефицит воды обычно меньше, поэтому по сравнению с грызунами сухих местообитаний ожидаются относительно более короткие петли и меньшая потребность в предельной концентрации мочи.",
     "assetSha256": [
       "b509529c7a030a14ec09dc7a2234663402d442805ba9279ee7b486ad47088b78"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 41.2 The Kidneys and Osmoregulatory Organs",
+        "url": "https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 25.6 Tubular Reabsorption",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
+      }
     ]
   },
   {
     "id": "EGEBIOBB6708",
+    "answerFormat": "extended",
     "conditionSha256": "e367d5c83428c91e24349e86926b6b4a53a08c31497e249d0dbe15e422cf8240",
     "answer": "Стрелка указывает на хлоропласт. В клетках мякоти листа хлоропластов значительно больше, чем в обычных клетках эпидермы.",
     "solution": "Органоид узнаётся по внутренним стопкам мембран — гранам. В хлоропласте идёт фотосинтез. Особенно много хлоропластов в клетках столбчатой ассимиляционной ткани, получающих свет.\n\nЭпидерма защищает лист и пропускает свет к мякоти. Большинство её клеток хлоропластов не имеет. Исключением служат замыкающие клетки устьиц.",
     "assetSha256": [
       "a69cadd19742c4e61dc8b2db95153c6c67a552a7578d07a25c79dec8343c4704"
+    ],
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Chloroplasts and Photosynthesis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26819/"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
     ]
   },
   {
     "id": "EGEBIOBC5DF6",
+    "answerFormat": "extended",
     "conditionSha256": "fa3a474040ada9dced05a5d65c43bda4f1472ddb25d2a6c3f363ac0b2043c247",
     "answer": "Углекислый газ поступает через устьица. Растение с ночным поглощением CO₂ обозначено В.",
     "solution": "На графике пунктирная линия В выше ночью, а днём опускается почти до нуля. Такая динамика характерна для суккулента с САМ-фотосинтезом. Ночью он открывает устьица и временно связывает углекислый газ в органических кислотах.\n\nДнём устьица в основном закрыты, что уменьшает потерю воды. Из органических кислот освобождается CO₂, который используется в синтезе углеводов на свету.",
     "assetSha256": [
       "dfd599f5682f2fb43304564c4439535acbd7a2751df524792b6d124dd228ded0"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 8.3 Using Light Energy to Make Organic Molecules",
+        "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
     ]
   },
   {
     "id": "EGEBIOC42672",
+    "answerFormat": "illustration",
     "conditionSha256": "f59ddc9a096033537e8b2ea2c77fc2793725356dc02232f7b72b786545a09b01",
     "answer": "Кайнозой, палеоген. Класс Пресмыкающиеся. Конечности наземного рычажного типа.",
     "solution": "30–38 млн лет назад — интервал палеогена кайнозойской эры. На рисунке у животного длинный дифференцированный позвоночник с подвижной шеей, развиты рёбра, две пары пятипалых конечностей отходят от туловища по бокам. В совокупности строение соответствует ящерицеобразному пресмыкающемуся.\n\nКости конечности соединены суставами и работают как система рычагов с опорой на пояса конечностей. Конечности с пальцами впервые возникли у древних четвероногих, в школьном курсе — у древних земноводных.",
     "assetSha256": [
       "ec6b03e9d8623acd2d2930f032706d0f8f22bfeb9571ce23c14b00a944203f0a"
+    ],
+    "sources": [
+      {
+        "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart",
+        "url": "https://stratigraphy.org/chart"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
     ]
   },
   {
     "id": "EGEBIOC5B07D",
+    "answerFormat": "illustration",
     "conditionSha256": "d73a07b70d801fd84f1cc236f153e824a9a8fc158917db311ed1e7c3137fc364",
     "answer": "Мезозой, триас. На реконструкции сочетаются признаки птиц и пресмыкающихся.",
     "solution": "Интервал 225–210 млн лет попадает в триасовый период. Черты, обычные у древних рептилий, — зубы в челюстях, длинный хвост из многочисленных позвонков и отдельные пальцы на передних конечностях. К птицам приближают изображённое оперение, перья на передних конечностях и двуногое передвижение. В ответе важно различать видимые кости и признаки, которые художник показал на реконструкции.",
     "assetSha256": [
       "49ca84e3f9dbd595ac0b286274db8bd639b0657ed4bdd1678182b5c72db57bd0"
+    ],
+    "sources": [
+      {
+        "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart",
+        "url": "https://stratigraphy.org/chart"
+      },
+      {
+        "title": "OpenStax. Biology 2e — 29.5 Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      }
     ]
   },
   {
     "id": "EGEBIOCCD2FB",
+    "answerFormat": "explain",
     "conditionSha256": "f92ec20bf4f7949bf3015ef75be24a2fb986ce9125940b26fc8952fb036a4a52",
     "answer": "Лещина — ветроопыляемое однодомное растение.",
     "solution": "Мужские цветки собраны в свисающие серёжки. Ветер раскачивает их и уносит многочисленные лёгкие пыльцевые зёрна. У женских цветков наружу выступают рыльца, на которые оседает пыльца.\n\nРастение цветёт до распускания листьев, поэтому листья не препятствуют движению воздуха и не задерживают пыльцу. На одном изображённом побеге находятся и мужские, и женские цветки. Это признак однодомности.",
     "assetSha256": [
       "6637967ff64c0e0da215a3850f17743a31fdbbb9a5f896ce27a8adb49c015180"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e — 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
     ]
   },
   {
     "id": "EGEBIOD8A8FB",
+    "answerFormat": "illustration",
     "conditionSha256": "a1f78329f63b0498b36be28c9ad821a3462560584abcfceb9d33fd6c423138f3",
     "answer": "2 — нервная ткань. Свойства — возбудимость и проводимость. Источник развития — эктодерма.",
     "solution": "На втором изображении видны тела клеток с многочисленными отростками. В сером веществе спинного мозга находятся тела нейронов, их отростки и клетки нейроглии.\n\nВозбудимость позволяет нейронам отвечать на воздействие изменением электрического состояния мембраны. Проводимость обеспечивает распространение сигнала по отросткам. Нервная система зародыша развивается из эктодермы.",
@@ -260,15 +534,32 @@
       "ddf0401d14e1653663407fc4599f059c1128e70a6ac56fa81437751c408cb853",
       "aaa57f741a6bd90ef9115f3186a5cef6187b37cfde87ac3e30a68d74fb0d83fd",
       "bc43d48e68d032b2936e8b3875b4258fd7ddc365b2fc823a90af69c5ca82e57c"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 12.2 Nervous Tissue",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e — 13.1 The Embryologic Perspective",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective"
+      }
     ]
   },
   {
     "id": "EGEBIOEF2B0F",
+    "answerFormat": "illustration",
     "conditionSha256": "ef536e7dca6c0cd2634151225c74715f8dabfbc8f6c93405483f3f3cf954d0e6",
     "answer": "Профаза первого деления мейоза.",
     "solution": "Двухроматидные гомологичные хромосомы сблизились попарно и образовали биваленты. На левом рисунке между несестринскими хроматидами виден обмен соответствующими участками, на правом — его результат. Конъюгация и кроссинговер характерны для профазы I. По мере её завершения разрушается ядерная оболочка и формируется веретено деления.",
     "assetSha256": [
       "9991e69e922a3e43d18cb291970301647852068b0b001cbd0e54645cf24e7dbc"
+    ],
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — Meiosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK26840/"
+      }
     ]
   }
 ]

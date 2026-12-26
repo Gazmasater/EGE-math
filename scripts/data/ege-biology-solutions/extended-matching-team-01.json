@@ -1,0 +1,572 @@
+[
+  {
+    "id": "EGEBIO0262AC",
+    "answerFormat": "explain",
+    "conditionSha256": "27ec36a0f2f68dc0a50c37b2793a3bb77755e1326561a57914da95aa168413db",
+    "answer": "Признак поддерживает половой отбор при выборе партнёра самками.",
+    "solution": "Большой хвост может мешать движению и спасению от хищника, но его обладатель чаще привлекает самок и оставляет больше потомков. Репродуктивное преимущество способно компенсировать снижение выживаемости. В рамках концепции гандикапа развитие и сохранение дорогого украшения служит сигналом хорошего состояния: жизнеспособный самец способен выжить и при дополнительных затратах. Это вероятностный сигнал, а не прямое измерение качества каждого его гена.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO0B29AC",
+    "answerFormat": "illustration",
+    "conditionSha256": "749de0ff6e63b73eac4406fd6819a1704707ea05ec7895d28d30bac0105bd1e8",
+    "answer": "Профаза митоза гаплоидной клетки.",
+    "solution": "По условию клетка исходно гаплоидна. После удвоения ДНК в ней сохранилась одна хромосома каждого вида, длинная и короткая, но каждая состоит из двух хроматид. Они конденсированы, ядерная оболочка разрушается, на полюсах образуется веретено; экваториальной пластинки ещё нет. Митоз поровну распределяет копии хромосом и сохраняет гаплоидный набор в дочерних клетках, обеспечивая рост или бесполое размножение.",
+    "assetSha256": [
+      "b952b56c7a51685069321b8e402e20fc60fd82efe95e658d5469040309e99aa7"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 10.2 The Cell Cycle",
+        "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO0BB5A3",
+    "answerFormat": "extended",
+    "conditionSha256": "bd817f6397b368d80df20163ad019c8b28eb0dc4ee68d678511542dee60b1aee",
+    "answer": "Ороговение покровов, развитие ячеистых лёгких и рёберного дыхания, лучшее разделение кровотоков.",
+    "solution": "Сухая кожа с роговыми чешуями и щитками уменьшает испарение и защищает на суше. Лёгкие с внутренними перегородками имеют большую поверхность газообмена; движения рёбер изменяют объём грудной клетки и вентилируют их. В желудочке у большинства рептилий появляется неполная перегородка, уменьшающая смешение крови, а у крокодилов желудочки разделены полностью. К органам поступает кровь с более высоким содержанием кислорода.",
+    "sources": [
+      {
+        "title": "Биологический факультет МГУ. Развитие эволюционной биологии от Дарвина до наших дней: учение А. Н. Северцова",
+        "url": "https://evolbiol.bio.msu.ru/index.php/ru/stati/istoriya/razvitie-evolucionnoj-biologii-ot-darvina-do-nasih-dnej"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.4 Reptiles",
+        "url": "https://openstax.org/books/biology-2e/pages/29-4-reptiles"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO0BFAAD",
+    "answerFormat": "extended",
+    "conditionSha256": "ba4c4c7821776d93557f196fb174229e5dbeae32708323cb5a1cb274d4625177",
+    "answer": "Дивергенция. Ближайшие современные родственники на схеме — гиппопотамы.",
+    "solution": "Зубатые и усатые киты произошли от общего предка и разошлись по признакам, связанным, в частности, с разным питанием. Ближайшая внешняя ветвь на дереве ведёт к гиппопотамам: с ними у китообразных наиболее недавний общий предок среди показанных групп. Водные приспособления китов — обтекаемое тело, превращённые в ласты передние конечности, редукция задних конечностей и горизонтальные хвостовые лопасти для движения.",
+    "assetSha256": [
+      "95f462aa1ad2bbccd307fe2a60c1b4cda056bc135c133329df01944f57112b26"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 29.6 Mammals",
+        "url": "https://openstax.org/books/biology-2e/pages/29-6-mammals"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO0D9450",
+    "answerFormat": "explain",
+    "conditionSha256": "4ba9d7a28031e25b23dfb6cc3022faacb9eb8a82ac6f7cde3effee016ad8e28a",
+    "answer": "В воде кислород малорастворим и медленно диффундирует. Его запас пополняют фотосинтез и внутренние воздушные полости.",
+    "solution": "Все живые органы дышат и днём, и ночью. Погружённые листья могут использовать кислород собственного фотосинтеза. У растений с надводными или плавающими листьями кислород воздуха поступает через устьица, а по воздухоносной ткани, аэренхиме, достигает погружённых органов.\n\nНа большой глубине меньше света, поэтому фотосинтез даёт меньше кислорода. Кроме того, глубинные слои удалены от поверхности, где вода насыщается кислородом атмосферы; при слабом перемешивании расход на дыхание и разложение не восполняется достаточно быстро.",
+    "sources": [
+      {
+        "title": "How plants cope with complete submergence. New Phytologist",
+        "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2006.01692.x"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.5 Transport of Water and Solutes in Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO0EC55A",
+    "answerFormat": "extended",
+    "conditionSha256": "bd1ce3d64620045bb0c1ccc5572cb13ce836ef50b3f34b5cac2ad89fb8308034",
+    "answer": "Это метод культуры растительных клеток и тканей, форма искусственного вегетативного размножения.",
+    "solution": "Новое растение возникло из соматической ткани одного организма без образования и слияния гамет. Значит, это вегетативное, то есть бесполое, размножение. Клетки моркови сохраняют генетическую информацию целого растения и в подходящих условиях проявляют тотипотентность: делятся и образуют разные ткани и органы. Зрелые клетки жировой ткани лягушки при простом повторении описанного опыта не дадут целое животное: их обычные возможности дифференцировки ограничены.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 32.3 Asexual Reproduction",
+        "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO1357A9",
+    "answerFormat": "extended",
+    "conditionSha256": "cc31c0338bd3c311e3bb0689805e69412824fdc93d076d7800fffc0ee5637113",
+    "answer": "Первый тон связан с закрытием створчатых клапанов, второй — полулунных.",
+    "solution": "При начале систолы желудочков давление в них превышает давление в предсердиях. Митральный и трёхстворчатый клапаны закрываются, колебания сердечных структур и крови дают I тон. В начале диастолы желудочков давление в них падает ниже давления в аорте и лёгочном стволе. Обратное движение крови закрывает аортальный и лёгочный полулунные клапаны и вызывает II тон.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 19.3 Cardiac Cycle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO1D3C5E",
+    "answerFormat": "extended",
+    "conditionSha256": "f20f5c275b87e82ec39fdf5f25517c0c613b180ddfd6b44bcde642c11eeec547",
+    "answer": "Устойчивость распространилась в результате естественного отбора наследственных вариантов.",
+    "solution": "До действия шампуня особи популяции различались по чувствительности вследствие наследственной изменчивости. Менее чувствительные блохи чаще выживали и оставляли потомство, передавая ему свои варианты генов. За поколения частота таких аллелей увеличивалась. Средство выступило фактором отбора, а наследственные различия представляли его исходный материал.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO2466AD",
+    "answerFormat": "explain",
+    "conditionSha256": "61227e9582547dfdf3db4d52e583a9d43ce8b83d9a53a5f25dcc4495d52ad82a",
+    "answer": "У культур разные требования к температуре и продолжительности тёплого периода.",
+    "solution": "Холодостойкие морковь и свёкла прорастают при сравнительно невысокой температуре, а их всходы переносят весеннюю прохладу, поэтому возможен ранний посев в грунт. Томат и баклажан теплолюбивы, повреждаются заморозками и нуждаются в продолжительном периоде роста до плодоношения. Выращивание рассады в защищённом тепле заранее удлиняет сезон, а высадка после похолоданий сохраняет растения.",
+    "sources": [
+      {
+        "title": "Colorado State University Extension. Vegetable Planting Guide: холодостойкие и теплолюбивые культуры",
+        "url": "https://extension.colostate.edu/resource/vegetable-planting-guide/"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO2AF15D",
+    "answerFormat": "explain",
+    "conditionSha256": "a63e424fd9d40d23504fcf804cfa8273a51ca560616f9509cd584c3617196c5e",
+    "answer": "Терморегуляция усиливает потоотделение. Охлаждает именно испарение пота.",
+    "solution": "Терморецепторы кожи и внутренних сред сообщают о нагревании в центр терморегуляции гипоталамуса. По вегетативным нервам усиливается работа потовых желёз, расширяются кожные сосуды и кровь переносит больше тепла к поверхности. В сухом воздухе пот испаряется, расходуя тепло тела. При температуре воздуха выше температуры кожи это основной механизм охлаждения. Поддержание температуры возможно лишь ограниченное время.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 24.6 Energy and Heat Balance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO3108DE",
+    "answerFormat": "extended",
+    "conditionSha256": "0ceae662f1352c76d49cebaac5c0d3885d9655cea710abde6b889531f5a527f3",
+    "answer": "Среди живых в первом скрещивании 6 : 2 : 3 : 1, во втором — 2 : 1.",
+    "solution": "Обозначим A — хохолок, a — его отсутствие, B — нормальное оперение, b — шелковистое. Все живые хохлатые особи имеют Aa, так как AA погибают. Рождение aabb означает, что оба нормальных по оперению родителя дают b. Первое скрещивание: AaBb × AaBb, гаметы каждого AB, Ab, aB, ab.\n\nИз 16 частей потомства 1 AABB, 2 AABb, 1 AAbb гибнут. Живы 2 AaBB + 4 AaBb (хохлатые нормальные), 2 Aabb (хохлатые шелковистые), 1 aaBB + 2 aaBb (без хохолка нормальные), 1 aabb (без хохолка шелковистый). Получаем 6 : 2 : 3 : 1.\n\nДля второго скрещивания выбраны хохлатые особи, гомозиготные по нормальному оперению: AaBB × AaBB. Гаметы AB, aB. Из четырёх частей AABB гибнет, 2 AaBB хохлаты, 1 aaBB без хохолка. Все живые нормально оперены, расщепление 2 : 1. Локусы наследуются независимо, отклонение от обычного расщепления вызвано летальностью AA.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO33A9DB",
+    "answerFormat": "extended",
+    "conditionSha256": "06c51c1bb62122a31b9105a853f7c7dfb9fa8504d7274099ca935e210c55ed59",
+    "answer": "У хищников глаза обычно обращены вперёд, у травоядных — в стороны.",
+    "solution": "У хищника поля зрения правого и левого глаза сильно перекрываются. Бинокулярное зрение помогает оценивать расстояние до жертвы и точно направлять бросок. Боковое расположение глаз травоядного даёт широкий обзор, в том числе по сторонам и частично сзади. Это позволяет заметить приближение хищника, продолжая кормиться.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO3EF157",
+    "answerFormat": "extended",
+    "conditionSha256": "712a43ae0ce56a6305858a04a47b8306fb2da0a3b2bc494fdf49a365a03b2a7e",
+    "answer": "Оболочки глаза — наружная фиброзная, средняя сосудистая и внутренняя сетчатая.",
+    "solution": "Наружная оболочка включает плотную склеру, защищающую глаз и сохраняющую его форму, и прозрачную роговицу, пропускающую и преломляющую свет. Сосудистая оболочка питает ткани, её пигмент поглощает рассеянный свет. К этому слою относятся также радужка, регулирующая диаметр зрачка, и ресничное тело, участвующее в аккомодации. Палочки и колбочки сетчатки преобразуют световое раздражение в электрические сигналы.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO46A45E",
+    "answerFormat": "extended",
+    "conditionSha256": "f22ff420468b0c2c796e403b18df58098d4e2520135e25c128e69db27fd16a1c",
+    "answer": "При развившемся первичном гипотиреозе свободный тироксин снижается, ТТГ повышается.",
+    "solution": "Повреждение клеток щитовидной железы и нарушение синтеза гормонов уменьшают поступление Т4 в кровь. Ослабевает отрицательная обратная связь с гипофизом и гипоталамусом, вследствие чего гипофиз усиливает выделение ТТГ. Заместительная терапия аналогом тироксина восполняет недостающий гормон и может уменьшить обусловленные гипотиреозом симптомы. Она не устраняет сам аутоиммунный процесс.",
+    "assetSha256": [
+      "9c2ec28317094fcb447f10b418d166aff3c1100971eaf397f87aa9fbdffa0652"
+    ],
+    "sources": [
+      {
+        "title": "American Thyroid Association. Hashimoto’s Thyroiditis: диагностика и заместительная терапия",
+        "url": "https://www.thyroid.org/hashimotos-thyroiditis/"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 17.3 The Pituitary Gland and Hypothalamus",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 17.4 The Thyroid Gland",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO4A21A2",
+    "answerFormat": "explain",
+    "conditionSha256": "dc05515f61b8e70de6a6dccd5ac0443b1fa548dfc4751162bc01ce1a46382e78",
+    "answer": "Выросты увеличивают поверхность дополнительного воздушного дыхания при недостатке кислорода в воде.",
+    "solution": "Проглоченный атмосферный воздух соприкасается с тонкой влажной поверхностью, густо пронизанной капиллярами. Кислород может диффундировать в кровь. Такое приспособление выгодно в тёплом, часто тропическом климате, поскольку с повышением температуры растворимость кислорода в воде падает. В загрязнённых органикой водоёмах его интенсивно потребляют разлагающие органику микроорганизмы. Сходная нехватка кислорода способствует отбору сходных приспособлений.",
+    "assetSha256": [
+      "b89a053fa975975941ec2c950015238fb2dca779e8a80c49bf66264b276bd936"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.2 Fishes",
+        "url": "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO4D1357",
+    "answerFormat": "illustration",
+    "conditionSha256": "2b7f3fff0ff9d3f9fb77aeea1570d150211d35163208811fead2057923731e73",
+    "answer": "1 — замыкающие клетки устьица в эпидерме листа.",
+    "solution": "Две клетки окружают устьичную щель. Когда меняется их тургор, щель открывается или закрывается. Так регулируются поступление углекислого газа, выход газов и испарение воды. Замыкающие клетки принадлежат кожице листа. У них есть хлоропласты, которых обычно нет в соседних основных клетках эпидермы, и неодинаково утолщённые стенки.",
+    "assetSha256": [
+      "582fb10c8c69e7b5e6222dedb1d1225552963db0628d5ecb8475f8ecc0f7fc46"
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=23202",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "Казанский федеральный университет. Практикум по физиологии растений, раздел «Водный обмен»",
+        "url": "https://kpfu.ru/portal/docs/F1311509096/Praktikum.po.fiziologii.rastenij.pdf#page=23"
+      },
+      {
+        "title": "Сибирский федеральный университет. Ботаника. Анатомия и морфология растений: устьичный аппарат",
+        "url": "https://bio.sfu-kras.ru/files/1165_u_lab_1.pdf#page=30"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO574957",
+    "answerFormat": "explain",
+    "conditionSha256": "b43bbfae764f2bb4f1c9039ddf91152cdb4ea10c774eccb7454c3030c44b095f",
+    "answer": "У близких родственников выше вероятность носительства одного и того же редкого рецессивного аллеля.",
+    "solution": "Родственники могут унаследовать такой аллель от общего предка и оставаться здоровыми гетерозиготами. Если оба передадут ребёнку рецессивный аллель, он окажется в гомозиготном состоянии и соответствующее наследственное заболевание может проявиться. Для пары носителей одного аутосомно-рецессивного варианта вероятность такого исхода в каждой беременности равна ⟦1¦4⟧. Это изменение вероятности, а не обязательный результат родства.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO5AE550",
+    "answerFormat": "extended",
+    "conditionSha256": "0a5fd82c3932376d3532a3190caabe4b6082f79e59d54667bf9de41db814d339",
+    "answer": "В хлоропласте накапливается временный крахмал, в лейкопласте — долговременный запас.",
+    "solution": "В зелёном листе продукты фотосинтеза временно откладываются мелкими зёрнами крахмала. Затем крахмал расщепляется, а сахара, преимущественно в виде сахарозы, переносятся по флоэме в запасающие органы. Там амилопласты, разновидность лейкопластов, вновь превращают сахара в крахмал и накапливают крупные зёрна. Примеры — клубни картофеля, корневища и запасающие корни.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 30.5 Transport of Water and Solutes in Plants",
+        "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 8.2 The Light-Dependent Reactions of Photosynthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 8.3 Using Light Energy to Make Organic Molecules",
+        "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO618A51",
+    "answerFormat": "extended",
+    "conditionSha256": "01eff30520315e939fb053b8fadcb42f0ed4880db4bfdc0f6ffbbee9b64a350e",
+    "answer": "Мужской гаметофит — пыльцевое зерно и развивающаяся из него пыльцевая трубка.",
+    "solution": "Пыльцевое зерно развивается митозом из гаплоидной микроспоры и имеет оболочки. В нём формируются вегетативная и генеративная клетки. Вегетативная образует пыльцевую трубку, по которой к зародышевому мешку попадают два спермия — продукты митоза генеративной клетки. Один сливается с яйцеклеткой и образует зиготу, второй — с центральной клеткой, давая начало эндосперму.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO61C852",
+    "answerFormat": "extended",
+    "conditionSha256": "a5b68a7a50e0ba44dc4041d9dca9f37649a457c390b3c3506f8de21c8be05870",
+    "answer": "Распушение уменьшает теплоотдачу, дрожь и питание поддерживают теплопродукцию, кочёвки помогают находить корм.",
+    "solution": "Между распушёнными перьями задерживается неподвижный воздух, плохо проводящий тепло. Непроизвольные сокращения мышц при дрожи выделяют тепло. Частое кормление восполняет энергетические затраты на поддержание постоянной температуры. Кочуя между участками, птицы находят новые семена, плоды или другие доступные зимой корма.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.5 Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 24.6 Energy and Heat Balance",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO7E005D",
+    "answerFormat": "extended",
+    "conditionSha256": "457ff80297fc2a237eaeac8f674398cae4325836ea4843daba6ba56022629331",
+    "answer": "Мочевины в крови станет меньше, мочи — больше, реабсорбция воды ослабеет.",
+    "solution": "В солёной среде накопление мочевины повышает осмотическую концентрацию жидкостей тела и уменьшает потерю воды. После перехода в пресную среду такой уровень мочевины не нужен. Вода поступает через проницаемые покровы по осмосу. Чтобы удалить избыток, в почечных канальцах уменьшается обратное всасывание воды и выделяется больший объём разбавленной мочи.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 41.1 Osmoregulation and Osmotic Balance",
+        "url": "https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO7E8752",
+    "answerFormat": "explain",
+    "conditionSha256": "dc5b550aaacdf17587013ce1b2ec2747541d16a68b1c50948e11307664d62cc0",
+    "answer": "Последовательные эффекты основателя — частный случай генетического дрейфа.",
+    "solution": "При расселении из Африки новые поселения возникали из сравнительно малых групп. Каждая группа несла случайную часть исходного набора аллелей. Часть редких вариантов терялась, некоторые аллели фиксировались, и средняя гетерозиготность снижалась.\n\nПредки коренных жителей Америки прошли через последовательность таких переселений, что согласуется с минимальными значениями на рисунке. Американская и австралийская линии расселялись раздельно. Дрейф случаен, поэтому в них могли оказаться фиксированными разные аллели и разные локусы.",
+    "assetSha256": [
+      "5053a54ff632f07ab2351b901b8ab687f393f4058ab8eb849f508db7ad6210bd"
+    ],
+    "sources": [
+      {
+        "title": "Ramachandran et al. Serial founder effect originating in Africa. PNAS",
+        "url": "https://web.stanford.edu/group/rosenberglab/papers/RamachandranEtAl2005-PNAS.pdf"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 19.2 Population Genetics",
+        "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO880DD7",
+    "answerFormat": "cross",
+    "conditionSha256": "63a49d32d40513b6254afb7abd5fc7d8f9d17758da68cff8dade642eedb50fce",
+    "answer": "Гребень определяется аутосомой, чёрная окраска — доминантным аллелем в Z-хромосоме.",
+    "solution": "A — листовидный гребень, a — гороховидный; Zᴮ — чёрное, Zᵇ — рябое оперение. Единообразие формы гребня в обоих направлениях скрещивания указывает на доминирование и исходные гомозиготы. У птиц самка ZW, самец ZZ.\n\nI. ♀ AA ZᴮW × ♂ aa ZᵇZᵇ. Яйцеклетки A Zᴮ, A W; сперматозоиды a Zᵇ. Дочери Aa ZᵇW — листовидные рябые, сыновья Aa ZᴮZᵇ — листовидные чёрные, ожидаются поровну. Дочери получают единственную Z от рябого отца, у сыновей проявляется чёрный материнский аллель.\n\nII. ♀ aa ZᵇW × ♂ AA ZᴮZᴮ. Яйцеклетки a Zᵇ, a W; сперматозоиды A Zᴮ. Дочери Aa ZᴮW и сыновья Aa ZᴮZᵇ — все листовидные чёрные.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 12.2 Characteristics and Traits",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 13.1 Chromosomal Theory and Genetic Linkage",
+        "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO99565B",
+    "answerFormat": "explain",
+    "conditionSha256": "df205b88e2925c386e7779f1ddc404a8e3fdffa9e7b09b845beb3c7711aa46b6",
+    "answer": "Пастбищная цепь. Хищная птица находится на пятом трофическом уровне.",
+    "solution": "Трава — продуцент (I), насекомое поедает траву (II), лягушка ест насекомое (III), змея ест лягушку (IV), птица охотится на змею (V). Если инсектицид устойчив и выводится медленнее, чем поступает с пищей, он накапливается в тканях. Для питания каждому хищнику требуется много жертв, и концентрация вещества возрастает на следующих уровнях. У птицы возможна токсическая доза даже при малой исходной концентрации в среде.",
+    "assetSha256": [
+      "11f321b58b0416a95036837a63435f8fa172033ca4bcc211ecbf10d9bca61c2a"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOACDC5E",
+    "answerFormat": "explain",
+    "conditionSha256": "f8de52c50df6652cbf7ff8f807808a9521527ac365659afc1572bb445793a0fe",
+    "answer": "Эпителий уплощается, капилляры приближаются к поверхности газообмена. Сурфактант уменьшает поверхностное натяжение.",
+    "solution": "На рисунке относительно высокие клетки сменяются тонким плоским эпителием, а капилляры оказываются ближе к его поверхности. Расстояние диффузии между воздухом и кровью сокращается. Сурфактант покрывает альвеолы и препятствует их спадению при выдохе. В рассматриваемой модели повышение концентрации липидов и белков увеличивает вязкость слоя, затрудняет перенос газов через него, поэтому интенсивность газообмена снижается.",
+    "assetSha256": [
+      "258ea574dbc75d4f2ecc0498bd25861b0b494232b3442a0ef01c34b4a029ddc4"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 22.7 Embryonic Development of the Respiratory System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-7-embryonic-development-of-the-respiratory-system"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOB6DC53",
+    "answerFormat": "explain",
+    "conditionSha256": "3eb326dde78eca8382eaa462223cfad3cb65f66d31f1fdf4197e8cc9e7b864f9",
+    "answer": "Межвидовая конкуренция и конкурентное исключение при совпадении экологических ниш.",
+    "solution": "Первый и второй виды искали одну пищу в одном слое воды. При ограниченном запасе бактерий второй вид получал достаточно ресурсов для размножения, а первый постепенно исчез. Третий вид питался дрожжами у дна и потому мог существовать вместе с каждым из остальных. Опыт показывает, что устойчивое сосуществование облегчается разделением ресурсов и пространства, а при совпадении ниш один из конкурентов может вытеснить другого.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 23.3 Groups of Protists",
+        "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOC2C85F",
+    "answerFormat": "extended",
+    "conditionSha256": "4fb559383499e8beeb901eef5f98ee801e666198e7d226a47d66ea58d2dfddbf",
+    "answer": "У высокогорных лам сродство гемоглобина к кислороду выше.",
+    "solution": "В высокогорье парциальное давление кислорода меньше. Более высокое сродство позволяет загружать гемоглобин кислородом уже при его низком давлении в лёгких. Кислородная ёмкость крови в первую очередь зависит от количества гемоглобина в единице объёма — от числа эритроцитов и содержания гемоглобина в каждом. Размер и форма эритроцитов, а у млекопитающих отсутствие ядра, влияют на доступное для гемоглобина место и эффективность газообмена. Сродство определяет степень насыщения при данном давлении, ёмкость — максимум связанного кислорода.",
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 18.3 Erythrocytes",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIODAE756",
+    "answerFormat": "explain",
+    "conditionSha256": "17e333f92c1d235512fca5cf8de05b08acdbe073a6dcb49e4f83a5aa411d4384",
+    "answer": "Аммиак и мочевина — продукты азотистого обмена, прежде всего распада аминокислот.",
+    "solution": "При удалении аминогрупп аминокислот образуется токсичный аммиак. Головастик живёт в воде, и аммиак может удаляться через покровы и жабры непосредственно в среду, где быстро разбавляется. Взрослые амфибии проводят значительную часть времени на суше. В печени азот включается в менее токсичную мочевину, которую можно транспортировать и накапливать до выведения с меньшим расходом воды.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 29.3 Amphibians",
+        "url": "https://openstax.org/books/biology-2e/pages/29-3-amphibians"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 41.4 Nitrogenous Wastes",
+        "url": "https://openstax.org/books/biology-2e/pages/41-4-nitrogenous-wastes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIODBF95A",
+    "answerFormat": "illustration",
+    "conditionSha256": "7fea6621f25e7dbab11f83fbea05243de826c22f62e97366e7ab9b9e75be3703",
+    "answer": "А — зигота, Б — зародыш. 1 — верхушка побега, 2 — верхушка корня, 3 — семядоли.",
+    "solution": "После первого деления зиготы развивается многоклеточный зародыш. Между семядолями находится верхушечная меристема побега (1), из неё развивается зародышевая почечка и далее надземный побег. На противоположном конце меристема (2) формирует зародышевый корешок. Парные боковые выросты (3) — семядоли двудольного растения. Клетки меристемы делятся митозом, обеспечивают верхушечный рост и дают начало другим тканям.",
+    "assetSha256": [
+      "6b7056fe8820ccb23380b9bb335049dc244ad853270ea4d42efe54fa3e130c4a"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 26.3 Angiosperms",
+        "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIODD7452",
+    "answerFormat": "extended",
+    "conditionSha256": "3e4a4a01390f649ba75a43ee5679f9d1d511ef0eb9b8c6734dd5b353edbf5b06",
+    "answer": "Прикрепление к хозяину, защитные покровы, обмен при недостатке кислорода и высокая плодовитость.",
+    "solution": "1. Присоски, а у некоторых ленточных ещё и крючья удерживают паразита внутри хозяина. 2. Покровы защищают от химических и механических воздействий; у ленточных через них всасываются уже переваренные питательные вещества. 3. Анаэробные пути получения энергии позволяют жить при недостатке кислорода. 4. Образование большого числа яиц компенсирует низкую вероятность того, что отдельное потомство продолжит жизненный цикл. 5. У многих видов гермафродитизм расширяет возможности размножения.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 28.3 Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans",
+        "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOE84757",
+    "answerFormat": "extended",
+    "conditionSha256": "54ac5ad587c5d0701dba39e0c3e128c8e7dba7d2c3cc3d10b90a9f9626f5f217",
+    "answer": "Разделение ярусов и сроков цветения, перенос пыльцы и ограничение самоопыления.",
+    "solution": "1. Деревья, кустарники и травы занимают разные ярусы, а корни осваивают разные слои почвы, что ослабляет конкуренцию за свет, воду и соли. 2. Многие весенние травы цветут до распускания листвы у деревьев; различающиеся сроки также уменьшают конкуренцию за опылителей. 3. Окраска, запах, нектар и форма цветка привлекают опылителей и обеспечивают перенос пыльцы между растениями одного вида. 4. Раздельнополые цветки или неодновременное созревание тычинок и рылец увеличивают вероятность перекрёстного опыления.",
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 32.2 Pollination and Fertilization",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      },
+      {
+        "title": "OpenStax. Biology 2e, § 30.4 Leaves",
+        "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOEA4D5E",
+    "answerFormat": "illustration",
+    "conditionSha256": "42ffdf889f3318bb9324ff73110b45f6b52e981bebcf54379b327da8d6df862d",
+    "answer": "1 — губчатое вещество, 2 — костномозговая полость диафиза.",
+    "solution": "Между перекладинами губчатого вещества (1) находится красный костный мозг. В нём происходит кроветворение — образуются эритроциты, лейкоциты и предшественники тромбоцитов. В полости диафиза взрослого (2) преобладает жёлтый костный мозг. Он богат жировыми клетками и служит энергетическим запасом.",
+    "assetSha256": [
+      "140a1d8fbb3aa91f271e06b41b0a9093b52ec912a7782e4292ecbca794ecce5d"
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=23190",
+      "comparison": "identical"
+    },
+    "sources": [
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 4.3 Connective Tissue Supports and Protects",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+      },
+      {
+        "title": "OpenStax. Anatomy and Physiology 2e, § 6.3 Bone Structure",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOF44BAE",
+    "answerFormat": "illustration",
+    "conditionSha256": "d5ca3af862058ff034ee030849c97c777f5c3ba8c5ea12cd2b0f5be9b8ef049f",
+    "answer": "Профаза II мейоза.",
+    "solution": "Исходная клетка была диплоидной, но здесь по одной длинной и короткой хромосоме: гомологичных партнёров нет, они уже разошлись в первом делении. Обе хромосомы ещё двуххроматидные, поэтому набор n2c. Хромосомы конденсированы, но ещё не заняли экватор. Ядерная оболочка показана разрушающейся пунктирной линией. У двух полюсов формируются нити нового веретена. Совокупность признаков указывает на начало второго мейотического деления.",
+    "assetSha256": [
+      "95b4da9fbe0350baf749e9d3e8eb8390dbc5d5dc33186d482fdcc345b70f372b"
+    ],
+    "sources": [
+      {
+        "title": "OpenStax. Biology 2e, § 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56166",
+      "comparison": "identical"
+    }
+  }
+]

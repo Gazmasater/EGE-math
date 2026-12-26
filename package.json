@@ -74,7 +74,7 @@
     "audit:ege-biology:solutions": "node scripts/publish-ege-biology-solutions.js",
     "check:ege-biology:solutions": "node scripts/check-ege-biology-solutions.js",
     "publish:ege-biology:solutions": "node scripts/publish-ege-biology-solutions.js --apply",
-    "test:ege-biology": "node --test scripts/ege-biology.test.js scripts/fetch-oge.test.js",
+    "test:ege-biology": "node --test scripts/ege-biology.test.js scripts/ege-biology-guidance.test.js scripts/fetch-oge.test.js",
     "fetch:ege-biology": "node --use-system-ca scripts/fetch-oge.js ege-biology",
     "audit:ege-biology": "node scripts/audit-oge-catalog.js ege-biology",
     "audit:ege-biology:pages": "node scripts/audit-oge-pages.js ege-biology",

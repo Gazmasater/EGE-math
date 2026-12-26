@@ -1,236 +1,462 @@
 [
   {
     "id": "EGEBIO028455",
+    "answerFormat": "table",
     "conditionSha256": "e56578cd0e8f4a0df55a9cdb43c50bb7ab0bfc603cfb5a4d2d5e0e5e663f214f",
     "answer": "852",
     "solution": "Завитки на схеме изображают улитки внутреннего уха. Рецепторный аппарат слуха — кортиев орган. Сигнал идёт по слуховой части преддверно-улиткового нерва к слуховой коре височной доли.\n\nА — 8 (кортиев орган).\nБ — 5 (преддверно-улитковый нерв).\nВ — 2 (височная доля коры).\n\nОтвет: 852.",
     "assetSha256": [
       "a0e2a91782ca1c1142b5b1870a066aa48bf058255b94041ce659f91af33a3ad0"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/028455/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/028455/reshenie/",
+    "sources": [
+      {
+        "title": "StatPearls. Neuroanatomy, Ear — отделы уха и слуховой путь",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK551658/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63850",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO058E5F",
+    "answerFormat": "table",
     "conditionSha256": "493510adf3cda149ed776bcbafe76931e89f6f49e37271df2131151f6158a782",
     "answer": "176",
     "solution": "Ареалы орангутанов расположены на разных островах. Физическая преграда ограничивает обмен генами между популяциями и указывает на географическое видообразование. Из предложенных примеров подходят сосны с различающимися областями распространения.\n\nА — 1 (географический).\nБ — 7 (наличие физической преграды (горных хребтов, водоёмов, пустынь)).\nВ — 6 (распространение сосны сибирской и сосны турецкой).\n\nОтвет: 176.",
     "assetSha256": [
       "0596460e485c3b60ba6abaead7489467173a599ab83df2a1dafb38e4ec9fec08"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/058e5f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/058e5f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 18.2 Formation of New Species",
+        "url": "https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=70737",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO08192D",
+    "answerFormat": "table",
     "conditionSha256": "11a4b9c4ad84222f6b45cd11254af5d602b5ba562747f5cb9515cb95812f4986",
     "answer": "347",
     "solution": "У изображённого морского животного выросты напоминают окружающие водоросли. Это маскировка. Среда водная, из перечисленных свойств для неё характерна высокая плотность.\n\nА — 3 (водная).\nБ — 4 (высокая плотность).\nВ — 7 (маскировка).\n\nОтвет: 347.",
     "assetSha256": [
       "92bd9f2d01e443499a204b6f2ecaa16421a968af97a18db25cc01a10a090864d"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/08192d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/08192d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ]
   },
   {
     "id": "EGEBIO110C50",
+    "answerFormat": "table",
     "conditionSha256": "fd9564a99cc1dcc94818960dfaf04785a7198833a69b2a6a2ba263394f5bc2a5",
     "answer": "185",
     "solution": "Видна одна цепь с разными боковыми группами. Порядок остатков аминокислот задаёт первичную структуру белка. Соседние остатки в цепи соединены ковалентными пептидными связями.\n\nА — 1 (первичная структура).\nБ — 8 (пептидные связи).\nВ — 5 (аминокислота).\n\nОтвет: 185.",
     "assetSha256": [
       "23da761effbb97f65d14e06b408506ef4a9a6bc8d7b4bd36a5d32bc30e8de7d8"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/110c50/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/110c50/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55864",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO1BDF78",
+    "answerFormat": "table",
     "conditionSha256": "bac09021c1d8d9420c3a59937acc3704c45def6c8f97583bf1618ab09fb3d593",
     "answer": "725",
     "solution": "На графике меняется численность жертвы и связанных с ней хищников в разные годы. Такие изменения называют популяционными волнами. При резком сокращении численности случайный состав выживших может изменить частоты аллелей.\n\nА — 7 (популяционные волны).\nБ — 2 (колебания численности популяции под влиянием условий среды).\nВ — 5 (изменение частот аллей в популяции).\n\nОтвет: 725.",
     "assetSha256": [
       "36b44db88685788a31fdab384b97f5681569191574eb3ac76156e369571b6f0e"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1bdf78"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/1bdf78",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 45.4 Population Dynamics and Regulation",
+        "url": "https://openstax.org/books/biology-2e/pages/45-4-population-dynamics-and-regulation"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=65805",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO231838",
+    "answerFormat": "table",
     "conditionSha256": "ce760301360c31c85e53cd4fea046c087e79454089f1542f101b542533638947",
     "answer": "173",
     "solution": "В конце схемы образуются одна крупная клетка и малые направительные тельца. Это овогенез. В зоне I число исходных клеток возрастает благодаря митозу, следовательно, это зона размножения.\n\nА — 1 (овогенез).\nБ — 7 (зона размножения).\nВ — 3 (митоз).\n\nОтвет: 173.",
     "assetSha256": [
       "4acfa0d018cc412bdabf4207b7c65c65610a652886b3396c220f09382e7e7919"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/231838/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/231838/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.3 Human Reproductive Anatomy and Gametogenesis",
+        "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO315281",
+    "answerFormat": "table",
     "conditionSha256": "bfbcb7e121d2c24245e6bdab7db64f4b7e1fffe518c98d129bab9dfa2ff13e61",
     "answer": "427",
     "solution": "Каждая двухроматидная хромосома независимо расположена на экваторе. В клетке представлены гомологи, объединённых в пары бивалентов нет. Это метафаза митоза диплоидной клетки. После репликации хромосом по-прежнему 2n, количество ДНК равно 4c.\n\nА — 4 (митоз).\nБ — 2 (метафаза).\nВ — 7 (2 n 4 c).\n\nОтвет: 427.",
     "assetSha256": [
       "59d4cd325bceadbf4a089ef4e5502135b70195f2a1329e7838074c13381a8081"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/315281/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/315281/reshenie/",
+    "sources": [
+      {
+        "title": "Alberts и др. Molecular Biology of the Cell — The Mechanics of Cell Division",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK21065/"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56162",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO3260C4",
+    "answerFormat": "table",
     "conditionSha256": "6e06fa35f8bc9277a07bf0bc37cf58f2e05c2718849a73f500dd3c29cc12df79",
     "answer": "357",
     "solution": "Пик остаётся на прежнем месте, но распределение сужается. При стабилизирующем отборе особи со средним значением признака имеют преимущество перед крайними вариантами. Из списка подходит длительное сохранение признаков гинкго. Гинкго относится к флоре, слово «фауне» в варианте 7 употреблено ошибочно.\n\nА — 3 (стабилизирующий).\nБ — 5 (наибольшей приспособленностью обладают особи со средним значением признака).\nВ — 7 (сохранение в неизменном виде в современной фауне растения гинкго).\n\nОтвет: 357.",
     "assetSha256": [
       "11fdb92f9a00cf915d6a96c1b026d43b9c35993624627c02ae030c803e0c22a7"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3260c4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3260c4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57092",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO396CC4",
+    "answerFormat": "table",
     "conditionSha256": "f5d59f12b0ffe807e234b2b285a6f95dcba8c40ac0b1a5476aae94b692d39188",
     "answer": "148",
     "solution": "На экваторе расположены пары гомологичных двухроматидных хромосом — биваленты. Так выглядит метафаза первого деления мейоза. Разделение гомологов произойдёт в следующей фазе.\n\nА — 1 (мейоз).\nБ — 4 (метафаза I).\nВ — 8 (выстраивание бивалентов в зоне экватора).\n\nОтвет: 148.",
     "assetSha256": [
       "86ea4999fccadbc2bb9084f67f7ba7ce22cef0523ccead1c58a5c6c1b8e951e6"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/396cc4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/396cc4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56162",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO3D1AC1",
+    "answerFormat": "table",
     "conditionSha256": "40cdb9a3f89875ef21622b908971254530b5da3925fd3f434f93df0ac92a3c64",
     "answer": "427",
     "solution": "Скобка показывает наружный слой кожи — эпидермис. Его образует многослойный плоский ороговевающий эпителий. Он создаёт защитный покров, препятствует повреждению и чрезмерной потере воды.\n\nА — 4 (эпидермис).\nБ — 2 (эпителиальная).\nВ — 7 (защитная).\n\nОтвет: 427.",
     "assetSha256": [
       "86e704864703c828faea9c934bd436c2c4f80aac5959ae8f4ed78380ac032958"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3d1ac1/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3d1ac1/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=31738",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO3F13E4",
+    "answerFormat": "table",
     "conditionSha256": "93ffc7c09a32cab85ca6428a879b60e13d0b7a58201071cd3b7726d077c4725d",
     "answer": "357",
     "solution": "Последовательные кривые распределения смещаются в одну сторону. Значит, меняется среднее значение признака — действует движущий отбор. При изменении среды он может приводить к новому приспособлению, например к преобладанию крабов с меньшей головогрудью.\n\nА — 3 (движущий).\nБ — 5 (формирует новые приспособления к условиям среды).\nВ — 7 (уменьшение размеров головогруди у крабов, обитающих в мутной воде).\n\nОтвет: 357.",
     "assetSha256": [
       "800ab18d004c7ba302c8c6c48540809a21be284e4930c0beb34dc1636d693d67"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3f13e4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3f13e4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57092",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO3FEE8D",
+    "answerFormat": "table",
     "conditionSha256": "7c9a0f4e42a0bba766359542d2c26de751acfcd792b5e3216cc4d1aceae8f84b",
     "answer": "763",
     "solution": "Показаны конечности животных разных отрядов, приспособленные к разным способам передвижения. Это морфологические особенности. Сравнение надвидовых групп относится к макроэволюции. Специализация конечности под конкретные условия — идиоадаптация.\n\nА — 7 (морфологическая).\nБ — 6 (макроэволюция).\nВ — 3 (идиоадаптация).\n\nОтвет: 763.",
     "assetSha256": [
       "c633634bf4ea59d0bc8edf2c407b8f72d01833598fe5cd1353e12aebbde18aa3"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3fee8d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/3fee8d/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=71816",
+      "comparison": "identical"
+    }
   },
   {
     "id": "EGEBIO429B34",
+    "answerFormat": "table",
     "conditionSha256": "45cd045c65f65fd04b15369bcb0860351577873e1602edc30f87a5ec262f20a3",
     "answer": "157",
     "solution": "Крупные клыки и острые щёчные зубы приспособлены к удержанию добычи и разрезанию мяса. В предложенной цепи животное питается растительноядными и является консументом второго порядка. Если отсчитывать от продуцентов, это третий трофический уровень.\n\nА — 1 (консумент II порядка).\nБ — 5 (третий).\nВ — 7 (плотоядность).\n\nОтвет: 157.",
     "assetSha256": [
       "862b3b5fe2e36a63c7a4f54c0f5f7386f151330835cc89386013563e3041e168"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/429b34/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/429b34/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55963",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO518E6C",
+    "answerFormat": "table",
     "conditionSha256": "2f80daa5cc2849f6683ea2a79df09efc7c1241e9507f22d712ecb3ef122011b8",
     "answer": "843",
     "solution": "От глаз пути идут в задние отделы коры. Свет воспринимает сетчатка. Зрительный нерв проводит сигнал от глаза, а корковый зрительный центр находится в затылочной доле.\n\nА — 8 (сетчатка).\nБ — 4 (зрительный нерв).\nВ — 3 (затылочная доля коры).\n\nОтвет: 843.",
     "assetSha256": [
       "a610c875d79cc341d04e50ee2fa9f9efa50257f8d7418ca3b3128f9b0b3767ed"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/518e6c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/518e6c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 36.5 Vision",
+        "url": "https://openstax.org/books/biology-2e/pages/36-5-vision"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=63850",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO559E1A",
+    "answerFormat": "table",
     "conditionSha256": "4de44dd1032b4efac007c50dd45662c77cb5329c921d3af932c6d92aac90c43a",
     "answer": "375",
     "solution": "Характерная укладка в виде клеверного листа указывает на транспортную РНК. В эукариотической клетке такая РНК синтезируется в ядре. На одной из петель расположен антикодон, который узнаёт соответствующий кодон иРНК.\n\nА — 3 (транспортная).\nБ — 7 (ядро).\nВ — 5 (антикодон).\n\nОтвет: 375.",
     "assetSha256": [
       "66e06cb660941b23c1c3cb4e93aa133faf47e6997d312813cb5dbd6ae0669388"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/559e1a"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/559e1a",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ]
   },
   {
     "id": "EGEBIO5E407F",
+    "answerFormat": "table",
     "conditionSha256": "8f35f7865adb8fbf3db07437932bf6539ea6204bc9c417d9030962a5d1fa4b0c",
     "answer": "378",
     "solution": "Из предложенных представителей изображению двуногого предка с выступающими челюстями и низким лбом соответствует австралопитек. У него выражен надглазничный рельеф. Останки австралопитеков известны из Африки.\n\nА — 3 (австралопитек).\nБ — 7 (низкий лоб, надглазничный валик, выступающие вперёд челюсти).\nВ — 8 (Африка).\n\nОтвет: 378.",
     "assetSha256": [
       "04afe76d5e01c9a35fe43b2075c0886e480b407fb07f9c108fbd98fdb04ae8c8"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5e407f/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/5e407f/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.7 The Evolution of Primates",
+        "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates"
+      }
+    ]
   },
   {
     "id": "EGEBIO61EEF4",
+    "answerFormat": "table",
     "conditionSha256": "ed38d116c60d41f6794ef50a5794c74565ec65dc64dca9755d3c27b7ec87c88a",
     "answer": "267",
     "solution": "У зародыша сверху видна закладка нервной трубки, поэтому это нейрула. Стрелка указывает на средний слой между наружным покровом и кишечной трубкой. Из мезодермы развиваются в том числе мышцы, сердце и почки.\n\nА — 2 (нейрула).\nБ — 6 (мезодерма).\nВ — 7 (почки, мышцы, сердце).\n\nОтвет: 267.",
     "assetSha256": [
       "a1ed8e948f36bb22e173462f4aaeaddfbbe02008072942cd64756260d53e3bcc"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/61eef4/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/61eef4/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      }
+    ]
   },
   {
     "id": "EGEBIO6299EF",
+    "answerFormat": "table",
     "conditionSha256": "5044277097f0dcc3db0a7356f88c2dd6af8849438856811e5d9caa3e68cbb4a6",
     "answer": "763",
     "solution": "Форма клюва — особенность строения, поэтому приспособленность морфологическая. Сравнение отрядов относится к надвидовому уровню — макроэволюции. Специализация клюва для разных способов питания служит примером идиоадаптации.\n\nА — 7 (морфологическая).\nБ — 6 (макроэволюционный).\nВ — 3 (идиоадаптация).\n\nОтвет: 763.",
     "assetSha256": [
       "881451889d3bc9728376f39d69bbc31eea3f0ea7014379ff3c8056a9657a9a23"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6299ef/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/6299ef/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=71816",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO816375",
+    "answerFormat": "table",
     "conditionSha256": "5aefebf62c2b99075e50d19d40a1822b7708fa383c35e2dd237b6375261d059b",
     "answer": "168",
     "solution": "Вместо одного центрального максимума образуются два боковых. Преимущество получают носители крайних значений. Это дизруптивный отбор. Пример — преимущество рано и поздно цветущих форм погремка при сенокошении.\n\nА — 1 (дизруптивный).\nБ — 6 (сохраняет формы с крайними значениями признака).\nВ — 8 (формирование двух подвидов: погремка большого раннеспелого и погремка большого позднеспелого).\n\nОтвет: 168.",
     "assetSha256": [
       "3c8e65a77a577373602a99c1d0ce229a92b069ddc403eff0ee9e1cd3ae79c272"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/816375/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/816375/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 19.3 Adaptive Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=57092",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO818563",
+    "answerFormat": "table",
     "conditionSha256": "262d47e962220f9971277b5d1fd4d775751d7b5e22bd2f5c74773f3e3e20b7b7",
     "answer": "173",
     "solution": "Зачаток нервной трубки и хорда указывают на нейрулу. Стрелки направлены на средний зародышевый листок — мезодерму. С ней связаны формирование мышц и развитие вторичной полости тела.\n\nА — 1 (нейрула).\nБ — 7 (мезодерма).\nВ — 3 (мышцы и вторичная полость тела).\n\nОтвет: 173.",
     "assetSha256": [
       "59e24365d16d6a2bb20012840d450efb99faf7f5ec457c2394568ef639fe9594"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/818563"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/818563",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      }
+    ]
   },
   {
     "id": "EGEBIO8749CB",
+    "answerFormat": "table",
     "conditionSha256": "78a6f8f0d5c7666d3bdb8518ddbc4a68ed92c27f4f1ac0f3d2eb6688d499b6a9",
     "answer": "185",
     "solution": "Цифрой 1 отмечена наружная оболочка яйца — скорлупа. Соли кальция придают ей твёрдость, а поры обеспечивают газообмен. Из перечисленных функций самой скорлупы выбираем защиту.\n\nА — 1 (скорлуповая).\nБ — 8 (известковая с порами).\nВ — 5 (защита).\n\nОтвет: 185.",
     "assetSha256": [
       "b9e711f82adf84b0b27c4b248b44c4d33f7bb20890f97e36f53996b4b8559444"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8749cb/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/8749cb/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 29.5 Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds"
+      }
+    ]
   },
   {
     "id": "EGEBIO92C344",
+    "answerFormat": "table",
     "conditionSha256": "95351a384164ef5a8c62e312295377e24ecbb7324aa38464f07a907e9837ea63",
     "answer": "621",
     "solution": "Крылья насекомого и птицы выполняют одну функцию, но возникли из разных исходных структур. Независимое формирование сходства — конвергенция, органы называют аналогичными. У картофеля запасает вещества подземный побег, у редиса — корнеплод.\n\nА — 6 (конвергентная).\nБ — 2 (аналогичные).\nВ — 1 (клубень картофеля и корнеплод редиса).\n\nОтвет: 621.",
     "assetSha256": [
       "0e3072e70a1e9cdbe9ce2c3ab8c56aa5e22308f215add3d31d5ac534d8c3d206"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92c344/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/92c344/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 18.1 Understanding Evolution",
+        "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=51567",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO997F49",
+    "answerFormat": "table",
     "conditionSha256": "de8b94be768738edbc7eb9266b1d11c1b460a25b94fbe7dd476bdab97cc8f936",
     "answer": "852",
     "solution": "Стрелка 1 идёт от двойной цепи ДНК к одиночной РНК в ядре. Это транскрипция. У стрелки 2 видна рибосома. Она считывает иРНК и соединяет аминокислоты в полипептид при трансляции.\n\nА — 8 (транскрипция).\nБ — 5 (трансляция).\nВ — 2 (полипептид).\n\nОтвет: 852.",
     "assetSha256": [
       "cfa92361e4a22ec273cb8002707155f05951b88cb68806c7da337f297b4b436a"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/997f49/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/997f49/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 15.5 Ribosomes and Protein Synthesis",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=47127",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIO9EAFC9",
+    "answerFormat": "table",
     "conditionSha256": "b3dd15c24eb0b52dbb90bb401d77b816b241b6cb3a8f6ef3fc478f27e9801b79",
     "answer": "286",
     "solution": "В последнем кадре отмеченный герой резко переходит к конфликту из-за помятой шляпы. В школьной классификации это пример холерического темперамента. Ему соответствует сильный тип нервной системы, у которого возбуждение преобладает над торможением.\n\nА — 2 (холерик).\nБ — 8 (сильный тип).\nВ — 6 (неуравновешенный с преобладанием возбуждения над торможением).\n\nОтвет: 286.",
@@ -238,30 +464,55 @@
       "57929b396c59cb0a1782ff7c2e7d800813efe2a96520d62785994270885eb505"
     ],
     "answerSource": "https://precettore.ru/ege/biologiya/zadanie/9eafc9",
-    "editorialSource": "https://obrazavr.ru/ege/281246/"
+    "editorialSource": "https://obrazavr.ru/ege/281246/",
+    "sources": [
+      {
+        "title": "Ádám Miklósi. Dog Behaviour, Evolution, and Cognition — классификация И. П. Павлова, раздел 1.2",
+        "url": "https://api.pageplace.de/preview/DT0400.9780191045714_A35505722/preview-9780191045714_A35505722.pdf#page=30"
+      }
+    ]
   },
   {
     "id": "EGEBIOA1048F",
+    "answerFormat": "table",
     "conditionSha256": "c7505d828beff1d955a9ce45df56e80df223b9f892dc44c71c97bd4f6405c3b7",
     "answer": "248",
     "solution": "У животного большие резцы, промежуток между резцами и щёчными зубами и коренные зубы для перетирания пищи. Эти признаки характерны для растительноядных. Животное получает энергию непосредственно от продуцентов и занимает второй трофический уровень как консумент первого порядка.\n\nА — 2 (консумент I порядка).\nБ — 4 (второй).\nВ — 8 (растительноядность).\n\nОтвет: 248.",
     "assetSha256": [
       "c087e19e3d5ae514a21f34bee8fee7262a921b59dd5762151cbc0ff41f3ceb9a"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a1048f"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/a1048f",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 46.2 Energy Flow through Ecosystems",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=55963",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOAB7BE2",
+    "answerFormat": "table",
     "conditionSha256": "2ec1c0e051384dc8afb68536633a6b182778b7356862e7e2c44a5f102d9af403",
     "answer": "265",
     "solution": "Микроорганизмы в пищеварительном тракте жвачного помогают использовать растительные волокна, а взамен получают пищу и среду обитания. Это взаимовыгодный симбиоз. Подобным образом бобовые обеспечивают клубеньковые бактерии органическими веществами и получают соединения азота.\n\nА — 2 (симбиоз).\nБ — 6 (устойчивые взаимовыгодные отношения).\nВ — 5 (клубеньковые бактерии и бобовые).\n\nОтвет: 265.",
     "assetSha256": [
       "5e022f10635e77be57b49d936153be8e370aac724a947ac6aae654243a73b74e"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ab7be2/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/ab7be2/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOB02219",
+    "answerFormat": "table",
     "conditionSha256": "1293a5a319f4a1637d850be1ddc481ca31cc4173deb1ea8892d239a1f51ee1a1",
     "answer": "237",
     "solution": "В опытах с дрозофилой изучали передачу сочетаний признаков. Гены одной хромосомы образуют группу сцепления и обычно передаются вместе, хотя кроссинговер может изменить сочетание аллелей. Различия потомства связаны с наследственной изменчивостью.\n\nА — 2 (закон сцепленного наследования).\nБ — 3 (признаки, локализованные в одной хромосоме, наследуются совместно).\nВ — 7 (наследственная).\n\nОтвет: 237.",
@@ -269,76 +520,147 @@
       "2082ea75022d3980ba91664c8dab6f05b5eb283ba1aa7fc39ee738050ff6ef74",
       "b9f8c4ada9e147582caa500c4875390ffefeef96c1cb7cbfaa2080515f72ca4e"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b02219/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b02219/reshenie/",
+    "sources": [
+      {
+        "title": "Национальный исследовательский совет США. Mapping and Sequencing the Human Genome — Mapping",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK218246/"
+      }
+    ]
   },
   {
     "id": "EGEBIOB50E09",
+    "answerFormat": "table",
     "conditionSha256": "73b2599e5a6e2582b81d2f5607b2b9dd2640774e09e60d199803c6b17354ab90",
     "answer": "243",
     "solution": "Рак-отшельник переносит актинию, а её стрекательные клетки защищают рака. Оба вида могут жить отдельно, поэтому это кооперация. Меткой 1 обозначена актиния — водный хищник, захватывающий добычу щупальцами.\n\nА — 2 (кооперация).\nБ — 4 (хищник).\nВ — 3 (водная).\n\nОтвет: 243.",
     "assetSha256": [
       "337de6457e43100938530d18aa5f2c309c221b197c22acd1132469266d957516"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b50e09/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/b50e09/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOC0DFBD",
+    "answerFormat": "table",
     "conditionSha256": "c66e509f13abc47dea2139389007a87e4aad3c3d4d3db91a1a9ac79e11f4669c",
     "answer": "264",
     "solution": "Стрелка показывает движение крови из предсердия через открытый створчатый клапан в желудочек. Это соответствует сокращению предсердий. В учебной модели сердечного цикла длительностью 0,8 секунды эта фаза занимает 0,1 секунды.\n\nА — 2 (систола предсердия).\nБ — 6 (0,1 с).\nВ — 4 (поступление крови из предсердия в желудочек).\n\nОтвет: 264.",
     "assetSha256": [
       "6a5e0e1d8fb08220630cda312d334201955b55f7427e6f67cbbbc1ac10d7988f"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c0dfbd/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c0dfbd/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 19.3 Cardiac Cycle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=21567",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOC17B1D",
+    "answerFormat": "table",
     "conditionSha256": "065ff1c30e73a6eb70956fa584891f0b5304aec10f33c3ba1764a232cc80a2d7",
     "answer": "316",
     "solution": "Скобка охватывает средний слой под эпидермисом — дерму. Её основу образует соединительная ткань. Нервные окончания воспринимают раздражение, а сосуды и потовые железы участвуют в терморегуляции.\n\nА — 3 (дерма).\nБ — 1 (соединительная).\nВ — 6 (осязательная, терморегуляторная).\n\nОтвет: 316.",
     "assetSha256": [
       "fd769dda8516a729a101ea054669485e5b7cb7cac942a9cc602bf64aa726505d"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c17b1d/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/c17b1d/reshenie/",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e (OpenStax) — 5.1 Layers of the Skin",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=31738",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIODB733C",
+    "answerFormat": "table",
     "conditionSha256": "fb3f870fa1bc1343a914cc92e4d967416c79e7a51a3b3b0265d02dee37e62f0c",
     "answer": "386",
     "solution": "Одна полипептидная цепь свёрнута в компактную глобулу. Такое трёхмерное строение целой цепи называют третичной структурой. Среди предложенных вариантов её стабилизируют взаимодействия гидрофобных боковых групп.\n\nА — 3 (третичная структура).\nБ — 8 (глобулярная).\nВ — 6 (гидрофобные взаимодействия).\n\nОтвет: 386.",
     "assetSha256": [
       "8c2ec01484cfd907cfd7db3bc7fb801ad002d2162cb64cecb3f7b508f53e5f62"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/db733c/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/db733c/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 3.4 Proteins",
+        "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=61128",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOF2BD18",
+    "answerFormat": "table",
     "conditionSha256": "caa3460fa535b4e5d17f722b940ed83c40cf62d11cb95502e2f54d44c0197c6a",
     "answer": "538",
     "solution": "На экваторе находятся по отдельности две двухроматидные хромосомы разной длины. Пар гомологов уже нет, поэтому изображено второе деление мейоза. В метафазе II набор гаплоидный, а количество ДНК ещё удвоено относительно однохроматидного набора.\n\nА — 5 (мейоз).\nБ — 3 (метафаза II).\nВ — 8 (n 2 c).\n\nОтвет: 538.",
     "assetSha256": [
       "e7cd82986af1ab489484a2d03ec7a9b2777a50238b46fa3fb81e8d465b2e519e"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f2bd18"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f2bd18",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 11.1 The Process of Meiosis",
+        "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+      }
+    ],
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=56162",
+      "comparison": "analogous"
+    }
   },
   {
     "id": "EGEBIOF3CB1A",
+    "answerFormat": "table",
     "conditionSha256": "90caf339018df7bfc94b7d6e3c83fe96f4f55660edcba316fcefd1a07fc69c92",
     "answer": "365",
     "solution": "Стрелка указывает на актинию, прикреплённую к раковине. Она получает возможность перемещаться и использовать пищевые остатки, а рак — защиту её стрекательными клетками. В предложенном списке это взаимовыгодный симбиоз.\n\nА — 3 (актиния).\nБ — 6 (симбиоз).\nВ — 5 (взаимовыгодное сожительство, включающее пищевые связи).\n\nОтвет: 365.",
     "assetSha256": [
       "40174a9d7cccdacdc00d33cc5384aa37b28b4e5c6bb94aeaaec5fb86d39346c1"
     ],
-    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3cb1a/reshenie/"
+    "answerSource": "https://ege.kowalt.ru/biologiya/problem/f3cb1a/reshenie/",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 45.6 Community Ecology",
+        "url": "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      }
+    ]
   },
   {
     "id": "EGEBIOF90375",
+    "answerFormat": "table",
     "conditionSha256": "c891f3f5bd6b1d7f49ae93568dee058342cc547d4fa28fc2791e603d6a7762a7",
     "answer": "264",
     "solution": "Зачатки нервной трубки и хорды позволяют распознать нейрулу. Стрелка указывает на наружный клеточный слой. Это эктодерма, из которой развивается нервная ткань.\n\nА — 2 (нейрула).\nБ — 6 (эктодерма).\nВ — 4 (нервная ткань).\n\nОтвет: 264.",
     "assetSha256": [
       "5d330b69599809ca7bccd253ca353cee3c97b7e04deefe26c1e1f139fba6aa2c"
     ],
-    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f90375"
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/f90375",
+    "sources": [
+      {
+        "title": "Biology 2e (OpenStax) — 43.7 Organogenesis and Vertebrate Axis Formation",
+        "url": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation"
+      }
+    ]
   }
 ]
