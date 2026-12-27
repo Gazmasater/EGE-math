@@ -1,7 +1,7 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { readOgeCatalog } = require('./lib/oge-catalog');
-const { ogeBank, ogePublicTaskId, ogeSourceTaskId, ogeTaskMatchesTopic, normalizeOgeSourceHtml } = require('../lib/oge-catalog');
+const { ogeBank, ogePublicTaskId, ogeSourceTaskId, ogeTaskMatchesTopic, normalizeOgeSourceHtml, biologyTaskPart, ogeCataloguePath, ogeTaskNavigation } = require('../lib/oge-catalog');
 const officialTopics = require('../data-sources/ege-biology/topics.json');
 const { renderStudyRequest, validateStudyLead } = require('../lib/study-leads');
 
@@ -59,4 +59,21 @@ test('Снимок биологии сохраняет общие схемы, ш
   assert.ok(shared('EGEBIO7E14CF')?.includes('<img'));
   assert.equal(shared('EGEBIO7E14CF'), shared('EGEBIO66CD1D'));
   assert.notEqual(shared('EGEBIO7E14CF'), shared('EGEBIO19E999'));
+});
+
+test('Обе части ЕГЭ по биологии покрывают банк и сохраняют порядок при переходе между страницами', () => {
+  const {tasks} = readOgeCatalog(undefined, section);
+  const first = tasks.filter(task => biologyTaskPart(task) === '1');
+  const second = tasks.filter(task => biologyTaskPart(task) === '2');
+  assert.equal(first.length, 1618);
+  assert.equal(second.length, 488);
+  assert.equal(new Set([...first, ...second].map(task => task.id)).size, tasks.length);
+  assert.deepEqual([...new Set(second.map(task => task.answerType))], ['Развернутый ответ']);
+  assert.ok(first.every(task => task.answerType && task.answerType !== 'Развернутый ответ'));
+  assert.equal(ogeCataloguePath({section, part: '2', topic: 'all'}), '/ege-biology?part=2');
+  assert.equal(ogeCataloguePath({section: 'oge', part: '2', topic: 'all'}), '/oge?topic=all');
+  const sample = second.filter(task => ogeTaskMatchesTopic(task, '1.3', section));
+  assert.equal(sample.length, 45);
+  const links = ogeTaskNavigation(sample, {section, part: '2', topic: '1.3'});
+  assert.equal(links[sample[11].id].href, '/ege-biology?part=2&topic=1.3&page=2#q' + sample[12].id);
 });

@@ -168,6 +168,32 @@ async function main() {
     }
     report.interactions.push({ width, action: published ? 'published-solution' : 'unpublished-solution', passed: true });
     if (section === 'ege-biology') {
+      await navigate(bank.path);
+      await evaluate(`document.querySelector('.biology-parts a[href$="part=2"]').click()`);
+      await waitForPage(origin + bank.path + '?part=2');
+      assert.ok(await evaluate(`(() => {
+        const tabs = [...document.querySelectorAll('.biology-parts > *')];
+        const topic = document.querySelector('.oge-topic-switcher > summary');
+        const jump = document.querySelector('.biology-jump');
+        return tabs.length === 3 && tabs.every(tab => tab.scrollWidth <= tab.clientWidth + 1)
+          && tabs[2].getAttribute('aria-current') === 'true'
+          && topic.getBoundingClientRect().right < jump.getBoundingClientRect().left;
+      })()`), 'Выбор второй части и доступ к меню тем');
+      await screenshot('part-2-' + width + '.png');
+      await evaluate(`document.querySelector('.oge-topic-switcher > summary').click();
+        document.querySelector('.math-topic-group > summary').click();
+        document.querySelector('.math-topic-children a[href$="topic=1.3"]').click()`);
+      await waitForPage(origin + bank.path + '?part=2&topic=1.3');
+      assert.deepEqual(await evaluate(`Array.from(document.querySelectorAll('.biology-parts strong'), el => Number(el.textContent))`), [140,95,45]);
+      await evaluate(`document.querySelector('.oge-pager [rel="next"]').click()`);
+      await waitForPage(origin + bank.path + '?part=2&topic=1.3&page=2');
+      await evaluate(`document.querySelector('.biology-parts a[href*="part=1"]').click()`);
+      await waitForPage(origin + bank.path + '?part=1&topic=1.3');
+      const firstPartId = await evaluate(`document.querySelector('.qblock[id]').id.slice(1)`);
+      await evaluate(`document.querySelector('#oge-query').value = ${JSON.stringify(firstPartId)}; document.querySelector('#oge-query').form.requestSubmit()`);
+      await waitForPage(origin + bank.path + '?part=1&topic=1.3&q=' + firstPartId);
+      assert.equal(await evaluate('document.querySelectorAll(".qblock[id]").length'), 1);
+      report.interactions.push({width, action: 'biology-parts-topic-page-search', passed: true});
       const hints = require('./data/ege-biology-hints.json');
       for (const format of ['sequence', 'choice']) {
         const sample = hints.find(row => row.answerFormat === format);
@@ -189,12 +215,16 @@ async function main() {
     }
     await call('Emulation.setScriptExecutionDisabled', { value: true });
     const attachment = tasks.find(task => task.fragment.includes('class="fipi-attachment"'));
-    for (const url of [bank.path + (shared ? '?topic=practical' : '?topic=all'), `/tasks/${shared?.id || picture.id}`, ...(attachment ? [`/tasks/${attachment.id}`] : [])]) {
+    for (const url of [bank.path + (shared ? '?topic=practical' : '?topic=all'), `/tasks/${shared?.id || picture.id}`, ...(attachment ? [`/tasks/${attachment.id}`] : []), ...(section === 'ege-biology' ? ['/ege-biology?part=2&topic=1.3'] : [])]) {
       await navigate(url);
       const info = await evaluate(`({ tasks: document.querySelectorAll('.qblock[id]').length,
         shared: document.querySelectorAll('.oge-shared-condition').length,
         visible: Array.from(document.querySelectorAll('.qblock[id]')).every(task => task.getBoundingClientRect().height > 0 && getComputedStyle(task).visibility !== 'hidden'),
         broken: Array.from(document.images).filter(image => image.src.includes(${JSON.stringify(bank.assetPrefix)}) && !image.naturalWidth).length })`);
+      if (url.includes('?part=2')) {
+        assert.equal(info.tasks, 12);
+        assert.equal(await evaluate('document.querySelector(".biology-parts [aria-current] strong").textContent'), '45');
+      }
       const sharedExpected = url.includes('topic=practical') || url === `/tasks/${shared?.id}`;
       assert.ok(info.visible && (!sharedExpected || info.shared === info.tasks) && info.broken === 0, `${url}: условие и рисунки без JavaScript`);
       if (attachment && url === `/tasks/${attachment.id}`) {
