@@ -167,6 +167,26 @@ async function main() {
       await evaluate('document.querySelector(".solution-modal-close").click()');
     }
     report.interactions.push({ width, action: published ? 'published-solution' : 'unpublished-solution', passed: true });
+    if (section === 'ege-biology') {
+      const hints = require('./data/ege-biology-hints.json');
+      for (const format of ['sequence', 'choice']) {
+        const sample = hints.find(row => row.answerFormat === format);
+        if (!sample) continue;
+        await navigate('/tasks/' + sample.id);
+        const opened = await evaluate(`(() => {
+          const hint = document.querySelector('.solution-controls .biology-task-hint');
+          const button = document.querySelector('.answer-panel .answer-button');
+          const status = document.querySelector('.answer-panel .task-status');
+          if (!hint || !button || !status || button.getAttribute('aria-controls') !== hint.id) return false;
+          if (status.getBoundingClientRect().left + status.scrollWidth > button.getBoundingClientRect().left) return false;
+          button.click();
+          return hint.open && hint.querySelector('p').checkVisibility() && !document.querySelector('.solution-button')
+            && hint.scrollWidth <= hint.clientWidth + 1;
+        })()`);
+        assert.ok(opened, 'Подсказка открывается без наложения кнопки на статус ' + sample.id);
+        report.interactions.push({ width, action: 'study-hint-' + format, passed: true });
+      }
+    }
     await call('Emulation.setScriptExecutionDisabled', { value: true });
     const attachment = tasks.find(task => task.fragment.includes('class="fipi-attachment"'));
     for (const url of [bank.path + (shared ? '?topic=practical' : '?topic=all'), `/tasks/${shared?.id || picture.id}`, ...(attachment ? [`/tasks/${attachment.id}`] : [])]) {
@@ -184,7 +204,8 @@ async function main() {
       report.noJavaScript.push({ width, url, ...info });
     }
     await call('Emulation.setScriptExecutionDisabled', { value: false });
-    console.log(`width=${width} pages=${paths.length} interactions=3 noJavaScript=${report.noJavaScript.filter(item => item.width === width).length}`);
+    const interactions = report.interactions.filter(item => item.width === width).length;
+    console.log(`width=${width} pages=${paths.length} interactions=${interactions} noJavaScript=${report.noJavaScript.filter(item => item.width === width).length}`);
   }
   fs.writeFileSync(path.join(output, 'report.json'), JSON.stringify(report, null, 2) + '\n');
   assert.deepEqual(report.errors, []);

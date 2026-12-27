@@ -1,6 +1,7 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { renderBiologyGuidance } = require('../lib/ege-biology-solutions');
+const { renderBiologyGuidance, renderBiologyHint } = require('../lib/ege-biology-solutions');
+const studyHints = require('./data/ege-biology-hints.json');
 
 function guidanceHtml(id) {
   const html = renderBiologyGuidance('EGEBIO' + id);
@@ -15,6 +16,10 @@ function visibleText(html) {
 
 const withoutSeparators = /слитно|подряд|без пробел|без разделител|по одной цифре в/u;
 const shortAnswers = [
+  { format: 'знак разности и минимумы', id: '6E40B1', answer: '13', hints: [/минимум/u, withoutSeparators] },
+  { format: 'общая тенденция', id: '7C316C', answer: '25', hints: [/в целом/u, withoutSeparators] },
+  { format: 'сравнение столбцов', id: 'C12CF9', answer: '25', hints: [/столбц/u, withoutSeparators] },
+  { format: 'сравнение максимумов', id: 'CE7B17', answer: '13', hints: [/максимум/u, /разбор/u, withoutSeparators] },
   { format: 'выбор двух ответов', id: '7E0A0D', answer: '25', hints: [/дв[аеиу]|\b2\b/u, /цифр|номер/u, withoutSeparators] },
   { format: 'выбор трёх ответов', id: '0A024B', answer: '134', hints: [/тр[иёе]|\b3\b/u, /цифр|номер/u, withoutSeparators] },
   { format: 'соответствие', id: 'C0268B', answer: '314324', hints: [/букв|А\s*[,–—-]?\s*Б/iu, /поряд|очер[её]д|слева направо/u] },
@@ -48,6 +53,20 @@ test('Для родословной 7E6648 разобраны два возмо�
 
 test('Для неизвестного задания подсказка отсутствует', () => {
   assert.equal(renderBiologyGuidance('EGEBIO000000'), '');
+  assert.equal(renderBiologyHint('EGEBIO000000'), '');
+});
+
+test('Подсказки к условиям отделены от решений и образцов ответа', () => {
+  for (const { id } of shortAnswers) assert.equal(renderBiologyHint('EGEBIO' + id), '');
+  for (const { id, answerFormat } of studyHints) {
+    const html = renderBiologyHint(id);
+    assert.ok(html.includes('id="hint-' + id + '"'));
+    assert.match(html, /<summary>Подсказка к заданию<\/summary>/u);
+    assert.match(html, /Как записать ответ на ЕГЭ/u);
+    assert.match(html, answerFormat === 'sequence' ? /каждый номер от 1 до 5/u : /подтверждают графики/u);
+    assert.doesNotMatch(html, /biology-answer-sample/u);
+    assert.equal(renderBiologyGuidance(id), '');
+  }
 });
 
 test('После редакторской замены ответа прежний образец для бланка скрыт', () => {

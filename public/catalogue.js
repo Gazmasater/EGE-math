@@ -20,7 +20,8 @@
     const allTasks = Array.from(document.querySelectorAll('.qblock[id^="q"]')).map(content => {
       const id = content.id.slice(1);
       const header = id ? document.getElementById('i' + id) : null;
-      return header ? { id, header, content } : null;
+      const hint = pageConfig.ogeSection === 'ege-biology' && document.getElementById('hint-' + id.toUpperCase());
+      return header ? { id, header, content, hint } : null;
     }).filter(Boolean);
     const tasks = allTasks;
 
@@ -296,6 +297,7 @@
         const controls = document.createElement('section');
         controls.className = 'solution-controls';
         const hasPublishedSolution = publishedSolutionIds.has(taskId);
+        const hint = !hasPublishedSolution && task.hint;
         if (hasPublishedSolution) controls.classList.add('has-published-solution');
         const button = document.createElement('button');
         button.className = 'solution-button';
@@ -321,7 +323,7 @@
           badge.textContent = '✓ Решение опубликовано';
           controls.append(badge);
         }
-        controls.append(button);
+        controls.append(hint || button);
         if (catalogue) {
           const taskLink = document.createElement('a');
           taskLink.className = 'solution-discussion-link solution-task-link';
@@ -329,8 +331,10 @@
           taskLink.textContent = 'Задание ' + taskId + ' на отдельной странице';
           controls.append(taskLink);
         }
-        controls.append(discussionLink, feedbackLink, result);
+        if (!hint) controls.append(discussionLink);
+        controls.append(feedbackLink, result);
         task.content.appendChild(controls);
+        if (hint) return;
 
         button.addEventListener('click', async function () {
           if (controls.dataset.loaded === 'true') {

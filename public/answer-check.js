@@ -115,6 +115,18 @@ const taskAnswerCheck = (() => {
       status.textContent = message;
     }
     if (!check) {
+      if (!answer && task.hint) {
+        button.textContent = 'Подсказка';
+        button.setAttribute('aria-controls', task.hint.id);
+        render(0, 'Без автопроверки');
+        form.addEventListener('submit', event => {
+          event.preventDefault();
+          task.hint.open = true;
+          task.hint.querySelector('summary').focus({preventScroll: true});
+          task.hint.scrollIntoView({block: 'center'});
+        });
+        return;
+      }
       button.disabled = !answer;
       render(0, answer ? 'Самопроверка' : 'Ответ пока не опубликован');
       form.addEventListener('submit', event => {

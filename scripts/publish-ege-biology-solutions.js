@@ -14,6 +14,7 @@ const section = 'ege-biology';
 const {tasks} = readOgeCatalog(root, section);
 const bank = new Map(tasks.map(t => [t.id, t]));
 const {selectedBiologySolutions} = require('../lib/ege-biology-solutions');
+const hints = require('./data/ege-biology-hints.json');
 const rows = selectedBiologySolutions(process.argv.slice(2));
 const digest = value => createHash('sha256').update(value).digest('hex');
 const seen = new Set();
@@ -26,20 +27,11 @@ const formatsByType = {
   'Выбор ответов из предложенных вариантов': ['choice'],
   'Развернутый ответ': ['extended', 'corrections', 'variables', 'cross', 'strands', 'pedigree', 'illustration', 'explain']
 };
-for (const row of rows) {
+function verifyTask(row) {
   const task = bank.get(row.id);
   assert.ok(task && !seen.has(row.id), 'Неизвестный или повторный номер: ' + row.id);
   seen.add(row.id);
-  assert.ok(row.answer.trim() && row.solution.trim(), 'Нет ответа или решения: ' + row.id);
   assert.ok(formatsByType[task.answerType]?.includes(row.answerFormat), 'Формат подсказки не соответствует типу задания: ' + row.id);
-  if (row.answerFormat === 'choice') {
-    assert.match(row.answer, /^[1-9]{2,3}$/, row.id);
-    assert.equal(new Set(row.answer).size, row.answer.length, 'Повторён номер выбранного варианта: ' + row.id);
-  }
-  if (row.previousPublishedSha256 !== undefined) {
-    assert.match(row.previousPublishedSha256, /^[a-f0-9]{64}$/, 'Некорректная контрольная сумма предыдущей редакции: ' + row.id);
-  }
-  assert.ok(!/\/|<\/?[a-z][^>]*>/i.test(row.solution + row.answer), 'Неподдерживаемое оформление: ' + row.id);
   assert.equal(row.conditionSha256, digest(conditionText(task.fragment)), 'Изменилось условие: ' + row.id);
   const files = [...ogeAssetPaths(conditionHtml(task.fragment), section)];
   const imageHashes = files.map(file => {
@@ -50,6 +42,24 @@ for (const row of rows) {
     return images.get(file);
   });
   assert.deepEqual(row.assetSha256 || [], imageHashes, 'Изменился рисунок: ' + row.id);
+}
+for (const hint of hints) {
+  verifyTask(hint);
+  assert.ok(['sequence', 'choice'].includes(hint.answerFormat), 'Нет инструкции для формата: ' + hint.id);
+  assert.ok(typeof hint.hint === 'string' && hint.hint.trim(), 'Нет текста подсказки: ' + hint.id);
+  assert.ok(!('answer' in hint || 'solution' in hint), 'Ответ попал в подсказки: ' + hint.id);
+}
+for (const row of rows) {
+  verifyTask(row);
+  assert.ok(row.answer.trim() && row.solution.trim(), 'Нет ответа или решения: ' + row.id);
+  if (row.answerFormat === 'choice') {
+    assert.match(row.answer, /^[1-9]{2,3}$/, row.id);
+    assert.equal(new Set(row.answer).size, row.answer.length, 'Повторён номер выбранного варианта: ' + row.id);
+  }
+  if (row.previousPublishedSha256 !== undefined) {
+    assert.match(row.previousPublishedSha256, /^[a-f0-9]{64}$/, 'Некорректная контрольная сумма предыдущей редакции: ' + row.id);
+  }
+  assert.ok(!/\/|<\/?[a-z][^>]*>/i.test(row.solution + row.answer), 'Неподдерживаемое оформление: ' + row.id);
 }
 const args = process.argv.slice(2);
 const apply = args.includes('--apply');
@@ -91,4 +101,4 @@ try {
 } finally {
   db.close();
 }
-console.log(JSON.stringify({tasks: tasks.length, verified: rows.length, existing, inserted, updated, references: rows.filter(row => row.reference).length}));
+console.log(JSON.stringify({tasks: tasks.length, verified: rows.length, hints: hints.length, existing, inserted, updated, references: rows.filter(row => row.reference).length}));

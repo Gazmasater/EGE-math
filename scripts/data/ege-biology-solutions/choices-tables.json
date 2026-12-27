@@ -158,6 +158,28 @@
     ]
   },
   {
+    "id": "EGEBIO6E40B1",
+    "answerFormat": "choice",
+    "conditionSha256": "5f0bde84314d9c259652b6082269dca7de24d489edef20330055f6813f4c87cf",
+    "answer": "13",
+    "solution": "1. В заголовке последнего столбца указан порядок вычитания. Во всех восьми строках разность отрицательна. Значит, первая из двух сравниваемых величин каждый раз меньше второй. Пункт 1 верен.\n\n2. С возрастом доли меняются в обе стороны. Например, в первом столбце долей после 0,91 и 1,0 идёт 0,92. Постоянного увеличения нет.\n\n3. В этой задаче устойчивость оценивают по наименьшей доле заразившихся. Минимумы обоих столбцов находятся в одной строке «1 месяц» — 0,67 и 0,75. Это подтверждает пункт 3 в пределах данной выборки.\n\n4. Уже между первой и второй неделями доля возросла с 0,91 до 1,0. Одного такого перехода достаточно, чтобы исключить равномерное снижение.\n\n5. Все строки относятся к возрасту после метаморфоза. Сравнения с периодом до него в таблице нет, поэтому вывод о влиянии самого метаморфоза сделать нельзя.",
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/6e40b1",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=43135",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "ФИПИ. Методические рекомендации для учителей по биологии, 2026, с. 7 — анализ данных в задании 21",
+        "url": "https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/bi_mr_2026.pdf#page=7"
+      },
+      {
+        "title": "Австралийское бюро статистики. Как отличить связь между показателями от причинной зависимости",
+        "url": "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation"
+      }
+    ]
+  },
+  {
     "id": "EGEBIO7B373E",
     "answerFormat": "choice",
     "conditionSha256": "11cde65edc47e5586d5b25c7f05e80de9329116927112c2c7dc6e71833750d8c",
@@ -168,6 +190,28 @@
       {
         "title": "Grocott и др. Arterial Blood Gases and Oxygen Content in Climbers on Mount Everest, NEJM",
         "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0801581"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIO7C316C",
+    "answerFormat": "choice",
+    "conditionSha256": "6980c196beda8d6593b79c614034a1100c9597ef60df54235d42aa9d1fc5cb36",
+    "answer": "25",
+    "solution": "1. В таблице нет сведений о свойствах разных штаммов грибка. Из различий между долями нельзя сделать вывод о патогенности штамма.\n\n2. В строке «2 недели» обе доли равны 1,0. Утверждение о равенстве долей верно.\n\n3. Слово «гарантированно» требует результата 1,0 во всех строках соответствующего столбца. Уже в первой строке стоит 0,91. Пункт 3 исключаем.\n\n4. В последнем столбце из первой величины вычли вторую. Все разности отрицательны. Это противоречит слову «больше» в пункте 4.\n\n5. Здесь «разница в целом снижается» означает, что уменьшается расстояние между величинами. Сравниваем модули чисел в последнем столбце. В начале это 7,652, в конце — 2,867. От предпоследней строки к последней есть небольшой рост с 2,637 до 2,867, но он не отменяет общей тенденции. Выбираем пункт 5.",
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/7c316c",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=64798",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "ФИПИ. Методические рекомендации для учителей по биологии, 2026, с. 7 — анализ данных в задании 21",
+        "url": "https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/bi_mr_2026.pdf#page=7"
+      },
+      {
+        "title": "Б. Илловски, С. Дин. Introductory Statistics 2e, § 2.2 — как читать временные ряды",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs"
       }
     ]
   },
@@ -224,6 +268,28 @@
       {
         "title": "Anatomy and Physiology 2e (OpenStax) — 18.3 Erythrocytes",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      }
+    ]
+  },
+  {
+    "id": "EGEBIOC12CF9",
+    "answerFormat": "choice",
+    "conditionSha256": "673c9fad174834df697fde398423ae2a1385fe74228b0dab26c7b5a60a248dcf",
+    "answer": "25",
+    "solution": "В таблице два уровня заголовков. Сначала найдите слева и справа одинаковые подзаголовки. Сравнивайте между собой только значения одного показателя.\n\n1. Вторая строка опровергает утверждение «для всех трёх». В столбцах «В питательной среде» число справа меньше числа слева.\n\n2. В первой строке из двух чисел с подписью «В культуре клеток» меньшее стоит слева. Оно также меньше всех остальных значений в этих двух столбцах. Пункт 2 верен.\n\n3. Для вывода об экономической эффективности нужны сведения о затратах. Такие данные в таблице отсутствуют.\n\n4. Достаточно проверить третью строку. В ней значения при переходе от левой половины таблицы к правой остаются прежними. Слово «всех» делает утверждение 4 неверным.\n\n5. В третьей строке попарно совпадают оба показателя. Это прямо подтверждает пункт 5.",
+    "answerSource": "https://precettore.ru/ege/biologiya/zadanie/c12cf9",
+    "reference": {
+      "url": "https://bio-ege.sdamgia.ru/problem?id=21786",
+      "comparison": "analogous"
+    },
+    "sources": [
+      {
+        "title": "ФИПИ. Методические рекомендации для учителей по биологии, 2026, с. 7 — анализ данных в задании 21",
+        "url": "https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/bi_mr_2026.pdf#page=7"
+      },
+      {
+        "title": "Б. Илловски, С. Дин. Introductory Statistics 2e, § 2.1 — сравнение групп на диаграмме",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs"
       }
     ]
   },

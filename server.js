@@ -19,7 +19,7 @@ const taskHeadingsBySection = {
   physics: require('./lib/ege-physics-task-headings.json')
 };
 const { renderSolutionBlocks } = require('./lib/solution-blocks');
-const {renderBiologyGuidance, renderBiologyReference} = require('./lib/ege-biology-solutions');
+const {renderBiologyGuidance, renderBiologyHint, renderBiologyReference} = require('./lib/ege-biology-solutions');
 const { renderSolutionFileLink, serveSolutionFile } = require('./lib/solution-files');
 const { expandMathmlFences } = require('./lib/mathml-fences');
 const {restorePhysicsFigures} = require('./lib/physics-condition-figures');
@@ -2578,7 +2578,11 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
     topicUrl: (code, index = 0, id = '') => ogeCataloguePath({topic: code, page: Math.floor(index / OGE_PAGE_SIZE) + 1, section}) + (id ? '#q' + id : '#tasks')
   }) : null;
   const pager = topic || onlyAdded ? renderOgePager({ topic: topicCode, page, query, added: onlyAdded, total: selected.length, section }) : '';
-  const html = taskDocument(sourceHtml, visible.map(task => task.fragment).join(''));
+  const fragments = visible.map(task => {
+    if (section !== 'ege-biology' || published.has(task.id)) return task.fragment;
+    return task.fragment + renderBiologyHint(task.id);
+  });
+  const html = taskDocument(sourceHtml, fragments.join(''));
   const queryForm = topic || onlyAdded ? `<form class="site-search-form" action="${onlyAdded ? '/added' : bank.path}" method="get" role="search">
     ${onlyAdded ? `<input type="hidden" name="section" value="${section}">` : ''}${topic ? `<input type="hidden" name="topic" value="${escapeHtml(topicCode)}">` : ''}
     <label class="visually-hidden" for="oge-query">Поиск в подборке ${bank.exam}</label><input id="oge-query" name="q" type="search" value="${escapeHtml(query)}" placeholder="Поиск в этой подборке по номеру или условию"><button type="submit">Найти в подборке</button>
@@ -3070,7 +3074,9 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
       ? `<section class="catalog-summary physics-task-topics"><p>Темы сайта: ${taskTopics.map((item, index) => `<a href="${physicsPart === 2 ? '/physics/part-2' : '/physics'}?topic=${item.code}#tasks">${escapeHtml(item.name)}</a>${index === 0 ? ' (основная)' : ''}`).join('; ')}.</p><p>Исходные метки ФИПИ сохранены в свойствах задания.</p></section>`
       : ''
   });
-  const solution = publishedSolution ? renderPublishedSolution(entry.taskId, topicName, sourceTaskIds) : '';
+  const solution = publishedSolution
+    ? renderPublishedSolution(entry.taskId, topicName, sourceTaskIds)
+    : renderBiologyHint(entry.taskId);
   const comments = publishedSolution
     ? renderCommentSection(entry.taskId, user, commentNotice, sourceTaskIds)
     : renderUnavailableCommentSection(entry.taskId);
