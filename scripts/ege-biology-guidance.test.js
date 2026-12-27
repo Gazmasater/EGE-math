@@ -69,6 +69,22 @@ test('Подсказки к условиям отделены от решени�
   }
 });
 
+test('У каждой подсказки есть свой вопрос, объяснение и ссылки на литературу', () => {
+  const questions = new Set();
+  for (const { id, question, explanation, sources } of studyHints) {
+    const html = renderBiologyHint(id);
+    const text = visibleText(html);
+    assert.ok(!questions.has(question), id);
+    questions.add(question);
+    assert.ok(text.includes(question) && text.includes(explanation), id);
+    assert.match(text, /Профильная литература/u);
+    assert.ok(sources.length > 0, id);
+    for (const {url, title} of sources) {
+      assert.ok(html.includes('href="' + url + '"') && text.includes(title), id);
+    }
+  }
+});
+
 test('После редакторской замены ответа прежний образец для бланка скрыт', () => {
   assert.equal(renderBiologyGuidance('EGEBIO7E0A0D', 'новая редакция'), '');
 });

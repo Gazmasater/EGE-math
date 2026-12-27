@@ -46,7 +46,9 @@ function verifyTask(row) {
 for (const hint of hints) {
   verifyTask(hint);
   assert.ok(['sequence', 'choice'].includes(hint.answerFormat), 'Нет инструкции для формата: ' + hint.id);
-  assert.ok(typeof hint.hint === 'string' && hint.hint.trim(), 'Нет текста подсказки: ' + hint.id);
+  for (const field of ['hint', 'question', 'explanation']) {
+    assert.ok(typeof hint[field] === 'string' && hint[field].trim(), 'Пустое поле ' + field + ' в подсказке ' + hint.id);
+  }
   assert.ok(!('answer' in hint || 'solution' in hint), 'Ответ попал в подсказки: ' + hint.id);
 }
 for (const row of rows) {

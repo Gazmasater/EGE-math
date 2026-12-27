@@ -123,7 +123,7 @@ const taskAnswerCheck = (() => {
           event.preventDefault();
           task.hint.open = true;
           task.hint.querySelector('summary').focus({preventScroll: true});
-          task.hint.scrollIntoView({block: 'center'});
+          task.hint.scrollIntoView({block: 'start'});
         });
         return;
       }
