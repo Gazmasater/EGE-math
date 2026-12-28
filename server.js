@@ -2355,7 +2355,7 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
     topicPath: taskNavigation?.sectionPath || sectionPath, hasSolution: hasTaskSolution, sourceIds: seoOverride?.taskDetails?.sourceIds || []})
     : isLandingCatalogue ? renderStudyHero({subject: uiSubject,
     solved: seoOverride?.catalogueSolved || 0, types: isPhysics ? PHYSICS_TASK_TYPES.length : MATH_TASK_TYPES.length,
-    sampleAnswer: getPublishedSolution.get(isPhysics ? '8A3445' : '6D1598')?.answer || ''}) + (uiSubject === 'math' ? renderVisitorUpdates() : '') + renderSiteAd() + renderStudyBenefits()
+    sampleAnswer: getPublishedSolution.get(isPhysics ? '8A3445' : '6D1598')?.answer || ''}) + (uiSubject === 'math' ? renderVisitorUpdates('', {home: true}) : '') + renderSiteAd() + renderStudyBenefits()
     : `<section class="page-heading"><h1>${escapeHtml(headerTitle)}</h1><p>${escapeHtml(subtitle)}</p>
       ${isSelectedMathCatalogue || isSelectedPhysicsCatalogue || hasTaskSolution || taskIdFromPath ? `<div class="page-heading-actions">
         ${isSelectedMathCatalogue || isSelectedPhysicsCatalogue ? '<a class="catalogue-task-jump" href="#tasks">Начать решать ↓</a>' : ''}
