@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { ogeBank, ogePublicTaskId, ogeSourceTaskId, ogeTopicInfo, ogeTaskCodes, ogeTaskMatchesTopic, ogeTopicStats, ogeCataloguePath, ogePageNumber, ogeTaskNavigation, normalizeOgeSourceHtml, ogeAssetPaths } = require('../lib/oge-catalog');
+const { OGE_BANKS, ogeBank, ogeTaskPart, ogePublicTaskId, ogeSourceTaskId, ogeTopicInfo, ogeTaskCodes, ogeTaskMatchesTopic, ogeTopicStats, ogeCataloguePath, ogePageNumber, ogeTaskNavigation, normalizeOgeSourceHtml, ogeAssetPaths } = require('../lib/oge-catalog');
 
 test('Продолжение ОГЭ сохраняет выборку и банк на границе серверных страниц', () => {
   for (const section of ['oge', 'oge-physics', 'oge-informatics', 'oge-chemistry', 'ege-biology']) {
@@ -156,4 +156,31 @@ test('Информатика: отдельные ID, темы и ссылки ф
   assert.equal(normalizeOgeSourceHtml(html, section), html);
   assert.ok(ogeAssetPaths(source, section).has('docs/test/data.zip'));
   assert.equal(ogeCataloguePath({section, topic: '3.6', page: 2}), '/oge-informatics?topic=3.6&page=2');
+});
+
+test('Две части каждого предмета ОГЭ покрывают весь банк без повторов и сохраняют порядок', () => {
+  const { readOgeCatalog } = require('./lib/oge-catalog');
+  const counts = {oge: [2975, 909], 'oge-physics': [1099, 407], 'oge-chemistry': [1598, 411], 'oge-informatics': [1132, 453]};
+  for (const bank of Object.values(OGE_BANKS).filter(bank => bank.exam === 'ОГЭ')) {
+    const {section} = bank;
+    const {tasks} = readOgeCatalog(undefined, section);
+    const seen = new Set();
+    for (const part of ['1', '2']) {
+      const selected = tasks.filter(task => ogeTaskPart(task) === part);
+      assert.equal(selected.length, counts[section][Number(part) - 1], section);
+      for (const task of selected) {
+        assert.ok(task.answerType);
+        assert.equal(task.answerType === 'Развернутый ответ', part === '2', task.id);
+        assert.ok(!seen.has(task.id), task.id);
+        seen.add(task.id);
+      }
+      assert.equal(ogeCataloguePath({section, part, topic: 'all'}), bank.path + '?part=' + part);
+      const navigation = ogeTaskNavigation(selected, {section, part, topic: 'all'});
+      assert.equal(navigation[selected[11].id].href, bank.path + '?part=' + part + '&page=2#q' + selected[12].id);
+      const url = new URL(ogeCataloguePath({section, part, topic: '1', query: 'чему равен', page: 2}), 'https://ege-fipi.ru');
+      assert.deepEqual(Object.fromEntries(url.searchParams), {part, topic: '1', q: 'чему равен', page: '2'});
+    }
+    assert.equal(seen.size, tasks.length);
+    assert.equal(ogeCataloguePath({section, part: '1', added: true}), '/added?section=' + section);
+  }
 });

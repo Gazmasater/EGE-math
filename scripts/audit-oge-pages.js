@@ -30,7 +30,7 @@ function pageMetadata(url, result) {
   });
 }
 
-async function auditBiologyParts(codes, urls) {
+async function auditExamParts(codes, urls) {
   let checked = 0;
   for (const topic of codes) {
     const group = tasks.filter(task => ogeTaskMatchesTopic(task, topic));
@@ -50,7 +50,7 @@ async function auditBiologyParts(codes, urls) {
         const list = data.find(item => item['@type'] === 'CollectionPage').mainEntity;
         assert.equal(list.numberOfItems, selected.length, url);
         assert.deepEqual(list.itemListElement.map(item => item.url), expected.map(id => canonicalOrigin + '/tasks/' + id), url);
-        const tabs = result.html.match(/<nav class="biology-parts"[^>]*>(.*?)<\/nav>/s)[1];
+        const tabs = result.html.match(/<nav class="exam-parts"[^>]*>(.*?)<\/nav>/s)[1];
         assert.deepEqual([...tabs.matchAll(/<strong>(\d+)<\/strong>/g)].map(m => Number(m[1])), [group.length, first.length, second.length], url);
         assert.equal(result.html.split(`Страница ${page} из ${pages} · заданий: ${selected.length}`).length, 3, url);
         const config = JSON.parse(result.html.match(/<script id="catalogue-config" type="application\/json">(.*?)<\/script>/s)[1]);
@@ -64,7 +64,15 @@ async function auditBiologyParts(codes, urls) {
       }
     }
   }
-  for (const suffix of ['?part=0', '?part=3', '?part=', '?part=1&part=2', '?part=2&page=42', '?part=1&page=136']) {
+  for (const part of ['1', '2']) {
+    const count = tasks.filter(task => (task.answerType === 'Развернутый ответ' ? '2' : '1') === part).length;
+    const pastEnd = ogeCataloguePath({part, page: Math.ceil(count / OGE_PAGE_SIZE) + 1});
+    assert.equal((await get(pastEnd)).status, 404, pastEnd);
+    const redirect = await get(`${bank.path}?part=${part}&topic=all&page=1`);
+    assert.equal(redirect.status, 301);
+    assert.equal(redirect.location, ogeCataloguePath({part}));
+  }
+  for (const suffix of ['?part=0', '?part=3', '?part=', '?part=1&part=2', '?part=1&part=1']) {
     assert.equal((await get(bank.path + suffix)).status, 404, suffix);
   }
   const sample = tasks.find(task => task.answerType === 'Развернутый ответ');
@@ -83,7 +91,11 @@ async function main() {
   const sitemapPaths = [...sitemap.html.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decodeEntities(match[1]).replace(canonicalOrigin, ''));
   const urls = new Set(sitemapPaths);
   assert.equal(urls.size, sitemapPaths.length, 'Повторяющиеся URL в sitemap');
-  pageMetadata(bank.path, await get(bank.path));
+  const hub = await get(bank.path);
+  pageMetadata(bank.path, hub);
+  if (bank.hasParts) {
+    for (const part of ['1', '2']) assert.ok(hub.html.includes(`href="${bank.path}?part=${part}"`));
+  }
   assert.ok(urls.has(bank.path));
   let catalogues = 0;
   let catalogPages = 0;
@@ -112,7 +124,7 @@ async function main() {
   }
   for (const url of sitemapPaths.filter(url => url.startsWith(bank.path + '?'))) assert.ok(checkedCatalogues.has(url), `${url}: необработанная страница sitemap`);
 
-  const filteredPages = section === 'ege-biology' ? await auditBiologyParts(codes, urls) : 0;
+  const filteredPages = bank.hasParts ? await auditExamParts(codes, urls) : 0;
   console.log(`catalogPages=${catalogPages} filteredPages=${filteredPages}`);
   let checkedTasks = 0;
   let nextTask = 0;
@@ -124,9 +136,11 @@ async function main() {
       const data = pageMetadata(url, result);
       assert.ok(urls.has(url));
       assert.deepEqual(taskIds(result.html), [task.id], `${url}: одно условие`);
-      if (section === 'ege-biology') {
+      if (bank.hasParts) {
         const part = task.answerType === 'Развернутый ответ' ? 'Вторая часть' : 'Первая часть';
-        assert.ok(result.html.includes('ЕГЭ по биологии · ' + part), url);
+        assert.ok(result.html.includes(`${bank.exam} по ${bank.subject} · ${part}`), url);
+        const partId = task.answerType === 'Развернутый ответ' ? '2' : '1';
+        assert.ok(result.html.includes(`class="task-heading-topic"><a href="${bank.path}?part=${partId}`), url);
       }
       const resource = data.find(item => Array.isArray(item['@type']) && item['@type'].includes('LearningResource'));
       assert.equal(resource.identifier, task.id);
@@ -147,7 +161,9 @@ async function main() {
       for (const href of attachmentUrls) assert.ok(result.html.includes(`href="${href}"`), `${url}: файл задания доступен без JavaScript`);
       if (bank.types) {
         assert.ok(type, `${url}: проверенный тип задачи`);
-        assert.ok(result.html.includes(`href="${ogeCataloguePath({topic: type.code})}"`), `${url}: возврат в тип задачи`);
+        const part = !bank.hasParts ? '' : task.answerType === 'Развернутый ответ' ? '2' : '1';
+        const typeUrl = ogeCataloguePath({topic: type.code, part}).replaceAll('&', '&amp;');
+        assert.ok(result.html.includes(`href="${typeUrl}"`), `${url}: возврат в тип задачи`);
         const family = tasks.filter(item => ogeTaskMatchesTopic(item, type.code));
         const next = family[family.findIndex(item => item.id === task.id) + 1];
         if (next) assert.ok(result.html.includes(`href="/tasks/${next.id}"`), `${url}: следующая задача того же типа`);

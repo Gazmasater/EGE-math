@@ -73,6 +73,13 @@ async function main() {
   const shared = tasks.find(task => ogeTaskMatchesTopic(task, 'practical', section));
   const sampleTopic = bank.topics.flatMap(group => group.children.map(([code]) => code)).find(code => stats.counts[code] > 12);
   const lastPage = Math.ceil(tasks.length / 12);
+  // Use real topics with both formats and a second page of long-answer tasks.
+  const partTopic = { oge: '3.1', 'oge-physics': '1.19', 'oge-chemistry': '1.6',
+    'oge-informatics': '3', 'ege-biology': '1.3' }[section];
+  const sample = partTopic ? tasks.filter(task => ogeTaskMatchesTopic(task, partTopic, section)) : [];
+  const longAnswers = sample.filter(task => task.answerType === 'Развернутый ответ');
+  const topicPath = part => bank.path + '?part=' + part + '&topic=' + partTopic;
+  if (bank.hasParts) assert.ok(longAnswers.length > 12 && sample.length > longAnswers.length);
   const report = { pages: [], interactions: [], noJavaScript: [], errors: [] };
   const answerTypes = [...new Set(tasks.map(task => task.answerType))];
   const representatives = answerTypes.map(type => tasks.find(task => task.answerType === type));
@@ -167,33 +174,53 @@ async function main() {
       await evaluate('document.querySelector(".solution-modal-close").click()');
     }
     report.interactions.push({ width, action: published ? 'published-solution' : 'unpublished-solution', passed: true });
-    if (section === 'ege-biology') {
+    if (bank.hasParts) {
       await navigate(bank.path);
-      await evaluate(`document.querySelector('.biology-parts a[href$="part=2"]').click()`);
+      await evaluate(`document.querySelector('.exam-parts a[href$="part=2"]').click()`);
       await waitForPage(origin + bank.path + '?part=2');
       assert.ok(await evaluate(`(() => {
-        const tabs = [...document.querySelectorAll('.biology-parts > *')];
+        const tabs = [...document.querySelectorAll('.exam-parts > *')];
         const topic = document.querySelector('.oge-topic-switcher > summary');
-        const jump = document.querySelector('.biology-jump');
+        const jump = document.querySelector('.exam-jump');
         return tabs.length === 3 && tabs.every(tab => tab.scrollWidth <= tab.clientWidth + 1)
           && tabs[2].getAttribute('aria-current') === 'true'
           && topic.getBoundingClientRect().right < jump.getBoundingClientRect().left;
       })()`), 'Выбор второй части и доступ к меню тем');
       await screenshot('part-2-' + width + '.png');
-      await evaluate(`document.querySelector('.oge-topic-switcher > summary').click();
-        document.querySelector('.math-topic-group > summary').click();
-        document.querySelector('.math-topic-children a[href$="topic=1.3"]').click()`);
-      await waitForPage(origin + bank.path + '?part=2&topic=1.3');
-      assert.deepEqual(await evaluate(`Array.from(document.querySelectorAll('.biology-parts strong'), el => Number(el.textContent))`), [140,95,45]);
-      await evaluate(`document.querySelector('.oge-pager [rel="next"]').click()`);
-      await waitForPage(origin + bank.path + '?part=2&topic=1.3&page=2');
-      await evaluate(`document.querySelector('.biology-parts a[href*="part=1"]').click()`);
-      await waitForPage(origin + bank.path + '?part=1&topic=1.3');
+      await evaluate(`(() => {
+        document.querySelector('.oge-topic-switcher > summary').click();
+        const link = document.querySelector('.math-topic-children a[href$="topic=${partTopic}"]');
+        link.closest('details').open = true;
+        link.click();
+      })()`);
+      await waitForPage(origin + topicPath('2'));
+      assert.deepEqual(await evaluate(`Array.from(document.querySelectorAll('.exam-parts strong'), el => Number(el.textContent))`),
+        [sample.length, sample.length - longAnswers.length, longAnswers.length]);
+      const last = longAnswers[11];
+      if ((await fetch(origin + '/api/solutions/' + last.id)).ok) {
+        await evaluate(`document.querySelectorAll('.solution-button')[11].click()`);
+        for (let i = 0; i < 50 && !await evaluate('!!document.querySelector(".solution-modal .task-next-action")'); i++) await delay(100);
+        const nextHref = await evaluate(`document.querySelector('.solution-modal .task-next-action').getAttribute('href')`);
+        assert.equal(nextHref, topicPath('2') + '&page=2#q' + longAnswers[12].id);
+        await evaluate(`document.querySelector('.solution-modal .task-next-action').click()`);
+      } else {
+        await evaluate(`document.querySelector('.oge-pager [rel="next"]').click()`);
+      }
+      await waitForPage(origin + topicPath('2') + '&page=2');
+      assert.equal(await evaluate(`document.querySelector('.qblock[id]').id`), 'q' + longAnswers[12].id);
+      await evaluate(`document.querySelector('.exam-parts a[href*="part=1"]').click()`);
+      await waitForPage(origin + topicPath('1'));
       const firstPartId = await evaluate(`document.querySelector('.qblock[id]').id.slice(1)`);
       await evaluate(`document.querySelector('#oge-query').value = ${JSON.stringify(firstPartId)}; document.querySelector('#oge-query').form.requestSubmit()`);
-      await waitForPage(origin + bank.path + '?part=1&topic=1.3&q=' + firstPartId);
+      await waitForPage(origin + topicPath('1') + '&q=' + firstPartId);
       assert.equal(await evaluate('document.querySelectorAll(".qblock[id]").length'), 1);
-      report.interactions.push({width, action: 'biology-parts-topic-page-search', passed: true});
+      assert.ok(await evaluate(`!!document.querySelector('.exam-parts > [aria-disabled="true"]')`));
+      await evaluate(`document.querySelector('.exam-parts a').click()`);
+      await waitForPage(origin + bank.path + '?topic=' + partTopic + '&q=' + firstPartId);
+      assert.equal(await evaluate(`document.querySelector('.qblock[id]').id`), 'q' + firstPartId);
+      report.interactions.push({width, action: 'exam-parts-topic-page-search', passed: true});
+    }
+    if (section === 'ege-biology') {
       const hints = require('./data/ege-biology-hints.json');
       for (const format of ['sequence', 'choice']) {
         const sample = hints.find(row => row.answerFormat === format);
@@ -215,7 +242,7 @@ async function main() {
     }
     await call('Emulation.setScriptExecutionDisabled', { value: true });
     const attachment = tasks.find(task => task.fragment.includes('class="fipi-attachment"'));
-    for (const url of [bank.path + (shared ? '?topic=practical' : '?topic=all'), `/tasks/${shared?.id || picture.id}`, ...(attachment ? [`/tasks/${attachment.id}`] : []), ...(section === 'ege-biology' ? ['/ege-biology?part=2&topic=1.3'] : [])]) {
+    for (const url of [bank.path + (shared ? '?topic=practical' : '?topic=all'), `/tasks/${shared?.id || picture.id}`, ...(attachment ? [`/tasks/${attachment.id}`] : []), ...(bank.hasParts ? [topicPath('2')] : [])]) {
       await navigate(url);
       const info = await evaluate(`({ tasks: document.querySelectorAll('.qblock[id]').length,
         shared: document.querySelectorAll('.oge-shared-condition').length,
@@ -223,7 +250,7 @@ async function main() {
         broken: Array.from(document.images).filter(image => image.src.includes(${JSON.stringify(bank.assetPrefix)}) && !image.naturalWidth).length })`);
       if (url.includes('?part=2')) {
         assert.equal(info.tasks, 12);
-        assert.equal(await evaluate('document.querySelector(".biology-parts [aria-current] strong").textContent'), '45');
+        assert.equal(await evaluate('document.querySelector(".exam-parts [aria-current] strong").textContent'), String(longAnswers.length));
       }
       const sharedExpected = url.includes('topic=practical') || url === `/tasks/${shared?.id}`;
       assert.ok(info.visible && (!sharedExpected || info.shared === info.tasks) && info.broken === 0, `${url}: условие и рисунки без JavaScript`);

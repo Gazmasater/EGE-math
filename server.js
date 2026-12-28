@@ -35,7 +35,7 @@ const {PHYSICS_TASK_TYPES, physicsTaskPart, physicsTaskTypeInfo, physicsTaskType
 
 const {MATH_CATALOGUE_ALIASES, LEGACY_MATH_NAMES, LEGACY_PHYSICS_NAMES, catalogueUrl, normalizeCatalogueQuery, catalogueMatches, catalogueWindow, cataloguePageNumbers} = require('./lib/catalogue');
 const {guides: catalogueGuides} = require('./lib/catalogue-guides');
-const { OGE_ORIGIN, OGE_PAGE_SIZE, OGE_BANKS, ogeBank, ogePublicTaskId, ogeSourceTaskId, ogeTopicInfo, ogeTaskCodes, ogeTopicCodes, ogeTaskMatchesTopic, ogeTopicStats, biologyTaskPart, ogeCataloguePath, ogePageNumber, ogeTaskNavigation, normalizeOgeSourceHtml } = require('./lib/oge-catalog');
+const { OGE_ORIGIN, OGE_PAGE_SIZE, OGE_BANKS, ogeBank, ogePublicTaskId, ogeSourceTaskId, ogeTopicInfo, ogeTaskCodes, ogeTopicCodes, ogeTaskMatchesTopic, ogeTopicStats, ogeTaskPart, ogeCataloguePath, ogePageNumber, ogeTaskNavigation, normalizeOgeSourceHtml } = require('./lib/oge-catalog');
 const { execFile } = require('node:child_process');
 
 const PORT = Number(process.env.PORT || 8765);
@@ -290,6 +290,12 @@ const listPublishedSolutionIds = solutionsDb.prepare(`
   SELECT task_id
   FROM solutions
   WHERE published = 1
+`);
+// Look up just the current selection by task ID, even for a one-result search.
+const listPublishedSelectionIds = solutionsDb.prepare(`
+  SELECT s.task_id FROM json_each(?) AS ids
+  CROSS JOIN solutions AS s ON s.task_id = ids.value
+  WHERE s.published = 1
 `);
 const saveSolution = solutionsDb.prepare(`
   INSERT INTO solutions (task_id, answer, solution, diagram_svg, diagram_caption, published, created_at, updated_at)
@@ -2342,7 +2348,7 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
     || (isPhysics && isPhysicsCatalogue && physicsPart === 1 && !physicsTopic));
   const uiSubject = isOge ? section : isPhysics ? 'physics' : 'math';
   const header = renderSiteHeader({subject: isSearch ? '' : uiSubject, pathname: seoPathname, searchQuery: seoOverride?.searchQuery,
-    searchPath: isOge ? ogeConfig.path : '/search', searchTopic: isOge && !seoOverride?.biologyPart ? 'all' : '', searchPart: seoOverride?.biologyPart});
+    searchPath: isOge ? ogeConfig.path : '/search', searchTopic: isOge && !seoOverride?.ogePart ? 'all' : '', searchPart: seoOverride?.ogePart});
   const pageHeading = taskIdFromPath ? renderTaskHeading({taskId: taskIdFromPath,
     subject: seoOverride?.taskDetails?.subject || baseTitle,
     topic: seoOverride?.taskDetails?.topic || baseTitle,
@@ -2377,7 +2383,7 @@ function decorate(html, section, onlyAdded = null, seoOverride = null) {
     serverCatalogue: Boolean(seoOverride?.serverCatalogue),
     ogeNavigation: seoOverride?.ogeNavigation || null,
     ogeSection: isOge ? section : '',
-    ogeHubPath: seoOverride?.biologyPart ? ogeCataloguePath({section, part: seoOverride.biologyPart}) + '#oge-topics-title' : isOge ? ogeConfig.path : ''
+    ogeHubPath: seoOverride?.ogePart ? ogeCataloguePath({section, part: seoOverride.ogePart}) + '#oge-topics-title' : isOge ? ogeConfig.path : ''
   }).replace(/</g, '\\u003c')}</script>` : '';
   const banner = renderStudyRequest(isOge ? ogeConfig.exam : 'ЕГЭ', isOge ? ogeConfig.shortName : isPhysics ? 'физика' : 'математика');
   return fixed
@@ -2476,10 +2482,10 @@ function ogeCatalog(html, section = 'oge') {
   if (ogeCatalogCache.get(section)?.source !== html) {
     const tasks = sourceTaskEntries(html).map(task => ({ ...task, sourceId: ogeSourceTaskId(task.id, section), ogeCodes: ogeTaskCodes(task), condition: conditionText(task.fragment) }));
     const data = { tasks, byId: new Map(tasks.map(task => [task.id, task])), ...ogeTopicStats(tasks, section) };
-    if (section === 'ege-biology') {
+    if (ogeBank(section).hasParts) {
       data.parts = {};
       for (const part of ['1', '2']) {
-        const subset = tasks.filter(task => biologyTaskPart(task) === part);
+        const subset = tasks.filter(task => ogeTaskPart(task) === part);
         data.parts[part] = {tasks: subset, ...ogeTopicStats(subset, section)};
       }
     }
@@ -2488,18 +2494,18 @@ function ogeCatalog(html, section = 'oge') {
   return ogeCatalogCache.get(section).data;
 }
 
-const biologyPartNames = {'': 'Все задания', '1': 'Первая часть', '2': 'Вторая часть'};
+const examPartNames = {'': 'Все задания', '1': 'Первая часть', '2': 'Вторая часть'};
 
-function renderBiologyParts({part, topic, query, tasks}) {
-  const second = tasks.filter(task => biologyTaskPart(task) === '2').length;
+function renderExamParts({bank, part, topic, query, tasks}) {
+  const second = tasks.filter(task => ogeTaskPart(task) === '2').length;
   const counts = {'': tasks.length, '1': tasks.length - second, '2': second};
   const link = value => {
-    const label = `<span>${biologyPartNames[value]}</span> <strong>${counts[value]}</strong>`;
+    const label = `<span>${examPartNames[value]}</span> <strong>${counts[value]}</strong>`;
     if (!counts[value] && value !== part) return `<span aria-disabled="true">${label}</span>`;
-    const href = ogeCataloguePath({section: 'ege-biology', part: value, topic: topic || 'all', query});
+    const href = ogeCataloguePath({section: bank.section, part: value, topic: topic || 'all', query});
     return `<a href="${escapeHtml(href)}"${value === part ? ' aria-current="true"' : ''}>${label}</a>`;
   };
-  return `<nav class="biology-parts" aria-label="Часть ЕГЭ по биологии">${['', '1', '2'].map(link).join('')}</nav>`;
+  return `<nav class="exam-parts" aria-label="Часть ${bank.exam} по ${bank.subject}">${['', '1', '2'].map(link).join('')}</nav>`;
 }
 
 function renderOgeTopicMenu(activeCode, stats, section = 'oge', part = '') {
@@ -2521,7 +2527,7 @@ function renderOgeTopicMenu(activeCode, stats, section = 'oge', part = '') {
   }
   return `<section class="math-topics" aria-labelledby="oge-topics-title">
     <div class="math-topics-heading"><div><h2 id="oge-topics-title">Каталог заданий ${bank.exam}</h2><p>Выберите раздел или тему для подготовки.</p></div>
-    ${section === 'ege-biology' && !activeCode ? '' : `<a class="math-all-link ${activeCode === 'all' ? 'active' : ''}" href="${ogeCataloguePath({topic: 'all', section, part})}">${part ? 'Все темы' : 'Все задания'} <span>${stats.total}</span></a>`}</div>
+    ${bank.hasParts && !activeCode ? '' : `<a class="math-all-link ${activeCode === 'all' ? 'active' : ''}" href="${ogeCataloguePath({topic: 'all', section, part})}">${part ? 'Все темы' : 'Все задания'} <span>${stats.total}</span></a>`}</div>
     ${mockSubject ? `<p><a href="/probniki/${mockSubject}">10 пробных вариантов</a></p>` : ''}
     ${typeMenu}
     ${stats.counts.practical ? `<p>${link('practical', ogeTopicInfo('practical', section).name)}</p>` : ''}
@@ -2551,8 +2557,8 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
   const sourceHtml = await loadSourceHtml(section);
   const catalog = ogeCatalog(sourceHtml, section);
   const query = normalizeSearchQuery(options.query);
-  const biology = section === 'ege-biology' && !onlyAdded;
-  const part = biology ? options.biologyPart || '' : '';
+  const showParts = bank.hasParts && !onlyAdded;
+  const part = showParts ? options.ogePart || '' : '';
   const topicCode = options.ogeTopic || (query || part ? 'all' : '');
   const topic = ogeTopicInfo(topicCode, section);
   const page = options.page || 1;
@@ -2563,8 +2569,8 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
     selected = selected.filter(task => terms.every(term => `${task.id} ${task.sourceId} ${task.condition}`.toLocaleLowerCase('ru-RU').includes(term)));
   }
   // Part counts follow the current topic and search, before pagination.
-  const partMenu = biology ? renderBiologyParts({part, topic: topicCode, query, tasks: topic ? selected : catalog.tasks}) : '';
-  if (part) selected = selected.filter(task => biologyTaskPart(task) === part);
+  const partMenu = showParts ? renderExamParts({bank, part, topic: topicCode, query, tasks: topic ? selected : catalog.tasks}) : '';
+  if (part) selected = selected.filter(task => ogeTaskPart(task) === part);
   const pages = Math.max(1, Math.ceil(selected.length / OGE_PAGE_SIZE));
   if (page > pages || (!onlyAdded && !topicCode && page !== 1)) return null;
   const visible = selected.slice((page - 1) * OGE_PAGE_SIZE, page * OGE_PAGE_SIZE);
@@ -2572,12 +2578,14 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
   const hasSolutionSummary = isInformatics || section === 'oge' || section === 'ege-biology';
   // Count the entire selection, not just the current page, against published IDs.
   const countedTasks = topic || onlyAdded ? selected : catalog.tasks;
-  const published = hasSolutionSummary ? new Set(listPublishedSolutionIds.all().map(row => row.task_id)) : null;
-  const solved = hasSolutionSummary ? countedTasks.filter(task => published.has(task.id)).length : 0;
+  const published = hasSolutionSummary
+    ? new Set(listPublishedSelectionIds.all(JSON.stringify(countedTasks.map(task => task.id))).map(row => row.task_id))
+    : null;
+  const solved = published?.size || 0;
   const solutionPhrase = solved ? ' с ответами и подробными решениями' : '';
-  const partName = biologyPartNames[part];
+  const partName = examPartNames[part];
   const answerLabel = part === '2' ? 'Развёрнутый ответ' : 'Краткий ответ';
-  const baseName = part ? `${partName} ЕГЭ по биологии${topicCode !== 'all' ? ' — ' + topic.name : ''}`
+  const baseName = part ? `${partName} ${bank.exam} по ${bank.subject}${topicCode !== 'all' ? ' — ' + topic.name : ''}`
     : onlyAdded ? `Добавленные задания ${bank.exam} по ${bank.subject}` : topic ? `${topic.name} — ${bank.exam} по ${bank.subject}`
     : hasSolutionSummary ? `${bank.exam} по ${bank.subject} — задания ФИПИ${solutionPhrase}` : `${bank.exam} по ${bank.subject} — банк заданий ФИПИ`;
   const title = `${baseName}${hasSolutionSummary && topic && solved && !query && !onlyAdded ? ' — ответы и решения' : ''}${page > 1 ? ` — страница ${page}` : ''}${query ? ` — поиск: ${query}` : ''}`;
@@ -2590,7 +2598,7 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
   const description = hasSolutionSummary
     ? `${part ? partName + '. ' : ''}${topic ? `${topic.name}. ` : ''}Задания ${bank.exam} по ${bank.subject} из банка ФИПИ${solutionPhrase} для подготовки в ${bank.exam === 'ЕГЭ' ? '11' : '9'} классе. Заданий: ${countedTasks.length}; готовых разборов: ${solved}.${page > 1 ? ` Страница ${page} из ${pages}.` : ''}`
     : `${baseName}. ${topic || onlyAdded ? selected.length : catalog.total} заданий из открытого банка ФИПИ для подготовки в ${bank.exam === 'ЕГЭ' ? '11' : '9'} классе.${page > 1 ? ` Страница ${page} из ${pages}.` : ''}`;
-  const visibleDescription = biology && topic && !selected.length
+  const visibleDescription = showParts && topic && !selected.length
     ? query ? 'По вашему запросу ничего не найдено. Измените запрос или выберите другую часть экзамена.' : 'В этой теме нет заданий выбранной части. Выберите другую тему или часть экзамена.'
     : section === 'oge' && solved
       ? 'Сначала попробуйте решить задание самостоятельно, затем откройте ответ и пошаговый разбор.'
@@ -2622,21 +2630,25 @@ async function loadOgeQuestions(onlyAdded, options = {}, section = 'oge') {
   </form>` : '';
   const menu = onlyAdded ? '' : renderOgeTopicMenu(topicCode, part ? catalog.parts[part] : catalog, section, part);
   const topicMenu = topic && !onlyAdded
-    ? `<details class="oge-topic-switcher"><summary>${biology && topicCode === 'all' ? 'Выбрать тему' : 'Выбрать другую тему'}</summary>${menu}</details>` : menu;
-  const filters = biology ? `<div class="biology-filters">${partMenu}
-    <div class="biology-actions${visible.length ? ' with-jump' : ''}">${topicMenu}
-      ${visible.length ? '<a class="biology-jump" href="#biology-tasks">К заданиям ↓</a>' : ''}
+    ? `<details class="oge-topic-switcher"><summary>${showParts && topicCode === 'all' ? 'Выбрать тему' : 'Выбрать другую тему'}</summary>${menu}</details>` : menu;
+  const tasksAnchor = section === 'ege-biology' ? 'biology-tasks' : 'oge-tasks';
+  // On the math hub the topics follow the quick start, below the part selector.
+  const menuInFilters = showParts && !isOgeMathHub;
+  const filters = showParts ? `<div class="exam-filters">${partMenu}
+    <div class="exam-actions${visible.length ? ' with-jump' : ''}">${menuInFilters ? topicMenu : ''}
+      ${visible.length ? `<a class="exam-jump" href="#${tasksAnchor}">К заданиям ↓</a>` : ''}
     </div>
     ${query ? `<p><a href="${escapeHtml(ogeCataloguePath({section, part, topic: topicCode}))}">Сбросить поиск</a></p>` : ''}
   </div>` : '';
   const result = decorate(html, section, onlyAdded ? added[section] : null, {
-    biologyPart: part, catalogueFilters: filters,
+    ogePart: part, catalogueFilters: filters,
     title, heading: isOgeMathHub && solved ? 'ОГЭ по математике: задания с решениями' : title, description, pathname, breadcrumbs,
-    subtitle: hasSolutionSummary ? `${part ? answerLabel : 'ФИПИ · ' + bank.exam} · заданий: ${countedTasks.length} · готовых разборов: ${solved}` : undefined,
+    subtitle: hasSolutionSummary ? `${part ? answerLabel : 'ФИПИ · ' + bank.exam} · заданий: ${countedTasks.length} · готовых разборов: ${solved}`
+      : part ? `${answerLabel} · заданий: ${countedTasks.length}` : undefined,
     ogeStats: catalog, serverCatalogue: true, disableCataloguePager: !topic && !onlyAdded,
     ogeNavigation: ogeTaskNavigation(selected, {topic: topicCode, page, query, added: onlyAdded, section, part}),
     robots: query || onlyAdded || part || (topic && !selected.length) ? 'noindex,follow' : 'index,follow',
-    intro: `${practice ? OGE_MATH_START_STYLE + practice.start : ''}${biology ? '' : topicMenu}${practice?.examples || ''}<section class="catalog-summary"${biology ? ' id="biology-tasks"' : ''}><p>${escapeHtml(visibleDescription)}</p>
+    intro: `${practice ? OGE_MATH_START_STYLE + practice.start : ''}${menuInFilters ? '' : topicMenu}${practice?.examples || ''}<section class="catalog-summary"${showParts ? ' id="' + tasksAnchor + '"' : ''}><p>${escapeHtml(visibleDescription)}</p>
       ${!topic && !onlyAdded ? `<p>Условия и рисунки сохранены из <a href="${bank.origin}/bank/index.php?proj=${bank.project}" target="_blank" rel="noopener noreferrer">открытого банка ФИПИ</a>. Выберите тему или откройте все задания.</p>` : ''}
       ${isInformatics && solved ? '<p>Попробуйте решить задание самостоятельно, затем откройте решение: в нём доступны ответ и пошаговый разбор. Задания с готовым решением отмечены в каталоге; исходные условия, рисунки и ссылки на файлы сохранены.</p>' : ''}
       ${topic?.sources ? `<p>Сопоставление по проверяемому навыку: ${topic.sources.map((href, index) => `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">«Решу ${bank.exam}»${topic.sources.length > 1 ? ` (${index + 1})` : ''}</a>`).join(', ')}. Обозначение «Д» относится к дополнительным заданиям.</p>` : ''}</section>${queryForm}${pager}
@@ -3001,7 +3013,7 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
   const bank = Object.hasOwn(OGE_BANKS, entry.section) ? ogeBank(entry.section) : null;
   const oge = bank ? ogeCatalog(sourceHtml, entry.section) : null;
   const ogeTask = oge?.byId.get(entry.taskId);
-  const biologyPart = ogeTask && entry.section === 'ege-biology' ? biologyTaskPart(ogeTask) : '';
+  const ogePart = ogeTask && bank.hasParts ? ogeTaskPart(ogeTask) : '';
   const ogeType = ogeTask && bank.types?.find(type => ogeTaskMatchesTopic(ogeTask, type.code, entry.section));
   const fragment = ogeTask?.fragment || extractTaskFragment(sourceHtml, entry.sourceTaskId || entry.taskId);
   if (!fragment) return null;
@@ -3076,7 +3088,7 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
       breadcrumbData(breadcrumbs)
     ]
   };
-  const bankTasks = biologyPart ? oge.parts[biologyPart].tasks : oge?.tasks;
+  const bankTasks = ogePart ? oge.parts[ogePart].tasks : oge?.tasks;
   const sectionTasks = [...new Set((oge ? bankTasks.filter(task => !(ogeType || topic) || ogeTaskMatchesTopic(task, (ogeType || topic).code, entry.section)).map(task => task.id)
     : sourceTask ? catalog.tasks.filter(task => taskMatchesPhysicsCatalogTopic(task, physicsCode, physicsPart)).map(task => task.id)
     : Array.from(taskIds(mathType ? filterMathTopicHtml(sourceHtml, mathType.group || mathType.code) : sourceHtml)))
@@ -3089,7 +3101,7 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
     next: taskPosition >= 0 && taskPosition < sectionTasks.length - 1 ? sectionTasks[taskPosition + 1] : '',
     position: taskPosition + 1,
     total: sectionTasks.length,
-    sectionPath: oge ? ogeCataloguePath({topic: ogeType?.code || topic?.code || 'all', section: entry.section, part: biologyPart}) : sourceTask
+    sectionPath: oge ? ogeCataloguePath({topic: ogeType?.code || topic?.code || 'all', section: entry.section, part: ogePart}) : sourceTask
       ? physicsPath + '#tasks'
       : (mathType ? `/?topic=${mathType.group || mathType.code}#tasks` : info.path)
   };
@@ -3102,7 +3114,7 @@ function renderTaskPage(entry, sourceHtml, user = null, commentNotice = '', feed
     type: 'article',
     structuredData,
     taskNavigation,
-    taskDetails: {subject: biologyPart ? subject + ' · ' + biologyPartNames[biologyPart] : subject, topic: taskHeading || topicName, sourceIds: sourceTaskIds},
+    taskDetails: {subject: ogePart ? subject + ' · ' + examPartNames[ogePart] : subject, topic: taskHeading || topicName, sourceIds: sourceTaskIds},
     breadcrumbs,
     ogeStats: oge || undefined,
     serverCatalogue: Boolean(oge),
@@ -4037,9 +4049,9 @@ http.createServer(async (req, res) => {
     const mathTopic = section === 'mathematics' ? requestUrl.searchParams.get('topic') : '';
     const isOge = Object.hasOwn(OGE_BANKS, section);
     const ogeTopic = isOge ? requestUrl.searchParams.get('topic') || '' : '';
-    const biologyParts = pathname === '/ege-biology' ? requestUrl.searchParams.getAll('part') : [];
-    const biologyPart = biologyParts[0] || '';
-    if (biologyParts.length > 1 || (biologyParts.length && !['1', '2'].includes(biologyPart))
+    const ogeParts = isOge && OGE_BANKS[section].hasParts && pathname !== '/added' ? requestUrl.searchParams.getAll('part') : [];
+    const ogePart = ogeParts[0] || '';
+    if (ogeParts.length > 1 || (ogeParts.length && !['1', '2'].includes(ogePart))
       || (physicsTopic && !catalogPhysicsTopicInfo(physicsTopic, physicsPart)) || (mathTopic && !mathTopicInfo(mathTopic)) || (ogeTopic && !ogeTopicInfo(ogeTopic, section))) {
       res.writeHead(404, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
       return res.end(renderNotFoundPage());
@@ -4050,7 +4062,7 @@ http.createServer(async (req, res) => {
       return res.end(renderNotFoundPage());
     }
     const redirected = new URL(requestUrl);
-    if (biologyPart && ogeTopic === 'all') redirected.searchParams.delete('topic');
+    if (ogePart && ogeTopic === 'all') redirected.searchParams.delete('topic');
     if (pathname === '/' && Object.hasOwn(MATH_CATALOGUE_ALIASES, mathTopic)) redirected.searchParams.set('topic', MATH_CATALOGUE_ALIASES[mathTopic]);
     if (rawPage !== null) {
       if (Number(rawPage) === 1) redirected.searchParams.delete('page');
@@ -4060,7 +4072,7 @@ http.createServer(async (req, res) => {
       res.writeHead(301, {location: redirected.pathname + redirected.search});
       return res.end();
     }
-    const page = await loadQuestions(section, pathname === '/added', { physicsTopic, physicsPart, mathTopic, ogeTopic, biologyPart, page: rawPage === null ? 1 : Number(rawPage), query: requestUrl.searchParams.get('q') });
+    const page = await loadQuestions(section, pathname === '/added', { physicsTopic, physicsPart, mathTopic, ogeTopic, ogePart, page: rawPage === null ? 1 : Number(rawPage), query: requestUrl.searchParams.get('q') });
     if (page === null) {
       res.writeHead(404, {'content-type': 'text/html; charset=utf-8'});
       return res.end(renderNotFoundPage());
