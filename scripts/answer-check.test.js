@@ -55,6 +55,35 @@ test('a unit in the key accepts equivalent forms of the printed label', () => {
   }
 });
 
+test('only the requested result supplies a unit when the input has no label', () => {
+  for (const [instruction, label, wrong] of [
+    ['Ответ дайте в градусах.', '°', '°C'],
+    ['Ответ выразите в квадратных метрах.', 'м²', 'м'],
+    ['Ответ дайте в миллиметрах и округлите до ближайшего целого.', 'мм', 'см'],
+    ['Ответ дайте в км/ч2.', 'км/ч²', 'км/ч'],
+    ['На сколько процентов выросла площадь? Результат округлите до десятых.', '%', 'м²']
+  ]) {
+    const check = matcher('12', 'text', [], 0, instruction);
+    for (const input of ['12', '12 ' + label, '12' + label]) assert.equal(check([input]), true, input);
+    for (const input of ['13' + label, '12 ' + wrong]) assert.equal(check([input]), false, input);
+  }
+  const prompt = 'В таблице дана частота в процентах. Сколько исходов возможно?';
+  assert.equal(matcher('12', 'text', [], 0, prompt)(['12%']), false);
+  assert.equal(matcher('12', 'text', [], 0, 'Ответ дайте в метрах.', false, 'см')(['12 м']), false);
+});
+
+test('unordered selections in text fields keep the same set, without repetitions', () => {
+  const biology = matcher('135', 'text', [], 0, 'Выберите три предложения, в которых даны описания признака.');
+  for (const input of ['135', '531', '3 1 5', '5, 1, 3']) assert.equal(biology([input]), true);
+  for (const input of ['115', '1355', '53', '135.0', '5,,13', '135,']) assert.equal(biology([input]), false);
+  const chemistry = matcher('24', 'text', [], 0, 'Выберите два оксида. Запишите номера выбранных ответов.');
+  assert.equal(chemistry(['42']), true);
+  assert.equal(chemistry(['44']), false);
+  const ordered = matcher('24', 'text', [], 0, 'Выберите соль и кислоту. Сначала запишите номер соли.');
+  assert.equal(ordered(['42']), false);
+  assert.equal(matcher('135', 'text', [], 0, 'Установите последовательность.')(['531']), false);
+});
+
 test('A55E37 accepts the scale reading with uncertainty and the official exam entry', () => {
   const {answer} = require('./data/physics-measurement-direct').records.A55E37;
   const check = matcher(answer, 'text', [], 0, '', true);

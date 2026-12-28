@@ -8,6 +8,7 @@
   {
    "id": "OGEPHYSAE33C3",
    "body": "<p>Алюминиевый кубик опустили сначала в керосин, а затем в воду. Во сколько раз увеличилась выталкивающая сила, действующая на кубик? </p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -18,6 +19,7 @@
   {
    "id": "OGEPHYS1D15CF",
    "body": "<p>Электрические силы при перемещении электрона из одной точки поля в другую совершают работу, равную по модулю 3,6 · 10<sup>–15</sup> Дж. Чему равно электрическое напряжение между этими точками?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кВ </td></tr></table></div><br></div>",
+   "unit": "кВ",
    "mode": "text"
   },
   {
@@ -28,16 +30,19 @@
   {
    "id": "OGEPHYS8038E3",
    "body": "<p>Стальной шарик опустили до полного погружения сначала в воду, а затем в керосин. Во сколько раз выталкивающая сила, действующая на шарик в воде, больше, чем выталкивающая сила в керосине?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
    "id": "OGEPHYS36C3CA",
    "body": "<p>Температура в лаборатории поддерживается равной 20 °С. В помещение лаборатории вносят два медных бруска. Первый брусок имеет массу 5 кг и начальную температуру 100 °С, а второй – массу 2 кг и температуру 200 °С. Первый брусок кладут поверх второго. Какую примерно температуру будут иметь оба бруска при достижении теплового равновесия?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>°С </td></tr></table></div><br></div>",
+   "unit": "°С",
    "mode": "text"
   },
   {
    "id": "OGEPHYSD1E5CD",
    "body": "<p>Какое количество теплоты выделится при охлаждении 4 кг свинца, находящегося в твёрдом состоянии, от температуры кристаллизации до 27 °С? </p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -63,11 +68,13 @@
   {
    "id": "OGEPHYS54881C",
    "body": "<p>Чему равно сопротивление участка цепи, содержащего три параллельно соединённых одинаковых резистора сопротивлением по 9 Ом каждый?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/58AF0F64253FB529495E6BDF8CAC175D/xs3qstsrc6F75F4523E71A3964FD4FFCE967FDD85_1_1551439684.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Ом </td></tr></table></div><br></div>",
+   "unit": "Ом",
    "mode": "text"
   },
   {
    "id": "OGEPHYSC8D96A",
    "body": "<p>На рисунке представлен график зависимости смещения груза <i>х</i> от времени <i>t</i> при колебаниях маятника.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/DA97FBD846D999994DCA0AADFEBC9055/xs3qstsrc0A73C54CCBA7BE484F132F6E59FFCEF9_1_1559039233.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Чему равна частота колебаний маятника?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Гц </td></tr></table></div><br></div>",
+   "unit": "Гц",
    "mode": "text"
   },
   {
@@ -136,6 +143,7 @@
   {
    "id": "OGEPHYS72B468",
    "body": "<p>На рисунке показан профиль волны.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/D3F460B07D08818B47FD72C22013A562/xs3qstsrc5FD4C5BAA58B9C6F4D770B1272E842A6_1_1559039288.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Какова амплитуда волны?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>см </td></tr></table></div><br></div>",
+   "unit": "см",
    "mode": "text"
   },
   {
@@ -146,6 +154,7 @@
   {
    "id": "OGEPHYSCD2520",
    "body": "<p>Килограммовый кусок льда внесли с мороза в тёплое помещение. Зависимость температуры льда от времени представлена на рисунке. Какое количество теплоты получил лёд в течение первых 5 мин.?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/6A26787EF1E299324A47E2467FE9C5EA/xs3qstsrc6A26787EF1E299324A47E2467FE9C5EA_16_1733744660.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -171,11 +180,13 @@
   {
    "id": "OGEPHYS102DC1",
    "body": "<p>За 4 мин. пропеллер вентилятора совершает 480 оборотов. Чему равен период вращения лопастей вентилятора?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>с </td></tr></table></div><br></div>",
+   "unit": "с",
    "mode": "text"
   },
   {
    "id": "OGEPHYS9729F4",
    "body": "<p>В таблице представлены результаты исследования зависимости силы тока, протекающего по резистору, от напряжения на концах резистора. Какое значение напряжения должно стоять в пустой клетке?</p> <table> <tr> <td> <p><i>U</i>, В</p> </td> <td> <p>4</p> </td> <td> <p>8</p> </td> <td> </td> </tr> <tr> <td> <p><i>I</i>, А</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>2,5</p> </td> </tr> </table><div class=\"mock-options\"><br><div><table><tr><td></td><td>В </td></tr></table></div><br></div>",
+   "unit": "В",
    "mode": "text"
   },
   {
@@ -234,6 +245,7 @@
   {
    "id": "OGEPHYSF6029B",
    "body": "<p>Какой выигрыш в силе при подъёме тела даёт система из идеальных блоков, показанная на рисунке?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/B142D6DBFA13A6F44ECB9779EFC750E4/xs3qstsrc400A4C0EECA8B8934C9735286053554C_2_1579090554.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -244,6 +256,7 @@
   {
    "id": "OGEPHYS465498",
    "body": "<p>На рисунке показаны оптический центр и оптическая ось тонкой собирающей линзы, а также дано построение четырёх лучей 1–4 в линзе. Чему равна оптическая сила линзы?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/B0F8D03351F19E054670C38A6476ABB0/xs3qstsrcB0F8D03351F19E054670C38A6476ABB0_4_1737719919.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>дптр </td></tr></table></div><br></div>",
+   "unit": "дптр",
    "mode": "text"
   },
   {
@@ -269,6 +282,7 @@
   {
    "id": "OGEPHYS8D988A",
    "body": "<p>Металлический шарик 1, укреплённый на длинной изолирующей ручке и имеющий заряд <i>q</i> = +1,6 нКл, поочерёдно приводят в соприкосновение с двумя такими же шариками 2 и 3, расположенными на изолирующих подставках и имеющими заряды соответственно –<i>q</i> и +<i>q </i>(см. рисунок).</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/FF9B7F548782850F42B715A1095367C3/xs3qstsrcFF9B7F548782850F42B715A1095367C3_12_1737721921.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какой заряд в результате останется на шарике 2? </p><div class=\"mock-options\"><br><div><table><tr><td></td><td>нКл </td></tr></table></div><br></div>",
+   "unit": "нКл",
    "mode": "text"
   },
   {
@@ -357,11 +371,13 @@
   {
    "id": "OGEPHYSE77C38",
    "body": "<p>На рисунке показаны оптический центр и оптическая ось собирающей линзы, а также ход двух лучей от светящейся точки <i>А</i>. </p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/ECF33A87C5BEA90342BCCA6F1BC6185D/xs3qstsrcECF33A87C5BEA90342BCCA6F1BC6185D_3_1734006488.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Определите оптическую силу линзы.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>дптр </td></tr></table></div><br></div>",
+   "unit": "дптр",
    "mode": "text"
   },
   {
    "id": "OGEPHYS1559DD",
    "body": "<p>Два кубика одинакового объёма, изготовленные из мрамора и цинка, погружены в сосуд с водой. На кубик из мрамора действует выталкивающая сила, равная 3,5 Н. Определите выталкивающую силу, действующую на кубик из цинка.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -372,6 +388,7 @@
   {
    "id": "OGEPHYSAFFC36",
    "body": "<p>Какое количество теплоты выделяется в процессе при конденсации водяного пара массой 0,2 кг, взятого при температуре 100 °С?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -387,6 +404,7 @@
   {
    "id": "OGEPHYS5FF3B9",
    "body": "<p>Электрическая плита за 3 мин. работы потребляет энергию, равную 900 кДж. Сила тока, протекающего через спираль плиты, равна 5 А. Чему равно сопротивление спирали плиты?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Ом </td></tr></table></div><br></div>",
+   "unit": "Ом",
    "mode": "text"
   },
   {
@@ -397,6 +415,7 @@
   {
    "id": "OGEPHYS28F19A",
    "body": "<p>На рисунке показан профиль волны.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/B691F537B262B9CF466A1ABE6DF53835/xs3qstsrcECE1F6C55FA088C3404F89CFDF230B3A_1_1559039289.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Какова длина волны?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>см </td></tr></table></div><br></div>",
+   "unit": "см",
    "mode": "text"
   },
   {
@@ -460,6 +479,7 @@
   {
    "id": "OGEPHYS04BD3F",
    "body": "<p>Два шара полностью погружены в воду: шар 1 на глубину 8 см, шар 2 на глубину 20 см. Объём шара 1 в 2 раза больше объёма шара 2. На шар 2 действует выталкивающая сила, равная 2,4 Н. Определите выталкивающую силу, действующую на шар 1.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/E214070EF173A4B14841104027F9A952/xs3qstsrcE214070EF173A4B14841104027F9A952_12_1737722061.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -470,11 +490,13 @@
   {
    "id": "OGEPHYSEF8720",
    "body": "<p>От подъёмного крана, освещаемого Солнцем, падает тень длиной 60 м. В это же время тень от ёлки высотой 2 м равна 3 м. Какова высота крана?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
    "id": "OGEPHYS408899",
    "body": "<p>На рисунке представлен график зависимости скорости тела от времени. Во сколько раз увеличится модуль импульса тела за первые 4 с?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/B0BF2FD29BAA965E46F43A62CD8BF7FF/xs3qstsrcB0BF2FD29BAA965E46F43A62CD8BF7FF_1_1733742103.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -490,6 +512,7 @@
   {
    "id": "OGEPHYS3DF797",
    "body": "<p>На сколько градусов охладится стальная деталь массой 10 кг, если отданное ею количество теплоты равно 1 МДж?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>°С </td></tr></table></div><br></div>",
+   "unit": "°С",
    "mode": "text"
   },
   {
@@ -588,6 +611,7 @@
   {
    "id": "OGEPHYS325715",
    "body": "<p>Тело брошено вертикально вверх. На рисунке показан график зависимости кинетической энергии тела от его высоты над точкой броска. </p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/5E886395D3E5B9EA4BDF565A3483A1E8/xs3qstsrc5E886395D3E5B9EA4BDF565A3483A1E8_12_1737720949.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Чему равна полная энергия тела на высоте 4 м относительно точки броска? Сопротивлением воздуха пренебречь. Потенциальную энергию тела в точке броска считать равной нулю.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Дж </td></tr></table></div><br></div>",
+   "unit": "Дж",
    "mode": "text"
   },
   {
@@ -608,6 +632,7 @@
   {
    "id": "OGEPHYS9D8428",
    "body": "<p>Луч света падает на плоское зеркало. Угол между падающим и отражённым лучами равен 140°. Чему равен угол отражения?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>градусов </td></tr></table></div><br></div>",
+   "unit": "градусов",
    "mode": "text"
   },
   {
@@ -686,6 +711,7 @@
   {
    "id": "OGEPHYS83C331",
    "body": "<p>Радиус окружности, по которой движется тело, уменьшили в 2 раза, его линейную скорость тоже уменьшили в 2 раза. Во сколько раз уменьшилось центростремительное ускорение тела?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -696,6 +722,7 @@
   {
    "id": "OGEPHYS3D4D89",
    "body": "<p>Во сколько раз увеличится сила взаимодействия двух неподвижных точечных зарядов, если величину каждого из зарядов увеличить в 4 раза, а расстояние между ними уменьшить в 2 раза?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -726,6 +753,7 @@
   {
    "id": "OGEPHYS677676",
    "body": "<p>В электрической цепи, представленной на схеме, сопротивления проводников <math><mstyle><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn></mrow></mstyle></math> Ом и <math><mstyle><mrow><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mn>10</mn></mrow></mstyle></math> Ом. Вольтметр показывает напряжение 30 В.</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/3DD33DE11788940D49D0A266A2636B69/xs3qstsrc3DD33DE11788940D49D0A266A2636B69_4_1737721829.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Чему равна сила тока, протекающего в проводнике <i>R</i><sub>2</sub>?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>А </td></tr></table></div><br></div>",
+   "unit": "А",
    "mode": "text"
   },
   {
@@ -746,6 +774,7 @@
   {
    "id": "OGEPHYSF3D9BF",
    "body": "<p>На рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси <i>Ох</i>. Чему равен модуль перемещения тела за время от 0 до 8 с?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/4117EBEA5ACC807A41E1FBBE8D9D7D27/xs3qstsrcF3AF14CE371BBA73425AFB352557597E_1_1579076075.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
@@ -804,6 +833,7 @@
   {
    "id": "OGEPHYSCBD544",
    "body": "<p>КПД тепловой машины равен 25 %. Какую работу совершила машина, если при сгорании топлива выделилось количество теплоты, равное 1 МДж?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -824,6 +854,7 @@
   {
    "id": "OGEPHYS325B62",
    "body": "<p>Медное тело при охлаждении на 10 °С отдаёт количество теплоты, равное 8000 Дж. Чему равна масса этого тела?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кг </td></tr></table></div><br></div>",
+   "unit": "кг",
    "mode": "text"
   },
   {
@@ -849,6 +880,7 @@
   {
    "id": "OGEPHYS4A4AE4",
    "body": "<p>Два шара с разными массами подняты на разную высоту (см. рисунок) относительно поверхности стола. Потенциальная энергия тела 1 равна 300 Дж. Определите потенциальную энергию тела 2. Считать, что потенциальная энергия отсчитывается от уровня крышки стола.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C00099B2826C85CD4123B2010D9A5273/xs3qstsrcC00099B2826C85CD4123B2010D9A5273_12_1737722275.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table><div class=\"mock-options\"><br><div><table><tr><td></td><td>Дж </td></tr></table></div><br></div>",
+   "unit": "Дж",
    "mode": "text"
   },
   {
@@ -859,6 +891,7 @@
   {
    "id": "OGEPHYS77581A",
    "body": "<p>Ускорение свободного падения вблизи поверхности Меркурия равно 3,7 <math> <semantics> <mrow> <mfrac> <mtext>м</mtext> <mrow> <msup> <mtext>с</mtext> <mtext>2</mtext> </msup> </mrow> </mfrac> </mrow> </semantics> </math>. Атмосфера у планеты отсутствует. Какой путь по вертикали пройдёт камень за 2 с падения из состояния покоя у поверхности Меркурия?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
@@ -917,11 +950,13 @@
   {
    "id": "OGEPHYS593DEE",
    "body": "<p>По результатам нагревания тела массой 5 кг, первоначально находившегося<br> в кристаллическом состоянии, построен график зависимости температуры этого тела от полученного им количества теплоты. Считая, что потерями энергии можно пренебречь, определите удельную теплоёмкость вещества <br> в жидком состоянии.</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C8CEB707DC8C9A884A8C527D8CEF84C4/xs3qstsrc2BB1501BA413804549D8CFE23BA02FA6_1_1581420305.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Ответ: ___________________________ <math> <semantics> <mrow> <mfrac> <mrow> <mtext>Дж</mtext> </mrow> <mrow> <mtext>кг</mtext><mo>⋅</mo><mtext>°С</mtext> </mrow> </mfrac> </mrow> </semantics> </math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Дж/(кг·°С) </td></tr></table></div><br></div>",
+   "unit": "Дж/(кг·°С)",
    "mode": "text"
   },
   {
    "id": "OGEPHYS6BDCA6",
    "body": "<p>Мощность электрического чайника составляет 2,4 кВт. Сколько электроэнергии потребляет чайник за 2 мин. работы с номинальной мощностью?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -947,11 +982,13 @@
   {
    "id": "OGEPHYS1ADDEA",
    "body": "<p>Чему равно общее сопротивление участка цепи, изображённого на рисунке, если <i>R</i><sub>1</sub> = 2 Ом, <i>R</i><sub>2</sub> = 4 Ом, <i>R</i><sub>3</sub> = 10 Ом, <i>R</i><sub>4</sub> = 10 Ом?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C59797C7FD0C9B67440E81B15BCC8981/xs3qstsrcC59797C7FD0C9B67440E81B15BCC8981_12_1737722230.png\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Ом </td></tr></table></div><br></div>",
+   "unit": "Ом",
    "mode": "text"
   },
   {
    "id": "OGEPHYS48E602",
    "body": "<p>Во сколько раз увеличится сила взаимодействия двух неподвижных точечных зарядов, если величину каждого из зарядов увеличить в 3 раза, а расстояние между ними уменьшить в 2 раза?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -1040,11 +1077,13 @@
   {
    "id": "OGEPHYS50D772",
    "body": "<p>В U-образном сосуде находятся две несмешивающиеся жидкости. Во сколько раз плотность жидкости 1 меньше плотности жидкости 2? </p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/38672348C8AAB65543DDD27B142901AC/xs3qstsrc38672348C8AAB65543DDD27B142901AC_1_1649226723.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
    "id": "OGEPHYSF7EC28",
    "body": "<p>Чему равен модуль силы <math><mstyle><mrow><mover accent=\"true\"><mi>F</mi><mo stretchy=\"true\">→</mo></mover></mrow></mstyle></math>, которую нужно приложить к концу лёгкой нерастяжимой нити, перекинутой через блоки, чтобы уравновесить груз массой 10 кг, подвешенный к оси блока Б (см. рисунок)? Нить и блоки А и Б считать невесомыми, трением пренебречь.</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/61FC3AB9E419995F4C13EAA873DAD8CC/xs3qstsrc61FC3AB9E419995F4C13EAA873DAD8CC_4_1737722054.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -1055,16 +1094,19 @@
   {
    "id": "OGEPHYSD9EE45",
    "body": "<p>Какое количество теплоты необходимо затратить, чтобы нагреть кусок льда массой 2 кг от <math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math>10 °С до температуры плавления?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
    "id": "OGEPHYS11283D",
    "body": "<p>Чему равно общее сопротивление участка цепи, изображённого на рисунке, если <i>R</i><sub>1</sub> = 10 Ом, <i>R</i><sub>2</sub> = 10 Ом, <i>R</i><sub>3</sub> = 2 Ом, <i>R</i><sub>4</sub> = 2 Ом?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/E5765F4028FC81C94E4AFC732C65F4CF/xs3qstsrcE5765F4028FC81C94E4AFC732C65F4CF_9_1737722026.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Ом </td></tr></table></div><br></div>",
+   "unit": "Ом",
    "mode": "text"
   },
   {
    "id": "OGEPHYSD57EA8",
    "body": "<p>Во сколько раз увеличится электрическое сопротивление спирали плитки, если старую спираль, изготовленную из никелина, заменить на спираль из фехраля вдвое меньшей длины с той же площадью поперечного сечения?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -1085,6 +1127,7 @@
   {
    "id": "OGEPHYS1C66FC",
    "body": "<p>На рисунке представлен график зависимости координаты от времени для тела, движущегося вдоль оси <i>Ох</i>. Чему равен модуль перемещения тела за время от 0 до 4 с?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/15ADAD971C92B6104880FA25037755C5/xs3qstsrcD914FA288F558616430E5DDA9ED16F20_1_1579075733.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
@@ -1153,6 +1196,7 @@
   {
    "id": "OGEPHYS6199E2",
    "body": "<p>Груз на пружине, совершающий свободные колебания, проходит от крайнего нижнего положения до положения равновесия за 0,5 с. Чему равен период колебания груза?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>с </td></tr></table></div><br></div>",
+   "unit": "с",
    "mode": "text"
   },
   {
@@ -1261,6 +1305,7 @@
   {
    "id": "OGEPHYSCE6BF0",
    "body": "<p>Высота Солнца над горизонтом (см. рисунок) равна 55°. Луч падает на плоское зеркало, лежащее на горизонтальной поверхности. Чему равен угол отражения луча от зеркала?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/1A2DC417590489D44BAB2477A5E4209C/xs3qstsrc85C722A8FF309494446B67798DF439EA_1_1581334975.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>градусов </td></tr></table></div><br></div>",
+   "unit": "градусов",
    "mode": "text"
   },
   {
@@ -1271,6 +1316,7 @@
   {
    "id": "OGEPHYS957AAC",
    "body": "<p>Мячик падает из состояния покоя с некоторой высоты. Сопротивление воздуха пренебрежимо мало. Во сколько раз увеличится скорость мячика в момент удара о Землю, если высоту, с которой падает этот мячик, увеличить в 4 раза? </p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -1291,6 +1337,7 @@
   {
    "id": "OGEPHYSDD9AE5",
    "body": "<p>Одному из двух одинаковых металлических шариков сообщили заряд –2 нКл, другому – заряд +8 нКл. Затем шарики привели в соприкосновение. Каким стал заряд первого шарика после соединения?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>нКл </td></tr></table></div><br></div>",
+   "unit": "нКл",
    "mode": "text"
   },
   {
@@ -1306,6 +1353,7 @@
   {
    "id": "OGEPHYS7A46D7",
    "body": "<p>В таблице представлены результаты исследования зависимости силы тока, протекающего по резистору, от напряжения на концах резистора. Какое значение силы тока должно стоять в пустой клетке?</p> <table> <tr> <td> <p><em>U</em><em>,</em> В</p> </td> <td> <p>8</p> </td> <td> <p>10</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p><em>I</em><em>,</em>А</p> </td> <td> <p>2</p> </td> <td> </td> <td> <p>5</p> </td> </tr> </table><div class=\"mock-options\"><br><div><table><tr><td></td><td>А </td></tr></table></div><br></div>",
+   "unit": "А",
    "mode": "text"
   },
   {
@@ -1374,16 +1422,19 @@
   {
    "id": "OGEPHYS9F60BD",
    "body": "<p>Сопротивление реостата уменьшили в 3 раза, а приложенное к нему напряжение уменьшили в 2 раза. Во сколько раз увеличилась при этом сила электрического тока, протекающего через реостат?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
    "id": "OGEPHYS9381EC",
    "body": "<p>Чему равен объём тела, полностью погружённого в воду, если на него действует выталкивающая сила, равная 20 000 Н?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м<sup>3</sup> </td></tr></table></div><br></div>",
+   "unit": "м3",
    "mode": "text"
   },
   {
    "id": "OGEPHYSEED5F3",
    "body": "<p>Нить, привязанная одним концом к вбитому в стену гвоздю, разорвётся, если другой её конец тянуть с силой не менее 50 Н. С какой наименьшей силой <i>F</i> надо растягивать эту же нить в разные стороны, чтобы она порвалась?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/1CE7C83EE4AD916F41FF53A4C6816099/xs3qstsrcA760E71B8D968689484903F6E5AA08DE_2_1581080992.jpg\" alt=\"Рисунок из условия ФИПИ\"><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/1CE7C83EE4AD916F41FF53A4C6816099/xs3qstsrcA760E71B8D968689484903F6E5AA08DE_3_1581080992.png\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -1497,11 +1548,13 @@
   {
    "id": "OGEPHYS07C6DE",
    "body": "<p>Груз подвесили на упругую пружину жёсткостью 50 <math><mstyle><mrow><mfrac><mtext>Н</mtext><mtext>м</mtext></mfrac></mrow></mstyle></math>. При этом пружина растянулась на 10 см. Чему равна масса подвешенного груза?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кг </td></tr></table></div><br></div>",
+   "unit": "кг",
    "mode": "text"
   },
   {
    "id": "OGEPHYSC7649F",
    "body": "<p>КПД тепловой машины равен 25 %. Какую работу совершила машина, если при сгорании топлива выделилось количество теплоты, равное 4 МДж?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -1537,6 +1590,7 @@
   {
    "id": "OGEPHYS7064E6",
    "body": "<p>Тело свободно падает по вертикали с нулевой начальной скоростью в течение 5 с. Сопротивление воздуха пренебрежимо мало. Какой путь пройдёт тело за вторую секунду от начала движения?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
@@ -1590,6 +1644,7 @@
   {
    "id": "OGEPHYS68802E",
    "body": "<p>Время свободного падения камня из состояния покоя равно 4 с. Какое расстояние пролетел камень за это время? Сопротивлением движению пренебречь.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
@@ -1600,6 +1655,7 @@
   {
    "id": "OGEPHYS19303B",
    "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/E54EB23AD43BBF3340B4AAAA2425FCE1/xs3qstsrc1DDB531F4F6491AB481840C1832A660E_2_1574929759.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В электрической цепи (см. рисунок) вольтметр V<sub>1</sub> показывает напряжение 4 В, вольтметр V<sub>2</sub> <math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math> напряжение 2,5 В. Каково напряжение на лампе?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>В </td></tr></table></div><br></div>",
+   "unit": "В",
    "mode": "text"
   },
   {
@@ -1610,6 +1666,7 @@
   {
    "id": "OGEPHYSE1A9EB",
    "body": "<p>Брусок высотой <i>h</i> = 12 см плавает в жидкости, погрузившись в неё на глубину <img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/CC495BEE9D6FA87948D607B803524940/xs3qstsrcCC495BEE9D6FA87948D607B803524940_12_1737722157.png\" alt=\"Рисунок из условия ФИПИ\">. На какую глубину погрузится в ту же жидкость брусок таких же размеров, <br> но изготовленный из материала вдвое меньшей плотности?</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/CC495BEE9D6FA87948D607B803524940/xs3qstsrcCC495BEE9D6FA87948D607B803524940_13_1737722157.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table><div class=\"mock-options\"><br><div><table><tr><td>на </td><td></td><td>см </td></tr></table></div><br></div>",
+   "unit": "см",
    "mode": "text"
   },
   {
@@ -1645,6 +1702,7 @@
   {
    "id": "OGEPHYS7D74A4",
    "body": "<p>По металлическому проводнику протекает постоянный электрический ток силой 0,3 А. Какой заряд при этом проходит через поперечное сечение проводника за 1 мин.?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Кл </td></tr></table></div><br></div>",
+   "unit": "Кл",
    "mode": "text"
   },
   {
@@ -1718,6 +1776,7 @@
   {
    "id": "OGEPHYSE2077B",
    "body": "<p>Чему равна выталкивающая сила, которая действует на рыбу, плавающую в морской воде, если объём рыбы равен 0,001 м<sup>3</sup>?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -1728,6 +1787,7 @@
   {
    "id": "OGEPHYS7C78DD",
    "body": "<p>Зависимость температуры 1 кг воды от времени при непрерывном охлаждении представлена на графике. Какое количество теплоты выделилось при охлаждении льда? </p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/7373AFC93FB4A092429AE7C826D33E18/xs3qstsrc9297B0BE20EE90E2426C675DDAAF1BF4_1_1581425898.png\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {
@@ -1758,11 +1818,13 @@
   {
    "id": "OGEPHYS5CE5D9",
    "body": "<p>Металлический шарик 1, укреплённый на длинной изолирующей ручке и имеющий заряд <i>q </i>= +2,8 нКл, поочерёдно приводят в соприкосновение с двумя такими же шариками 2 и 3, расположенными на изолирующих подставках и имеющими заряды соответственно –<i>q</i> и +2<i>q</i> (см. рисунок).</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/78BCA8AA9B80BA204521E680A997FB69/xs3qstsrc78BCA8AA9B80BA204521E680A997FB69_10_1737722120.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какой заряд в результате останется на шарике 2?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>нКл </td></tr></table></div><br></div>",
+   "unit": "нКл",
    "mode": "text"
   },
   {
    "id": "OGEPHYSEB9A20",
    "body": "<p>На рисунке показан профиль бегущей по поверхности воды волны.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/6C2B49D6B663A9CB4874370C313B7A1B/xs3qstsrc6D3B308BE756B3624C5CEA1482C57DDA_1_1559039279.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Определите длину волны.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>см </td></tr></table></div><br></div>",
+   "unit": "см",
    "mode": "text"
   },
   {
@@ -1816,6 +1878,7 @@
   {
    "id": "OGEPHYSB3CEEF",
    "body": "<p>На рисунке представлен график зависимости скорости тела от времени. Во сколько раз увеличится кинетическая энергия тела за первые 4 с?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C41AEC2F6D07BA8A485AD5D6FC5370DA/xs3qstsrcC41AEC2F6D07BA8A485AD5D6FC5370DA_1_1733742129.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
@@ -1831,11 +1894,13 @@
   {
    "id": "OGEPHYSB656C0",
    "body": "<p>На рисунке представлен график зависимости координаты <i>x</i> от времени <i>t</i> для тела, движущегося вдоль оси <i>Ох</i>.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/A428DDC64341ABE047A8985A19833634/xs3qstsrcF27DCCC10FDD84714C0E4B91E9481B57_1_1559039177.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Чему равен модуль перемещения тела за 8 с от начала движения?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>м </td></tr></table></div><br></div>",
+   "unit": "м",
    "mode": "text"
   },
   {
    "id": "OGEPHYS7F5A40",
    "body": "<p>Камень массой 1 кг, брошенный вертикально вверх, достиг максимальной высоты <math> <semantics> <mo>–</mo> </semantics> </math> 20 м. Чему равна кинетическая энергия камня в момент броска? Сопротивлением воздуха пренебречь.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Дж </td></tr></table></div><br></div>",
+   "unit": "Дж",
    "mode": "text"
   },
   {
@@ -1866,6 +1931,7 @@
   {
    "id": "OGEPHYS689F9E",
    "body": "<p>Брусок равномерно и прямолинейно перемещали по горизонтальной поверхности, прикладывая силу тяги, направленную по движению бруска и равную по модулю 1,4 Н. Чему равна работа, совершённая силой тяги, если известно, что брусок переместили на расстояние 50 см?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Дж </td></tr></table></div><br></div>",
+   "unit": "Дж",
    "mode": "text"
   },
   {
@@ -1929,6 +1995,7 @@
   {
    "id": "OGEPHYS6FD3E7",
    "body": "<p>На рисунке показан профиль бегущей по поверхности воды волны.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/CD371E253B08883E42C7FD0470FC78BD/xs3qstsrc64F8F84A8E118FFF45F80640D61D2036_1_1559039281.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Определите амплитуду волны.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>см </td></tr></table></div><br></div>",
+   "unit": "см",
    "mode": "text"
   },
   {
@@ -1964,11 +2031,13 @@
   {
    "id": "OGEPHYS8BD22D",
    "body": "<p>Металлический шарик 1, имеющий заряд +2<i>q</i>, поочерёдно приводят в соприкосновение с двумя такими же шариками 2 и 3, имеющими соответственно заряды –4<i>q</i> и +2<i>q</i>. Все шары укреплены на изолирующих подставках (см. рисунок).</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/6F7746E09A46A88A4E995ECD4A3232F0/xs3qstsrc6F7746E09A46A88A4E995ECD4A3232F0_4_1737722098.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Во сколько раз в результате уменьшился модуль заряда на шарике 2?</p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
    "id": "OGEPHYSF13BEE",
    "body": "<p>В электрической цепи, представленной на схеме, сопротивления проводников <img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C1CE54A3ADE687034792474299DCD5A4/xs3qstsrcC1CE54A3ADE687034792474299DCD5A4_1_1737722261.gif\" alt=\"Рисунок из условия ФИПИ\"> Ом и <img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C1CE54A3ADE687034792474299DCD5A4/xs3qstsrcC1CE54A3ADE687034792474299DCD5A4_2_1737722261.gif\" alt=\"Рисунок из условия ФИПИ\"> Ом. Вольтметр показывает напряжение 30 В.</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/C1CE54A3ADE687034792474299DCD5A4/xs3qstsrcC1CE54A3ADE687034792474299DCD5A4_11_1737722261.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Чему равна сила тока, протекающего в проводнике <i>R</i><sub>1</sub>?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>А </td></tr></table></div><br></div>",
+   "unit": "А",
    "mode": "text"
   },
   {
@@ -1989,6 +2058,7 @@
   {
    "id": "OGEPHYS2A246A",
    "body": "<p>Изображённая на рисунке система находится в равновесии. Блоки и нить очень лёгкие, трение пренебрежимо мало. Масса груза 1 равна 6 кг. Чему равна масса груза 2?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/D69690077DFEBA83400C7225B4A11819/xs3qstsrcD69690077DFEBA83400C7225B4A11819_1_1649226399.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>кг </td></tr></table></div><br></div>",
+   "unit": "кг",
    "mode": "text"
   },
   {
@@ -2042,6 +2112,7 @@
   {
    "id": "OGEPHYSEB965C",
    "body": "<p>Чему равна сила Архимеда, действующая на тело объёмом 2 м<sup>3</sup>, наполовину погружённое в воду?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -2072,11 +2143,13 @@
   {
    "id": "OGEPHYS2C1CC0",
    "body": "<p>На диаграмме для образцов одинаковой массы из двух веществ приведены значения количества теплоты, необходимого для их перехода из жидкого состояния в газообразное при температуре кипения. Во сколько раз удельная теплота парообразования второго вещества больше удельной теплоты парообразования первого вещества?</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/A625AA393044A96E4B2ED2A59645D029/xs3qstsrcA625AA393044A96E4B2ED2A59645D029_1_1732170644.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td>в </td><td></td><td>раз(а) </td></tr></table></div><br></div>",
+   "unit": "раз(а)",
    "mode": "text"
   },
   {
    "id": "OGEPHYS77208C",
    "body": "<p>Результаты измерения силы тока, протекающего по резистору, при разных напряжениях на его клеммах показаны в таблице.</p> <table> <tr> <td> <p><math><mstyle><mrow><mi>U</mi><mo>,</mo><mtext>В</mtext></mrow></mstyle></math> </p> </td> <td> <p>0,4</p> </td> <td> <p>0,6</p> </td> <td> <p>1,0</p> </td> <td> <p>1,4</p> </td> <td> <p>2,0</p> </td> </tr> <tr> <td> <p><math><mstyle><mrow><mi>I</mi><mo>,</mo><mtext>А</mtext></mrow></mstyle></math> </p> </td> <td> <p>0,2</p> </td> <td> <p>0,3</p> </td> <td> <p>0,5</p> </td> <td> <p>0,7</p> </td> <td> <p>1,0</p> </td> </tr> </table> <p>Чему равно сопротивление резистора?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Ом </td></tr></table></div><br></div>",
+   "unit": "Ом",
    "mode": "text"
   },
   {
@@ -2087,6 +2160,7 @@
   {
    "id": "OGEPHYS07F66A",
    "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/D2913D669D689B654B8E35D14ACB01E3/xs3qstsrcD2913D669D689B654B8E35D14ACB01E3_12_1737721419.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>На рисунке показан график изменения массы находящегося в пробирке радиоактивного изотопа<br> с течением времени. Каков период полураспада этого изотопа?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td>ч </td></tr></table></div><br></div>",
+   "unit": "ч",
    "mode": "text"
   },
   {
@@ -2102,6 +2176,7 @@
   {
    "id": "OGEPHYS574B42",
    "body": "<p>На рисунке изображён неподвижный блок, с помощью которого равномерно поднимают груз массой 200 кг. Какую силу при этом прикладывают к свободному концу нити? Трением в блоке и массой нити пренебречь.</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/086034AD5895945A4B2A5A640F18DF5F/xs3qstsrc086034AD5895945A4B2A5A640F18DF5F_4_1737721510.jpg\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td>Н </td></tr></table></div><br></div>",
+   "unit": "Н",
    "mode": "text"
   },
   {
@@ -2160,6 +2235,7 @@
   {
    "id": "OGEPHYSEFA1B6",
    "body": "<p>По результатам нагревания вещества массой 5 кг, первоначально находившегося в кристаллическом состоянии, построен график зависимости температуры этого вещества от полученного им количества теплоты. Считая, что потерями энергии можно пренебречь, определите, на сколько увеличивается внутренняя энергия 1 кг данного вещества в процессе плавления.</p> <p><img loading=\"lazy\" src=\"/fipi/oge-physics/docs/B24AFED7DE6AB5BC461219556CCA4F9B/questions/4CD9154EC57FBA514605A3CB27BBDCAF/xs3qstsrc4CD9154EC57FBA514605A3CB27BBDCAF_1_1733745149.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td>на </td><td></td><td>кДж </td></tr></table></div><br></div>",
+   "unit": "кДж",
    "mode": "text"
   },
   {

@@ -109,9 +109,9 @@ function ownMechanical(type,id){
   if(double)b+=line(220,60,460,60,C.ink,3);
   if(type==='loaded-piston'||type==='sand-piston')b+=rect(308,141,64,38,'#edd8b4');
   if(vapor)b+=rect(222,295,236,28,'#b8ddf4');
-  b+=txt(340,267,vapor?'пар':'газ',C.ink,23,'middle')+txt(340,104,double?'верхний газ':'p₀',C.ink,22,'middle');
-  b+=force(270,202,0,-90,C.blue,double?'p_н S':'pS',[-12,-8,'end'])+force(425,180,0,100,C.red,double?'p_в S':'p₀S',[12,7,'start']);
-  if(!vapor)b+=force(345,190,0,125,C.purple,type==='loaded-piston'?'(M+m)g':'mg',[12,6,'start']);
+  b+=txt(vapor?335:280,260,vapor?'пар':'газ',C.ink,23,'middle')+txt(340,98,double?'верхний газ':'p₀',C.ink,22,'middle');
+  b+=force(265,202,0,-83,C.blue,double?'p_н S':'pS',[12,13,'start'])+force(425,180,0,88,C.red,double?'p_в S':'p₀S',[-12,0,'end']);
+  if(!vapor)b+=force(345,190,0,112,C.purple,type==='loaded-piston'?'(M+m)g':'mg',[12,4,'start']);
   b+=arrow(125,325,0,-215,C.ink,'Oy',[-12,-10,'middle']);
   if(vapor)b+=txt(340,365,'Весом лёгкого поршня пренебрегаем',C.ink,18,'middle');
  }

@@ -78,6 +78,30 @@ test('девять комплектов и 150 постоянных вариан
   }
 });
 
+test('в бланках всех предметов принимается только единица искомой величины', () => {
+  let measurements = 0;
+  for (const subject of subjects) {
+    for (let n = 1; n <= subject.variants; n++) {
+      for (const t of variant(subject, n)) {
+        if (!t.unit) continue;
+        measurements++;
+        assert.equal(t.mode, 'text');
+        const key = t.answer ?? '2,5';
+        const wrong = t.unit === 'м' ? 'см' : 'м';
+        for (const value of [key, key + t.unit, key + ' ' + t.unit]) assert.equal(checkAnswer(t, key, value), true);
+        for (const value of [key + wrong, '999999 ' + t.unit]) assert.equal(checkAnswer(t, key, value), false);
+      }
+    }
+  }
+  assert.equal(measurements, 397);
+  const physics = variant(subjects.find(s => s.slug === 'ege-fizika'), 1)[0];
+  assert.equal(checkAnswer(physics, '40', '40 м/с'), true);
+  assert.equal(checkAnswer(physics, '40', '40 м'), false);
+  const math = variant(subjects.find(s => s.slug === 'oge-matematika'), 1)[15];
+  assert.equal(checkAnswer(math, '104', '104°'), true);
+  assert.equal(checkAnswer(math, '104', '104°С'), false);
+});
+
 test('у каждой индексируемой страницы пробников свои заголовок и описание', () => {
   const titles = new Set();
   const descriptions = new Set();

@@ -12,11 +12,29 @@ const taskAnswerCheck = (() => {
       .replace(/^H(?=$|\/)/u, 'Н').replace(/^c$/u, 'с')
       .replace(/²|\^2/gu, '2').replace(/³|\^3/gu, '3');
     if (/^(?:раз|раза|раз\(-?а\)|\(раз\)а)$/u.test(label)) return 'раз';
-    if (/^градус(?:а|ов|\(-?а, -ов\))?$/u.test(label)) return 'градус';
+    if (/^(?:°|градус(?:а|ов|\(-?а, -ов\))?)$/u.test(label)) return 'градус';
     if (/^(?:клеток(?:\(-ки\))?|клетки|клетка)$/u.test(label)) return 'клетка';
     if (/^(?:лет(?: \(года\))?|года(?: \(лет\))?|год)$/u.test(label)) return 'год';
     if (/^мм рт\. ст\.?$/u.test(label)) return 'мм рт. ст.';
     return label;
+  }
+
+  const requestedUnits = new Map(Object.entries({
+    градусах: '°', метрах: 'м', километрах: 'км', сантиметрах: 'см', миллиметрах: 'мм',
+    'квадратных метрах': 'м²', 'квадратных сантиметрах': 'см²', 'кубических метрах': 'м³',
+    килограммах: 'кг', граммах: 'г', миллиграммах: 'мг', литрах: 'л', минутах: 'мин',
+    секундах: 'с', ньютонах: 'Н', омах: 'Ом', киловольтах: 'кВ', кельвинах: 'К',
+    атмосферах: 'атм', рублях: 'руб', 'км/ч': 'км/ч', 'км/ч²': 'км/ч²', 'км/ч2': 'км/ч²',
+    'м/с': 'м/с', МГц: 'МГц', процентах: '%'
+  }));
+
+  // Only an explicit instruction about the result can supply a missing label.
+  // Shared conditions may mention many unrelated quantities, including percentages.
+  function requestedUnit(prompt) {
+    const text = prompt.replace(/\s+/gu, ' ').trim();
+    const result = text.match(/(?:[Оо]твет (?:дайте |выразите |запишите |представьте |укажите )?|[Вв]ыразите ответ )в ([^.,!?;]{1,36}?)(?=[.!?]|\s+и округлите|$)/u);
+    if (result) return requestedUnits.get(result[1].trim()) || '';
+    return /[Сс]колько процентов [^?!.]+\?(?:\s*Результат округлите до [а-яё]+\.?)?$/u.test(text) ? '%' : '';
   }
 
   function decimal(value) {
@@ -66,6 +84,17 @@ const taskAnswerCheck = (() => {
       return values => sameValues(values.map(decimal), expected);
     }
     if (kind !== 'text') return null;
+    // Some selection tasks have a single text input instead of checkboxes.
+    const promptText = prompt.replace(/\s+/gu, ' ');
+    if ((/^[1-6]{3}$/u.test(key) && /[Вв]ыберите (?:три предложения|из приведённого ниже текста три утверждения)/u.test(promptText))
+        || (/^[1-5]{2}$/u.test(key) && /[Вв]ыберите дв[ае] .+Запишите номера выбранных ответов/u.test(promptText))) {
+      const sorted = [...key].sort().join('');
+      return ([value]) => {
+        const input = value.trim();
+        if (!/^\d(?:\s*[,;]?\s*\d){1,2}$/u.test(input)) return false;
+        return [...input.replace(/\D/gu, '')].sort().join('') === sorted;
+      };
+    }
     if (/^\d+(?:,\d+)+$/.test(key) && (key.split(',').length > 2 || /через\s+запятую/iu.test(prompt))) {
       return ([value]) => sameValues(value.split(/\s*,\s*/), key.split(','));
     }
@@ -77,7 +106,7 @@ const taskAnswerCheck = (() => {
       // A zero in front of an integer can be a digit in a code.
       if (/^0\d/.test(text)) return ([value]) => value === text;
       const expected = decimal(text);
-      const unit = unitName(measured?.[2] || displayedUnit);
+      const unit = unitName(measured?.[2] || displayedUnit || requestedUnit(promptText));
       return ([value]) => {
         if (decimal(value) === expected) return true;
         if (!unit) return false;
