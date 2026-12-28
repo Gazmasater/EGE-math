@@ -45,6 +45,14 @@ if (pairs12AE34 && (pairs12AE34.answer !== 'а) да; б) нет; в) 403'
   errors.push('12AE34 — проверьте конечную пару (806;788) в пунктах б и в и минимальное значение 403.');
 }
 
+const numberCorrections = require('./data/number-properties-corrections');
+for (const row of rows.filter(row => Object.hasOwn(numberCorrections, row.task_id))) {
+  const [answer, solution] = numberCorrections[row.task_id];
+  if (row.answer !== answer || row.solution !== solution + '\n\nОтвет: ' + answer + '.') {
+    errors.push(row.task_id + ' — опубликованное решение расходится с проверенной версией из number-properties-corrections.js.');
+  }
+}
+
 const pyramid04294C = rows.find(row => row.task_id === '04294C');
 if (pyramid04294C && (pyramid04294C.answer !== '3' || !pyramid04294C.solution.includes('S(0,0,√14)') || !pyramid04294C.solution.includes('PQ=3'))) {
   errors.push('04294C: проверьте высоту SO=√14, координаты вершины S и длину сечения PQ=3.');

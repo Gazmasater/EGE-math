@@ -1,5 +1,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const readReviewedSnapshot = require('./read-reviewed-snapshot');
 const {createHash} = require('node:crypto');
 const {conditionText} = require('../../lib/seo-text');
 const registryFile = require.resolve('../data/oge-math-geometry-statements-reviewed.json');
@@ -17,7 +18,7 @@ const checkedFiles = new Set();
 function checkFile(file,hash) {
   const key = file+' '+hash;
   if (!checkedFiles.has(key)) {
-    assert.equal(createHash('sha256').update(fs.readFileSync(file)).digest('hex'),hash);
+    assert.equal(createHash('sha256').update(readReviewedSnapshot(file)).digest('hex'),hash);
     checkedFiles.add(key);
   }
 }

@@ -4,6 +4,21 @@ const taskAnswerCheck = (() => {
   const number = /^[+\-−]?\d+(?:[.,]\d+)?$/u;
   const units = /^(.*?)\s+(мм рт\. ст\.|эВ|моль|мкмоль|%|мм|см|км|мкм|нм|м|с|мин|ч|мс|мкс|кг|мг|г|кПа|гПа|Па|Н|мА|А|В|Вт|Дж|Гц|Кл|Ом|К|°C|°С|раза|лет|года)$/u;
 
+  // FIPI renders exponents as <sup>, and sometimes uses Latin H or c in a unit.
+  // Keep case and prefixes significant. No conversion between different units.
+  function unitName(value) {
+    const label = value.trim().replace(/\s+/gu, ' ').replace(/[∙·⋅*]/gu, '·')
+      .replace(/\s*([·/])\s*/gu, '$1').replace(/[º°][CС]/gu, '°С')
+      .replace(/^H(?=$|\/)/u, 'Н').replace(/^c$/u, 'с')
+      .replace(/²|\^2/gu, '2').replace(/³|\^3/gu, '3');
+    if (/^(?:раз|раза|раз\(-?а\)|\(раз\)а)$/u.test(label)) return 'раз';
+    if (/^градус(?:а|ов|\(-?а, -ов\))?$/u.test(label)) return 'градус';
+    if (/^(?:клеток(?:\(-ки\))?|клетки|клетка)$/u.test(label)) return 'клетка';
+    if (/^(?:лет(?: \(года\))?|года(?: \(лет\))?|год)$/u.test(label)) return 'год';
+    if (/^мм рт\. ст\.?$/u.test(label)) return 'мм рт. ст.';
+    return label;
+  }
+
   function decimal(value) {
     const s = value.trim().replace('−', '-').replace(',', '.');
     if (!number.test(s)) return null;
@@ -55,14 +70,20 @@ const taskAnswerCheck = (() => {
       return ([value]) => sameValues(value.split(/\s*,\s*/), key.split(','));
     }
     // FIPI can put the unit in the cell after the input instead of the answer key.
-    const adjacent = displayedUnit && number.test(key) && (key + ' ' + displayedUnit).match(units);
-    const measured = adjacent && adjacent[1] === key ? adjacent : key.match(units);
+    const measured = key.match(units);
     const text = measured ? measured[1].trim() : key;
     const stripUnit = value => measured && value.endsWith(measured[2]) ? value.slice(0, -measured[2].length).trim() : value;
     if (number.test(text)) {
       // A zero in front of an integer can be a digit in a code.
       if (/^0\d/.test(text)) return ([value]) => value === text;
-      return ([value]) => decimal(stripUnit(value)) === decimal(text);
+      const expected = decimal(text);
+      const unit = unitName(measured?.[2] || displayedUnit);
+      return ([value]) => {
+        if (decimal(value) === expected) return true;
+        if (!unit) return false;
+        const parts = value.trim().match(/^([+\-−]?\d+(?:[.,]\d+)?)\s*([^\s\d].*)$/u);
+        return !!parts && decimal(parts[1]) === expected && unitName(parts[2]) === unit;
+      };
     }
     const uncertainty = value => value.replace(/^\((.*)\)$/u, '$1').split(/\s*(?:±|\+\/-)\s*/u);
     const parts = uncertainty(text);

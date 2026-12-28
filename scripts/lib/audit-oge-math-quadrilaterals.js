@@ -1,3 +1,4 @@
+const readReviewedSnapshot = require('./read-reviewed-snapshot');
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {createHash}=require('node:crypto');
 const {conditionText}=require('../../lib/seo-text');
@@ -66,7 +67,7 @@ function auditQuadrilaterals(task,source,record){
  const pin=pins[task.id];assert.ok(pin,'Unreviewed quadrilateral');
  assert.equal(pin.sourceHash,source.sourceHash);assert.equal(source.model.group,pin.group);assert.deepEqual(source.model.imageData,pin.imageData);
  assert.equal(source.url,'https://math-oge.sdamgia.ru/problem?id='+pin.externalSourceId);assert.equal(source.externalSnapshotSha256,pin.externalSnapshotSha256);
- if(!checkedSnapshots.has(source.externalSnapshot)){assert.equal(createHash('sha256').update(fs.readFileSync(source.externalSnapshot)).digest('hex'),pin.externalSnapshotSha256);checkedSnapshots.add(source.externalSnapshot);}
+ if(!checkedSnapshots.has(source.externalSnapshot)){assert.equal(createHash('sha256').update(readReviewedSnapshot(source.externalSnapshot)).digest('hex'),pin.externalSnapshotSha256);checkedSnapshots.add(source.externalSnapshot);}
  assert.ok(record.solution.length>=400 && record.solution.endsWith('Ответ: '+record.answer+'.'));assert.ok(!/[\/<>]|undefined/.test(record.solution));
  const t={id:task.id,text:conditionText(task.fragment),imageData:pin.imageData};
  if(pin.proofSha256){assert.equal(record.answer,'Доказано');assert.match(t.text,/Докажите/);assert.equal(createHash('sha256').update(record.solution).digest('hex'),pin.proofSha256,'Changed reviewed proof');return;}

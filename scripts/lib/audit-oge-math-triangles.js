@@ -1,3 +1,4 @@
+const readReviewedSnapshot = require('./read-reviewed-snapshot');
 const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path');
 const {createHash}=require('node:crypto');
 const {conditionText}=require('../../lib/seo-text');
@@ -119,7 +120,7 @@ function auditTriangles(task,source,record){
  assert.equal(source.url,'https://math-oge.sdamgia.ru/problem?id='+pin.externalSourceId);
  assert.equal(source.externalSnapshotSha256,pin.externalSnapshotSha256);
  if(!checkedSnapshots.has(source.externalSnapshot)){
-  assert.equal(createHash('sha256').update(fs.readFileSync(source.externalSnapshot)).digest('hex'),pin.externalSnapshotSha256);
+  assert.equal(createHash('sha256').update(readReviewedSnapshot(source.externalSnapshot)).digest('hex'),pin.externalSnapshotSha256);
   checkedSnapshots.add(source.externalSnapshot);
  }
  if(pin.proofSha256)assert.equal(createHash('sha256').update(record.solution).digest('hex'),pin.proofSha256,'Changed reviewed proof');

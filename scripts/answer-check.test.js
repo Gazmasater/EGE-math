@@ -29,6 +29,32 @@ test('6EC247 accepts the number alone or with the unit printed next to it', () =
   assert.equal(matcher('150 см', 'text', [], 0, '', false, 'м')(['150 м']), false);
 });
 
+test('only the displayed unit is optional, including exponents, products and inflected labels', () => {
+  for (const [label, accepted, wrong] of [
+    ['м/с2', 'м/с²', 'м/с'], ['кг/м3', 'кг/м^3', 'кг/м²'], ['кДж', 'кДж', 'Дж'],
+    ['МДж', 'МДж', 'мДж'], ['мкВ', 'мкВ', 'мВ'], ['H/м', 'Н/м', 'Н'],
+    ['кг ∙ м/с', 'кг·м/с', 'кг/с'], ['Дж/(кг · К)', 'Дж/(кг·К)', 'Дж/кг'],
+    ['раз(-а)', 'раза', 'лет'], ['(раз)а', 'раз', 'м'], ['клеток(-ки)', 'клетки', 'клетки/с'],
+    ['градус(а, -ов)', 'градусов', '°С'], ['ºС', '°C', 'К'], ['мм рт. ст', 'мм рт. ст.', 'мм']
+  ]) {
+    const check = matcher('2,5', 'text', [], 0, '', false, label);
+    for (const input of ['2.50', '2,5 ' + label, '2,5' + accepted]) assert.equal(check([input]), true, input);
+    for (const input of ['25', '3 ' + accepted, '2,5 ' + wrong, '2,5 ' + accepted + ' 2']) assert.equal(check([input]), false, input);
+  }
+});
+
+test('a unit in the key accepts equivalent forms of the printed label', () => {
+  for (const [key, label, accepted, wrong] of [
+    ['4 раза', 'раз(а)', '4раз', '4 года'],
+    ['78 лет', 'лет (года)', '78 лет (года)', '78 раз'],
+    ['3 года', 'года (лет)', '3года (лет)', '3 мес']
+  ]) {
+    const check = matcher(key, 'text', [], 0, '', false, label);
+    for (const input of [key, key.split(' ')[0], accepted]) assert.equal(check([input]), true, input);
+    assert.equal(check([wrong]), false, wrong);
+  }
+});
+
 test('A55E37 accepts the scale reading with uncertainty and the official exam entry', () => {
   const {answer} = require('./data/physics-measurement-direct').records.A55E37;
   const check = matcher(answer, 'text', [], 0, '', true);
