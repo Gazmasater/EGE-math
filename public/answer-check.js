@@ -22,7 +22,7 @@ const taskAnswerCheck = (() => {
     return left?.length === right.length && right.every((value, i) => value === left[i]);
   }
 
-  function matcher(answer, kind, choices, columns = 0, prompt = '', compactMeasurement = false) {
+  function matcher(answer, kind, choices, columns = 0, prompt = '', compactMeasurement = false, displayedUnit = '') {
     if (!answer) return null;
     const key = answer.trim();
     if (kind === 'radio' || kind === 'checkbox' || kind === 'select') {
@@ -54,7 +54,9 @@ const taskAnswerCheck = (() => {
     if (/^\d+(?:,\d+)+$/.test(key) && (key.split(',').length > 2 || /через\s+запятую/iu.test(prompt))) {
       return ([value]) => sameValues(value.split(/\s*,\s*/), key.split(','));
     }
-    const measured = key.match(units);
+    // FIPI can put the unit in the cell after the input instead of the answer key.
+    const adjacent = displayedUnit && number.test(key) && (key + ' ' + displayedUnit).match(units);
+    const measured = adjacent && adjacent[1] === key ? adjacent : key.match(units);
     const text = measured ? measured[1].trim() : key;
     const stripUnit = value => measured && value.endsWith(measured[2]) ? value.slice(0, -measured[2].length).trim() : value;
     if (number.test(text)) {
@@ -97,7 +99,9 @@ const taskAnswerCheck = (() => {
     const condition = form.querySelector('.cell_0');
     // The 2026 physics demo gives a single compact answer for this measurement.
     const compactMeasurement = task.id.toUpperCase() === 'A55E37';
-    const check = matcher(answer, kind, choices, columns, condition?.textContent || '', compactMeasurement);
+    const displayedUnit = kind === 'text' && fields.length === 1
+      ? first.closest('.varinats-block td')?.nextElementSibling?.textContent.trim() : '';
+    const check = matcher(answer, kind, choices, columns, condition?.textContent || '', compactMeasurement, displayedUnit);
     const button = document.createElement('button');
     button.type = 'submit';
     button.className = 'answer-button';

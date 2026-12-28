@@ -87,6 +87,16 @@ async function run() {
   const routes=['/?topic=all','/?topic=vectors','/?topic=2.1','/?topic=applied.trigonometry','/physics?topic=1.1','/physics?topic=kinematics','/physics?topic=measurement.direct','/physics?topic=molecular.gas','/physics?topic=dynamics.forces','/physics'];
   for(const width of (process.env.CATALOGUE_INTERACTIONS_ONLY ? [] : [390,1280])){
     await viewport(width);
+    await navigate('/tasks/6EC247');
+    const field = '#q6EC247 input[type="text"][name="answer"]';
+    const size = await evaluate(`document.querySelector('${field}').getBoundingClientRect().toJSON()`);
+    assert.ok(size.width >= 120 && size.height >= 44 && size.right <= width, '6EC247 answer field fits');
+    await click(field);
+    await call('Input.insertText', {text: '150 м'});
+    await click('#i6EC247 button.answer-button');
+    assert.equal(await evaluate("document.querySelector('#i6EC247 .task-status').textContent"), 'РЕШЕНО');
+    await evaluate("localStorage.removeItem('ege:answer:6EC247')");
+    report.interactions.push({width, answer6EC247: true});
     for(const [i,route]of routes.entries()){
       await navigate(route+(route.includes('?')?'#tasks':''));
       const info=await evaluate(`(()=>{const n=performance.getEntriesByType('navigation')[0];return {width:innerWidth,scrollWidth:document.documentElement.scrollWidth,headings:document.querySelectorAll('h1').length,tasks:document.querySelectorAll('.qblock').length,shown:[...document.querySelectorAll('.qblock')].filter(e=>e.checkVisibility()).length,broken:[...document.images].filter(e=>e.checkVisibility()&&(!e.complete||!e.naturalWidth)).length,domContentLoaded:n.domContentLoadedEventEnd,load:n.loadEventEnd,bytes:n.decodedBodySize,nodes:document.querySelectorAll('*').length}})()`);

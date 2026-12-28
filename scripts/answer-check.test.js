@@ -19,6 +19,16 @@ test('decimal input is exact, with signs, units, significant zeros and measureme
   for (const [key, input, result] of cases) assert.equal(matcher(key, 'text', [])([input]), result);
 });
 
+test('6EC247 accepts the number alone or with the unit printed next to it', () => {
+  const check = matcher('150', 'text', [], 0, '', false, 'м');
+  for (const value of ['150', '150,0', '150 м', '150м', '150\u00a0м']) assert.equal(check([value]), true);
+  for (const value of ['15', '151 м', '150 см', '150мм', '150 м/с', 'м']) assert.equal(check([value]), false);
+  assert.equal(matcher('150', 'text', [])(['150 м']), false);
+  assert.equal(matcher('150', 'text', [], 0, '', false, 'текст м')(['150']), true);
+  assert.equal(matcher('001', 'text', [], 0, '', false, 'м')(['1 м']), false);
+  assert.equal(matcher('150 см', 'text', [], 0, '', false, 'м')(['150 м']), false);
+});
+
 test('A55E37 accepts the scale reading with uncertainty and the official exam entry', () => {
   const {answer} = require('./data/physics-measurement-direct').records.A55E37;
   const check = matcher(answer, 'text', [], 0, '', true);

@@ -38,6 +38,13 @@ for (const row of rows) {
   }
 }
 
+const pairs12AE34 = rows.find(row => row.task_id === '12AE34');
+if (pairs12AE34 && (pairs12AE34.answer !== 'а) да; б) нет; в) 403'
+    || !pairs12AE34.solution.includes('(403;394) → (797;9) → (806;788)')
+    || pairs12AE34.solution.includes('(306;288)'))) {
+  errors.push('12AE34 — проверьте конечную пару (806;788) в пунктах б и в и минимальное значение 403.');
+}
+
 const pyramid04294C = rows.find(row => row.task_id === '04294C');
 if (pyramid04294C && (pyramid04294C.answer !== '3' || !pyramid04294C.solution.includes('S(0,0,√14)') || !pyramid04294C.solution.includes('PQ=3'))) {
   errors.push('04294C: проверьте высоту SO=√14, координаты вершины S и длину сечения PQ=3.');
