@@ -1278,5 +1278,1285 @@
    "body": "<p>Углы <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> равны соответственно <math><mstyle> <semantics> <mrow> <mn>64</mn><mi>°</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mn>86</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. <br> Найдите <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, если радиус окружности, описанной около треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, равен 13.</p>",
    "mode": "review"
   }
+ ],
+ [
+  {
+   "id": "16B444",
+   "body": "<p>Завод допускает установку шин с другими маркировками. В таблице показаны разрешённые размеры шин.</p> <table> <tr> <td rowspan=\"2\"> <p>Ширина шины (мм)</p> </td> <td colspan=\"4\"> <p>Диаметр диска (дюймы)</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>18</p> </td> <td> <p>19</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>245</p> </td> <td> <p>245/70</p> </td> <td> <p>—</p> </td> <td> <p>—</p> </td> <td> <p>—</p> </td> </tr> <tr> <td> <p>255</p> </td> <td> <p>255/70</p> </td> <td> <p>255/65</p> </td> <td> <p>—</p> </td> <td> <p>—</p> </td> </tr> <tr> <td> <p>265</p> </td> <td> <p>265/65</p> </td> <td> <p>265/60; 265/65</p> </td> <td> <p>—</p> </td> <td> <p>—</p> </td> </tr> <tr> <td> <p>275</p> </td> <td> <p>275/65</p> </td> <td> <p>275/60</p> </td> <td> <p>275/55</p> </td> <td> <p>275/50</p> </td> </tr> <tr> <td> <p>285</p> </td> <td> <p>—</p> </td> <td> <p>285/60</p> </td> <td> <p>285/55</p> </td> <td> <p>285/50</p> </td> </tr> </table> <p>Шины какой наибольшей ширины можно устанавливать на автомобиль, если диаметр диска равен 17 дюймам? Ответ дайте в миллиметрах.</p>",
+   "mode": "text",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1–5<i>.</i></b></p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/204C3FB3E516B3554CA5CE16CE59DE15/xs3docsrc204C3FB3E516B3554CA5CE16CE59DE15_9_1737459676.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/204C3FB3E516B3554CA5CE16CE59DE15/xs3docsrc204C3FB3E516B3554CA5CE16CE59DE15_10_1737459676.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> <tr> <td> <p>Рис. 1</p> </td> <td> <p>Рис. 2</p> </td> </tr> </table> <p>Автомобильное колесо представляет из себя металлический диск<br> с установленной на него резиновой шиной. Диаметр диска совпадает <br> с диаметром внутреннего отверстия в шине.</p> <p>Для маркировки автомобильных шин применяется единая система обозначений. Например, 195/65 R15 (рис. 1). Первое число означает ширину шины в миллиметрах (размер <i>B</i> на рис. 2). Второе число — высота боковины шины <i>H</i> в процентах от ширины шины. Например, шина<br> с маркировкой 195/65 R15 имеет ширину <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/204C3FB3E516B3554CA5CE16CE59DE15/xs3docsrc204C3FB3E516B3554CA5CE16CE59DE15_13_1737459676.png\" alt=\"Рисунок из условия ФИПИ\"> мм и высоту боковины <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/204C3FB3E516B3554CA5CE16CE59DE15/xs3docsrc204C3FB3E516B3554CA5CE16CE59DE15_14_1737459676.png\" alt=\"Рисунок из условия ФИПИ\"> (мм).</p> <p>Буква R означает, что шина имеет радиальную конструкцию, то есть нити каркаса в боковине шины расположены вдоль радиусов колеса. Такие шины применяются на всех легковых автомобилях.</p> <p>За буквой R следует диаметр диска <i>d</i> в дюймах (в одном дюйме 25,4 мм). Таким образом, общий диаметр колеса <i>D</i> можно найти, зная диаметр диска<br> и высоту боковины.</p> <p>Завод производит легковые автомобили определённой модели и устанавливает на них колёса с шинами 265/60 R18.</p>"
+  },
+  {
+   "id": "D61C70",
+   "body": "<p>Сколько миллиметров составляет высота боковины шины, имеющей маркировку 275/65 R17?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "4200CB",
+   "body": "<p>Найдите диаметр колеса автомобиля, выходящего с завода. Ответ дайте <br> в миллиметрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "3F6D10",
+   "body": "<p>На сколько миллиметров увеличится диаметр колеса, если заменить колёса, установленные на заводе, колёсами с шинами 285/50 R20?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "291F89",
+   "body": "<p>На сколько процентов увеличится пробег автомобиля при одном обороте колеса, если заменить колёса, установленные на заводе, колёсами с шинами 285/50 R20? Результат округлите до десятых.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "D05DE1",
+   "body": "<p>На координатной прямой точки <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>D</mi> </semantics> </mstyle></math> соответствуют числам</p> <p><math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,</mn><mtext>2</mtext><mn>0</mn><mtext>1</mtext> </mrow> </semantics> </mstyle></math>; <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,0</mn><mtext>12</mtext> </mrow> </semantics> </mstyle></math>; <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,</mn><mtext>3</mtext><mn>0</mn><mtext>4</mtext> </mrow> </semantics> </mstyle></math>; <math><mstyle> <semantics> <mrow> <mn>0,0</mn><mtext>21</mtext> </mrow> </semantics> </mstyle></math>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/C75827F696818A3D402176B69D30C3A0/xs3qstsrcC75827F696818A3D402176B69D30C3A0_1_1458118840.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какой точке соответствует число <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,</mn><mtext>3</mtext><mn>0</mn><mtext>4</mtext> </mrow> </semantics> </mstyle></math>?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mi>D</mi> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "DBE8C2",
+   "body": "<p>На координатной прямой отмечены числа <math><mstyle> <semantics> <mi>a</mi> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mi>b</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>c</mi> </semantics> </mstyle></math>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/A76C4FE898C9B8AC4911F1F6E5AD6527/xs3qstsrcA76C4FE898C9B8AC4911F1F6E5AD6527_1_1457698005.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какая из разностей <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>−</mo><mi>a</mi> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>c</mi><mo>−</mo><mi>b</mi> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>c</mi><mo>−</mo><mi>a</mi> </mrow> </semantics> </mstyle></math> положительна?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mi>b</mi><mo>−</mo><msubsup> <mi>a</mi> <mrow></mrow> <mrow></mrow> </msubsup> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mi>c</mi><mo>−</mo><msubsup> <mi>b</mi> <mrow></mrow> <mrow></mrow> </msubsup> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mi>c</mi><mo>−</mo><msubsup> <mi>a</mi> <mrow></mrow> <mrow></mrow> </msubsup> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p>ни одна из них</p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "2DA8D7",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><msup><mi>a</mi><mn>7</mn></msup><mo>⋅</mo><msup><mi>a</mi><mrow><mn>10</mn></mrow></msup><mo>:</mo><msup><mi>a</mi><mrow><mn>14</mn></mrow></msup></mrow></mstyle></math> при <math><mstyle><mrow><mi>a</mi><mo>=</mo><mn>5</mn></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "540ABC",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p> <p>Если уравнение имеет более одного корня, в ответ запишите меньший <br> из корней.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "C53DF2",
+   "body": "<p>В магазине канцтоваров продаётся 100 ручек: 37 красных, 8 зелёных, <br> 17 фиолетовых, остальные синие и чёрные, их поровну. Найдите вероятность того, что случайно выбранная в этом магазине ручка окажется красной <br> или чёрной.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "D76AF4",
+   "body": "<table><tr><td> <p>Установите соответствие между графиками функций и формулами, которые их задают.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/170D39A51499978B4BDC0B8C38C7746D/xs3qvrsrc9E466722BE6DA9C9496D3D76BAB0C956_1_1457676444.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>Б)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/170D39A51499978B4BDC0B8C38C7746D/xs3qvrsrcBF7F97C9C54D837345C94764DFE5B265_1_1457676446.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>В)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/170D39A51499978B4BDC0B8C38C7746D/xs3qvrsrcF1DAAB4372A0BCF94743260250D2235B_1_1457676448.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ФОРМУЛЫ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>2</mn> <mi>x</mi> </mfrac> <munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>2)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><msup> <mi>x</mi> <mn>2</mn> </msup> <munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>3)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "FBE0B3",
+   "body": "<p>Кинетическая энергия тела массой <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/41EC4261F682962444089E6468BCE259/xs3qstsrc41EC4261F682962444089E6468BCE259_10_1737446156.png\" alt=\"Рисунок из условия ФИПИ\"> кг, двигающегося со скоростью <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/41EC4261F682962444089E6468BCE259/xs3qstsrc41EC4261F682962444089E6468BCE259_11_1737446156.png\" alt=\"Рисунок из условия ФИПИ\">, вычисляется по формуле</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/41EC4261F682962444089E6468BCE259/xs3qstsrc41EC4261F682962444089E6468BCE259_12_1737446156.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>и измеряется в джоулях (Дж). Известно, что автомобиль массой 1500 кг обладает кинетической энергией 48 тысяч джоулей. Найдите скорость этого автомобиля в метрах в секунду.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1BA058",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>≤</mo><mn>64</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/85F9421D4BF0B50B40B443C5EEDF9534/xs3qvrsrc50836FA57C43886E45C534C39A5E100D_1_1455866300.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/85F9421D4BF0B50B40B443C5EEDF9534/xs3qvrsrc9A414F97839DB4934BD31A579376CCDF_1_1455866305.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/85F9421D4BF0B50B40B443C5EEDF9534/xs3qvrsrcCA80FBCD1ACEAD1A49E851DE18C625D9_1_1455866302.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/85F9421D4BF0B50B40B443C5EEDF9534/xs3qvrsrcA42EF28758519EB44BFE68F73234DAE9_1_1455866308.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "5C8260",
+   "body": "<p>В ходе распада радиоактивного изотопа его масса уменьшается вдвое каждые 9 минут. В начальный момент масса изотопа составляла 320 мг. Найдите массу изотопа через 63 минуты. Ответ дайте в миллиграммах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "CA8E29",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6ABF9C695590911A40161FCBFDC40BDD/xs3qstsrc6ABF9C695590911A40161FCBFDC40BDD_1_1485432354.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>90</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>cos</mi><mi>B</mi><mo>=</mo><mfrac> <mn>5</mn> <mrow> <mn>12</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mo>=</mo><mn>60</mn> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BC3721",
+   "body": "<table> <tr> <td> <p>В окружности с центром в точке <math><mstyle> <semantics> <mi>O</mi> </semantics> </mstyle></math> отрезки <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> диаметры. Угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>O</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>108</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Найдите угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>. Ответ дайте в градусах.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/645EA3DA4DFEA16B49DA8AA083A595E6/xs3qstsrc645EA3DA4DFEA16B49DA8AA083A595E6_1_1456297011.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "508D62",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/D86F27C0D4C19D90414EB2F86841CBB7/xs3qstsrcD86F27C0D4C19D90414EB2F86841CBB7_1_1487092105.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В ромбе <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>56</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Найдите угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>. Ответ дайте в градусах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "74F13B",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/E34105E4F7D59CFC4FA74D7186DFEFFA/xs3qstsrcE34105E4F7D59CFC4FA74D7186DFEFFA_1_1485783484.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Площадь параллелограмма равна 54, а две его стороны равны 9 и 18. Найдите его высоты. В ответе укажите меньшую высоту.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BA927F",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Каждая из биссектрис равнобедренного треугольника является его медианой.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>Площадь ромба равна произведению его стороны на высоту, проведённую к этой стороне.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>Касательная к окружности параллельна радиусу, проведённому в точку касания.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "B3F219",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>49</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>+</mo><msup> <mrow> <mrow><mo>(</mo> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>21</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "37F745",
+   "body": "<p>Поезд, двигаясь равномерно со скоростью 93 км/ч, проезжает мимо пешехода, идущего в том же направлении параллельно путям по платформе <br> со скоростью 3 км/ч, за 32 секунды. Найдите длину поезда в метрах.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "632946",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mn>2</mn><mo>−</mo><mfrac> <mrow> <mi>x</mi><mo>+</mo><mn>4</mn> </mrow> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>4</mn><mi>x</mi> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> не имеет с графиком общих точек.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "8C5FB4",
+   "body": "<p>Высота <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>H</mi> </mrow> </semantics> </mstyle></math> ромба <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> делит сторону <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> на отрезки <math><mstyle> <semantics> <mrow> <mi>D</mi><mi>H</mi><mo>=</mo><mn>24</mn> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>H</mi><mo>=</mo><mn>6</mn> </mrow> </semantics> </mstyle></math>. Найдите высоту ромба.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "1B07A7",
+   "body": "<p>В остроугольном треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> проведены высоты <math><mstyle> <semantics> <mrow> <mi>A</mi><msub> <mi>A</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><msub> <mi>B</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math>. Докажите, что углы <math><mstyle> <semantics> <mrow> <mi>B</mi><msub> <mi>B</mi> <mn>1</mn> </msub> <msub> <mi>A</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>A</mi><msub> <mi>A</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> равны.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "C4C611",
+   "body": "<p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> биссектриса угла <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> делит высоту, проведённую <br> из вершины <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math>, в отношении <math><mstyle> <semantics> <mrow> <mn>41</mn><mo>:</mo><mn>40</mn> </mrow> </semantics> </mstyle></math>, считая от точки <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math>. Найдите радиус окружности, описанной около треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi><mo>=</mo><mn>18</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "20232F",
+   "body": "<p>Для объектов, указанных в таблице, определите, какими цифрами они обозначены на плане. Заполните таблицу, в бланк ответов перенесите последовательность четырёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Объекты</p> </td> <td> <p>беседка</p> </td> <td> <p>ели</p> </td> <td> <p>гараж</p> </td> <td> <p>мангал</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i></b><b>1<math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math>5<i>.</i></b></p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/5FFD8BC46AF4945146A043DEBC60B85F/xs3docsrc5FFD8BC46AF4945146A043DEBC60B85F_1_1585218186.gif\" alt=\"Рисунок из условия ФИПИ\"></p> <p>На плане изображено домохозяйство по адресу: СНТ «Прибор», <br> 2-я Линия, д. 26 (сторона каждой клетки на плане равна 2 м). Участок имеет прямоугольную форму. Выезд и въезд осуществляются через единственные ворота. </p> <p>При входе на участок справа от ворот находится гараж, а слева в углу участка расположен сарай, отмеченный на плане цифрой 1. Площадь, занятая сараем, равна 24 кв. м.</p> <p>Жилой дом находится в глубине территории и обозначен на плане цифрой 6. Помимо гаража, жилого дома и сарая, на участке имеется летняя беседка, расположенная напротив входа в дом, и мангал рядом с ней. На участке также растут ели. В центре участка расположен цветник.</p> <p>Все дорожки внутри участка имеют ширину 1 м и вымощены тротуарной плиткой размером <math><mstyle> <semantics> <mrow> <mn>50</mn><mtext>cм</mtext><mo>×</mo><mn>50</mn><mtext>cм</mtext> </mrow> </semantics> </mstyle></math>. Перед гаражом и между домом и беседкой имеются площадки площадью 40 и 16 кв. м соответственно, вымощенные такой же плиткой.</p> <p>К домохозяйству подведено электричество. Имеется магистральное газоснабжение.</p>"
+  },
+  {
+   "id": "A93638",
+   "body": "<p>Найдите площадь, которую занимает жилой дом. Ответ дайте в квадратных метрах.</p>",
+   "mode": "code"
+  },
+  {
+   "id": "2670FC",
+   "body": "<p>Тротуарная плитка продаётся в упаковках по 8 штук. Сколько упаковок плитки понадобилось, чтобы выложить только дорожки?</p>",
+   "mode": "code"
+  },
+  {
+   "id": "BA4CA1",
+   "body": "<p>Найдите расстояние от гаража до жилого дома (расстояние между двумя ближайшими точками по прямой) в метрах.</p>",
+   "mode": "code"
+  },
+  {
+   "id": "A95345",
+   "body": "<p>Хозяин участка планирует установить в жилом доме систему отопления. <br> Он рассматривает два варианта: электрическое или газовое отопление. Цены <br> на оборудование и стоимость его установки, данные о расходе газа, электроэнергии и их стоимости даны в таблице.</p> <table> <tr> <td> </td> <td> <p>Нагреватель (котёл)</p> </td> <td> <p>Прочее оборудование <br> и монтаж</p> </td> <td> <p>Средн. расход газа/</p> <p>средн. потребл. мощность</p> </td> <td> <p>Стоимость газа/электро-энергии</p> </td> </tr> <tr> <td> <p>Газовое отопление</p> </td> <td> <p>18 000 руб.</p> </td> <td> <p>9980 руб.</p> </td> <td> <p>1,2 куб. м/ч</p> </td> <td> <p>4,8 руб./куб. м</p> </td> </tr> <tr> <td> <p>Электр. отопление</p> </td> <td> <p>13 000 руб.</p> </td> <td> <p>10 500 руб.</p> </td> <td> <p>6,4 кВт</p> </td> <td> <p>4,4 руб./( <math><mstyle><mrow><mtext>кВт</mtext><mo>⋅</mo><mtext>ч</mtext></mrow></mstyle></math> )</p> </td> </tr> </table> <p>Обдумав оба варианта, хозяин решил установить газовое отопление. Через сколько часов непрерывной работы отопления экономия от использования газа вместо электричества компенсирует разницу в стоимости покупки <br> и установки газового и электрического оборудования?</p>",
+   "mode": "code"
+  },
+  {
+   "id": "C702ED",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mn>6,7</mn><mo>⋅</mo><mn>5,5</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "35275B",
+   "body": "<p>Одно из чисел <math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>29</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>34</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>39</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>45</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math> отмечено на прямой точкой <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/8E4683B0284C92F7456C505E88404B53/xs3qstsrc8E4683B0284C92F7456C505E88404B53_1_1398087551.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какое это число?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>29</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>34</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>39</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msqrt> <mrow> <mn>45</mn> </mrow> </msqrt> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "2A133B",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><msup><mn>3</mn><mrow><mo>−</mo><mn>7</mn></mrow></msup><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><msup><mn>3</mn><mn>5</mn></msup></mrow><mo>)</mo></mrow></mrow><mn>2</mn></msup></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "70E537",
+   "body": "<p>Найдите корень уравнения <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo>=</mo><mo>−</mo><mn>4</mn><mi>x</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1A08B5",
+   "body": "<p>У бабушки 20 чашек: 9 с красными цветами, остальные с синими. Бабушка наливает чай в случайно выбранную чашку. Найдите вероятность того, <br> что это будет чашка с синими цветами.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "2FC11A",
+   "body": "<table><tr><td> <p>На рисунках изображены графики функций вида <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>k</mi><mi>x</mi><mo>+</mo><mi>b</mi> </mrow> </semantics> </mstyle></math>. Установите соответствие между знаками коэффициентов <math><mstyle> <semantics> <mi>k</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>b</mi> </semantics> </mstyle></math> и графиками функций.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>КОЭФФИЦИЕНТЫ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>k</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>k</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>k</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/569A15DF78BBBE46448C2E63BA31B5FA/xs3qvrsrc1FC23D5C332ABE204F8D6577BD6D9817_1_1426875279.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/569A15DF78BBBE46448C2E63BA31B5FA/xs3qvrsrc9FAA0780ED37A8914AADC69FEE094722_1_1426875333.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/569A15DF78BBBE46448C2E63BA31B5FA/xs3qvrsrcD1F4B2E14162AD3F44C33E1658CAE6D8_1_1426875305.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "061A18",
+   "body": "<p>Площадь четырёхугольника можно вычислить по формуле <math><mstyle> <semantics> <mrow> <mi>S</mi><mo>=</mo><mfrac> <mrow> <msub> <mi>d</mi> <mn>1</mn> </msub> <msub> <mi>d</mi> <mn>2</mn> </msub> <mi>sin</mi><mtext>α</mtext> </mrow> <mn>2</mn> </mfrac> </mrow> </semantics> </mstyle></math>, <br> где <math><mstyle> <semantics> <mrow> <msub> <mi>d</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <msub> <mi>d</mi> <mn>2</mn> </msub> </mrow> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> длины диагоналей четырёхугольника, <math><mstyle> <semantics> <mtext>α</mtext> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> угол между диагоналями. Пользуясь этой формулой, найдите длину диагонали <math><mstyle> <semantics> <mrow> <msub> <mi>d</mi> <mn>2</mn> </msub> </mrow> </semantics> </mstyle></math>, <br> если <math><mstyle> <semantics> <mrow> <msub> <mi>d</mi> <mn>1</mn> </msub> <mo>=</mo><mn>6</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>sin</mi><mtext>α</mtext><mo>=</mo><mfrac> <mn>1</mn> <mn>3</mn> </mfrac> </mrow> </semantics> </mstyle></math>, a <math><mstyle> <semantics> <mrow> <mi>S</mi><mo>=</mo><mn>19</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "A4B517",
+   "body": "<p>Укажите неравенство, решение которого изображено на рисунке.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5934083035749DCF4C701401D5409AA8/xs3qstsrc5934083035749DCF4C701401D5409AA8_1_1455809721.png\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>9</mn><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>9</mn><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>9</mn><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>9</mn><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "3FE074",
+   "body": "<p>В амфитеатре 16 рядов, причём в каждом следующем ряду на одно и то же число мест больше, чем в предыдущем. В четвёртом ряду 23 места, <br> а в восьмом ряду 35 мест. Сколько мест в последнем ряду амфитеатра?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "73E3A7",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/933CEE37F5C6A449447E636AA95FB1C9/xs3qstsrc933CEE37F5C6A449447E636AA95FB1C9_1_1485432364.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>90</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>cos</mi><mi>B</mi><mo>=</mo><mfrac> <mrow> <mn>11</mn> </mrow> <mrow> <mn>15</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mo>=</mo><mn>75</mn> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "60F5F8",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/1DF12828EB6FAD36454BC598349B9F96/xs3qstsrc1DF12828EB6FAD36454BC598349B9F96_1_1487085454.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Радиус окружности, вписанной в равнобедренную трапецию, равен 22. Найдите высоту этой трапеции.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "2EF821",
+   "body": "<table> <tr> <td> <p>На клетчатой бумаге с размером клетки <math><mstyle> <semantics> <mrow> <mn>1</mn><mo>×</mo><mn>1</mn> </mrow> </semantics> </mstyle></math> изображена трапеция. Найдите длину её средней линии.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6651CFC2363C9F554DEF80DA333505B8/xs3qstsrc6651CFC2363C9F554DEF80DA333505B8_1_1458021228.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "5F6CB3",
+   "body": "<table> <tr> <td> <p>Два катета прямоугольного треугольника равны 13 и 4. Найдите площадь этого треугольника.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/48ED1AFD878CACB1464768BD0CF995A6/xs3qstsrc48ED1AFD878CACB1464768BD0CF995A6_1_1455891584.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "27F5A0",
+   "body": "<p>Какие из следующих утверждений являются истинными высказываниями?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td> <p>Все хорды одной окружности равны между собой.</p> </td></tr><tr><td></td><td> <b>2)</b> </td><td> <p>Треугольника со сторонами 1, 2, 4 не существует.</p> </td></tr><tr><td></td><td> <b>3)</b> </td><td> <p>Все углы прямоугольника равны.</p> </td></tr></table>В ответ запишите номера истинных высказываний без пробелов, запятых и других дополнительных символов.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "536E9B",
+   "body": "<p>Решите неравенство <math><mstyle> <semantics> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>11</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>&lt;</mo><msqrt> <mn>5</mn> </msqrt> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>11</mn> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "D7D54B",
+   "body": "<p>Первая труба пропускает на 3 литра воды в минуту меньше, чем вторая труба. Сколько литров воды в минуту пропускает первая труба, если резервуар объёмом 260 литров она заполняет на 6 минут дольше, чем вторая труба?</p>",
+   "mode": "review"
+  },
+  {
+   "id": "625FF0",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mrow> <mrow><mo>(</mo> <mrow> <mn>0,5</mn><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>2</mn><mi>x</mi> </mrow> <mo>)</mo></mrow><mo>⋅</mo><mrow><mo>|</mo> <mi>x</mi> <mo>|</mo></mrow> </mrow> <mrow> <mi>x</mi><mo>+</mo><mn>4</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> не имеет с графиком <br> ни одной общей точки.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "5FC087",
+   "body": "<p>Точка <math><mstyle> <semantics> <mi>H</mi> </semantics> </mstyle></math> является основанием высоты <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>H</mi> </mrow> </semantics> </mstyle></math>, проведённой из вершины прямого угла <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> прямоугольного треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>. Окружность <br> с диаметром <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>H</mi> </mrow> </semantics> </mstyle></math> пересекает стороны <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> в точках <math><mstyle> <semantics> <mi>P</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>K</mi> </semantics> </mstyle></math> соответственно. Найдите <math><mstyle> <semantics> <mrow> <mi>P</mi><mi>K</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>H</mi><mo>=</mo><mn>15</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "B35E5A",
+   "body": "<p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> с тупым углом <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> проведены высоты <math><mstyle> <semantics> <mrow> <mi>A</mi><msub> <mi>A</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><msub> <mi>C</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math>. Докажите, что треугольники <math><mstyle> <semantics> <mrow> <msub> <mi>A</mi> <mn>1</mn> </msub> <mi>B</mi><msub> <mi>C</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> подобны.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "141DCA",
+   "body": "<p>Отрезки <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> являются хордами окружности. Найдите длину хорды <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mo>=</mo><mn>24</mn> </mrow> </semantics> </mstyle></math>, а расстояния от центра окружности до хорд <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> равны соответственно 16 и 12.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "9DA1CD",
+   "body": "<p>Пользуясь описанием, определите, какими цифрами на плане обозначены населённые пункты.</p> <p>Заполните таблицу, в бланк ответов перенесите последовательность трёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Насел. пункты</p> </td> <td> <p>д. Новая</p> </td> <td> <p>с. Абрамово</p> </td> <td> <p>д. Грушёвка</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1–5<i>.</i></b></p> <p>Гриша летом отдыхает у дедушки в деревне Грушёвка. В понедельник они собираются съездить на велосипедах в село Абрамово на ярмарку. <br> Из деревни Грушёвка в село Абрамово можно проехать по прямой лесной дорожке. Есть более длинный путь: по прямолинейному шоссе через деревню Таловка до деревни Новая, где нужно повернуть <br> под прямым углом направо на другое шоссе, ведущее в село Абрамово. Есть и третий маршрут: в деревне Таловка можно свернуть на прямую тропинку <br> в село Абрамово, которая идёт мимо пруда.</p> <p>Лесная дорожка и тропинка образуют с шоссе прямоугольные треугольники.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/2A9B2947273188164391553E0932AEB6/xs3docsrc3DD1A247DD1683ED4F2F31E3DBD60764_1_1583231718.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>По шоссе Гриша с дедушкой едут со скоростью 15 км/ч, а по лесной дорожке и тропинке — со скоростью 12 км/ч. На плане изображено взаимное расположение населённых пунктов, длина стороны каждой клетки равна 2 км.</p>"
+  },
+  {
+   "id": "279B0A",
+   "body": "<p>Сколько километров проедут Гриша с дедушкой от деревни Грушёвка <br> до села Абрамово, если они поедут по шоссе через деревню Новая?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "68D6B8",
+   "body": "<p>Найдите расстояние от деревни Грушёвка до села Абрамово по прямой. Ответ дайте в километрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "D46403",
+   "body": "<p>Сколько минут затратят на дорогу из деревни Грушёвка в село Абрамово Гриша с дедушкой, если поедут через деревню Новая?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "60CCFB",
+   "body": "<p>В таблице указана стоимость (в рублях) некоторых продуктов в четырёх магазинах, расположенных в деревне Грушёвка, селе Абрамово, деревне Таловка и деревне Новая.</p> <table> <tr> <td> <p>Наименование продукта</p> </td> <td> <p>д. Грушёвка</p> </td> <td> <p>с. Абрамово</p> </td> <td> <p>д. Таловка</p> </td> <td> <p>д. Новая</p> </td> </tr> <tr> <td> <p>Молоко (1 л)</p> </td> <td> <p>32</p> </td> <td> <p>33</p> </td> <td> <p>31</p> </td> <td> <p>34</p> </td> </tr> <tr> <td> <p>Хлеб (1 батон)</p> </td> <td> <p>24</p> </td> <td> <p>21</p> </td> <td> <p>26</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>Сыр «Российский» (1 кг)</p> </td> <td> <p>320</p> </td> <td> <p>310</p> </td> <td> <p>330</p> </td> <td> <p>300</p> </td> </tr> <tr> <td> <p>Говядина (1 кг)</p> </td> <td> <p>390</p> </td> <td> <p>360</p> </td> <td> <p>370</p> </td> <td> <p>420</p> </td> </tr> <tr> <td> <p>Картофель (1 кг)</p> </td> <td> <p>10</p> </td> <td> <p>18</p> </td> <td> <p>15</p> </td> <td> <p>12</p> </td> </tr> </table> <p>Гриша с дедушкой хотят купить 3 батона хлеба, 1,5 кг сыра «Российский» <br> и 5 кг картофеля. В каком магазине такой набор продуктов будет стоить дешевле всего? В ответ запишите стоимость данного набора в этом магазине.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "003CC0",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mn>7,7</mn><mo>⋅</mo><mn>5,3</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "07B4DD",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <mn>6</mn><mi>x</mi><mo>−</mo><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/72743033CFC0889B4FD2FE589D6687AC/xs3qvrsrc9EF703F0144CAC374B0EDB69B4679F6B_1_1455822745.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/72743033CFC0889B4FD2FE589D6687AC/xs3qvrsrc7307A2D135C6A8B245DEF8FC77111258_1_1455822750.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/72743033CFC0889B4FD2FE589D6687AC/xs3qvrsrcF1CF806CABF6BB4145EADA8DD7491522_1_1455822747.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/72743033CFC0889B4FD2FE589D6687AC/xs3qvrsrc49C7F259661BBB7F4614703DEB6286DB_1_1455822752.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "2B9358",
+   "body": "<p>Найдите значение выражения <math> <semantics> <mrow> <mfrac> <mrow> <msup> <mi>a</mi> <mrow> <mn>19</mn> </mrow> </msup> <mo>⋅</mo><msup> <mi>a</mi> <mrow> <mo>−</mo><mn>11</mn> </mrow> </msup> </mrow> <mrow> <msup> <mi>a</mi> <mn>5</mn> </msup> </mrow> </mfrac> </mrow> </semantics> </math> при <math> <semantics> <mrow> <mi>a</mi><mo>=</mo><mn>5</mn> </mrow> </semantics> </math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "36E26B",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>144</mn><mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p> <p>Если уравнение имеет более одного корня, в ответ запишите больший <br> из корней.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "492BF7",
+   "body": "<p>У бабушки 10 чашек: 7 с красными цветами, остальные с синими. Бабушка наливает чай в случайно выбранную чашку. Найдите вероятность того, <br> что это будет чашка с синими цветами.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1041AA",
+   "body": "<table><tr><td> <p>Установите соответствие между функциями и их графиками.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ФУНКЦИИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>2</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mfrac> <mn>1</mn> <mrow> <mn>3</mn><mi>x</mi> </mrow> </mfrac> <munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mfrac> <mn>1</mn> <mn>6</mn> </mfrac> <mi>x</mi><mo>−</mo><mn>4</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/9590258E7404B4C643DFE703FDC0B007/xs3qvrsrcDB5B7F612753BDEA40CA1CB25D2EFFAC_1_1457681928.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/9590258E7404B4C643DFE703FDC0B007/xs3qvrsrc51C66FC38E1691D14249433F3A51D060_1_1457681930.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/9590258E7404B4C643DFE703FDC0B007/xs3qvrsrc9502B27BC0A29C294AA913826EF7A8E2_1_1457681932.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "C4F07D",
+   "body": "<p>Центростремительное ускорение при движении по окружности <math><mstyle><mrow><mrow><mo>(</mo><mrow><mrow><mtext>в</mtext><mtext>м</mtext><mo>/</mo><mtext>​</mtext><msup><mtext>с</mtext><mn>2</mn></msup></mrow></mrow><mo>)</mo></mrow></mrow></mstyle></math> вычисляется по формуле <math><mstyle><mrow><mi>a</mi><mo>=</mo><msup><mtext>ω</mtext><mn>2</mn></msup><mi>R</mi></mrow></mstyle></math>, где <math><mstyle><mtext>ω</mtext></mstyle></math> — угловая скорость <math><mstyle><mrow><mrow><mo>(</mo><mrow><mrow><mtext>в</mtext><msup><mtext>с</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><mo>)</mo></mrow></mrow></mstyle></math>, <br> <math><mstyle><mi>R</mi></mstyle></math> — радиус окружности (в метрах). Пользуясь этой формулой, найдите радиус <math><mstyle><mi>R</mi></mstyle></math>, если угловая скорость равна <math><mstyle><mrow><mn>0,5</mn><msup><mtext>с</mtext><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mstyle></math>, а центростремительное ускорение равно <math><mstyle><mrow><mn>1,75</mn><mtext>м</mtext><mo>/</mo><mtext>​</mtext><msup><mtext>с</mtext><mn>2</mn></msup></mrow></mstyle></math>. Ответ дайте в метрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "F9F7C8",
+   "body": "<p>Укажите решение системы неравенств</p> <p><math><mstyle> <semantics> <mrow> <mrow><mo>{</mo> <mtable> <mtr> <mtd> <mi>х</mi><mo>+</mo><mn>0,7</mn><mo>≤</mo><mn>0,</mn> </mtd> </mtr> <mtr> <mtd> <mi>х</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mo>−</mo><mn>5.</mn> </mtd> </mtr> </mtable> </mrow> </mrow> </semantics> </mstyle></math></p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/A1F1B3C74A7FB17349AEF1A3616D8792/xs3qvrsrc5592696095009E164967C56C9B73BF3A_1_1455812996.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/A1F1B3C74A7FB17349AEF1A3616D8792/xs3qvrsrc5C50A406F690899A4E61B0247C8A1B9B_1_1455813001.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/A1F1B3C74A7FB17349AEF1A3616D8792/xs3qvrsrc77B35CE110E8A0354EF11014A818695F_1_1455812998.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/A1F1B3C74A7FB17349AEF1A3616D8792/xs3qvrsrc0E5EEC3EF921A7EC489F3202EB1736DC_1_1455813004.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "ACC044",
+   "body": "<p>В ходе распада радиоактивного изотопа его масса уменьшается вдвое каждые 7 минут. В начальный момент масса изотопа составляла 640 мг. Найдите массу изотопа через 42 минуты. Ответ дайте в миллиграммах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1BBB13",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/55E44427F829A7144895F3656B5FE890/xs3qstsrc55E44427F829A7144895F3656B5FE890_1_1485432380.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>90</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>tg</mi><mi>B</mi><mo>=</mo><mfrac> <mn>7</mn> <mn>6</mn> </mfrac> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi><mo>=</mo><mn>18</mn> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BA3134",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/E40E9536A217866B46F6056DA790A986/xs3qstsrcE40E9536A217866B46F6056DA790A986_1_1487085197.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Сторона квадрата равна <math><mstyle> <semantics> <mrow> <mn>40</mn><msqrt> <mn>2</mn> </msqrt> </mrow> </semantics> </mstyle></math>. Найдите радиус окружности, описанной около этого квадрата.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "83E501",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/2F5CE8F0CE33B15C4E1A7BB458C6CC7C/xs3qstsrc2F5CE8F0CE33B15C4E1A7BB458C6CC7C_1_1735283725.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Диагональ равнобедренной трапеции образует с боковыми сторонами углы <math><mstyle><mrow><mn>30</mn><mo>°</mo></mrow></mstyle></math> и <math><mstyle><mrow><mn>80</mn><mo>°</mo></mrow></mstyle></math>. Сколько градусов составляет угол при большем основании трапеции? </p>",
+   "mode": "text"
+  },
+  {
+   "id": "F4E56A",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/D19C08EF196F843043FC62FB91B51886/xs3qstsrcD19C08EF196F843043FC62FB91B51886_1_1737448185.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Диагональ равнобедренной трапеции образует с её основанием угол <math><mstyle><mrow><mn>45</mn><mo>°</mo></mrow></mstyle></math>. Найдите высоту трапеции, если её основания равны 3 и 9. </p>",
+   "mode": "text"
+  },
+  {
+   "id": "FA80ED",
+   "body": "<p>Какие из следующих утверждений являются истинными высказываниями?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td> <p>Сумма углов равнобедренного треугольника равна 180 градусам.</p> </td></tr><tr><td></td><td> <b>2)</b> </td><td> <p>Через точку, не лежащую на данной прямой, можно провести прямую, параллельную данной.</p> </td></tr><tr><td></td><td> <b>3)</b> </td><td> <p>В прямоугольном треугольнике квадрат гипотенузы равен разности квадратов катетов.</p> </td></tr></table>В ответ запишите номера истинных высказываний без пробелов, запятых и других дополнительных символов.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "344BE0",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>1</mn> </mrow> <mo>)</mo></mrow><mrow><mo>(</mo> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn> </mrow> <mo>)</mo></mrow><mo>=</mo><mn>4</mn><mrow><mo>(</mo> <mrow> <mi>x</mi><mo>+</mo><mn>2</mn> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "72795D",
+   "body": "<p>Два автомобиля одновременно отправляются в 900-километровый пробег. Первый едет со скоростью на 30 км/ч большей, чем второй, и прибывает <br> к финишу на 5 ч раньше второго. Найдите скорость первого автомобиля.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "EC2E37",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mrow><mo>{</mo> <mrow> <mtable> <mtr> <mtd> <mtable> <mtr> <mtd> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>2</mn> </mtd> </mtr> <mtr> <mtd> <mo>−</mo><mfrac> <mn>6</mn> <mi>x</mi> </mfrac> </mtd> </mtr> </mtable> </mtd> <mtd> <mtable> <mtr> <mtd> <mtext>при</mtext> </mtd> </mtr> <mtr> <mtd> <mtext>при</mtext><mtable> <mtr> <mtd> <mrow></mrow> </mtd> </mtr> <mtr> <mtd> <mrow></mrow> </mtd> </mtr> </mtable> </mtd> </mtr> </mtable> </mtd> <mtd> <mtable> <mtr> <mtd> <mi>x</mi><mo>≥</mo><mo>−</mo><mn>2,</mn> </mtd> </mtr> <mtr> <mtd> <mi>x</mi><mo>&lt;</mo><mo>−</mo><mn>2.</mn><mtable> <mtr> <mtd> <mrow></mrow> </mtd> </mtr> <mtr> <mtd> <mrow></mrow> </mtd> </mtr> </mtable> </mtd> </mtr> </mtable> </mtd> </mtr> </mtable> </mrow> </mrow> </mrow> </semantics> </mstyle></math></p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно одну общую точку.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "53FFC0",
+   "body": "<p>Точка <math><mstyle> <semantics> <mi>H</mi> </semantics> </mstyle></math> является основанием высоты, проведённой из вершины прямого угла <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> к гипотенузе <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>H</mi><mo>=</mo><mn>10</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mo>=</mo><mn>40</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "F57F67",
+   "body": "<p>На средней линии трапеции <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> с основаниями <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> выбрали произвольную точку <math><mstyle> <semantics> <mi>E</mi> </semantics> </mstyle></math>. Докажите, что сумма площадей треугольников <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>E</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>E</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> равна половине площади трапеции.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "35C690",
+   "body": "<p>Точки <math><mstyle> <semantics> <mi>M</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>N</mi> </semantics> </mstyle></math> лежат на стороне <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> на расстояниях соответственно 18 и 22 от вершины <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math>. Найдите радиус окружности, проходящей через точки <math><mstyle> <semantics> <mi>M</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>N</mi> </semantics> </mstyle></math> и касающейся луча <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>cos</mi><mo>∠</mo><mi>B</mi><mi>A</mi><mi>C</mi><mo>=</mo><mfrac> <mrow> <msqrt> <mrow> <mn>11</mn> </mrow> </msqrt> </mrow> <mn>6</mn> </mfrac> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "DC13FC",
+   "body": "<p>На сколько процентов площадь гостиной больше площади кладовой?</p>",
+   "mode": "text",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1–5<i>.</i></b></p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/6c2310e3294c4764a7dc718836d4d165/xs3docsrcD66F339854F88663453C9E0C694B49D6_1_1583232097.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>На рисунке изображён план двухкомнатной квартиры в многоэтажном жилом доме. Сторона одной клетки на плане соответствует 0,4 м, а условные обозначения двери и окна приведены в правой части рисунка.</p> <p>Вход в квартиру находится в коридоре. Слева от входа в квартиру находится санузел, а в противоположном конце коридора — дверь в кладовую. Рядом<br> с кладовой находится спальня, из которой можно пройти на одну<br> из застеклённых лоджий. Самое большое по площади помещение — гостиная, откуда можно попасть в коридор и на кухню. Из кухни также можно попасть на застеклённую лоджию. </p>"
+  },
+  {
+   "id": "1771B3",
+   "body": "<p>Паркетная доска размером 20 см на 80 см продаётся в упаковках по 12 штук. Сколько упаковок паркетной доски понадобилось, чтобы выложить пол <br> в коридоре?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BC53D1",
+   "body": "<p>На сколько процентов площадь лоджии, примыкающей к кухне, больше площади кладовой?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "EC9695",
+   "body": "<p>Для объектов, указанных в таблице, определите, какими цифрами они обозначены на плане. Заполните таблицу, в бланк перенесите последовательность четырёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Объекты</p> </td> <td> <p>коридор</p> </td> <td> <p>кладовая</p> </td> <td> <p>кухня</p> </td> <td> <p>гостиная</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code"
+  },
+  {
+   "id": "4F6888",
+   "body": "<p>В квартире планируется подключить интернет. Предполагается, что трафик составит 700 Мб в месяц, и исходя из этого выбирается наиболее дешёвый вариант. Интернет-провайдер предлагает три тарифных плана.</p> <table> <tr> <td> <p>Тарифный план</p> </td> <td> <p>Абонентская плата</p> </td> <td> <p>Плата за трафик</p> </td> </tr> <tr> <td> <p>План «600»</p> </td> <td> <p>650 руб. за 600 Мб трафика в месяц</p> </td> <td> <p>2 руб. за 1 Мб<br> сверх 600 Мб</p> </td> </tr> <tr> <td> <p>План «900»</p> </td> <td> <p>820 руб. за 900 Мб трафика в месяц</p> </td> <td> <p>1,5 руб. за 1 Мб сверх 900 Мб</p> </td> </tr> <tr> <td> <p>План «Безлимитный»</p> </td> <td> <p>930 руб. за неограниченное количество Мб трафика</p> </td> <td> <p>_____</p> </td> </tr> </table> <p>Сколько рублей нужно будет заплатить за интернет за месяц, если трафик действительно будет равен 700 Мб?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "D09E3C",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mn>2,3</mn><mo>⋅</mo><mn>7,5</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "6C04BC",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <mn>8</mn><mi>x</mi><mo>−</mo><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4DA2A0A9912FBC1B41E34A3B7B430FD3/xs3qvrsrc96759F2A85A089B14684DA76C9C9BF8D_1_1455822834.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4DA2A0A9912FBC1B41E34A3B7B430FD3/xs3qvrsrc10800AB25BD6AECB408B7EACB14A5DED_1_1455822839.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4DA2A0A9912FBC1B41E34A3B7B430FD3/xs3qvrsrcE15054B712F1932543ABDE687EC8ABCE_1_1455822837.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4DA2A0A9912FBC1B41E34A3B7B430FD3/xs3qvrsrc0677420DAE62B1C144081D037C029B64_1_1455822842.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "B40EE6",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><mfrac><mrow><msup><mrow><mrow><mo>(</mo><mrow><msup><mi>a</mi><mn>3</mn></msup></mrow><mo>)</mo></mrow></mrow><mn>4</mn></msup></mrow><mrow><msup><mi>a</mi><mn>9</mn></msup></mrow></mfrac></mrow></mstyle></math> при <math><mstyle><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1C4217",
+   "body": "<p>Найдите корень уравнения <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>4</mn><mo>=</mo><mn>3</mn><mi>x</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "3C5A72",
+   "body": "<p>На рисунке изображена диаграмма Эйлера для случайных событий <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3E68A97C605DB6AD4BC4A03B62385014/innerimg0.gif\" alt=\"Рисунок из условия ФИПИ\"> и <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3E68A97C605DB6AD4BC4A03B62385014/innerimg1.gif\" alt=\"Рисунок из условия ФИПИ\"> в некотором случайном опыте с равновозможными исходами. В каждой области указано, сколько исходов принадлежит этой области. Найдите вероятность события <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3E68A97C605DB6AD4BC4A03B62385014/innerimg2.gif\" alt=\"Рисунок из условия ФИПИ\">.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3E68A97C605DB6AD4BC4A03B62385014/innerimg3.gif\" alt=\"Рисунок из условия ФИПИ\"></p>",
+   "mode": "text"
+  },
+  {
+   "id": "48D82A",
+   "body": "<table><tr><td> <p>Установите соответствие между графиками функций и формулами, которые их задают.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6097FFC4905AB9D245AFFECB7476BB07/xs3qvrsrc5751EA5F21E5A81A4144A5748F1183E9_1_1457680549.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>Б)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6097FFC4905AB9D245AFFECB7476BB07/xs3qvrsrc14B65EC87DC9A4AC427FAF1ABD69C2E9_1_1457680550.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>В)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6097FFC4905AB9D245AFFECB7476BB07/xs3qvrsrc583876BDB0A9A9D947D13EA55C680BEB_1_1457680552.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ФОРМУЛЫ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>3</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>2)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>3)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>3</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "6D0827",
+   "body": "<p>В фирме «Родник» стоимость (в рублях) колодца из железобетонных колец рассчитывается по формуле <math><mstyle> <semantics> <mrow> <mi>C</mi><mo>=</mo><mn>6000</mn><mo>+</mo><mn>4100</mn><mi>n</mi> </mrow> </semantics> </mstyle></math>, где <math><mstyle> <semantics> <mi>n</mi> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> число колец, установленных в колодце. Пользуясь этой формулой, рассчитайте стоимость колодца из 5 колец. Ответ дайте в рублях.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "9B2464",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <mo>−</mo><mn>3</mn><mo>−</mo><mi>x</mi><mo>≥</mo><mi>x</mi><mo>−</mo><mn>6</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mo>−</mo><mi>∞</mi><mo>;</mo><mn>1,5</mn> </mrow> <mo>]</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>[</mo> <mrow> <mn>1,5</mn><mo>;</mo><mo>+</mo><mi>∞</mi> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mo>−</mo><mi>∞</mi><mo>;</mo><mn>4,5</mn> </mrow> <mo>]</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>[</mo> <mrow> <mn>4,5</mn><mo>;</mo><mo>+</mo><mi>∞</mi> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "A6E03B",
+   "body": "<p>Поезд начал движение от станции. За первую секунду состав сдвинулся<br> на 0,9 м, а за каждую следующую секунду он проходил на 0,3 м больше, <br> чем за предыдущую. Сколько метров состав прошёл за первые 10 секунд движения?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "B4F7D6",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/74D1032E4F07BF62487A1B16FF852A7F/xs3qstsrc74D1032E4F07BF62487A1B16FF852A7F_1_1736410026.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>На клетчатой бумаге с размером клетки <math><mstyle><mrow><mn>1</mn><mo>×</mo><mn>1</mn></mrow></mstyle></math> изображена фигура. Найдите длину отрезка <math><mstyle><mrow><mi>A</mi><mi>B</mi></mrow></mstyle></math> по данным чертежа.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "D00494",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/B70220A08DB4855D406406CED80B75C3/xs3qstsrcB70220A08DB4855D406406CED80B75C3_1_1487179069.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Радиус окружности, вписанной в трапецию, равен 16. Найдите высоту этой трапеции.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "CBFC2D",
+   "body": "<table> <tr> <td> <p>Найдите острый угол параллелограмма <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, если биссектриса угла <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> образует со стороной <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> угол, равный <math><mstyle> <semantics> <mrow> <mn>34</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Ответ дайте в градусах.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6A714A58184487C943CAC8869E26294E/xs3qstsrc6A714A58184487C943CAC8869E26294E_1_1456317644.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "60DAFB",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/1D47294916FF80804CE3FE1532416E94/xs3qstsrc1D47294916FF80804CE3FE1532416E94_1_1737447060.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В равнобедренной трапеции с основаниями <math><mstyle><mrow><mi>A</mi><mi>D</mi></mrow></mstyle></math> и <math><mstyle><mrow><mi>B</mi><mi>C</mi></mrow></mstyle></math> угол <math><mstyle><mi>D</mi></mstyle></math> равен <math><mstyle><mrow><mn>80</mn><mo>°</mo></mrow></mstyle></math>. Диагональ <math><mstyle><mrow><mi>A</mi><mi>C</mi></mrow></mstyle></math> образует со стороной <math><mstyle><mrow><mi>C</mi><mi>D</mi></mrow></mstyle></math> угол <math><mstyle><mrow><mn>70</mn><mo>°</mo></mrow></mstyle></math>. Сколько градусов составляет угол между этой диагональю и меньшим основанием трапеции?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "F849BA",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Площадь любого параллелограмма равна произведению длин его сторон.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>Треугольник со сторонами 1, 2, 4 существует.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>Основания любой трапеции параллельны.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "8CCFF9",
+   "body": "<p>Решите неравенство <math><mstyle> <semantics> <mrow> <mfrac> <mrow> <mo>−</mo><mn>11</mn> </mrow> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>2</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>−</mo><mn>3</mn> </mrow> </mfrac> <mo>≥</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "29D10F",
+   "body": "<p>Два автомобиля одновременно отправляются в 600-километровый пробег. Первый едет со скоростью на 20 км/ч большей, чем второй, и прибывает <br> к финишу на 1 ч раньше второго. Найдите скорость первого автомобиля.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "778885",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mrow><mo>|</mo> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>5</mn> </mrow> <mo>|</mo></mrow> </mrow> </semantics> </mstyle></math>.</p> <p>Какое наибольшее число общих точек может иметь график данной функции <br> с прямой, параллельной оси абсцисс?</p>",
+   "mode": "review"
+  },
+  {
+   "id": "7ADF99",
+   "body": "<p>Биссектриса угла <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> параллелограмма <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> пересекает сторону <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> <br> в точке <math><mstyle> <semantics> <mi>K</mi> </semantics> </mstyle></math>. Найдите периметр параллелограмма, если <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>K</mi><mo>=</mo><mn>11</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>K</mi><mo>=</mo><mn>20</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "A57F97",
+   "body": "<p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> с тупым углом <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> проведены высоты <math><mstyle> <semantics> <mrow> <mi>A</mi><msub> <mi>A</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><msub> <mi>B</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math>. Докажите, что треугольники <math><mstyle> <semantics> <mrow> <msub> <mi>A</mi> <mn>1</mn> </msub> <mi>C</mi><msub> <mi>B</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> подобны.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "221DAD",
+   "body": "<p>В параллелограмме <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> проведена диагональ <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>. Точка <math><mstyle> <semantics> <mi>O</mi> </semantics> </mstyle></math> является центром окружности, вписанной в треугольник <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>. Расстояния от точки <math><mstyle> <semantics> <mi>O</mi> </semantics> </mstyle></math> до точки <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> и прямых <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> соответственно равны 13, 9 и 5. Найдите площадь параллелограмма <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "F38BF0",
+   "body": "<p>Завод допускает установку шин с другими маркировками. В таблице показаны разрешённые размеры шин. </p> <table> <tr> <td rowspan=\"2\"> <p>Ширина шины (мм)</p> </td> <td colspan=\"3\"> <p>Диаметр диска (дюймы)</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>18</p> </td> <td> <p>19</p> </td> </tr> <tr> <td> <p>235</p> </td> <td> <p>235/65</p> </td> <td> <p>235/60</p> </td> <td> <p>—</p> </td> </tr> <tr> <td> <p>245</p> </td> <td> <p>245/65</p> </td> <td> <p>245/60; 245/55</p> </td> <td> <p>245/50</p> </td> </tr> <tr> <td> <p>255</p> </td> <td> <p>—</p> </td> <td> <p>255/55</p> </td> <td> <p>255/50; 255/45</p> </td> </tr> </table> <p>Шины какой наименьшей ширины можно устанавливать на автомобиль, если диаметр диска равен 19 дюймам? Ответ дайте в миллиметрах.</p>",
+   "mode": "text",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1–5<i>.</i></b></p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/2F3ABC8B87798A5F49666AE7659B0512/xs3docsrc2F3ABC8B87798A5F49666AE7659B0512_2_1737459765.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/2F3ABC8B87798A5F49666AE7659B0512/xs3docsrc2F3ABC8B87798A5F49666AE7659B0512_3_1737459765.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> <tr> <td> <p>Рис. 1</p> </td> <td> <p>Рис. 2</p> </td> </tr> </table> <p>Автомобильное колесо представляет из себя металлический диск<br> с установленной на него резиновой шиной. Диаметр диска совпадает <br> с диаметром внутреннего отверстия в шине.</p> <p>Для маркировки автомобильных шин применяется единая система обозначений. Например, 195/65 R15 (рис. 1). Первое число означает ширину шины в миллиметрах (размер <i>B</i> на рис. 2). Второе число — высота боковины шины <i>H</i> в процентах от ширины шины. Например, шина<br> с маркировкой 195/65 R15 имеет ширину <math><mstyle><mrow><mi>B</mi><mo>=</mo><mn>195</mn></mrow></mstyle></math> мм и высоту боковины <math><mstyle><mrow><mi>H</mi><mo>=</mo><mn>195</mn><mo>⋅</mo><mn>0,65</mn><mo>=</mo><mn>126,75</mn></mrow></mstyle></math> (мм).</p> <p>Буква R означает, что шина имеет радиальную конструкцию, то есть нити каркаса в боковине шины расположены вдоль радиусов колеса. Такие шины применяются на всех легковых автомобилях.</p> <p>За буквой R следует диаметр диска <i>d</i> в дюймах (в одном дюйме 25,4 мм). Таким образом, общий диаметр колеса <i>D</i> можно найти, зная диаметр диска<br> и высоту боковины.</p> <p>Завод производит легковые автомобили определённой модели и устанавливает на них колёса с шинами 235/65 R17.</p>"
+  },
+  {
+   "id": "EEAE6D",
+   "body": "<p>Сколько миллиметров составляет высота боковины шины, имеющей маркировку 220/60 R16?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "B2FE7B",
+   "body": "<p>Найдите диаметр колеса автомобиля, выходящего с завода. Ответ дайте <br> в миллиметрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "6F6F28",
+   "body": "<p>На сколько миллиметров увеличится диаметр колеса, если заменить колёса, установленные на заводе, колёсами с шинами 255/50 R19?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BFB595",
+   "body": "<p>На сколько процентов увеличится пробег автомобиля при одном обороте колеса, если заменить колёса, установленные на заводе, колёсами с шинами 245/65 R17? Результат округлите до десятых.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "7E16BF",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><mn>3,3</mn><mo>−</mo><mn>1,9</mn></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "F79579",
+   "body": "<p>На координатной прямой отмечены числа <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/31BB38BBE57F9C7A4DA10D24AAC418F5/xs3qstsrc31BB38BBE57F9C7A4DA10D24AAC418F5_6_1734420022.png\" alt=\"Рисунок из условия ФИПИ\"> и <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/31BB38BBE57F9C7A4DA10D24AAC418F5/xs3qstsrc31BB38BBE57F9C7A4DA10D24AAC418F5_7_1734420022.png\" alt=\"Рисунок из условия ФИПИ\">.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/31BB38BBE57F9C7A4DA10D24AAC418F5/xs3qstsrc31BB38BBE57F9C7A4DA10D24AAC418F5_8_1734420022.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какое из следующих неравенств верно?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle><mrow><msup><mi>x</mi><mn>2</mn></msup><mi>y</mi><mo>&gt;</mo><msubsup><mn>0</mn><mrow></mrow><mrow></mrow></msubsup></mrow></mstyle></math> </p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle><mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup><mo>&lt;</mo><msubsup><mn>0</mn><mrow></mrow><mrow></mrow></msubsup></mrow></mstyle></math> </p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>&lt;</mo><msubsup><mn>0</mn><mrow></mrow><mrow></mrow></msubsup></mrow></mstyle></math> </p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle><mrow><mi>y</mi><mo>−</mo><mi>x</mi><mo>&gt;</mo><msubsup><mn>0</mn><mrow></mrow><mrow></mrow></msubsup></mrow></mstyle></math> </p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "8BCB8D",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><mfrac><mrow><msup><mn>6</mn><mn>7</mn></msup></mrow><mrow><msup><mn>2</mn><mn>6</mn></msup><mo>⋅</mo><msup><mn>3</mn><mn>5</mn></msup></mrow></mfrac></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "E1A33F",
+   "body": "<p>Найдите корень уравнения <math><mstyle> <semantics> <mrow> <mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mo>−</mo><mn>3</mn><mi>x</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "9B0104",
+   "body": "<p>Родительский комитет закупил 10 пазлов для подарков детям в связи<br> с окончанием учебного года, из них 3 с машинами и 7 с видами городов. Подарки распределяются случайным образом между 10 детьми, среди которых есть Миша. Найдите вероятность того, что Мише достанется пазл <br> с машиной.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "9A2274",
+   "body": "<table><tr><td> <p>Установите соответствие между функциями и их графиками.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ФУНКЦИИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>4</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>4</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3B06962D201CBAA5444598E77F3A69AF/xs3qvrsrcAEE0C3B2AD969AE24D8EFDF66071AB9B_1_1457677089.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3B06962D201CBAA5444598E77F3A69AF/xs3qvrsrc91406EDAD4CA90394B66B7CCAE32C08A_1_1457677091.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3B06962D201CBAA5444598E77F3A69AF/xs3qvrsrcC26159EEB17A8DA3469C3901920308E7_1_1457677093.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "44D347",
+   "body": "<p>Сила Архимеда, выталкивающая на поверхность погружённое в воду тело, вычисляется по формуле</p> <p><math><mstyle><mrow><mi>F</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>V</mi></mrow></mstyle></math>, </p> <p>где <math><mstyle><mrow><mi>ρ</mi><mo>=</mo><mn>1000</mn><mfrac><mrow><mtext>кг</mtext></mrow><mrow><msup><mtext>м</mtext><mtext>3</mtext></msup></mrow></mfrac></mrow></mstyle></math> — плотность воды, <math><mstyle><mrow><mi>g</mi><mo>=</mo><mn>9,8</mn><mfrac><mtext>м</mtext><mrow><msup><mtext>с</mtext><mtext>2</mtext></msup></mrow></mfrac></mrow></mstyle></math> — ускорение свободного падения, а <math><mstyle><mi>V</mi></mstyle></math> — объём тела в кубических метрах. Сила <math><mstyle><mi>F</mi></mstyle></math> измеряется в ньютонах. Найдите силу Архимеда, действующую на погружённое в воду тело объёмом 0,05 куб. м. Ответ дайте в ньютонах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "21F913",
+   "body": "<p>Укажите неравенство, решение которого изображено на рисунке.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/56E15BAEFEF5814D4E68411D33D0FB60/xs3qstsrc56E15BAEFEF5814D4E68411D33D0FB60_1_1455809632.png\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>64</mn><mo>≥</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>64</mn><mo>≤</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>64</mn><mo>≥</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>64</mn><mo>≤</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "F5E322",
+   "body": "<p>Водитель автомобиля начал торможение. За секунду после начала торможения автомобиль проехал 26 м, а за каждую следующую секунду он проезжал на 3 м меньше, чем за предыдущую. Сколько метров автомобиль прошёл за первые 4 секунды торможения?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "C200BE",
+   "body": "<table> <tr> <td> <p>Высота равностороннего треугольника равна <math><mstyle> <semantics> <mrow> <mn>11</mn><msqrt> <mn>3</mn> </msqrt> </mrow> </semantics> </mstyle></math>. Найдите сторону этого треугольника.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4AC26230C603BE5C482275AC140B96E3/xs3qstsrc4AC26230C603BE5C482275AC140B96E3_1_1456214102.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "CC527C",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3AA8A6961C498FC14636FEA162708B49/xs3qstsrc3AA8A6961C498FC14636FEA162708B49_1_1485520293.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Сторона равностороннего треугольника равна <math><mstyle> <semantics> <mrow> <mn>20</mn><msqrt> <mn>3</mn> </msqrt> </mrow> </semantics> </mstyle></math>. Найдите радиус окружности, описанной около этого треугольника.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "54505A",
+   "body": "<table> <tr> <td> <p>Высота равнобедренной трапеции, проведённая из вершины <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math>, делит основание <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> на отрезки длиной 8 и 17. Найдите длину основания <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/889802A209A0A396464D3B85C0BCE7CF/xs3qstsrc889802A209A0A396464D3B85C0BCE7CF_1_1456476566.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "6C427C",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3DA0A6031E9B8B8F434D2CB63A2BC305/xs3qstsrc3DA0A6031E9B8B8F434D2CB63A2BC305_1_1737448214.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Диагональ равнобедренной трапеции образует с её основанием угол <math><mstyle><mrow><mn>45</mn><mo>°</mo></mrow></mstyle></math>. Найдите высоту трапеции, если её основания равны 3 и 8. </p>",
+   "mode": "text"
+  },
+  {
+   "id": "3C09F7",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Сумма острых углов прямоугольного треугольника равна 90 градусам.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>Средняя линия трапеции равна сумме её оснований.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>В любой четырёхугольник можно вписать окружность.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "735E34",
+   "body": "<p>Решите неравенство <math><mstyle> <semantics> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>9</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>&lt;</mo><msqrt> <mn>2</mn> </msqrt> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>9</mn> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "9968A3",
+   "body": "<p>Первые 105 км автомобиль ехал со скоростью 35 км/ч, следующие 120 км <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> со скоростью 60 км/ч, а последние 500 км <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> со скоростью 100 км/ч. Найдите среднюю скорость автомобиля на протяжении всего пути.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "6D7DF6",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>x</mi><mrow><mo>|</mo> <mi>x</mi> <mo>|</mo></mrow><mo>−</mo><mrow><mo>|</mo> <mi>x</mi> <mo>|</mo></mrow><mo>−</mo><mn>3</mn><mi>x</mi> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно две общие точки.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "CF7752",
+   "body": "<p>Углы <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> равны соответственно <math><mstyle> <semantics> <mrow> <mn>67</mn><mi>°</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mn>83</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. <br> Найдите <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, если радиус окружности, описанной около треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, равен 16.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "613B4F",
+   "body": "<p>В выпуклом четырёхугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> углы <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> равны. Докажите, что углы <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi><mi>A</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>D</mi><mi>A</mi> </mrow> </semantics> </mstyle></math> также равны.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "7B2FE8",
+   "body": "<p>Углы при одном из оснований трапеции равны <math><mstyle> <semantics> <mrow> <mn>80</mn><mi>°</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mn>10</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>, а отрезки, соединяющие середины противоположных сторон трапеции, равны 20 и 17. Найдите основания трапеции.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "8B1B3C",
+   "body": "<p>Пользуясь описанием, определите, какими цифрами на плане обозначены населённые пункты.</p> <p>Заполните таблицу, в бланк ответов перенесите последовательность трёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Насел. пункты</p> </td> <td> <p>с. Кленовое</p> </td> <td> <p>д. Ёлочки</p> </td> <td> <p>д. Сосенки</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1<math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math>5<i>.</i></b></p> <p>Володя летом отдыхает у дедушки в деревне Ёлочки. В воскресенье они собираются съездить на машине в село Кленовое. Из деревни Ёлочки в село Кленовое можно проехать по прямой грунтовой дороге. Есть более длинный путь: по прямолинейному шоссе через деревню Сосенки до деревни Жуки, где нужно повернуть под прямым углом направо на другое шоссе, ведущее <br> в село Кленовое. Есть и третий маршрут: в деревне Сосенки можно свернуть на прямую грунтовую дорогу в село Кленовое, которая идёт мимо пруда.</p> <p>Шоссе и грунтовые дороги образуют прямоугольные треугольники.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/5EDA824D1D20A79B47A3289BBE163081/xs3docsrc5EDA824D1D20A79B47A3289BBE163081_1_1585222948.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>По шоссе Володя с дедушкой едут со скоростью 80 км/ч, а по грунтовой дороге <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> со скоростью 40 км/ч. На плане изображено взаимное расположение населённых пунктов, длина стороны каждой клетки равна 4 км.</p>"
+  },
+  {
+   "id": "267533",
+   "body": "<p>Сколько километров проедут Володя с дедушкой от деревни Сосенки <br> до села Кленовое, если они поедут по шоссе через деревню Жуки?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "0E979A",
+   "body": "<p>Найдите расстояние от деревни Сосенки до села Кленовое по прямой. Ответ дайте в километрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "40DC6F",
+   "body": "<p>Сколько минут затратят на дорогу из деревни Ёлочки в село Кленовое Володя с дедушкой, если они поедут сначала по шоссе, а затем свернут <br> в деревне Сосенки на грунтовую дорогу, которая проходит мимо пруда?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "80B9B5",
+   "body": "<p>В таблице указана стоимость (в рублях) некоторых продуктов в четырёх магазинах, расположенных в деревне Ёлочки, селе Кленовое, деревне Сосенки и деревне Жуки.</p> <table> <tr> <td> <p>Наименование продукта</p> </td> <td> <p>д. Ёлочки</p> </td> <td> <p>с. Кленовое</p> </td> <td> <p>д. Сосенки</p> </td> <td> <p>д. Жуки</p> </td> </tr> <tr> <td> <p>Молоко (1 л)</p> </td> <td> <p>42</p> </td> <td> <p>45</p> </td> <td> <p>38</p> </td> <td> <p>43</p> </td> </tr> <tr> <td> <p>Хлеб (1 батон)</p> </td> <td> <p>22</p> </td> <td> <p>25</p> </td> <td> <p>23</p> </td> <td> <p>27</p> </td> </tr> <tr> <td> <p>Сыр «Российский» (1 кг)</p> </td> <td> <p>320</p> </td> <td> <p>290</p> </td> <td> <p>270</p> </td> <td> <p>280</p> </td> </tr> <tr> <td> <p>Говядина (1 кг)</p> </td> <td> <p>410</p> </td> <td> <p>420</p> </td> <td> <p>450</p> </td> <td> <p>430</p> </td> </tr> <tr> <td> <p>Картофель (1 кг)</p> </td> <td> <p>26</p> </td> <td> <p>18</p> </td> <td> <p>24</p> </td> <td> <p>16</p> </td> </tr> </table> <p>Володя с дедушкой хотят купить 3 батона хлеба, 2 кг сыра «Российский» <br> и 3 кг говядины. В каком магазине такой набор продуктов будет стоить дешевле всего? В ответ запишите стоимость данного набора в этом магазине.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "A594B5",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mn>9,8</mn><mo>+</mo><mn>8,6</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "2C9735",
+   "body": "<p>На координатной прямой точки <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>D</mi> </semantics> </mstyle></math> соответствуют числам</p> <p><math><mstyle> <semantics> <mrow> <mn>0,1032</mn> </mrow> </semantics> </mstyle></math>; <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,031</mn> </mrow> </semantics> </mstyle></math>; <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,01</mn> </mrow> </semantics> </mstyle></math>; <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,104</mn> </mrow> </semantics> </mstyle></math>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/E68BA3729FEF821746024F3556A36AB0/xs3qstsrcE68BA3729FEF821746024F3556A36AB0_1_1458118821.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какой точке соответствует число <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>0,031</mn> </mrow> </semantics> </mstyle></math>?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mi>D</mi> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "46638B",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><mfrac><mrow><msup><mrow><mn>20</mn></mrow><mn>7</mn></msup></mrow><mrow><msup><mn>4</mn><mn>6</mn></msup><mo>⋅</mo><msup><mn>5</mn><mn>5</mn></msup></mrow></mfrac></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "4318F0",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p> <p>Если уравнение имеет более одного корня, в ответ запишите больший <br> из корней.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "E029FE",
+   "body": "<p>Монету бросили 25 раз. Известно, что орёл выпал 12 раз. Найдите вероятность того, что при пятом по счёту броске выпала решка.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "AA42D3",
+   "body": "<table><tr><td> <p>На рисунках изображены графики функций вида <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>k</mi><mi>x</mi><mo>+</mo><mi>b</mi> </mrow> </semantics> </mstyle></math>. Установите соответствие между графиками функций и знаками коэффициентов <math><mstyle> <semantics> <mi>k</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>b</mi> </semantics> </mstyle></math>.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/79E0968375F8BFDF467D73E1E6A751D6/xs3qvrsrc814D220E5BC78BAA4434E925E22CCE26_1_1433248847.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>Б)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/79E0968375F8BFDF467D73E1E6A751D6/xs3qvrsrc7BB54BE53B77AAFF4BAD0F476BACA557_1_1433248851.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>В)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/79E0968375F8BFDF467D73E1E6A751D6/xs3qvrsrcD52305E78664892745BF21340FB4FD53_1_1433248854.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>КОЭФФИЦИЕНТЫ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>k</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td><td> <b>2)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>k</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td><td> <b>3)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>k</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>b</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "3FA752",
+   "body": "<p>Чтобы перевести значение температуры по шкале Цельсия в шкалу Фаренгейта, пользуются формулой <math><mstyle><mrow><msub><mi>t</mi><mi>F</mi></msub><mo>=</mo><mn>1,8</mn><msub><mi>t</mi><mi>C</mi></msub><mo>+</mo><mn>32</mn></mrow></mstyle></math>, где <math><mstyle><mrow><msub><mi>t</mi><mi>C</mi></msub></mrow></mstyle></math> — температура <br> в градусах Цельсия, <math><mstyle><mrow><msub><mi>t</mi><mi>F</mi></msub></mrow></mstyle></math> — температура в градусах Фаренгейта. Скольким градусам по шкале Фаренгейта соответствует <math><mstyle><mrow><mo>−</mo><mn>35</mn></mrow></mstyle></math> градусов по шкале Цельсия?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "6D8017",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>&gt;</mo><mn>36</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5D3F72BE9D5E8E484795FEF4C0FD9E7B/xs3qvrsrc2892C17C9816AB024E045967C4188F13_1_1455866187.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5D3F72BE9D5E8E484795FEF4C0FD9E7B/xs3qvrsrc41B72FC7492885F0428CEE67BC93031F_1_1455866194.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5D3F72BE9D5E8E484795FEF4C0FD9E7B/xs3qvrsrc039F0A71E33FBBB741E62E678B66D2B4_1_1455866191.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5D3F72BE9D5E8E484795FEF4C0FD9E7B/xs3qvrsrcA7E1FDA28ED2A2884C24AD252162A876_1_1455866197.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "98D797",
+   "body": "<p>Водитель автомобиля начал торможение. За секунду после начала торможения автомобиль проехал 18 м, а за каждую следующую секунду он проезжал на 3 м меньше, чем за предыдущую. Сколько метров автомобиль прошёл до полной остановки?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BB7A45",
+   "body": "<table> <tr> <td> <p>В прямоугольном треугольнике катет и гипотенуза равны 40 и 50 соответственно. Найдите другой катет этого треугольника.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/048349F48009AE1D49D5450D9A0EA291/xs3qstsrc048349F48009AE1D49D5450D9A0EA291_1_1455889161.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "3D92BD",
+   "body": "<table> <tr> <td> <p>Найдите площадь квадрата, описанного около окружности радиуса 40.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4E7B7643B232BA874CA9742B39CE4E25/xs3qstsrc4E7B7643B232BA874CA9742B39CE4E25_1_1456231999.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "87C214",
+   "body": "<table> <tr> <td> <p>На клетчатой бумаге с размером клетки <math><mstyle> <semantics> <mrow> <mn>1</mn><mo>×</mo><mn>1</mn> </mrow> </semantics> </mstyle></math> изображён ромб. Найдите длину его большей диагонали.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5F0A363057309F0A43A878AD4D71F7A3/xs3qstsrc5F0A363057309F0A43A878AD4D71F7A3_1_1458023650.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "E81F8D",
+   "body": "<table> <tr> <td> <p>На клетчатой бумаге с размером клетки <math><mstyle> <semantics> <mrow> <mn>1</mn><mo>×</mo><mn>1</mn> </mrow> </semantics> </mstyle></math> изображён параллелограмм. Найдите его площадь.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/FC75F181C8F580F346638A910B9CC31F/xs3qstsrcFC75F181C8F580F346638A910B9CC31F_1_1458040500.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "38B3E5",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Точка пересечения двух окружностей равноудалена от центров этих окружностей.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>В параллелограмме есть два равных угла.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>Площадь прямоугольного треугольника равна произведению длин его катетов.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "C63018",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>2</mn> </mrow> <mo>)</mo></mrow><mrow><mo>(</mo> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn> </mrow> <mo>)</mo></mrow><mo>=</mo><mn>4</mn><mrow><mo>(</mo> <mrow> <mi>x</mi><mo>+</mo><mn>1</mn> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "08D4CB",
+   "body": "<p>Из двух городов одновременно навстречу друг другу отправились два велосипедиста. Проехав некоторую часть пути, первый велосипедист сделал остановку на 2 минуты, а затем продолжил движение до встречи со вторым велосипедистом. Расстояние между городами составляет 277 км, скорость первого велосипедиста равна 16 км/ч, скорость второго <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> 30 км/ч. Определите расстояние от города, из которого выехал второй велосипедист, до места встречи.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "0DC82F",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mrow><mo>{</mo> <mrow> <mtable> <mtr> <mtd> <mtable> <mtr> <mtd> <mn>2,5</mn><mi>x</mi><mo>−</mo><mn>3,5</mn> </mtd> </mtr> <mtr> <mtd> <mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>7,5</mn> </mtd> </mtr> <mtr> <mtd> <mi>x</mi><mo>−</mo><mn>6</mn> </mtd> </mtr> </mtable> </mtd> <mtd> <mtable> <mtr> <mtd> <mtext>при</mtext> </mtd> </mtr> <mtr> <mtd> <mtext>при</mtext> </mtd> </mtr> <mtr> <mtd> <mtext>при</mtext> </mtd> </mtr> </mtable> </mtd> <mtd> <mtable> <mtr> <mtd> <mi>x</mi><mo>&lt;</mo><mn>2,</mn> </mtd> </mtr> <mtr> <mtd> <mn>2</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3,</mn> </mtd> </mtr> <mtr> <mtd> <mi>x</mi><mo>&gt;</mo><mn>3.</mn> </mtd> </mtr> </mtable> </mtd> </mtr> </mtable> </mrow> </mrow> </mrow> </semantics> </mstyle></math></p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно две общие точки.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "277E5E",
+   "body": "<p>В равнобедренную трапецию, периметр которой равен 200, а площадь <br> равна 1500, можно вписать окружность. Найдите расстояние от точки пересечения диагоналей трапеции до её меньшего основания.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "D57685",
+   "body": "<p>Биссектрисы углов <math><mstyle><mi>C</mi></mstyle></math> и <math><mstyle><mi>D</mi></mstyle></math> четырёхугольника <math><mstyle><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></mstyle></math> пересекаются в точке <math><mstyle><mi>P</mi></mstyle></math>, лежащей на стороне <math><mstyle><mrow><mi>A</mi><mi>B</mi></mrow></mstyle></math>. Докажите, что точка <math><mstyle><mi>P</mi></mstyle></math> равноудалена <br> от прямых <math><mstyle><mrow><mi>B</mi><mi>C</mi></mrow></mstyle></math><i>,</i> <math><mstyle><mrow><mi>C</mi><mi>D</mi></mrow></mstyle></math> и <math><mstyle><mrow><mi>A</mi><mi>D</mi></mrow></mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "FB531E",
+   "body": "<p>Окружности радиусов 33 и 99 касаются внешним образом. Точки <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> лежат на первой окружности, точки <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>D</mi> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> на второй. При этом <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> <br> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> общие касательные окружностей. Найдите расстояние между прямыми <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "A07F51",
+   "body": "<p>Пользуясь описанием, определите, какими цифрами на плане обозначены населённые пункты.</p> <p>Заполните таблицу, в бланк ответов перенесите последовательность трёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Насел. пункты</p> </td> <td> <p>д. Пирожки</p> </td> <td> <p>с. Княжеское</p> </td> <td> <p>д. Рябиновка</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1<math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math>5<i>.</i></b></p> <p>Серёжа летом отдыхает с папой в деревне Пирожки. В среду они собираются съездить на машине в село Княжеское. Из деревни Пирожки в село Княжеское можно проехать по прямой грунтовой дороге. Есть более длинный путь: по прямолинейному шоссе через деревню Васильево <br> до деревни Рябиновка, где нужно повернуть под прямым углом налево <br> на другое шоссе, ведущее в село Княжеское. Есть и третий маршрут: <br> в деревне Васильево можно свернуть на прямую грунтовую дорогу в село Княжеское, которая идёт мимо пруда.</p> <p>Шоссе и грунтовые дороги образуют прямоугольные треугольники.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/EF15A34C793C8BFE4F0A0E6D014270ED/xs3docsrcEF15A34C793C8BFE4F0A0E6D014270ED_1_1585223075.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>По шоссе Серёжа с папой едут со скоростью 60 км/ч, а по грунтовой дороге <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> со скоростью 40 км/ч. На плане изображено взаимное расположение населённых пунктов, длина стороны каждой клетки равна 2 км.</p>"
+  },
+  {
+   "id": "2E50A9",
+   "body": "<p>Сколько километров проедут Серёжа с папой от деревни Пирожки до села Княжеское, если они поедут по шоссе через деревню Рябиновка?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "5B87BC",
+   "body": "<p>Найдите расстояние от деревни Пирожки до села Княжеское по прямой. Ответ дайте в километрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "8692FC",
+   "body": "<p>Сколько минут затратят на дорогу из деревни Пирожки в село Княжеское Серёжа с папой, если они поедут по прямой грунтовой дороге?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "48DF60",
+   "body": "<p>В таблице указана стоимость (в рублях) некоторых продуктов в четырёх магазинах, расположенных в деревне Пирожки, селе Княжеское, деревне Васильево и деревне Рябиновка.</p> <table> <tr> <td> <p>Наименование продукта</p> </td> <td> <p>д. Пирожки</p> </td> <td> <p>с. Княжеское</p> </td> <td> <p>д. Васильево</p> </td> <td> <p>д. Рябиновка</p> </td> </tr> <tr> <td> <p>Молоко (1 л)</p> </td> <td> <p>48</p> </td> <td> <p>45</p> </td> <td> <p>50</p> </td> <td> <p>52</p> </td> </tr> <tr> <td> <p>Хлеб (1 батон)</p> </td> <td> <p>34</p> </td> <td> <p>32</p> </td> <td> <p>33</p> </td> <td> <p>28</p> </td> </tr> <tr> <td> <p>Сыр «Российский» (1 кг)</p> </td> <td> <p>240</p> </td> <td> <p>280</p> </td> <td> <p>270</p> </td> <td> <p>260</p> </td> </tr> <tr> <td> <p>Говядина (1 кг)</p> </td> <td> <p>370</p> </td> <td> <p>400</p> </td> <td> <p>380</p> </td> <td> <p>420</p> </td> </tr> <tr> <td> <p>Картофель (1 кг)</p> </td> <td> <p>22</p> </td> <td> <p>16</p> </td> <td> <p>28</p> </td> <td> <p>30</p> </td> </tr> </table> <p>Серёжа с папой хотят купить 2 л молока, 3 батона хлеба и 1 кг сыра «Российский». В каком магазине такой набор продуктов будет стоить дешевле всего? В ответ запишите стоимость данного набора в этом магазине.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1527C7",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mfrac> <mn>7</mn> <mn>8</mn> </mfrac> <mo>:</mo><mfrac> <mn>5</mn> <mn>6</mn> </mfrac> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "999FDF",
+   "body": "<p>Укажите неравенство, решение которого изображено на рисунке.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/7B1BB1A5E61786EC400F19DDABEBFBC4/xs3qstsrc7B1BB1A5E61786EC400F19DDABEBFBC4_1_1455817653.png\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>64</mn><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>64</mn><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>8</mn><mi>x</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>8</mn><mi>x</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "EE6BFB",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><mfrac><mrow><msup><mrow><mn>10</mn></mrow><mn>6</mn></msup></mrow><mrow><msup><mn>2</mn><mn>5</mn></msup><mo>⋅</mo><msup><mn>5</mn><mn>4</mn></msup></mrow></mfrac></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "28287F",
+   "body": "<p>Найдите корень уравнения <math><mstyle> <semantics> <mrow> <mn>2</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>=</mo><mo>−</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>5</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "27FFA4",
+   "body": "<p>Симметричный игральный кубик бросают два раза. Найдите вероятность события <i>«сумма выпавших очков равна 3, 4 или 5»</i>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "94DBDE",
+   "body": "<table><tr><td> <p>На рисунках изображены графики функций вида <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>a</mi><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi> </mrow> </semantics> </mstyle></math>. Установите соответствие между знаками коэффициентов <math><mstyle> <semantics> <mi>a</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>c</mi> </semantics> </mstyle></math> и графиками функций.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>КОЭФФИЦИЕНТЫ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>a</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>c</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>a</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>c</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>a</mi><mo>&lt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>c</mi><mo>&gt;</mo><mn>0</mn> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/7BC7048C26ED89B84B492E4E2A31B1AB/xs3qvrsrc203CF20CA9B4BC47446CE6C4F198ACD4_1_1457684378.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/7BC7048C26ED89B84B492E4E2A31B1AB/xs3qvrsrcF83428440CE8820348E4A26BC0E6FEC0_1_1457684380.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/7BC7048C26ED89B84B492E4E2A31B1AB/xs3qvrsrc80C650B399E1993940EB3966D64BD0E6_1_1457684382.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "B8D3EE",
+   "body": "<p>Перевести значение температуры по шкале Фаренгейта в шкалу Цельсия позволяет формула <math><mstyle> <semantics> <mrow> <msub> <mi>t</mi> <mi>C</mi> </msub> <mo>=</mo><mfrac> <mn>5</mn> <mn>9</mn> </mfrac> <mrow><mo>(</mo> <mrow> <msub> <mi>t</mi> <mi>F</mi> </msub> <mo>−</mo><mn>32</mn> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>, где <math><mstyle> <semantics> <mrow> <msub> <mi>t</mi> <mi>C</mi> </msub> </mrow> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> температура в градусах Цельсия, <math><mstyle> <semantics> <mrow> <msub> <mi>t</mi> <mi>F</mi> </msub> </mrow> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> температура в градусах Фаренгейта. Скольким градусам <br> по шкале Цельсия соответствует 50 градусов по шкале Фаренгейта?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "3CD425",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <mi>x</mi><mo>−</mo><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>≥</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6E87A0E2FCC48BDB464ACF2869B95B86/xs3qvrsrcAA7E6C8B0E259084477F8A585C84118C_1_1455822848.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6E87A0E2FCC48BDB464ACF2869B95B86/xs3qvrsrc687219C2AAA9AEA14F695AD24550D0F2_1_1455822857.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6E87A0E2FCC48BDB464ACF2869B95B86/xs3qvrsrc83620107CB4DAAFC4D65099890050E69_1_1455822854.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/6E87A0E2FCC48BDB464ACF2869B95B86/xs3qvrsrc4909441BF4EB932F4C2E77B57C880CEE_1_1455822860.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "7E8F96",
+   "body": "<p>В амфитеатре 13 рядов. В первом ряду 18 мест, а в каждом следующем <br> на 2 места больше, чем в предыдущем. Сколько всего мест в амфитеатре?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "053E7E",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/32CE8C0B7A9FB6F14625D3FE97042013/xs3qstsrc32CE8C0B7A9FB6F14625D3FE97042013_1_1736410130.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>На клетчатой бумаге изображён треугольник <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/32CE8C0B7A9FB6F14625D3FE97042013/xs3qstsrc32CE8C0B7A9FB6F14625D3FE97042013_2_1736410130.gif\" alt=\"Рисунок из условия ФИПИ\">. Во сколько раз отрезок <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/32CE8C0B7A9FB6F14625D3FE97042013/xs3qstsrc32CE8C0B7A9FB6F14625D3FE97042013_3_1736410130.gif\" alt=\"Рисунок из условия ФИПИ\"> длиннее отрезка <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/32CE8C0B7A9FB6F14625D3FE97042013/xs3qstsrc32CE8C0B7A9FB6F14625D3FE97042013_4_1736410130.gif\" alt=\"Рисунок из условия ФИПИ\">?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "AC3FA1",
+   "body": "<table> <tr> <td> <p>Центр окружности, описанной около треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, лежит на стороне <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>. Найдите угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>, если <br> угол <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>53</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Ответ дайте в градусах.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/995EA170110782D44158431F6C3AF262/xs3qstsrc995EA170110782D44158431F6C3AF262_1_1456304305.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "51BD7F",
+   "body": "<table> <tr> <td> <p>Высота равнобедренной трапеции, проведённая из вершины <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math>, делит основание <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> на отрезки длиной 11 и 14. Найдите длину основания <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/3814578EBC9D8DBE43A466CB419FC95A/xs3qstsrc3814578EBC9D8DBE43A466CB419FC95A_1_1456476589.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "8D3F15",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/5F8E710F09178D0B4910E46E649C7E64/xs3qstsrc5F8E710F09178D0B4910E46E649C7E64_1_1487180858.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Диагонали <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> параллелограмма <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> пересекаются в точке <math><mstyle> <semantics> <mi>O</mi> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mo>=</mo><mn>16</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>D</mi><mo>=</mo><mn>20</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mo>=</mo><mn>5</mn> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>D</mi><mi>O</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "DEAB20",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Боковые стороны любой трапеции равны.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>Серединные перпендикуляры к сторонам треугольника пересекаются <br> в точке, являющейся центром описанной около треугольника окружности.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>Если две стороны и угол одного треугольника равны соответственно двум сторонам и углу другого треугольника, то такие треугольники равны.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "93098E",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>3</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>4</mn> </msup> <mo>−</mo><mn>3</mn><msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>3</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>−</mo><mn>10</mn><mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "962FBD",
+   "body": "<p>Баржа прошла по течению реки 52 км и, повернув обратно, прошла ещё 48 км, затратив на весь путь 5 часов. Найдите собственную скорость баржи, если скорость течения реки равна 5 км/ч.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "F486F7",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>x</mi><mrow><mo>|</mo> <mi>x</mi> <mo>|</mo></mrow><mo>+</mo><mn>2</mn><mrow><mo>|</mo> <mi>x</mi> <mo>|</mo></mrow><mo>−</mo><mn>3</mn><mi>x</mi> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно две общие точки.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "F80C88",
+   "body": "<p>Высота <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>H</mi> </mrow> </semantics> </mstyle></math> ромба <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> делит сторону <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> на отрезки <math><mstyle> <semantics> <mrow> <mi>D</mi><mi>H</mi><mo>=</mo><mn>20</mn> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>H</mi><mo>=</mo><mn>5</mn> </mrow> </semantics> </mstyle></math>. Найдите высоту ромба.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "730010",
+   "body": "<p>Биссектрисы углов <math><mstyle><mi>A</mi></mstyle></math> и <math><mstyle><mi>B</mi></mstyle></math> четырёхугольника <math><mstyle><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></mstyle></math> пересекаются в точке <math><mstyle><mi>K</mi></mstyle></math>, лежащей на стороне <math><mstyle><mrow><mi>C</mi><mi>D</mi></mrow></mstyle></math>. Докажите, что точка <math><mstyle><mi>K</mi></mstyle></math> равноудалена <br> от прямых <math><mstyle><mrow><mi>A</mi><mi>B</mi></mrow></mstyle></math><i>,</i> <math><mstyle><mrow><mi>B</mi><mi>C</mi></mrow></mstyle></math> и <math><mstyle><mrow><mi>A</mi><mi>D</mi></mrow></mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "1C2090",
+   "body": "<p>В трапеции <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> основания <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> равны соответственно 34 и 2, <br> а сумма углов при основании <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> равна <math><mstyle> <semantics> <mrow> <mn>90</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Найдите радиус окружности, проходящей через точки <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> и касающейся прямой <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mo>=</mo><mn>24</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "179813",
+   "body": "<p>Завод допускает установку шин с другими маркировками. В таблице показаны разрешённые размеры шин.</p> <table> <tr> <td rowspan=\"2\"> <p>Ширина шины (мм)</p> </td> <td colspan=\"3\"> <p>Диаметр диска (дюймы)</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>17</p> </td> <td> <p>18</p> </td> </tr> <tr> <td> <p>205</p> </td> <td> <p>205/55</p> </td> <td> <p>205/50</p> </td> <td> <p>—</p> </td> </tr> <tr> <td> <p>215</p> </td> <td> <p>215/50</p> </td> <td> <p>215/50; 215/45</p> </td> <td> <p>—</p> </td> </tr> <tr> <td> <p>225</p> </td> <td> <p>225/50</p> </td> <td> <p>225/45</p> </td> <td> <p>225/45; 225/40</p> </td> </tr> </table> <p>Шины какой наименьшей ширины можно устанавливать на автомобиль, если диаметр диска равен 17 дюймам? Ответ дайте в миллиметрах.</p>",
+   "mode": "text",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1–5<i>.</i></b></p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/85961EF9AE82B58D47A0C24CF113B81F/xs3docsrc85961EF9AE82B58D47A0C24CF113B81F_4_1737459585.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/85961EF9AE82B58D47A0C24CF113B81F/xs3docsrc85961EF9AE82B58D47A0C24CF113B81F_5_1737459585.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> <tr> <td> <p>Рис. 1</p> </td> <td> <p>Рис. 2</p> </td> </tr> </table> <p>Автомобильное колесо представляет из себя металлический диск<br> с установленной на него резиновой шиной. Диаметр диска совпадает <br> с диаметром внутреннего отверстия в шине.</p> <p>Для маркировки автомобильных шин применяется единая система обозначений. Например, 195/65 R15 (рис. 1). Первое число означает ширину шины в миллиметрах (размер <i>B</i> на рис. 2). Второе число — высота боковины шины <i>H</i> в процентах от ширины шины. Например, шина<br> с маркировкой 195/65 R15 имеет ширину <math><mstyle><mrow><mi>B</mi><mo>=</mo><mn>195</mn></mrow></mstyle></math> мм и высоту боковины <math><mstyle><mrow><mi>H</mi><mo>=</mo><mn>195</mn><mo>⋅</mo><mn>0,65</mn><mo>=</mo><mn>126,75</mn></mrow></mstyle></math> (мм).</p> <p>Буква R означает, что шина имеет радиальную конструкцию, то есть нити каркаса в боковине шины расположены вдоль радиусов колеса. Такие шины применяются на всех легковых автомобилях.</p> <p>За буквой R следует диаметр диска <i>d</i> в дюймах (в одном дюйме 25,4 мм). Таким образом, общий диаметр колеса <i>D</i> можно найти, зная диаметр диска<br> и высоту боковины.</p> <p>Завод производит легковые автомобили определённой модели <br> и устанавливает на них колёса с шинами 215/50 R16.</p>"
+  },
+  {
+   "id": "FD288C",
+   "body": "<p>Сколько миллиметров составляет высота боковины шины, имеющей маркировку 205/50 R18?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "0313A6",
+   "body": "<p>Найдите диаметр колеса автомобиля, выходящего с завода. Ответ дайте <br> в миллиметрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "039F7D",
+   "body": "<p>На сколько миллиметров увеличится диаметр колеса, если заменить колёса, установленные на заводе, колёсами с шинами 225/45 R17?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "8D7613",
+   "body": "<p>На сколько процентов увеличится пробег автомобиля при одном обороте колеса, если заменить колёса, установленные на заводе, колёсами с шинами 225/50 R16? Результат округлите до десятых.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "EA1574",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mfrac> <mn>1</mn> <mn>2</mn> </mfrac> <mo>+</mo><mfrac> <mrow> <mn>31</mn> </mrow> <mrow> <mn>20</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "7C3782",
+   "body": "<p>Одно из чисел <math><mstyle><mrow><mfrac><mrow><mn>71</mn></mrow><mrow><mn>15</mn></mrow></mfrac></mrow></mstyle></math>, <math><mstyle><mrow><mfrac><mrow><mn>79</mn></mrow><mrow><mn>15</mn></mrow></mfrac></mrow></mstyle></math>, <math><mstyle><mrow><mfrac><mrow><mn>86</mn></mrow><mrow><mn>15</mn></mrow></mfrac></mrow></mstyle></math> и <math><mstyle><mrow><mfrac><mrow><mn>92</mn></mrow><mrow><mn>15</mn></mrow></mfrac></mrow></mstyle></math> отмечено на числовой прямой точкой <i>A</i>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F36EA35015E9933546E543332F5708AA/xs3qstsrcF36EA35015E9933546E543332F5708AA_6_1734421963.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какое это число?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F36EA35015E9933546E543332F5708AA/innerimg5.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F36EA35015E9933546E543332F5708AA/innerimg6.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F36EA35015E9933546E543332F5708AA/innerimg7.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F36EA35015E9933546E543332F5708AA/innerimg8.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "A56663",
+   "body": "<p>Найдите значение выражения <math> <semantics> <mrow> <msqrt> <mrow> <mn>16</mn><msup> <mi>a</mi> <mn>2</mn> </msup> <mo>+</mo><mn>8</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup> <mi>b</mi> <mn>2</mn> </msup> </mrow> </msqrt> </mrow> </semantics> </math> при <math> <semantics> <mrow> <mi>a</mi><mo>=</mo><mfrac> <mn>3</mn> <mrow> <mn>11</mn> </mrow> </mfrac> </mrow> </semantics> </math> и <math> <semantics> <mrow> <mi>b</mi><mo>=</mo><mn>5</mn><mfrac> <mrow> <mn>10</mn> </mrow> <mrow> <mn>11</mn> </mrow> </mfrac> </mrow> </semantics> </math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "BD7E95",
+   "body": "<p>Найдите корень уравнения <math><mstyle> <semantics> <mrow> <mo>−</mo><mn>4</mn><mo>−</mo><mn>6</mn><mi>x</mi><mo>=</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "1FCB1A",
+   "body": "<p>На рисунке изображена диаграмма Эйлера для случайных событий <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/559A14AF106EB14A4F37FE24B333180B/innerimg0.gif\" alt=\"Рисунок из условия ФИПИ\"> и <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/559A14AF106EB14A4F37FE24B333180B/innerimg1.gif\" alt=\"Рисунок из условия ФИПИ\"> в некотором случайном опыте. В каждой из четырёх областей указана вероятность соответствующего события. Найдите вероятность события <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/559A14AF106EB14A4F37FE24B333180B/innerimg2.gif\" alt=\"Рисунок из условия ФИПИ\">.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/559A14AF106EB14A4F37FE24B333180B/innerimg3.gif\" alt=\"Рисунок из условия ФИПИ\"></p>",
+   "mode": "text"
+  },
+  {
+   "id": "199525",
+   "body": "<table><tr><td> <p>Установите соответствие между функциями и их графиками.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ФУНКЦИИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>1</mn> <mn>2</mn> </mfrac> <mi>x</mi><mo>+</mo><mn>3</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mfrac> <mn>1</mn> <mn>2</mn> </mfrac> <mi>x</mi><mo>+</mo><mn>3</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>1</mn> <mn>2</mn> </mfrac> <mi>x</mi><mo>−</mo><mn>3</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/658BB87CECF3939740F93AD09409E9CB/xs3qvrsrc7EC9A224A525969A4D785EBA247F8E77_1_1457677134.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/658BB87CECF3939740F93AD09409E9CB/xs3qvrsrcED853AF14EA4BF904A197480A714DA32_1_1457677136.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/658BB87CECF3939740F93AD09409E9CB/xs3qvrsrcED4241E279DF8EA24F28638F0170E392_1_1457677138.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "B3D9B6",
+   "body": "<p>Сила Архимеда, выталкивающая на поверхность погружённое в воду тело, вычисляется по формуле</p> <p><math><mstyle><mrow><mi>F</mi><mo>=</mo><mi>ρ</mi><mi>g</mi><mi>V</mi></mrow></mstyle></math>, </p> <p>где <math><mstyle><mrow><mi>ρ</mi><mo>=</mo><mn>1000</mn><mfrac><mrow><mtext>кг</mtext></mrow><mrow><msup><mtext>м</mtext><mtext>3</mtext></msup></mrow></mfrac></mrow></mstyle></math> — плотность воды, <math><mstyle><mrow><mi>g</mi><mo>=</mo><mn>9,8</mn><mfrac><mtext>м</mtext><mrow><msup><mtext>с</mtext><mtext>2</mtext></msup></mrow></mfrac></mrow></mstyle></math> — ускорение свободного падения, а <math><mstyle><mi>V</mi></mstyle></math> — объём тела в кубических метрах. Сила <math><mstyle><mi>F</mi></mstyle></math> измеряется в ньютонах. Найдите силу Архимеда, действующую на погружённое в воду тело объёмом 0,5 куб. м. Ответ дайте в ньютонах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "4D8D6A",
+   "body": "<p>Укажите решение неравенства</p> <p><math><mstyle> <semantics> <mrow> <mo>−</mo><mn>3</mn><mo>−</mo><mn>5</mn><mi>x</mi><mo>≤</mo><mi>x</mi><mo>+</mo><mn>3</mn> </mrow> </semantics> </mstyle></math>.</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mo>−</mo><mi>∞</mi><mo>;</mo><mn>0</mn> </mrow> <mo>]</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>[</mo> <mrow> <mo>−</mo><mn>1</mn><mo>;</mo><mo>+</mo><mi>∞</mi> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>[</mo> <mrow> <mn>0</mn><mo>;</mo><mo>+</mo><mi>∞</mi> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mo>−</mo><mi>∞</mi><mo>;</mo><mo>−</mo><mn>1</mn> </mrow> <mo>]</mo></mrow> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "2F8B6E",
+   "body": "<p>Поезд начал движение от станции. За первую секунду состав сдвинулся<br> на 0,3 м, а за каждую следующую секунду он проходил на 0,5 м больше, <br> чем за предыдущую. Сколько метров состав прошёл за первые 9 секунд движения?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "77FDB2",
+   "body": "<table> <tr> <td> <p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> известно, что <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mo>=</mo><mn>32</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>M</mi> </mrow> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> медиана, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>M</mi><mo>=</mo><mn>23</mn> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>M</mi> </mrow> </semantics> </mstyle></math>.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/436137A361D9B7B641BF484B92D15646/xs3qstsrc436137A361D9B7B641BF484B92D15646_1_1462448435.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "BC46E4",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/C400ADBEFF8C8C374D6089530C3AB4F0/xs3qstsrcC400ADBEFF8C8C374D6089530C3AB4F0_1_1487085433.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Радиус окружности, вписанной в трапецию, равен 18. Найдите высоту этой трапеции.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "C84B98",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/BAF0F4D512CDBA1C4B3EE5F73F8D8822/xs3qstsrcBAF0F4D512CDBA1C4B3EE5F73F8D8822_1_1485515126.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Радиус вписанной в квадрат окружности равен <math><mstyle> <semantics> <mrow> <mn>4</mn><msqrt> <mn>2</mn> </msqrt> </mrow> </semantics> </mstyle></math>. Найдите диагональ этого квадрата.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "66228A",
+   "body": "<table> <tr> <td> <p>Найдите площадь параллелограмма, изображённого на рисунке.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/FD96D6FA57DABABF4C6797C993B7991B/xs3qstsrcFD96D6FA57DABABF4C6797C993B7991B_1_1456321475.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "DC9A75",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Средняя линия трапеции равна полусумме её оснований.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>Диагонали любого прямоугольника делят его на четыре равных треугольника.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>Косинус острого угла прямоугольного треугольника равен отношению гипотенузы к прилежащему к этому углу катету.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "27B06C",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>+</mo><mn>4</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>4</mn> </msup> <mo>−</mo><mn>6</mn><msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>+</mo><mn>4</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>−</mo><mn>7</mn><mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "70D39F",
+   "body": "<p>Два велосипедиста одновременно отправляются в 140-километровый пробег. Первый едет со скоростью на 6 км/ч большей, чем второй, и прибывает <br> к финишу на 3 часа раньше второго. Найдите скорость велосипедиста, пришедшего к финишу вторым.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "7FE635",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mrow> <mrow><mo>(</mo> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>1</mn> </mrow> <mo>)</mo></mrow><mrow><mo>(</mo> <mrow> <mi>x</mi><mo>+</mo><mn>2</mn> </mrow> <mo>)</mo></mrow> </mrow> <mrow> <mo>−</mo><mn>2</mn><mo>−</mo><mi>x</mi> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>k</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>k</mi><mi>x</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно одну общую точку.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "D90C6D",
+   "body": "<p>Прямая, параллельная основаниям трапеции <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, пересекает её боковые стороны <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> в точках <math><mstyle> <semantics> <mi>E</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>F</mi> </semantics> </mstyle></math> соответственно. Найдите длину <br> отрезка <math><mstyle> <semantics> <mrow> <mi>E</mi><mi>F</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi><mo>=</mo><mn>45</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi><mo>=</mo><mn>20</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>F</mi><mo>:</mo><mi>D</mi><mi>F</mi><mo>=</mo><mn>4</mn><mo>:</mo><mn>1</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "7A5DF6",
+   "body": "<p>На средней линии трапеции <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> с основаниями <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> выбрали произвольную точку <math><mstyle> <semantics> <mi>F</mi> </semantics> </mstyle></math>. Докажите, что сумма площадей треугольников <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>F</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>F</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> равна половине площади трапеции.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "A142B2",
+   "body": "<p>Точки <math><mstyle> <semantics> <mi>M</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>N</mi> </semantics> </mstyle></math> лежат на стороне <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> на расстояниях соответственно 36 и 44 от вершины <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math>. Найдите радиус окружности, проходящей через точки <math><mstyle> <semantics> <mi>M</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>N</mi> </semantics> </mstyle></math> и касающейся луча <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>cos</mi><mo>∠</mo><mi>B</mi><mi>A</mi><mi>C</mi><mo>=</mo><mfrac> <mrow> <msqrt> <mrow> <mn>11</mn> </mrow> </msqrt> </mrow> <mn>6</mn> </mfrac> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "9C3565",
+   "body": "<p>Пользуясь описанием, определите, какими цифрами на плане обозначены населённые пункты.</p> <p>Заполните таблицу, в бланк ответов перенесите последовательность трёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Насел. пункты</p> </td> <td> <p>д. Рассвет</p> </td> <td> <p>с. Плодородное</p> </td> <td> <p>д. Васильевка</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1<math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math>5<i>.</i></b></p> <p>Дима летом отдыхает у дедушки в деревне Васильевка. Во вторник они собираются съездить на велосипедах в село Плодородное на ярмарку. <br> Из деревни Васильевка в село Плодородное можно проехать по прямой лесной дорожке. Есть более длинный путь: по прямолинейному шоссе через деревню Шарковка до деревни Рассвет, где нужно повернуть под прямым углом направо на другое шоссе, ведущее в село Плодородное. Есть и третий маршрут: в деревне Шарковка можно свернуть на прямую тропинку в село Плодородное, которая идёт мимо пруда.</p> <p>Лесная дорожка и тропинка образуют с шоссе прямоугольные треугольники.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/DC0C93D1DDE2B6C64182B9D5DC6F7DBA/xs3docsrcDC0C93D1DDE2B6C64182B9D5DC6F7DBA_1_1585222907.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>По шоссе Дима с дедушкой едут со скоростью 25 км/ч, а по лесной дорожке и тропинке <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> со скоростью 18 км/ч. На плане изображено взаимное расположение населённых пунктов, длина стороны каждой клетки равна 3 км.</p>"
+  },
+  {
+   "id": "6FEB96",
+   "body": "<p>Сколько километров проедут Дима с дедушкой от деревни Васильевка <br> до села Плодородное, если они поедут по шоссе через деревню Рассвет?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "9D29EC",
+   "body": "<p>Найдите расстояние от деревни Васильевка до села Плодородное по прямой. Ответ дайте в километрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "529A49",
+   "body": "<p>Сколько минут затратят на дорогу из деревни Васильевка в село Плодородное Дима с дедушкой, если они поедут по прямой лесной дорожке?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "98442B",
+   "body": "<p>В таблице указана стоимость (в рублях) некоторых продуктов в четырёх магазинах, расположенных в деревне Васильевка, селе Плодородное, деревне Шарковка и деревне Рассвет.</p> <table> <tr> <td> <p>Наименование продукта</p> </td> <td> <p>д. Васильевка</p> </td> <td> <p>с. Плодородное</p> </td> <td> <p>д. Шарковка</p> </td> <td> <p>д. Рассвет</p> </td> </tr> <tr> <td> <p>Молоко (1 л)</p> </td> <td> <p>37</p> </td> <td> <p>38</p> </td> <td> <p>36</p> </td> <td> <p>39</p> </td> </tr> <tr> <td> <p>Хлеб (1 батон)</p> </td> <td> <p>16</p> </td> <td> <p>18</p> </td> <td> <p>22</p> </td> <td> <p>21</p> </td> </tr> <tr> <td> <p>Сыр «Российский» (1 кг)</p> </td> <td> <p>240</p> </td> <td> <p>280</p> </td> <td> <p>250</p> </td> <td> <p>260</p> </td> </tr> <tr> <td> <p>Говядина (1 кг)</p> </td> <td> <p>420</p> </td> <td> <p>430</p> </td> <td> <p>415</p> </td> <td> <p>410</p> </td> </tr> <tr> <td> <p>Картофель (1 кг)</p> </td> <td> <p>30</p> </td> <td> <p>28</p> </td> <td> <p>35</p> </td> <td> <p>25</p> </td> </tr> </table> <p>Дима с дедушкой хотят купить 2 л молока, 3 кг говядины <br> и 2 кг картофеля. В каком магазине такой набор продуктов будет стоить дешевле всего? В ответ запишите стоимость данного набора в этом магазине.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "408A76",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mn>8,4</mn><mo>+</mo><mn>3,7</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "8B9AE8",
+   "body": "<p>Одно из чисел <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/CFFB499388D7A5EF47EEE4843AF87C4F/xs3qstsrcCFFB499388D7A5EF47EEE4843AF87C4F_6_1734421329.png\" alt=\"Рисунок из условия ФИПИ\">, <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/CFFB499388D7A5EF47EEE4843AF87C4F/xs3qstsrcCFFB499388D7A5EF47EEE4843AF87C4F_7_1734421329.png\" alt=\"Рисунок из условия ФИПИ\">, <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/CFFB499388D7A5EF47EEE4843AF87C4F/xs3qstsrcCFFB499388D7A5EF47EEE4843AF87C4F_8_1734421329.png\" alt=\"Рисунок из условия ФИПИ\"> и <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/CFFB499388D7A5EF47EEE4843AF87C4F/xs3qstsrcCFFB499388D7A5EF47EEE4843AF87C4F_9_1734421329.png\" alt=\"Рисунок из условия ФИПИ\"> отмечено на числовой прямой точкой <i>A</i>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/CFFB499388D7A5EF47EEE4843AF87C4F/xs3qstsrcCFFB499388D7A5EF47EEE4843AF87C4F_10_1734421329.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какое это число?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mn>6</mn> <mrow> <mn>11</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mn>9</mn> <mrow> <mn>11</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mrow> <mn>13</mn> </mrow> <mrow> <mn>11</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mrow> <mn>14</mn> </mrow> <mrow> <mn>11</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "471D3F",
+   "body": "<p>Найдите значение выражения <math><mstyle><mrow><mfrac><mrow><msup><mn>4</mn><mn>8</mn></msup><mo>⋅</mo><msup><mrow><mn>11</mn></mrow><mrow><mn>10</mn></mrow></msup></mrow><mrow><msup><mrow><mn>44</mn></mrow><mn>8</mn></msup></mrow></mfrac></mrow></mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "33EA1C",
+   "body": "<p>Найдите корень уравнения <math><mstyle> <semantics> <mrow> <mn>4</mn><mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>8</mn> </mrow> <mo>)</mo></mrow><mo>=</mo><mo>−</mo><mn>5</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "8C91D2",
+   "body": "<p>В магазине канцтоваров продаётся 200 ручек: 23 красных, 9 зелёных, <br> 8 фиолетовых, остальные синие и чёрные, их поровну. Найдите вероятность того, что случайно выбранная в этом магазине ручка будет синей или чёрной.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "757E85",
+   "body": "<table><tr><td> <p>Установите соответствие между функциями и их графиками.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ФУНКЦИИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>1</mn> <mn>3</mn> </mfrac> <mi>x</mi><mo>+</mo><mn>6</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>1</mn> <mrow> <mn>2</mn><mi>x</mi> </mrow> </mfrac> <munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mn>2</mn><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>1</mn><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F3838CEB64AA9DA24D8DBAB2996355C9/xs3qvrsrcDC99957947B580064D102EBA77108A87_1_1457681914.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F3838CEB64AA9DA24D8DBAB2996355C9/xs3qvrsrc147237FF8EC9A7B243ED992C5D51913A_1_1457681916.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F3838CEB64AA9DA24D8DBAB2996355C9/xs3qvrsrc36A6518E2D13A61847B973422FB7F238_1_1457681918.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "23D305",
+   "body": "<p>В фирме «Родник» стоимость (в рублях) колодца из железобетонных колец рассчитывается по формуле <math><mstyle> <semantics> <mrow> <mi>C</mi><mo>=</mo><mn>6000</mn><mo>+</mo><mn>4100</mn><mi>n</mi> </mrow> </semantics> </mstyle></math>, где <math><mstyle> <semantics> <mi>n</mi> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> число колец, установленных в колодце. Пользуясь этой формулой, рассчитайте стоимость колодца из 4 колец. Ответ дайте в рублях.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "5F475F",
+   "body": "<p>Укажите решение системы неравенств</p> <p><math><mstyle> <semantics> <mrow> <mrow><mo>{</mo> <mtable> <mtr> <mtd> <mi>х</mi><mo>+</mo><mn>3,2</mn><mo>≤</mo><mn>0,</mn> </mtd> </mtr> <mtr> <mtd> <mi>х</mi><mo>+</mo><mn>1</mn><mo>≤</mo><mo>−</mo><mn>1.</mn> </mtd> </mtr> </mtable> </mrow> </mrow> </semantics> </mstyle></math></p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/881013FD338E831047C2C8482CE5D5C9/xs3qvrsrc9CEF89DE538F82EA45FFD0EDFD8395AA_1_1455813011.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/881013FD338E831047C2C8482CE5D5C9/xs3qvrsrc029C05B64522BE844619BE5454AA70A6_1_1455813017.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/881013FD338E831047C2C8482CE5D5C9/xs3qvrsrcE97E0947199C843742356DF78EDB61F1_1_1455813014.png\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/881013FD338E831047C2C8482CE5D5C9/xs3qvrsrcCBE56715F18590E14D827E1736CE6AD2_1_1455813019.png\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "901C60",
+   "body": "<p>В амфитеатре 21 ряд, причём в каждом следующем ряду на одно и то же число мест больше, чем в предыдущем. В пятом ряду 25 мест, а в девятом ряду 33 места. Сколько мест в последнем ряду амфитеатра?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "FF498A",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/F1901B5E47A9805547DD965AB24E2770/xs3qstsrcF1901B5E47A9805547DD965AB24E2770_1_1485432253.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>90</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi><mo>=</mo><mn>3</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mo>=</mo><mn>18</mn> </mrow> </semantics> </mstyle></math>. Найдите <math><mstyle> <semantics> <mrow> <mi>tg</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "074CAF",
+   "body": "<table> <tr> <td> <p>Треугольник <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> вписан в окружность с центром <br> в точке <math><mstyle> <semantics> <mi>O</mi> </semantics> </mstyle></math>. Точки <math><mstyle> <semantics> <mi>O</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> лежат в одной полуплоскости относительно прямой <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>. Найдите угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>, если угол <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>O</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>113</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Ответ дайте в градусах.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/92103AA339DBAB944241EAF6BA486E12/xs3qstsrc92103AA339DBAB944241EAF6BA486E12_1_1456293240.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "5339DB",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/784EEBFC700E9FB848CDC99A3645FB64/xs3qstsrc784EEBFC700E9FB848CDC99A3645FB64_1_1737446043.gif\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Точка <math><mstyle><mi>O</mi></mstyle></math> является серединой стороны <math><mstyle><mrow><mi>C</mi><mi>D</mi></mrow></mstyle></math> квадрата <math><mstyle><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></mstyle></math>. Радиус окружности с центром в точке <math><mstyle><mi>O</mi></mstyle></math>, проходящей через вершину <math><mstyle><mi>A</mi></mstyle></math>, равен 0,5. Найдите площадь квадрата <math><mstyle><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></mstyle></math>. </p>",
+   "mode": "text"
+  },
+  {
+   "id": "5821D7",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/7836F5EE22E09312490903476AFFA039/xs3qstsrc7836F5EE22E09312490903476AFFA039_1_1485519007.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Угол <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> четырёхугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, вписанного <br> в окружность, равен <math><mstyle> <semantics> <mrow> <mn>71</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Найдите угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> этого четырёхугольника. Ответ дайте в градусах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "108490",
+   "body": "<p>Какое из следующих утверждений является истинным высказыванием?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p>Вертикальные углы равны.</p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>Две окружности пересекаются, если радиус одной из них больше радиуса другой.</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p>Диагонали трапеции пересекаются и делятся точкой пересечения пополам.</p></td></tr></table>В ответ запишите номер истинного высказывания.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "DA9FF9",
+   "body": "<p>Решите неравенство <math><mstyle> <semantics> <mrow> <msup> <mrow> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>4</mn> </mrow> <mo>)</mo></mrow> </mrow> <mn>2</mn> </msup> <mo>&lt;</mo><msqrt> <mn>6</mn> </msqrt> <mrow><mo>(</mo> <mrow> <mi>x</mi><mo>−</mo><mn>4</mn> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "99C41E",
+   "body": "<p>Баржа прошла по течению реки 48 км и, повернув обратно, прошла ещё 42 км, затратив на весь путь 5 часов. Найдите собственную скорость баржи, если скорость течения реки равна 5 км/ч.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "3B00E8",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>1</mn> <mn>2</mn> </mfrac> <mrow><mo>(</mo> <mrow> <mrow><mo>|</mo> <mrow> <mfrac> <mi>x</mi> <mrow> <mn>5,5</mn> </mrow> </mfrac> <mo>−</mo><mfrac> <mrow> <mn>5,5</mn> </mrow> <mi>x</mi> </mfrac> </mrow> <mo>|</mo></mrow><mo>+</mo><mfrac> <mi>x</mi> <mrow> <mn>5,5</mn> </mrow> </mfrac> <mo>+</mo><mfrac> <mrow> <mn>5,5</mn> </mrow> <mi>x</mi> </mfrac> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно одну общую точку.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "E847C5",
+   "body": "<p>Окружность пересекает стороны <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> в точках <math><mstyle> <semantics> <mi>K</mi> </semantics> </mstyle></math> <br> и <math><mstyle> <semantics> <mi>P</mi> </semantics> </mstyle></math> соответственно и проходит через вершины <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math>. Найдите длину отрезка <math><mstyle> <semantics> <mrow> <mi>K</mi><mi>P</mi> </mrow> </semantics> </mstyle></math>, если <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>K</mi><mo>=</mo><mn>16</mn> </mrow> </semantics> </mstyle></math>, а сторона <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> в 1,6 раза больше стороны <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "2FEF51",
+   "body": "<p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> с тупым углом <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>A</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> проведены высоты <math><mstyle> <semantics> <mrow> <mi>B</mi><msub> <mi>B</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><msub> <mi>C</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math>. Докажите, что треугольники <math><mstyle> <semantics> <mrow> <mi>A</mi><msub> <mi>B</mi> <mn>1</mn> </msub> <msub> <mi>C</mi> <mn>1</mn> </msub> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> подобны.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "954230",
+   "body": "<p>Боковые стороны <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> трапеции <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> равны соответственно 24 и 25, <br> а основание <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> равно 9. Биссектриса угла <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> проходит через середину стороны <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>. Найдите площадь трапеции.</p>",
+   "mode": "review"
+  }
+ ],
+ [
+  {
+   "id": "530943",
+   "body": "<p>Пользуясь описанием, определите, какими цифрами на плане обозначены населённые пункты.</p> <p>Заполните таблицу, в бланк ответов перенесите последовательность трёх цифр без пробелов, запятых и других дополнительных символов.</p> <table> <tr> <td> <p>Насел. пункты</p> </td> <td> <p>д. Марусино</p> </td> <td> <p>с. Вятское</p> </td> <td> <p>д. Куровка</p> </td> </tr> <tr> <td> <p>Цифры</p> </td> <td> </td> <td> </td> <td> </td> </tr> </table>",
+   "mode": "code",
+   "shared": "<p><b><i>Прочитайте внимательно текст и выполните задания </i>1<math><mstyle> <semantics> <mo>–</mo> </semantics> </mstyle></math>5<i>.</i></b></p> <p>Никита и папа летом живут в деревне Лягушкино. В субботу они собираются съездить на велосипедах в село Вятское в спортивный магазин. Из деревни Лягушкино в село Вятское можно проехать по прямой лесной дорожке. Есть более длинный путь: по прямолинейному шоссе через деревню Куровка <br> до деревни Марусино, где нужно повернуть под прямым углом налево<br> на другое шоссе, ведущее в село Вятское. Есть и третий маршрут: в деревне Куровка можно свернуть на прямую тропинку в село Вятское, которая идёт мимо пруда.</p> <p>Лесная дорожка и тропинка образуют с шоссе прямоугольные треугольники.</p> <table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/docs/E316BE5A2AAC9F2D45BB6C619F884054/xs3docsrcE316BE5A2AAC9F2D45BB6C619F884054_1_1585223025.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>По шоссе Никита с папой едут со скоростью 25 км/ч, а по лесной дорожке <br> и тропинке <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> со скоростью 15 км/ч. На плане изображено взаимное расположение населённых пунктов, длина стороны каждой клетки равна 1 км.</p>"
+  },
+  {
+   "id": "73517C",
+   "body": "<p>Сколько километров проедут Никита с папой от деревни Куровка до села Вятское, если они поедут по шоссе через деревню Марусино?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "E7F5C0",
+   "body": "<p>Найдите расстояние от деревни Куровка до села Вятское по прямой. Ответ дайте в километрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "50F56D",
+   "body": "<p>Сколько минут затратят на дорогу из деревни Лягушкино в село Вятское Никита с папой, если они поедут сначала по шоссе, а затем свернут в деревне Куровка на прямую тропинку, которая проходит мимо пруда?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "F252F3",
+   "body": "<p>В таблице указана стоимость (в рублях) некоторых продуктов в четырёх магазинах, расположенных в деревне Лягушкино, селе Вятское, деревне Куровка и деревне Марусино.</p> <table> <tr> <td> <p>Наименование продукта</p> </td> <td> <p>д. Лягушкино</p> </td> <td> <p>с. Вятское</p> </td> <td> <p>д. Куровка</p> </td> <td> <p>д. Марусино</p> </td> </tr> <tr> <td> <p>Молоко (1 л)</p> </td> <td> <p>32</p> </td> <td> <p>38</p> </td> <td> <p>31</p> </td> <td> <p>44</p> </td> </tr> <tr> <td> <p>Хлеб (1 батон)</p> </td> <td> <p>26</p> </td> <td> <p>28</p> </td> <td> <p>35</p> </td> <td> <p>25</p> </td> </tr> <tr> <td> <p>Сыр «Российский» (1 кг)</p> </td> <td> <p>220</p> </td> <td> <p>260</p> </td> <td> <p>230</p> </td> <td> <p>240</p> </td> </tr> <tr> <td> <p>Говядина (1 кг)</p> </td> <td> <p>360</p> </td> <td> <p>350</p> </td> <td> <p>330</p> </td> <td> <p>400</p> </td> </tr> <tr> <td> <p>Картофель (1 кг)</p> </td> <td> <p>16</p> </td> <td> <p>15</p> </td> <td> <p>22</p> </td> <td> <p>17</p> </td> </tr> </table> <p>Никита с папой хотят купить 6 л молока, 4 батона хлеба и 3 кг говядины. <br> В каком магазине такой набор продуктов будет стоить дешевле всего? <br> В ответ запишите стоимость данного набора в этом магазине.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "54924B",
+   "body": "<p>Найдите значение выражения <math><mstyle> <semantics> <mrow> <mfrac> <mn>1</mn> <mn>5</mn> </mfrac> <mo>+</mo><mfrac> <mrow> <mn>53</mn> </mrow> <mrow> <mn>50</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "3D87BB",
+   "body": "<p>Одно из чисел <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4E4F735572B199784F382C4E7112CF6C/xs3qstsrc4E4F735572B199784F382C4E7112CF6C_6_1734421267.png\" alt=\"Рисунок из условия ФИПИ\">, <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4E4F735572B199784F382C4E7112CF6C/xs3qstsrc4E4F735572B199784F382C4E7112CF6C_7_1734421267.png\" alt=\"Рисунок из условия ФИПИ\">, <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4E4F735572B199784F382C4E7112CF6C/xs3qstsrc4E4F735572B199784F382C4E7112CF6C_8_1734421267.png\" alt=\"Рисунок из условия ФИПИ\"> и <img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4E4F735572B199784F382C4E7112CF6C/xs3qstsrc4E4F735572B199784F382C4E7112CF6C_9_1734421267.png\" alt=\"Рисунок из условия ФИПИ\"> отмечено на числовой прямой точкой <i>A</i>.</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/4E4F735572B199784F382C4E7112CF6C/xs3qstsrc4E4F735572B199784F382C4E7112CF6C_10_1734421267.png\" alt=\"Рисунок из условия ФИПИ\"></p> <p>Какое это число?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mn>6</mn> <mrow> <mn>23</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mn>7</mn> <mrow> <mn>23</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mrow> <mn>11</mn> </mrow> <mrow> <mn>23</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><math><mstyle> <semantics> <mrow> <mfrac> <mrow> <mn>12</mn> </mrow> <mrow> <mn>23</mn> </mrow> </mfrac> </mrow> </semantics> </mstyle></math></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "D90D09",
+   "body": "<p>Найдите значение выражения <math> <semantics> <mrow> <mfrac> <mrow> <msup> <mi>a</mi> <mrow> <mn>18</mn> </mrow> </msup> <mo>⋅</mo><msup> <mi>a</mi> <mrow> <mo>−</mo><mn>6</mn> </mrow> </msup> </mrow> <mrow> <msup> <mi>a</mi> <mrow> <mn>10</mn> </mrow> </msup> </mrow> </mfrac> </mrow> </semantics> </math> при <math> <semantics> <mrow> <mi>a</mi><mo>=</mo><mn>5</mn> </mrow> </semantics> </math>.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "E46411",
+   "body": "<p>Решите уравнение <math><mstyle> <semantics> <mrow> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>36</mn><mo>=</mo><mn>0</mn> </mrow> </semantics> </mstyle></math>.</p> <p>Если уравнение имеет более одного корня, в ответ запишите больший <br> из корней.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "3FAA0C",
+   "body": "<p>В магазине канцтоваров продаётся 144 ручки: 30 красных, 24 зелёных, <br> 18 фиолетовых, остальные синие и чёрные, их поровну. Найдите вероятность того, что случайно выбранная в этом магазине ручка будет синей или чёрной.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "5E5E79",
+   "body": "<table><tr><td> <p>Установите соответствие между функциями и их графиками.</p> </td></tr></table><table><tr><td><table><tr><td><b><u>ФУНКЦИИ</u></b></td></tr> <tr><td><table><tr><td><b>А)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>Б)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mo>−</mo><mn>3</mn><mi>x</mi><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td><td> <b>В)</b> </td><td> <p> <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mfrac> <mn>1</mn> <mn>3</mn> </mfrac> <mi>x</mi><munderover> <mrow></mrow> <mrow></mrow> <mrow></mrow> </munderover> </mrow> </semantics> </mstyle></math></p> </td></tr></table></td></tr> <tr><td> </td></tr> <tr><td><b><u>ГРАФИКИ</u></b></td></tr> <tr><td><table><tr><td><b>1)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/38B8CC9667D48D2D4018ACE4A26902B9/xs3qvrsrcD86E594224ACAE774630BF33DDF812C1_1_1457677062.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>2)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/38B8CC9667D48D2D4018ACE4A26902B9/xs3qvrsrcB711FB66D7519966497D53AB3050A6E9_1_1457677064.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td><td> <b>3)</b> </td><td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/38B8CC9667D48D2D4018ACE4A26902B9/xs3qvrsrcD377F1CFCB14A27442B425C4702F6EE5_1_1457677066.jpg\" alt=\"Рисунок из условия ФИПИ\"></p> </td></tr></table></td></tr></table></td></tr></table>В таблице под каждой буквой укажите соответствующий номер.<div class=\"mock-options\"><br><div><table><tr><td><table><tr><td><b>А</b></td><td><b>Б</b></td><td><b>В</b></td></tr><tr><td></td><td></td><td></td></tr></table></td></tr></table></div><br></div>",
+   "mode": "code"
+  },
+  {
+   "id": "7C8727",
+   "body": "<p>Центростремительное ускорение при движении по окружности <math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mtext>в</mtext><mtext>м</mtext><mo>/</mo><mtext>​</mtext><msup> <mtext>с</mtext> <mn>2</mn> </msup> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math> вычисляется по формуле <math><mstyle> <semantics> <mrow> <mi>a</mi><mo>=</mo><msup> <mtext>ω</mtext> <mn>2</mn> </msup> <mi>R</mi> </mrow> </semantics> </mstyle></math>, где <math><mstyle> <semantics> <mtext>ω</mtext> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> угловая скорость <math><mstyle> <semantics> <mrow> <mrow><mo>(</mo> <mrow> <mtext>в</mtext><msup> <mtext>с</mtext> <mrow> <mo>−</mo><mn>1</mn> </mrow> </msup> </mrow> <mo>)</mo></mrow> </mrow> </semantics> </mstyle></math>, <br> <math><mstyle> <semantics> <mi>R</mi> </semantics> </mstyle></math> <math><mstyle> <semantics> <mo>—</mo> </semantics> </mstyle></math> радиус окружности (в метрах). Пользуясь этой формулой, найдите радиус <math><mstyle> <semantics> <mi>R</mi> </semantics> </mstyle></math>, если угловая скорость равна <math><mstyle> <semantics> <mrow> <mn>6</mn><msup> <mtext>с</mtext> <mrow> <mo>−</mo><mn>1</mn> </mrow> </msup> </mrow> </semantics> </mstyle></math>, а центростремительное ускорение равно <math><mstyle> <semantics> <mrow> <mn>18</mn><mtext>м</mtext><mo>/</mo><mtext>​</mtext><msup> <mtext>с</mtext> <mn>2</mn> </msup> </mrow> </semantics> </mstyle></math>. Ответ дайте в метрах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "C29246",
+   "body": "<p>Укажите решение системы неравенств</p> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/0ADB668092EB929B4A04B5077F5BFB26/innerimg0.gif\" alt=\"Рисунок из условия ФИПИ\"></p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/0ADB668092EB929B4A04B5077F5BFB26/innerimg1.gif\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>2)</b> </td><td><p>нет решений</p></td></tr><tr><td></td><td> <b>3)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/0ADB668092EB929B4A04B5077F5BFB26/innerimg2.gif\" alt=\"Иллюстрация к заданию\"></p></td></tr><tr><td></td><td> <b>4)</b> </td><td><p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/0ADB668092EB929B4A04B5077F5BFB26/innerimg3.gif\" alt=\"Иллюстрация к заданию\"></p></td></tr></table></div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "C27632",
+   "body": "<p>Водитель автомобиля начал торможение. За секунду после начала торможения автомобиль проехал 20 м, а за каждую следующую секунду он проезжал на 4 м меньше, чем за предыдущую. Сколько метров автомобиль прошёл за первые 4 секунды торможения?</p>",
+   "mode": "text"
+  },
+  {
+   "id": "4FB9C5",
+   "body": "<table> <tr> <td> <p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> известно, что <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>C</mi><mo>=</mo><mn>30</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi><mo>=</mo><mn>16</mn> </mrow> </semantics> </mstyle></math>, угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> равен <math><mstyle> <semantics> <mrow> <mn>90</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Найдите радиус описанной около этого треугольника окружности.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/A0841B97B116876D45125EE4ED61A9AE/xs3qstsrcA0841B97B116876D45125EE4ED61A9AE_1_1456299467.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "39B2FC",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/1EA4B6733683BB53487F019B7B841A24/xs3qstsrc1EA4B6733683BB53487F019B7B841A24_1_1485519001.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Угол <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> четырёхугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, вписанного <br> в окружность, равен <math><mstyle> <semantics> <mrow> <mn>48</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Найдите угол <math><mstyle> <semantics> <mi>C</mi> </semantics> </mstyle></math> этого четырёхугольника. Ответ дайте в градусах.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "0B7B91",
+   "body": "<table> <tr> <td> <p>Найдите острый угол параллелограмма <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math>, если биссектриса угла <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> образует со стороной <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> угол, равный <math><mstyle> <semantics> <mrow> <mn>44</mn><mi>°</mi> </mrow> </semantics> </mstyle></math>. Ответ дайте в градусах.</p> </td> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/B25344BABA1985EC4D8EDFCB8F8960CE/xs3qstsrcB25344BABA1985EC4D8EDFCB8F8960CE_1_1456317638.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table>",
+   "mode": "text"
+  },
+  {
+   "id": "40DFD2",
+   "body": "<table> <tr> <td> <p><img loading=\"lazy\" src=\"/fipi/oge/docs/DE0E276E497AB3784C3FC4CC20248DC0/questions/7067214FABE9B48E42E078F9CF24A86A/xs3qstsrc7067214FABE9B48E42E078F9CF24A86A_1_1485780056.png\" alt=\"Рисунок из условия ФИПИ\"></p> </td> </tr> </table> <p>Сторона квадрата равна <math><mstyle> <semantics> <mrow> <mn>7</mn><msqrt> <mn>2</mn> </msqrt> </mrow> </semantics> </mstyle></math>. Найдите диагональ этого квадрата.</p>",
+   "mode": "text"
+  },
+  {
+   "id": "DAB4B7",
+   "body": "<p>Какие из следующих утверждений являются истинными высказываниями?</p><div class=\"mock-options\"><br><div><table><tr><td></td><td> <b>1)</b> </td><td> <p>Все высоты равностороннего треугольника равны.</p> </td></tr><tr><td></td><td> <b>2)</b> </td><td> <p>Угол, вписанный в окружность, равен соответствующему центральному углу, опирающемуся на ту же дугу.</p> </td></tr><tr><td></td><td> <b>3)</b> </td><td> <p>В любой ромб можно вписать окружность.</p> </td></tr></table>В ответ запишите номера истинных высказываний без пробелов, запятых и других дополнительных символов.</div><br></div>",
+   "mode": "set"
+  },
+  {
+   "id": "EC6ABC",
+   "body": "<p>Решите систему уравнений <math><mstyle> <semantics> <mrow> <mrow><mo>{</mo> <mtable> <mtr> <mtd> <mn>4</mn><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>−</mo><mn>3</mn><mi>x</mi><mo>=</mo><mi>y</mi><mo>,</mo> </mtd> </mtr> <mtr> <mtd> <mn>8</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mi>y</mi><mo>.</mo> </mtd> </mtr> </mtable> </mrow> </mrow> </semantics> </mstyle></math></p>",
+   "mode": "review"
+  },
+  {
+   "id": "0EB766",
+   "body": "<p>Два велосипедиста одновременно отправляются в 100-километровый пробег. Первый едет со скоростью на 15 км/ч большей, чем второй, и прибывает <br> к финишу на 6 часов раньше второго. Найдите скорость велосипедиста, пришедшего к финишу вторым.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "6DF71A",
+   "body": "<p>Постройте график функции</p> <p><math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mn>5</mn><mrow><mo>|</mo> <mrow> <mi>x</mi><mo>−</mo><mn>3</mn> </mrow> <mo>|</mo></mrow><mo>−</mo><msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>12</mn> </mrow> </semantics> </mstyle></math>.</p> <p>Определите, при каких значениях <math><mstyle> <semantics> <mi>m</mi> </semantics> </mstyle></math> прямая <math><mstyle> <semantics> <mrow> <mi>y</mi><mo>=</mo><mi>m</mi> </mrow> </semantics> </mstyle></math> имеет с графиком ровно три общие точки.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "EF764E",
+   "body": "<p>Биссектриса угла <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> параллелограмма <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> пересекает сторону <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> <br> в точке <math><mstyle> <semantics> <mi>K</mi> </semantics> </mstyle></math>. Найдите периметр параллелограмма, если <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>K</mi><mo>=</mo><mn>9</mn> </mrow> </semantics> </mstyle></math>, <math><mstyle> <semantics> <mrow> <mi>C</mi><mi>K</mi><mo>=</mo><mn>15</mn> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "C60AED",
+   "body": "<p>Окружности с центрами в точках <math><mstyle> <semantics> <mi>I</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>J</mi> </semantics> </mstyle></math> пересекаются в точках <math><mstyle> <semantics> <mi>A</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>B</mi> </semantics> </mstyle></math>, причём точки <math><mstyle> <semantics> <mi>I</mi> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mi>J</mi> </semantics> </mstyle></math> лежат по одну сторону от прямой <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math>. Докажите, <br> что прямые <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi> </mrow> </semantics> </mstyle></math> и <math><mstyle> <semantics> <mrow> <mi>I</mi><mi>J</mi> </mrow> </semantics> </mstyle></math> перпендикулярны.</p>",
+   "mode": "review"
+  },
+  {
+   "id": "C77754",
+   "body": "<p>В треугольнике <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math> биссектриса <math><mstyle> <semantics> <mrow> <mi>B</mi><mi>E</mi> </mrow> </semantics> </mstyle></math> и медиана <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>D</mi> </mrow> </semantics> </mstyle></math> перпендикулярны <br> и имеют одинаковую длину, равную 28. Найдите стороны треугольника <math><mstyle> <semantics> <mrow> <mi>A</mi><mi>B</mi><mi>C</mi> </mrow> </semantics> </mstyle></math>.</p>",
+   "mode": "review"
+  }
  ]
 ]

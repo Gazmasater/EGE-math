@@ -795,7 +795,7 @@ async function renderInformaticsSubjectPage() {
       <h1 id="subject-title">${escapeHtml(subjectContent.heading)}</h1><p>${subjectContent.lead}</p>
       <p>Задания и опубликованные решения — бесплатно и без регистрации.</p>
       <p class="subject-stats">${stats(tasks)}</p>
-      <nav class="subject-jumps" aria-label="Навигация по подготовке"><a href="#informatics-topics">Выбрать тему →</a><a href="/ege-informatics?topic=all">Все задания</a><a href="#preparation">С чего начать</a><a href="#study-guide">Как пользоваться решениями</a></nav>
+      <nav class="subject-jumps" aria-label="Навигация по подготовке"><a href="/probniki/ege-informatika">Пробники</a><a href="#informatics-topics">Выбрать тему →</a><a href="/ege-informatics?topic=all">Все задания</a><a href="#preparation">С чего начать</a><a href="#study-guide">Как пользоваться решениями</a></nav>
     </section>
     ${subjectContent.preparation}
     <section class="subject-section" id="informatics-topics" aria-labelledby="informatics-topics-title">
@@ -2509,7 +2509,9 @@ function renderExamParts({bank, part, topic, query, tasks}) {
 }
 
 function renderOgeTopicMenu(activeCode, stats, section = 'oge', part = '') {
-  const mockSubject = {oge:'oge-matematika','oge-physics':'oge-fizika','oge-chemistry':'oge-himiya'}[section];
+  const mockSlug = {oge:'oge-matematika', 'oge-physics':'oge-fizika', 'oge-chemistry':'oge-himiya',
+    'oge-informatics':'oge-informatika', 'ege-informatics':'ege-informatika', 'ege-biology':'ege-biologiya'}[section];
+  const mockSubject = mockExams.subjects.find(s => s.slug === mockSlug);
   const bank = ogeBank(section);
   const link = (code, name, className = '') => {
     const count = stats.counts[code] || 0;
@@ -2528,7 +2530,7 @@ function renderOgeTopicMenu(activeCode, stats, section = 'oge', part = '') {
   return `<section class="math-topics" aria-labelledby="oge-topics-title">
     <div class="math-topics-heading"><div><h2 id="oge-topics-title">Каталог заданий ${bank.exam}</h2><p>Выберите раздел или тему для подготовки.</p></div>
     ${bank.hasParts && !activeCode ? '' : `<a class="math-all-link ${activeCode === 'all' ? 'active' : ''}" href="${ogeCataloguePath({topic: 'all', section, part})}">${part ? 'Все темы' : 'Все задания'} <span>${stats.total}</span></a>`}</div>
-    ${mockSubject ? `<p><a href="/probniki/${mockSubject}">10 пробных вариантов</a></p>` : ''}
+    ${mockSubject ? `<p><a href="${mockSubject.path}">${mockSubject.variants} пробных вариантов</a></p>` : ''}
     ${typeMenu}
     ${stats.counts.practical ? `<p>${link('practical', ogeTopicInfo('practical', section).name)}</p>` : ''}
     <div class="math-topic-grid">${bank.topics.map(group => `<details class="math-topic-group" ${activeCode === group.code || activeCode.startsWith(`${group.code}.`) ? 'open' : ''}>
@@ -3521,6 +3523,22 @@ http.createServer(async (req, res) => {
         '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2'
       };
       try {
+        if (/\.(zip|rar)$/i.test(assetPath)) {
+          const file = await fs.open(assetPath, 'r');
+          const { size } = await file.stat();
+          res.writeHead(200, {
+            'content-type': 'application/octet-stream', 'content-length': size,
+            'content-disposition': 'attachment', 'cache-control': 'public, max-age=31536000'
+          });
+          if (req.method === 'HEAD') {
+            await file.close();
+            return res.end();
+          }
+          const stream = file.createReadStream();
+          stream.on('error', () => res.destroy());
+          res.on('close', () => stream.destroy());
+          return stream.pipe(res);
+        }
         const data = await fs.readFile(assetPath);
         res.writeHead(200, { 'content-type': extensions[path.extname(assetPath).toLowerCase()] || 'application/octet-stream', 'cache-control': 'public, max-age=31536000' });
         return res.end(data);

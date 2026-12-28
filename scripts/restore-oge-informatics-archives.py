@@ -104,8 +104,23 @@ def main():
     parser.add_argument('--workers', type=int, choices=range(1, 5), default=3)
     parser.add_argument('--cache-dir', type=Path, default=ROOT / 'storage/oge-informatics-release')
     parser.add_argument('--cache-only', action='store_true', help='Download and verify all parts and assembled originals without copying to task paths')
+    parser.add_argument('--probniki', action='store_true', help='Restore only the original files used by OGE practice exams')
     args = parser.parse_args()
     manifest, release = read_catalog()
+    if args.probniki:
+        papers = json.loads((ROOT / 'data-sources/probniki/oge-informatika.json').read_bytes())
+        tasks = {task['id']: task['body'] for paper in papers for task in paper if '<a href=' in task['body']}
+        records = [r for r in manifest['archives'] if r['taskId'] in tasks]
+        if not tasks or len(records) != len(tasks):
+            raise ValueError('Practice exam attachments do not match the archive registry')
+        for record in records:
+            url = record['repositoryPath'].replace('fipi-assets/', '/fipi/', 1)
+            if f'href="{url}"' not in tasks[record['taskId']]:
+                raise ValueError('Unexpected practice exam attachment for ' + record['taskId'])
+        hashes = {r['sha256'] for r in records}
+        manifest['archives'] = records
+        manifest['verifiedTasks'] = len(records)
+        release['archives'] = [r for r in release['archives'] if r['sha256'] in hashes]
     cache = args.cache_dir.resolve()
     (cache / 'parts').mkdir(parents=True, exist_ok=True)
     (cache / 'originals').mkdir(exist_ok=True)

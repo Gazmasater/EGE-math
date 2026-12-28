@@ -6,12 +6,17 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { subjects, urlList, variant, route, grade, checkAnswer, page } = require('../lib/mock-exams');
 
-test('шесть комплектов по десять постоянных адресов, состав и формат заданий', () => {
-  assert.equal(new Set(urlList).size, 67);
+test('девять комплектов и 150 постоянных вариантов со всеми условиями', () => {
+  assert.equal(subjects.length, 9);
+  assert.equal(new Set(urlList).size, 160);
+  assert.equal(urlList.length, 160);
   for (const url of urlList) assert.ok(route(url), url);
   for (const bad of [
     '/probniki/oge-himiya/0',
-    '/probniki/oge-himiya/11',
+    '/probniki/oge-himiya/21',
+    '/probniki/ege-biologiya/11',
+    '/probniki/ege-informatika/01',
+    '/probniki/oge-informatika/11',
     '/probniki/constructor',
     '/probniki/x/1'
   ])
@@ -19,7 +24,9 @@ test('шесть комплектов по десять постоянных а�
   for (const s of subjects) {
     const ids = new Set(),
       papers = new Set();
-    for (let n = 1; n <= 10; n++) {
+    const expected = /-(?:informatika|biologiya)$/.test(s.slug) ? 10 : 20;
+    assert.equal(s.variants, expected);
+    for (let n = 1; n <= expected; n++) {
       const tasks = variant(s, n);
       assert.equal(tasks.length, s.count);
       papers.add(JSON.stringify(tasks));
@@ -30,7 +37,11 @@ test('шесть комплектов по десять постоянных а�
           assert.ok(!ids.has(t.id), t.id);
           ids.add(t.id);
           const content = (t.shared || '') + t.body;
-          assert.doesNotMatch(content, /<(?:script|iframe|form|input|select|mfenced)\b|\sonclick=/i);
+          assert.doesNotMatch(content, /�|<(?:script|iframe|form|input|select|mfenced)\b|\son\w+=/i);
+          for (const [, url] of content.matchAll(/<a href="([^"]+)"/g)) {
+            assert.match(url, /^\/fipi\/(?:oge|ege)-informatics\//);
+            assert.ok(!decodeURIComponent(url).includes('..'));
+          }
           for (const [, url] of content.matchAll(/<img[^>]+ src="([^"]+)"/g)) {
             assert.match(url, /^\/fipi\//);
             assert.ok(
@@ -50,8 +61,20 @@ test('шесть комплектов по десять постоянных а�
       if (s.slug === 'oge-matematika')
         assert.ok(tasks[0].shared && tasks.slice(1, 5).every((t) => !t.shared));
       if (s.slug === 'oge-himiya') assert.ok(tasks[17].shared && !tasks[18].shared);
+      if (s.slug === 'ege-biologiya') {
+        assert.deepEqual(tasks.flatMap((t, i) => t.shared ? [i + 1] : []), [5, 9, 13, 22]);
+        for (const i of [4, 8, 12]) assert.match(tasks[i].shared, /<img /);
+      }
+      if (s.slug.endsWith('-informatika')) {
+        const files = s.exam === 'ЕГЭ' ? [3, 9, 10, 17, 18, 22, 24, 26, 27] : [11, 12, 14];
+        for (const i of files) assert.match(tasks[i - 1].body, /<a href="\/fipi\//);
+        if (s.exam === 'ЕГЭ') {
+          assert.ok(tasks[18].shared && !tasks[18].body.includes(tasks[18].shared));
+          assert.equal(tasks[24].mode, 'pairs');
+        }
+      }
     }
-    assert.equal(papers.size, 10);
+    assert.equal(papers.size, expected);
   }
 });
 
@@ -101,6 +124,16 @@ test('оценивание чисел, последовательностей, �
   assert.equal(checkAnswer(tasks[1], '01', '1'), false);
 });
 
+test('информатика сохраняет порядок чисел и пар, проверяет пропущенные и лишние значения', () => {
+  const task = { mode: 'pairs' }, key = '(101; 3), (112; 5)';
+  for (const answer of [key, '101 3\n112 5', '101 3 112 5']) assert.equal(checkAnswer(task, key, answer), true);
+  for (const answer of ['101 3', '112 5\n101 3', '101 3 112 5 0', '101 3 112 x'])
+    assert.equal(checkAnswer(task, key, answer), false);
+  assert.equal(checkAnswer({ mode: 'numbers' }, '423 42', '423; 42'), true);
+  assert.equal(checkAnswer({ mode: 'numbers' }, '423 42', '42 423'), false);
+  assert.equal(checkAnswer({ mode: 'numbers' }, '423 42', '42342'), false);
+});
+
 test('химия ЕГЭ: независимая проверка расчётов, общих рядов и цепочек', () => {
   const chem = subjects.find((s) => s.slug === 'ege-himiya');
   const atomic = new Map(
@@ -112,8 +145,13 @@ test('химия ЕГЭ: независимая проверка расчёто�
       })
   );
   const num = (s) => Number(s.replace(',', '.'));
-  for (let n = 1; n <= 10; n++) {
+  const prompts = new Set();
+  for (let n = 1; n <= chem.variants; n++) {
     const t = variant(chem, n);
+    for (const { prompt } of t) {
+      if (n > 10) assert.ok(!prompts.has(prompt), prompt);
+      prompts.add(prompt);
+    }
     const row = [...t[1].prompt.matchAll(/\d\) ([A-Z][a-z]?)/g)].map((m) => m[1]);
     const period = Number(t[1].prompt.match(/элемента (\d)-го/)[1]);
     const ordered = row
@@ -122,13 +160,23 @@ test('химия ЕГЭ: независимая проверка расчёто�
     assert.equal(ordered.length, 3);
     assert.equal(ordered.map((s) => row.indexOf(s) + 1).join(''), t[1].answer);
     assert.equal(t[2].answer.length, 2);
+    const state = Number(t[2].prompt.match(/окисления ([+−]\d)/)[1].replace('−', '-'));
+    const expectedPair = row.flatMap((symbol, j) => {
+      const group = atomic.get(symbol)[1];
+      return (group <= 4 ? group : group - 8) === state ? [j + 1] : [];
+    });
+    assert.equal(expectedPair.join(''), t[2].answer);
     assert.equal(t[30].answer.split(' → ').length, 5);
     assert.equal(t[31].answer.split(' → ').length, 5);
     const [mass, percent, water] = [...t[25].prompt.matchAll(/(\d+) (?:г|%)/g)].map((m) => Number(m[1]));
     assert.equal(num(t[25].answer), (mass * percent) / (mass + water));
+    const [feed, yieldPercent] = [...t[27].prompt.matchAll(/(\d+) (?:г|%)/g)].map((m) => Number(m[1]));
+    assert.ok(yieldPercent > 0 && yieldPercent <= 100);
+    assert.equal(num(t[27].answer), feed * yieldPercent * 56 / 10000);
     const [sample, purity, acidSolution, acidPercent] = [...t[33].prompt.matchAll(/(\d+) (?:г|%)/g)]
       .slice(0, 4)
       .map((m) => Number(m[1]));
+    assert.ok(purity > 0 && purity <= 100 && acidPercent > 0 && acidPercent <= 100);
     const massReacted = (sample * purity) / 100;
     assert.ok((acidSolution * acidPercent) / 100 >= (massReacted * 73) / 100);
     const product = (massReacted * 111) / 100;
